@@ -12,6 +12,9 @@ Every orchid flower has three outer sepals and three inner petals. The bottom pe
 
 While temperate orchids grow in soil (terrestrial), about 70% of tropical orchids are epiphytes—they grow harmlessly on tree branches, absorbing moisture and nutrients from the air and rain through thick, spongy roots covered in a white layer called _velamen_.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/hmI-rJuYAjw?si=ewZ8PvJVOrRZ8tAr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Many orchids have co-evolved with a single pollinator species, using tricks ranging from intoxicating scents to pseudocopulation—where the flower mimics the appearance and pheromones of a female bee or wasp so males attempt to mate with it and transfer pollen.
 
 A single orchid seed pod can contain millions of dust-like seeds with no stored food reserves; in the wild, they must partner with specific mycorrhizal fungi to germinate.

@@ -15,6 +15,8 @@ Termites live in highly organized colonies ranging from a few thousand to severa
 
 - **Alates** (Swarmers). These are winged reproductive termites that leave the nest in large swarms during specific seasons to mate and establish new colonies.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/JGnXq8l-rwo?si=p_9vB_prmXuDlnSe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Termites eat dead wood, leaf litter, roots, paper, and cardboard. To break down tough plant fibers, they rely on symbiotic microorganisms (protozoa and bacteria) living inside their gut.
 
 In natural ecosystems, termites play a vital role by decomposing dead wood and returning essential nutrients to the soil. Their underground tunneling also aerates the ground and improves water drainage.

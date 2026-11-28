@@ -5,6 +5,7 @@ tags:
   - Planet_of_the_Apes
   - Red_Redemption
   - WolfQuest
+  - Flags_and_Shields
 ---
 
 The Golden Eagle (*Aquila chrysaetos*) is one of the largest, fastest, and most widely distributed birds of prey on the planet.

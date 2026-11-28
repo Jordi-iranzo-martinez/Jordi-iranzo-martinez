@@ -26,3 +26,5 @@ When King Pentheus of Thebes banned Dionysus's worship and imprisoned him, Diony
 After Theseus abandoned Princess Ariadne on the island of Naxos, Dionysus found her, married her, and placed her bridal crown in the sky as the constellation Corona Borealis.
 
 The major Athenian festival in his honor, the City Dionysia, gave birth to Western drama—where playwrights like Sophocles, Euripides, and Aristophanes debuted their tragedies and comedies.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/zpEuvaondSo?si=rbRGxq1RYku77qew" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -13,6 +13,9 @@ tags:
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/MNMoi5Af1SY?si=WCHE0sC7J5y6Ncpe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vAlZ1v1ArVg?si=zRBGJe7gwLGXbBrf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/PPgCzoQb6E4?si=yxzW2RkUr6z7E3FT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 

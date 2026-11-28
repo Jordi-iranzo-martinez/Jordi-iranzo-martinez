@@ -1,5 +1,9 @@
+---
+tags:
+  - Flags_and_Shields
+---
 
-The African fish eagle (Icthyophaga vocifer, formerly Haliaeetus vocifer) is a large, iconic bird of prey native to sub-Saharan [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa]]. 
+The African fish eagle (Icthyophaga vocifer, formerly Haliaeetus vocifer) is a large, iconic bird of prey native to sub-Saharan [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa|Africa]]
 
 Famous for its striking white-and-chestnut plumage and ringing, evocative call—often described as "the voice of Africa"—it serves as the national bird of Malawi, Namibia, Zambia, and Zimbabwe.
 

@@ -14,7 +14,7 @@ Born in Salonica (then part of the Ottoman Empire, now Thessaloniki, Greece) int
 
 Returning to Turkey, he became a prominent Marxist intellectual and outspoken critic of fascism and authoritarianism. Between 1938 and 1950, he spent 13 years in Turkish prisons on charges of inciting military rebellion (largely because cadets were reading his poetry).
 
-In 1949–1950, an international committee including [[Pablo Picasso]], [[Jean-Paul Sartre]], and [[Paul Robeson]] campaigned for his release, and UNESCO awarded him the International Peace Prize alongside [[Pablo Neruda]].
+In 1949–1950, an international committee including [[Pablo Picasso]], [[Jean-Paul Sartre]], and [[Paul Robeson]] campaigned for his release, and UNESCO awarded him the International Peace Prize alongside [[Web/content/Notes/Memorias Hispanas/Personas/Pablo Neruda]].
 
 Freed after a hunger strike in 1950, he fled Turkey in 1951 to avoid assassination or re-imprisonment, was stripped of his Turkish citizenship, and lived in exile in Moscow (also adopting Polish citizenship via his ancestral roots) until his death from a heart attack in 1963. His Turkish citizenship was posthumously restored in 2009.
 

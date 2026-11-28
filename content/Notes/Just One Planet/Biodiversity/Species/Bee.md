@@ -5,15 +5,18 @@ tags:
 ---
 
 
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
-
 Bees are winged insects closely related to wasps and ants, famous for their role in pollination and, in the case of the best-known species (the western honey bee), for producing honey. They belong to the superfamily Apoidea within the order Hymenoptera.
 
+
+[[Web/content/Notes/Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects|Insects]]
 
 [[Angiosperms]]
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/K3oMN1a_pdg?si=BrwlHxC8p_wlDkKs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Y5uRVv7GGQM?si=mBlKtPruJsjSAT7f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oPbH1YhsdP8?si=bxTx9o5Pv8Y3s_I0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -30,5 +33,6 @@ Bees are winged insects closely related to wasps and ants, famous for their role
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/f6mJ7e5YmnE?si=nLVH9sDgFEb_cwzP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/HLi5htzDd4o?si=VwuR8vLf1GnaYm0F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

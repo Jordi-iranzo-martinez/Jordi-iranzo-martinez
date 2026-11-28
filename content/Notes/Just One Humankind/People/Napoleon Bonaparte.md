@@ -4,6 +4,7 @@ tags:
   - Assassins_Creed
   - We_The_Revolution
   - Pokémon
+  - Cossaks
 ---
 Napoleon Bonaparte (1769–1821) was a French military commander and political leader who rose to prominence during the French Revolution and eventually crowned himself Emperor of the French. He is widely regarded as one of the greatest military tacticians in history, reshaping the political and legal map of Europe.
 

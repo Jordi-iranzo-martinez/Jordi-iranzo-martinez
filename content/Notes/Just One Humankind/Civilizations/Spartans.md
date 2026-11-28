@@ -11,6 +11,9 @@ tags:
 
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/P3JTaPyY7Ok?si=tFtxj6ma9t1jZDM3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 ![[{FA5FC116-CA49-4EDF-8486-8BDA2F2C61D0}.png]]
 
 
