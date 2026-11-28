@@ -9,7 +9,7 @@ Susanoo-no-Mikoto is the tempestuous Japanese Shinto god of storms, the sea, and
 
 *[[Ancient Japan]]*
 
-He was born from the nose of the creator god [[Izanagi]] as he washed his face after escaping the underworld—making Susanoo the younger brother of [[Amaterasu]] (the sun goddess, born from Izanagi's left eye) and [[Tsukuyomi]] (the moon god, born from his right eye).
+He was born from the nose of the creator god [[Izanagi]] as he washed his face after escaping the underworld—making Susanoo the younger brother of [[Amaterasu-ōmikami]] (the sun goddess, born from Izanagi's left eye) and [[Tsukuyomi]] (the moon god, born from his right eye).
 
 Fierce, chaotic, and destructive, Susanoo wreaked havoc in the heavenly realm (*Takamagahara*), destroying his sister Amaterasu's rice fields and driving her to hide in a cave (plunging the world into darkness). As punishment, the gods stripped him of his beard and fingernails and banished him to Earth.
 

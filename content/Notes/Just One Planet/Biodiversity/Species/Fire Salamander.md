@@ -1,7 +1,7 @@
 ---
 tags:
-  - Just_One_Planet
   - Pokémon
+  - Harry_Potter
 ---
 
 The Fire Salamander (*Salamandra salamandra*)

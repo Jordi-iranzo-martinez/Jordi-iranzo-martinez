@@ -3,6 +3,7 @@ tags:
   - Heroes_of_Might_and_Magic
   - Disney
   - The_Witcher
+  - Harry_Potter
 ---
 A gargoyle is a carved stone grotesque—most famous in medieval Gothic architecture—designed with a built-in spout to channel rainwater away from a building's roof and walls.
 

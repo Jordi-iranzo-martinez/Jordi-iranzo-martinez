@@ -10,6 +10,6 @@ His name translates roughly to _"combining thoughts"_ or _"holding the wisdom of
 
 He is the son of [[Takamimusubi-no-Kami]], one of the primordial creator deities in Shinto mythology.
 
-Omoikane is best known for devising the brilliant plan to bring back the sun goddess [[Amaterasu]] after her brother Susanoo's rampage drove her to hide inside the heavenly rock cave (_Ama-no-Iwato_), plunging the world into darkness. Omoikane orchestrated a joyful festival outside the cave featuring sacred mirrors, jewels, crowing roosters, and Ame-no-Uzume's comedic dance—sparking Amaterasu's curiosity until she peeked out and light returned to the world.
+Omoikane is best known for devising the brilliant plan to bring back the sun goddess [[Amaterasu-ōmikami]] after her brother Susanoo's rampage drove her to hide inside the heavenly rock cave (_Ama-no-Iwato_), plunging the world into darkness. Omoikane orchestrated a joyful festival outside the cave featuring sacred mirrors, jewels, crowing roosters, and Ame-no-Uzume's comedic dance—sparking Amaterasu's curiosity until she peeked out and light returned to the world.
 
 Today, Omoikane is popularly worshipped by students, scholars, and examinees praying for academic success, clarity of thought, and good judgment.

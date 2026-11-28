@@ -6,10 +6,18 @@ year: "1933"
 ---
 ![[Web/content/Visual/photography_bonnie-clyde.png]]
 
-Bonnie Parker and Clyde Barrow were an outlaw couple who became notorious during the Great Depression for a two-year crime spree across the central United States, robbing small banks, gas stations, and stores, and killing at least nine police officers and several civilians along the way. They ran with a loose gang that included Clyde's brother Buck Barrow and others.
+Bonnie and Clyde (Bonnie Elizabeth Parker, 1910–1934, and Clyde Chestnut Barrow, 1909–1934) were an infamous American outlaw couple who led the Barrow Gang on a multi-state crime spree across the central United States during the Great Depression (1932–1934). Captured in playful snapshots they took of themselves, they became sensationalized tabloid celebrities before being killed in a police ambush in Louisiana.
 
-In April 1933, police raided an apartment hideout in Joplin, Missouri, after a shootout in which the gang killed two officers. Inside, they found a roll of undeveloped film. When developed, it contained a series of playful, staged snapshots the couple had taken of themselves and gang members — guns, cigars, and mock-tough poses.
+Both grew up in impoverished families in Dallas, Texas. They met in January 1930; shortly afterward, Clyde was imprisoned for burglary and auto theft. Upon his parole in February 1932, Bonnie joined him on the road
+**.**
+Over two years, Bonnie, Clyde, and rotating accomplices—including Clyde's older brother Buck Barrow, Buck's wife Blanche, Raymond Hamilton, W.D. Jones, and Henry Methvin—roamed Texas, Oklahoma, Missouri, Louisiana, and Arkansas.
 
-The most iconic image shows Bonnie Parker posing with a pistol in one hand and a cigar clenched in her teeth, foot up on a car bumper. The photos were published by newspapers across the country and turned Bonnie and Clyde into media sensations — glamorous outlaw celebrities in the public imagination, even as they continued committing violent crimes. The cigar photo in particular gave rise to an inaccurate but persistent image of Bonnie as a cigar-smoking gun moll (she reportedly disliked cigars and was using one as a prop).
+Although newspapers portrayed them as glamorous bank-robbing "Robin Hoods," the Barrow Gang actually robbed very few major banks—preferring small-town gas stations, grocery stores, and rural banks that often netted only tens or hundreds of dollars. However, Clyde was fiercely violent when cornered, and the gang murdered at least nine police officers and four civilians.
 
-The couple's fame from these photos actually worked against them, making them more recognizable to law enforcement. They were killed in a police ambush in Louisiana in May 1934.
+In 1933, police raided their Joplin, Missouri hideout and discovered rolls of undeveloped film showing Bonnie posing with a cigar and a revolver alongside Clyde on the bumper of a stolen Ford V8. Published nationwide, these photos cemented their romanticized outlaw image.
+
+After Clyde orchestrated a bloody jailbreak at Eastham Prison Farm in January 1934, Texas prison authorities hired former Texas Ranger Captain Frank Hamer to track them down permanently.
+
+Hamer and a six-man posse of Texas and Louisiana lawmen learned from an informant (the father of gang member Henry Methvin) that Bonnie and Clyde were traveling along a rural road near Sailes in Bienville Parish, Louisiana.
+
+On the morning of May 23, 1934, officers hid in the bushes alongside Highway 154. When Clyde slowed his stolen 1934 Ford Deluxe to speak with Methvin's father (who had parked his truck as a decoy), the posse opened fire with Browning Automatic Rifles (BARs), shotguns, and pistols—riddling the car with over 130 bullets and killing both Bonnie (age 23) and Clyde (age 25) instantly.

@@ -1,3 +1,7 @@
+---
+tags:
+  - Harry_Potter
+---
 
 The peacock is the male of the peafowl species, a large, brightly colored bird in the pheasant family (_Phasianidae_) famous for its extravagant tail feathers and courtship displays. While "peacock" is commonly used to describe the species as a whole, females are technically called peahens, and young birds are called peachicks.
 

@@ -1,6 +1,9 @@
 ---
 tags:
   - Pokémon
+  - Age_of_Mythology
+  - Marvel
+  - Harry_Potter
 ---
 The Qilin (Chinese: 麒麟, known as Kirin in Japan and Korea) is a revered, hooved mythological creature in East Asian folklore—often called the "Chinese Unicorn"—that symbolizes good luck, prosperity, wisdom, and justice.
 

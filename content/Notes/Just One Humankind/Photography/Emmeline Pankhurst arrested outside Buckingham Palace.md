@@ -3,17 +3,22 @@ tags:
   - Just_One_Humankind
 year: "1914"
 ---
+![[Web/content/Visual/photography_pankhurst.png|442x598]]
+
+On May 21, 1914, British suffragette leader Emmeline Pankhurst was famously arrested outside Buckingham Palace in London while leading a deputation of roughly 200 women to present a women's suffrage petition to [[King George V]].
+
+Pankhurst, co-founder of the militant Women's Social and Political Union (WSPU)—and already weakened from repeated prison hunger strikes—led around 200 suffragettes toward the palace gates to appeal directly to the monarch after years of parliamentary deadlock.
 
 [[Feminism]]
 
-![[Web/content/Visual/photography_pankhurst.png|442x598]]
-
 This refers to a famous photograph capturing the arrest of suffragette leader Emmeline Pankhurst outside Buckingham Palace on May 21, 1914.
 
-By 1914, Pankhurst was the leader of the Women's Social and Political Union (WSPU), the militant wing of the British suffrage movement, known for its slogan "Deeds, not words." The WSPU had escalated from peaceful protest to civil disobedience and property destruction — window-smashing, arson, and other acts — as a strategy to force the government to grant women the vote, after decades of more moderate campaigning had failed to produce results.
+Around 2,000 Metropolitan Police officers (some on horseback) were deployed to block the palace approach. Violent scuffles broke out as police used truncheons and arrested dozens of demonstrators.
 
-On this occasion, Pankhurst was leading a WSPU deputation attempting to petition King George V directly at Buckingham Palace, seeking to appeal to the monarch over the head of Parliament. Police intercepted her before she could reach the palace gates. The resulting photograph shows her being physically seized and carried off by a police officer (Chief Inspector Rolfe), her feet lifted off the ground — a dramatic, almost violent-looking image of a middle-aged, well-dressed woman being manhandled by the state.
+Metropolitan Police Superintendent Rolfe personally seized Pankhurst by the waist and lifted her off her feet to carry her away. Press photographers captured the dramatic moment—showing the frail, dignified 55-year-old activist held mid-air by a towering police officer—which was reprinted on front pages around the world as a defining symbol of the suffrage struggle.
 
-This wasn't an isolated incident — Pankhurst was arrested many times over the course of her activism (by some counts more than a dozen times) under the "Cat and Mouse Act," which allowed authorities to release hunger-striking suffragette prisoners when they became weak, then re-arrest them once they'd recovered. The photograph of this particular arrest became one of the enduring visual symbols of the suffrage movement — capturing the stark power imbalance between the state and the women fighting for basic political rights, and the lengths to which authorities went to suppress the movement.
+Pankhurst was returned to Holloway Prison, where—like many suffragettes—she immediately went on a hunger and thirst strike. Under the 1913 Prisoners (Temporary Discharge for Ill Health) Act (nicknamed the "Cat and Mouse" Act), authorities temporarily released hunger-striking prisoners once they became dangerously ill, only to re-arrest them once they recovered.
 
-The outbreak of World War I just a few months later, in August 1914, led Pankhurst to suspend militant WSPU activity in favor of supporting the war effort. Partly in recognition of women's wartime contributions, the Representation of the People Act 1918 granted voting rights to women over 30 who met certain property qualifications — a partial victory. Full and equal voting rights for women in Britain wouldn't come until 1928, shortly before Pankhurst's death that same year.
+Just over two months later, in August 1914, World War I began. Pankhurst and the WSPU suspended militant suffrage protests to support the British war effort, and the government granted a general amnesty to all suffragette prisoners.
+
+British women over 30 who met property qualifications won the vote in 1918 (Representation of the People Act), and full equal voting rights for all women over 21 followed in 1928—just weeks after Emmeline Pankhurst's death.

@@ -4,6 +4,7 @@ tags:
   - Smite
   - Marvel
   - Final_Fantasy
+  - Harry_Potter
 ---
 Fenrir (or _Fenrisúlfr_, "Fenris-wolf") is a monstrous, giant wolf in Norse mythology, fated to break free from his magical chains during [[Ragnarök]] and devour [[Odin]], the king of the gods.
 
