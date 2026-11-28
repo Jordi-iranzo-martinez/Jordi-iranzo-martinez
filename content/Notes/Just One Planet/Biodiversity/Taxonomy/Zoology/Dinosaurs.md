@@ -16,6 +16,9 @@ Dinosaurs are a diverse group of reptiles (clade Dinosauria) that dominated Eart
 
 - **[[Cretaceous]] Period** (145–66 million years ago). The peak of dinosaur diversity, featuring iconic species such as *Tyrannosaurus* rex, *Triceratops*, *Velociraptor*, and *Spinosaurus*.
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/qYijAZWdnBk?si=TvYbJqoyp4KXvSaJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Paleontologists divide dinosaurs into two primary orders based on hip structure:
 
 - **Saurischia** ("Lizard-Hipped"). Includes Theropods (mostly bipedal carnivores like _T. rex_ and the ancestors of modern birds) and Sauropodomorphs (massive, long-necked herbivores like _Argentinosaurus_).

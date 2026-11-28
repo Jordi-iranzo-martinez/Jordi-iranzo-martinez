@@ -18,6 +18,8 @@ As leader of the [[Muses]] (_Apollo Musagetes_), he presided over music, poetry,
 
 Apollo could both bring devastating pestilence with his silver arrows (as he did to the Greek camp at the start of Homer's _Iliad_) and cure disease. His son Asclepius became the demigod of medicine, whose serpent-entwined staff remains a universal medical symbol today.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/l29K-ZkARmE?si=rh9m7YJcav_ifIRb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 While Helios was the original Titan personification of the Sun, later Greek and Roman poets increasingly identified Apollo with the sun and intellectual enlightenment (*Phoebus*).
 
 Apollo was one of Troy's fiercest divine protectors—sending plague upon the Greeks, shielding Hector, and guiding Paris's arrow directly into the vulnerable heel of the Greek hero [[Achilles]].

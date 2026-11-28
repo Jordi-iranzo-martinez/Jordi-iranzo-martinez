@@ -12,6 +12,9 @@ los caballos eran pocos por el terreno escarpado
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ar8S6virCwM?si=gaXz3fJbQDEBXI8k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Amu6zhlCJO0?si=Je1esJE3ceXgMJy8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 En la época dorada (Guerras Médicas), el ejército de Atenas estaba formado por sus propios ciudadanos (los _hoplitas_), que se pagaban su propio escudo y lanza. Pero la brutal Guerra del Peloponeso lo cambió todo: murieron tantos ciudadanos que Atenas tuvo que empezar a **alquilar ejércitos enteros**.
 
 Los especialistas extranjeros que Atenas compraba

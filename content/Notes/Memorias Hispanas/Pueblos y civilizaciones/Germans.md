@@ -9,6 +9,10 @@ tags:
 
 En el 1300 AC, celtas, germanos, itálicos y helenos, pueblos que compartían semejanzas físicas y culturales entre ellos, emigraron hacia el oeste de Europa, pero al mezclarse con los nativos, dieron lugar a diferenciaciones importantes.
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/_KFzDlhT6bs?si=qZ3X3jaWhDEVl17d" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 Un grupo de estos pueblos, los denominados germanos, se asentaron en el sur de la península Escandinavia, y en la península de Jutlandia, donde se mezclaron con los aborígenes, un pueblo de cazadores primitivo, descendiente de los supervivientes europeos de la última glaciación. El cruce de esta rama es el origen de la mayoría de los gigantescos germanos: de complexión robusta, gran altura y de cabellos rubios. Otro grupo de germanos se asentaron al norte de la actual Alemania, mezclándose con los nativos, dando lugar a una población muy parecida a los celtas (_francos, alamanes_, etc.), pero con diferencias culturales respecto a estos, por ejemplo, los germanos no tenían druidas. Estos pueblos en el 200 AC empezaron a emigrar hacia el sur en tres direcciones:
 
 - Los pueblos germanos orientales o del este, como los _godos o los burgundios_, comenzaron a migrar desde Escandinavia hacia la parte oriental de la Europa continental, asentándose en las estepas rusas y el mar Negro.

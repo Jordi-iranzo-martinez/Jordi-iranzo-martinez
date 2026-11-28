@@ -14,3 +14,5 @@ he Akkadians adapted the Sumerian cuneiform writing system to their own East Sem
 Rather than erasing Sumerian traditions, the Akkadians merged their deities and myths with Sumerian ones, preserving classic works like the [[Epic of Gilgamesh]].
 
 Sargon's daughter, Enheduanna, served as high priestess in Ur and composed hymns to the goddess Inanna, making her the earliest known named author in human history.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/evhDGp1KvPM?si=WBXlSrDjlIpKl8mb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

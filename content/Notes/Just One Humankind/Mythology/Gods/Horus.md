@@ -7,7 +7,7 @@ Horus is one of the oldest and most important deities in ancient Egyptian religi
 
 Usually depicted as a falcon or a falcon-headed man wearing the Double Crown of Upper and Lower Egypt (Pschent), he served as the divine prototype and protector of every living Pharaoh.
 
-In the classic Egyptian myth cycle, Horus (_Horus the Younger_, or _Harpocrates_) was miraculously conceived by the goddess [[Isis]] after her husband [[Osiris]] was murdered and dismembered by his jealous brother [[Seth]].
+In the classic Egyptian myth cycle, Horus (_Horus the Younger_, or _Harpocrates_) was miraculously conceived by the goddess [[Web/content/Notes/Just One Humankind/Mythology/Isis]] after her husband [[Osiris]] was murdered and dismembered by his jealous brother [[Seth]].
 
 Isis hid the infant Horus in the papyrus marshes of the Nile Delta (at Chemmis) to protect him from Seth's assassins, nursing him until he grew strong enough to claim his rightful throne.
 

@@ -26,3 +26,5 @@ For millennia, natural carbon emissions and absorption remained roughly balanced
 Excess atmospheric \(\text{CO}_{2}\) intensifies the greenhouse effect and drives global warming, while the roughly 25–30% of human \(\text{CO}_{2}\) emissions absorbed by the oceans reacts with seawater to form carbonic acid, lowering ocean pH and threatening shell-building marine life.
 
 *[[Web/content/Notes/Just One Planet/Concepts/Climate Change|Climate Change]]*
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/A4cPmHGegKI?si=30r-76ZAgdw_Wb-M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

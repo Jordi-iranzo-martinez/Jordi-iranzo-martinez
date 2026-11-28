@@ -27,3 +27,6 @@ By the 1980s and 1990s, graffiti spread worldwide, splitting into traditional il
 *Unauthorized graffiti on public or private property is illegal and prosecuted as vandalism in most jurisdictions.*
 
 *Many cities now designate legal "free walls" and host international mural festivals—such as those tracked by Street Art Cities—turning once-blighted areas into open-air galleries.*
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/4GNoUYZhrT0?si=IXyliypWzvhmP0DA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

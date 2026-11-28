@@ -10,6 +10,9 @@ tags:
 
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/svlEfxTyJQE?si=2xWRwOJw3eAGJbkY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2YuFNymq_M0?si=W8Ni1cFg4JYfg3oK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 

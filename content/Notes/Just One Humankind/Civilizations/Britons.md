@@ -30,6 +30,9 @@ Boudica lideró una campaña de tierra quemada salvaje. Sus tropas destruyeron l
 Finalmente, el gobernador romano Suetonio Paulino logró reunir a 10.000 legionarios disciplinados para frenar la marea de Boudica. El romano eligió un terreno estrecho en un desfiladero boscoso donde los celtas no podían aprovechar su superioridad numérica. Los celtas, confiados en su victoria, cometieron el error de colocar sus propios carros de equipaje bloqueando su propia retaguardia. Al cargar contra el muro de escudos romanos, quedaron atrapados en un cuello de botella y fueron masacrados. Boudica, antes que dejarse capturar y sufrir el mismo trágico destino que el rey teutón **Teutobod**, decidió suicidarse tomando veneno.
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/5tzi_J8XDXI?si=jfrmJuBkOeRdCYuQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 
 Carataco fue el jefe de la tribu de los catubelaunos y lideró la resistencia britana durante casi una década (del 43 al 50 d.C.).
 

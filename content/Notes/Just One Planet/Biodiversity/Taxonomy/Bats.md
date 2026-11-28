@@ -25,6 +25,11 @@ Specialized locking tendons in their feet automatically clench when they relax, 
 
 Contrary to the popular saying "blind as a bat," all bats can see—and large fruit bats actually rely primarily on sharp eyesight and smell rather than sonar.
 
+Bats have evolved a unique immune system that keeps inflammation very low, preventing self-damage while keeping viral replication in check. 
+
+While their inflammatory response is muted, bats keep their antiviral defenses (such as interferons) perpetually switched on at a low level, allowing them to coexist with viruses for up to 30 years.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/XiBXhCr_Jpw?si=5mcZJUbYuphlfJns" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Most microbats navigate and hunt insects in total darkness using echolocation. They emit high-frequency ultrasonic calls through their mouths or noses and listen to the returning echoes with large, intricately folded ears to map out the exact size, distance, speed, and texture of objects in mid-air.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/l2py029bwhA?si=ouQEFAXDjpZcG4qi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -44,5 +49,3 @@ Despite their small size and fast metabolism, bats live extraordinarily long liv
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ivjmjj67G6c?si=ypeYUwWOmP1SiBU2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Bat populations face serious pressures from habitat loss, wind turbine collisions, roost disturbance during winter hibernation, and white-nose syndrome—a devastating fungal disease that has killed millions of hibernating bats in North America.
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Oznj-LdLpyg?si=iydmbwVQ6b65Kcj2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
