@@ -15,7 +15,8 @@ Their most famous trait is their defensive mechanism of faking death when facing
 
 The opossum drops to the ground, its body goes completely stiff, its eyes lock open into a glassy stare, and its tongue hangs out. To make the ruse perfect, its heart rate drops, it foams at the mouth, and it secretes a foul-smelling green fluid from its anal glands that mimics the smell of a decaying corpse.
 
-Predators, preferring fresh meat, will usually sniff the "dead" animal and walk away. The opossum can remain in this catatonic state for up to four hours before waking up safely.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/_hBAr7uJ6L8?si=l0nsKsCvQNHNGsmY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+Predators, preferring fresh meat, will usually sniff the "dead" animal and walk away. The opossum can remain in this catatonic state for up to four hours before waking up safely.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/-XqF9-CMFQc?si=lYY-5CkYmHpEYkjf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

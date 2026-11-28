@@ -24,3 +24,4 @@ Tomb seals and curses across Egypt invoked Anubis to guard the deceased against 
 
 - If the heart was heavier with sin, it was thrown to Ammit ("Devourer of the Dead"—a hybrid crocodile-lion-hippopotamus monster), destroying the soul permanently.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1yv_MXNYbAo?si=733tTDpiGdipY7C9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

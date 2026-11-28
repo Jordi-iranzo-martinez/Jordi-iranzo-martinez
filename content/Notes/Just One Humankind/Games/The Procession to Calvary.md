@@ -1,6 +1,6 @@
 ---
 tags:
-  - Just_One_Humankind
+  - Procession_to_Calvary
 author: Joe Richardson
 year: "2020"
 ---

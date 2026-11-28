@@ -27,13 +27,12 @@ Orangutans spend over 90% of their lives in trees. Their long, powerful arms can
 
 Dominant adult males develop large, fleshy cheek pads called flanges along with a throat sac used to produce booming "long calls" that echo through the forest to attract females and warn off rivals.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/gFzqqaBA9wQ?si=jt_yUrRDwLUWefKi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Unlike gorillas, chimpanzees, and bonobos, orangutans do not live in large social troops. Adult males are largely solitary, while adult females live with their dependent offspring.
 
 Females give birth to a single infant only once every 7 to 9 years, nursing and teaching their young essential survival skills (like foraging and nest-building) for up to eight years.
-
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0fts6x_EE_E?si=xl1mcokRl-Grx9mI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 Sharing roughly 97% of their DNA with humans, orangutans are remarkably intelligent. They use sticks to extract insects and honey, craft leafy "umbrellas" to shield themselves from rain, and weave a brand-new sleeping nest out of branches high in the trees every single night.
 
 Wild fruits (such as durian, figs, and jackfruit) make up the bulk of their diet, complemented by leaves, bark, flowers, honey, and insects. By traveling through the canopy and dispersing seeds, they play a vital role as "gardeners of the forest."

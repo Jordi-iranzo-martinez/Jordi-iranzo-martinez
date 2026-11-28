@@ -10,7 +10,7 @@ Often described as a "romantic communist" and "romantic revolutionary," he was r
 
 Born in Salonica (then part of the Ottoman Empire, now Thessaloniki, Greece) into an educated, aristocratic family, Hikmet moved to Moscow in the 1920s to study economics and sociology, where he was deeply influenced by Russian Futurist poets like Vladimir Mayakovsky and theater director Vsevolod Meyerhold.
 
-*[[Ottomans]]*
+*[[Ottoman Empire]]*
 
 Returning to Turkey, he became a prominent Marxist intellectual and outspoken critic of fascism and authoritarianism. Between 1938 and 1950, he spent 13 years in Turkish prisons on charges of inciting military rebellion (largely because cadets were reading his poetry).
 

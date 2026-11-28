@@ -26,3 +26,5 @@ Because they occasionally surface when sick, injured, or dying, ancient sailors 
 In Japanese folklore, the oarfish is known as ryugu no tsukai ("Messenger from the Sea God's Palace"). Legend holds that when oarfish wash ashore, an earthquake or tsunami is imminent, though scientific studies have found no reliable link between oarfish strandings and seismic activity.
 
 [[Web/content/Notes/Just One Humankind/Just One World/Japan|Japan]]
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/W9m89Z35Aho?si=zbvocPtweInVGmMv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

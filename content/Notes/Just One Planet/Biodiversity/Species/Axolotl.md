@@ -16,9 +16,8 @@ Adults typically measure 15 to 30 cm (6 to 12 inches) long (occasionally up to 4
 Axolotls are a premier model organism in regenerative medicine because they can regrow severed limbs, tails, spinal cords, heart tissue, eyes, and even parts of their brains without scarring.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/7cLaU_agj6k?si=SaJsu2ee-hyc1Xic" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 In the wild, axolotls are native exclusively to the ancient lake and canal complex of Lake Xochimilco (and historically Lake Chalco) in southern Mexico City, preferring cool, slow-moving, plant-rich waters (ideally 14–18 °C / 57–64 °F).
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/uooR4293p_4?si=LkWUdwNjZZr79Ink" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Axolotls have tiny, cone-shaped vestigial teeth meant for gripping rather than chewing. They hunt primarily at night by opening their mouths rapidly to create a vacuum that sucks in worms, mollusks, crustaceans, insect larvae, and small fish whole.
 

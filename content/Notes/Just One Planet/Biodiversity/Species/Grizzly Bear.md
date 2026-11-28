@@ -38,3 +38,5 @@ In autumn, grizzlies enter a period of intense feeding called hyperphagia to bui
 
 Grizzlies are generally solitary outside of mating season, rich feeding sites (like salmon streams), and mothers raising cubs—which stay with their mother for two to three years.
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Kt6Jk5fy3D4?si=ADYrhv9VA2nNDu0p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

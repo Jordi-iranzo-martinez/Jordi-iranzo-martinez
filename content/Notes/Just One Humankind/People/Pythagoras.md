@@ -8,6 +8,8 @@ Pythagoras of Samos (c. 570 – c. 495 BCE) was an ancient Ionian Greek philosop
 
 The Pythagorean Theorem (a² + b² = c²), most famously associated with his name, this geometric rule states that in a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. (While Babylonian and Indian mathematicians knew the relationship earlier, the Pythagorean school is traditionally credited with its first formal deductive proof.)
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YompsDlEdtc?si=geWvtI1LT96pB_2Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Pythagoras taught that reality is fundamentally mathematical and that the cosmos is governed by numerical ratios and harmony ("All Is Number.")
 
 By experimenting with vibrating strings (the monochord), he discovered that harmonious musical intervals correspond to simple whole-number ratios (such as 2:1 for an octave, 3:2 for a fifth, and 4:3 for a fourth).

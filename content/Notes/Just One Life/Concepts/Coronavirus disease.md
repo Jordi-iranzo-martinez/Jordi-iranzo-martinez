@@ -3,6 +3,8 @@ Coronavirus disease 2019 (COVID-19) is a highly contagious respiratory infection
 
 While the [[World Health Organization]] (WHO) declared an end to the global emergency phase in 2023, the virus remains an active public health focus. It continues to mutate into new strains (such as the recent JN.1 sub-lineages and XFG variants) that trigger localized seasonal surges. 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/D9tTi-CDjDU?si=KTg_PhsI6jDs9jI0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Symptoms typically appear 2 to 14 days after exposure. The virus predominantly targets the respiratory system but can affect multiple organs:
 
 - **Most Common:** Fever, chills, a dry cough, sore throat, nasal congestion, and generalized fatigue.

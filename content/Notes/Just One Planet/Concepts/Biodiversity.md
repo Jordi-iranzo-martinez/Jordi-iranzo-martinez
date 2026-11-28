@@ -5,7 +5,7 @@ It has three different levels:
 
 - **Genetical**: in a individual
 - **Species**: in an area
-- **Ecological**: [[Ecosystems]] in a region
+- **Ecological**: [[Ecosystem]] in a region
 
 Scientist estimate there are around 12 million different species on Earth, among the 
 

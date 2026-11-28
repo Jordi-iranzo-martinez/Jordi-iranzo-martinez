@@ -10,6 +10,9 @@ The vast majority of wild populations live within a mere 100-kilometer (60-mile)
 
 They live in coastal, boggy savannas dominated by longleaf pine trees.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ee7muQ_qKU0?si=BHlvr1zg0-mg0AIa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 They thrive in wet, acidic soils composed mostly of peat moss and sand. These soils are completely flooded for much of the year and lack essential nutrients like nitrogen and phosphorus. This is exactly why the plant evolved to hunt insects: it relies on its prey to get the nutrients the soil cannot provide. ([[Soil|Soil]])
 
 

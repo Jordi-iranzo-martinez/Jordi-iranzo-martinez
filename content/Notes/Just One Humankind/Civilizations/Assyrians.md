@@ -13,6 +13,7 @@ Ancient Assyria centered around the city-state of Aššur (on the Tigris River i
 
 The empire was renowned for pioneering iron weaponry, professional standing armies, and complex administration, as well as monumental art (such as the winged _Lamassu_ statues) and the famous Library of Ashurbanipal at Nineveh.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/7pa54hWROpQ?si=r1XJeSmMNys6R_fu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Assyrians speak modern dialects of Neo-Aramaic (such as Suret and Turoyo), directly descended from the ancient Aramaic lingua franca of Mesopotamia. Classical Syriac serves as their liturgical and literary language, written in the traditional Syriac alphabet.
 

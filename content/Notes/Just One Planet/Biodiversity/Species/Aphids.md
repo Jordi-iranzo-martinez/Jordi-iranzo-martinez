@@ -18,6 +18,8 @@ Aphids use needle-like mouthparts (_stylets_) to pierce plant phloem and suck nu
 
 Because plant sap is high in sugar and low in amino acids, aphids consume large volumes and excrete excess sugar as a sticky liquid called honeydew. Honeydew coats leaves and encourages the growth of black sooty mold, which blocks sunlight and reduces photosynthesis.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LVdynVuJsBo?si=tIS983yPn7fq-nZ-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Many ant species form a mutualistic relationship with aphids—protecting them from predators like ladybugs and lacewings, and even carrying them to fresh plant shoots, in exchange for milking them for honeydew.
 
 Aphids are a crucial food source for predatory insects such as ladybugs (ladybirds), green lacewing larvae, hoverfly larvae, and parasitoid wasps (which lay eggs inside aphids, turning them into swollen golden "mummies").

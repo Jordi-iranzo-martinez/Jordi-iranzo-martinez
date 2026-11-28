@@ -28,6 +28,7 @@ Female adult mosquitoes possess a specialized, needle-like mouthpart (proboscis)
 Mosquitoes locate hosts from meters away by detecting exhaled carbon dioxide (CO₂), followed by body heat, sweat compounds (such as lactic acid), and visual contrast as they get closer.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QEBYPW4NMmU?si=JJPeY-CID6KrAnLY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/V6rRifwIaio?si=fwRWkdJ82ShmrneF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 The familiar whining sound comes from their narrow wings beating between 450 and 600 times per second—a frequency males and females also use to harmonize and recognize mates.
 

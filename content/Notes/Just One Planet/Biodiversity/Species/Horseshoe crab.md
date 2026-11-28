@@ -15,7 +15,7 @@ Their armored body consists of a broad, horseshoe-shaped front shell (prosoma), 
 
 Horseshoe crabs have two large compound eyes on the sides of their shell for finding mates, plus eight additional light-sensing organs scattered across their back, underside, and tail that help regulate circadian rhythms and sensitivity to moonlight.
 
-Underneath their shell, they possess five pairs of walking legs (the first pair modified into pincers called chelicerae for moving food to their central mouth) and **book gills**—thin, page-like membranes that absorb oxygen underwater and allow them to survive on land for days as long as the gills remain moist.
+Underneath their shell, they possess five pairs of walking legs (the first pair modified into pincers called chelicerae for moving food to their central mouth) and book gills—thin, page-like membranes that absorb oxygen underwater and allow them to survive on land for days as long as the gills remain moist.
 
 Only four species survive today, along [[North America]]'s Atlantic and Gulf coasts (_Limulus polyphemus_), and across South and Southeast [[Asia]].
 
@@ -28,9 +28,11 @@ Only four species survive today, along [[North America]]'s Atlantic and Gulf coa
 
 Unlike human blood, which uses iron-based hemoglobin and turns red, horseshoe crab blood uses hemocyanin—a copper-based oxygen-carrying protein that turns bright blue when exposed to air.
 
-Their blood contains specialized immune cells called amebocytes that instantly clot around even microscopic traces of bacterial endotoxins. Since the 1970s, pharmaceutical companies have harvested horseshoe crab blood to produce Limulus Amebocyte Lysate (LAL), the global gold standard used to test vaccines, intravenous drugs, and medical implants for bacterial contamination. (Note: Synthetic alternatives like recombinant Factor C [rFC] are increasingly replacing wild blood harvesting.)
+Their blood contains specialized immune cells called amebocytes that instantly clot around even microscopic traces of bacterial endotoxins.
 
+Since the 1970s, pharmaceutical companies have harvested horseshoe crab blood to produce Limulus Amebocyte Lysate (LAL), the global gold standard used to test vaccines, intravenous drugs, and medical implants for bacterial contamination. (Note: Synthetic alternatives like recombinant Factor C [rFC] are increasingly replacing wild blood harvesting.)
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VgEbcQxFUu8?si=3a_qaLZGcN6SiHhc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oXVnuG3zO_0?si=IcDHooXVS2R6eRD0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Every spring during high full-moon and new-moon tides, hundreds of thousands of horseshoe crabs crawl onto sandy beaches to lay millions of tiny green eggs in the sand.

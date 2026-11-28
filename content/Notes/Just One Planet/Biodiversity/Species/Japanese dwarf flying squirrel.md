@@ -4,7 +4,7 @@ tags:
   - Pokémon
 ---
 
-The Japanese dwarf flying squirrel (Pteromys momonga)
+The Japanese dwarf flying squirrel (*Pteromys momonga*)
 
 [[Mammals|Mammals]]
 

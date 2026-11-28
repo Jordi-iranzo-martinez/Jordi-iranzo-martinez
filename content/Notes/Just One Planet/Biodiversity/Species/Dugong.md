@@ -27,7 +27,7 @@ Dugongs inhabit shallow, sheltered bays, mangrove channels, and coastal waters s
 
 Dugongs graze almost exclusively on underwater meadows of seagrass (preferring fast-growing, nutrient-rich genera like _Halophila_ and _Halodule_), consuming 30 to 40 kg of vegetation daily.
 
-*[[Seagrass Ecosystem]]*
+*[[Seagrass]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9aBNLa--uR4?si=jmPZy1hBpFrrg3kJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

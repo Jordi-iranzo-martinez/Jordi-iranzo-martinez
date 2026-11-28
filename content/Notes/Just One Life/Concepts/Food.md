@@ -2,7 +2,7 @@
 Food is any substance consumed to provide nutritional support for an organism. It is primarily composed of essential nutrients (carbohydrates, fats, proteins, vitamins, and minerals) that are vital for sustaining life, generating energy, and maintaining holistic [[Health]].
 
 
-Every item of food begins within an [[Ecosystems]]. The quality of what we eat is directly tied to the health of the Earth:
+Every item of food begins within an [[Ecosystem]]. The quality of what we eat is directly tied to the health of the Earth:
 
 [[Soil|Soil]]
 

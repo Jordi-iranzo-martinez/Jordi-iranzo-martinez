@@ -13,7 +13,7 @@ Three times a day, Charybdis swallowed massive amounts of ocean water—creating
 
 She lived beneath a rock on one side of a narrow channel (traditionally identified as the Strait of Messina between Sicily and mainland Italy), directly opposite Scylla, a six-headed sea monster.
 
-Sailors like [[Odysseus]] in Homer's [[Odyssey]] had to risk losing a few men to [[Scylla]] rather than losing their entire ship to Charybdis.
+Sailors like [[Odysseus]] in Homer's [[Web/content/Notes/Odyssey]] had to risk losing a few men to [[Scylla]] rather than losing their entire ship to Charybdis.
 
 
 

@@ -14,6 +14,8 @@ Alongside the four species of echidna, it is one of the only surviving members o
 
 When European naturalists first examined a preserved specimen in 1799, they suspected it was a hoax stitched together from different animals. It combines a broad, rubbery duck-like bill, webbed feet, a flat beaver-like tail used for steering and fat storage, and dense waterproof fur.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/j43wzuciAkk?si=0YDa7tFtdIgBCtSb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Unlike placental or marsupial mammals, female platypuses lay one to three leathery eggs in an underground riverbank burrow. After the hatchlings emerge roughly 10 days later, the mother nurses them with milk that oozes directly through specialized pores in her skin (as she has no nipples).
 
 When diving underwater for up to two minutes at a time, a platypus tightly shuts its eyes, ears, and nostrils.
