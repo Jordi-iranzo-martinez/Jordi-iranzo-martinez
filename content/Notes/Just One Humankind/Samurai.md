@@ -6,7 +6,6 @@ tags:
   - Pokémon
   - Skyrim
 ---
-
 The samurai (Japanese: 侍, originally meaning "those who serve") were the hereditary military nobility and elite warrior caste of pre-industrial [[Japan]], ruling the country's political and social life from the late 12th century until the [[Meiji Restoration]] in 1868. 
 
 Known for their martial discipline, distinctive lacquered armor, and strict ethical code ([[Bushidō]]), they evolved from provincial mounted archers into feudal rulers and peacetime scholar-bureaucrats.

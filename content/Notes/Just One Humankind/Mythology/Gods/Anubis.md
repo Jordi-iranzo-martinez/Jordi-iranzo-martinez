@@ -1,6 +1,7 @@
 ---
 tags:
   - Age_of_Mythology
+  - Elder_Skrolls
 ---
 Anubis (Ancient Egyptian: Inpu or Anpu) is one of the oldest and most iconic deities of ancient Egyptian religion, revered as the god of mummification, funerary rites, tombs, and the guide of souls (psychopomp) into the afterlife.
 

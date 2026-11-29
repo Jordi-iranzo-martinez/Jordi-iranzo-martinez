@@ -1,6 +1,7 @@
 ---
 tags:
   - 0_AD
+  - Imperator_Rome
 ---
 Bactria (or Bactriana) was an ancient historical region in Central [[Asia]] situated between the [[Hindu Kush]] mountains to the south and the Amu Darya (ancient Oxus River) to the north, spanning parts of modern-day northern [[Afghanistan]], southern [[Uzbekistan]], and southwestern [[Tajikistan]]. 
 

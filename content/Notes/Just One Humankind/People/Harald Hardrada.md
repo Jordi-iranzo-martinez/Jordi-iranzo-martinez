@@ -1,5 +1,0 @@
----
-tags:
-  - Vikings
-  - Civilization
----

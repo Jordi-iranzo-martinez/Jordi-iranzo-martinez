@@ -1,6 +1,8 @@
 ---
 tags:
   - Total_War
+  - Age_of_Empires_II
+  - Crusader_Kings
 ---
 Minamoto no Yoritomo (1147–1199) was the founder and first shōgun of the Kamakura shogunate, establishing nearly 700 years of samurai-led feudal rule in Japan. By defeating the rival Taira clan in the Genpei War (1180–1185), he shifted real political power away from the imperial court in Kyoto to his military government (_bakufu_) in Kamakura.]
 

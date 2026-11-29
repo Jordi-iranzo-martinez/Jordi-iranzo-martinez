@@ -2,6 +2,7 @@
 tags:
   - Pokémon
   - Skyrim
+  - Elder_Skrolls
 ---
 The Golem of Prague is the most famous legend in Jewish folklore, telling the story of a giant, humanoid creature sculpted from river clay and brought to life through Kabbalistic mysticism in the late 16th century to protect Prague's Jewish community from antisemitic violence.
 

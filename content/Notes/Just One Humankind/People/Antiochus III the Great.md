@@ -1,6 +1,8 @@
 ---
 tags:
   - 0_AD
+  - Age_of_Empires_II
+  - Imperator_Rome
 ---
 Antiochus III the Great (241–187 BCE) was the sixth ruler of the Hellenistic [[Seleucid Empire]], reigning from 223 to 187 BCE. 
 

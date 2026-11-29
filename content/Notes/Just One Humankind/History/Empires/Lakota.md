@@ -1,3 +1,7 @@
+---
+tags:
+  - Age_of_Empires_II
+---
 
 The Lakota (also historically known as the Teton Sioux) are a prominent Native American people of the northern Great Plains of North America. 
 

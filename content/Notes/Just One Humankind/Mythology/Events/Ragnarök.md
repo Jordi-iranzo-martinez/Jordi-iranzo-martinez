@@ -5,6 +5,7 @@ tags:
   - Final_Fantasy
   - Age_of_Mythology
   - Skyrim
+  - Elder_Skrolls
 ---
 Ragnarök (Old Norse for "Fate of the Gods" or "Twilight of the Gods") is the cataclysmic prophesied end of the world in Norse mythology.
 

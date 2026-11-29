@@ -10,7 +10,7 @@ Prompted by the discovery of nuclear fission in Germany (1939) and a famous lett
 
 *[[Nazism]]*
 
-The project was directed militarily by U.S. Army Corps of Engineers Brigadier General Leslie Groves, while theoretical physicist J. [[Robert Oppenheimer]] served as scientific director of the central weapons-design laboratory at Los Alamos, New Mexico ("Project Y").
+The project was directed militarily by U.S. Army Corps of Engineers Brigadier General Leslie Groves, while theoretical physicist J. [[J. Robert Oppenheimer]] served as scientific director of the central weapons-design laboratory at Los Alamos, New Mexico ("Project Y").
 
 Under the 1943 Quebec Agreement, British and Canadian scientists (including the British Tube Alloys team and key figures like Niels Bohr, James Chadwick, and Klaus Fuchs) merged their nuclear research with the American effort.
 

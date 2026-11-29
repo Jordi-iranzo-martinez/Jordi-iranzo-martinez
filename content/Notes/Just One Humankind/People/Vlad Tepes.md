@@ -1,6 +1,7 @@
 ---
 tags:
   - Marvel
+  - Age_of_Empires_II
 ---
 Vlad Țepeș ("Vlad the Impaler," born Vlad III Dracula, c. 1431–1476/1477) was a three-time Voivode (Prince) of Wallachia (modern-day southern Romania) renowned both as a ruthless ruler who used impalement as his signature form of execution and as a national hero in Romania for fiercely defending his principality against the Ottoman Empire. 
 
