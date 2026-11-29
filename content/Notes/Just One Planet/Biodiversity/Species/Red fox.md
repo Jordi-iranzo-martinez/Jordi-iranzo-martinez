@@ -5,6 +5,7 @@ tags:
   - Animal_Crossing
   - Alba
   - WolfQuest
+  - Skyrim
 ---
 
 The Red fox (*Vulpes vulpes*)

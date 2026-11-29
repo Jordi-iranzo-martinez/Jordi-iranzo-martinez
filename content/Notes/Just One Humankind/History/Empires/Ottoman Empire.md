@@ -5,25 +5,34 @@ tags:
   - Cossaks
 ---
 
-The Ottoman Empire was one of the most powerful, longest-lasting, and largest empires in world history, spanning over 600 years from its founding in 1299 until its official dissolution in 1922.
+The Ottoman Empire (c. 1299–1922) was one of the longest-lasting and most powerful empires in world history, spanning three continents—Southeastern [[Europe]], Western [[Asia]], and North [[Africa]]—for more than six centuries. 
 
-At its peak in the 16th and 17th centuries, it controlled vast territories across Southeastern [[Europe]], Western [[Asia]], and North [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa|Africa]]
+Founded in northwestern Anatolia by the Turkic tribal leader Osman I, it bridged the Eastern and Western worlds and stood as a premier military, economic, and cultural superpower.
 
-It originated as a small, independent Turkish principality in Anatolia (modern-day Turkey), founded by a tribal leader named Osman I, from whom the name "Ottoman" is derived.
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=O1U71lZ7xTulb-3R&amp;list=PLaBYW76inbX5a-RL1iyG8L33BGCsrSH_0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Rise, Golden Age & Key Sultans
 
-Led by the 21-year-old Sultan Mehmed II (The Conqueror), the Ottomans breached the legendary walls of Constantinople, bringing a definitive end to the Byzantine Empire. They renamed the city Istanbul and made it their magnificent imperial capital.
+- **Osman I** (r. c. 1299–1324). Established a small frontier principality (_beylik_) in Anatolia that gave the empire its name ("Ottoman" derives from *Osman*), gradually expanding at the expense of the weakening Byzantine Empire.
 
-Under the rule of Suleiman the Magnificent, the empire reached the zenith of its military power, wealth, and cultural achievement. Ottoman borders stretched from the gates of Vienna to the Persian Gulf, and from Algeria to Yemen.
+- **[[Mehmed II]] "the Conqueror"** (r. 1444–1446, 1451–1481). At age 21, Mehmed II used massive bronze cannons to breach the ancient walls of Constantinople in 1453, ending the thousand-year Byzantine Empire and transforming the city (modern Istanbul) into the new Ottoman imperial capital.
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xkEFO2T3M3Q?si=JRbwj-CjBjOeCKuA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+- **Selim I "the Grim"** (r. 1512–1520). Doubled the size of the empire in just eight years by defeating Safavid Persia and conquering the Mamluk Sultanate—bringing Syria, Egypt, and the Islamic holy cities of Mecca and Medina under Ottoman rule and establishing the sultan as Caliph.
+
+- **[[Suleiman the Magnificent]]** (r. 1520–1566). Known in the East as _Kanuni_ ("the Lawgiver"), Suleiman presided over the empire's political, military, and artistic golden age—expanding into Hungary and Mesopotamia, dominating the Mediterranean with Admiral Hayreddin Barbarossa, reforming the legal code, and patronizing chief imperial architect Mimar Sinan.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BnOS90_cwQA?si=8dbl6yxCwW7S6lwl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/TDLmsiqhgns?si=nzISWPdCyr7ERwgW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+As one of the three early modern "Gunpowder Empires" (alongside the Safavids and Mughals), the Ottomans fielded an elite standing infantry corps—the Janissaries—recruited largely through the devşirme system and armed with early firearms and artillery.
 
+A multi-ethnic, multi-religious realm, the empire organized non-Muslim subjects (such as Orthodox Christians, Armenians, and Jews) into self-governing religious communities called millets, allowing them to maintain their own laws, schools, and religious leaders in exchange for loyalty and taxes.
+
+Chief architect Mimar Sinan revolutionized Islamic dome architecture with masterpieces like the Süleymaniye Mosque in Istanbul and the Selimiye Mosque in Edirne, alongside landmarks like Topkapı Palace, the Blue Mosque, Iznik ceramics, and Turkish coffeehouse culture.
+
+Following the failed second Siege of Vienna in 1683, European powers pushed the Ottomans out of Hungary and the Balkans, while internal stagnation, inflation, and rising nationalist movements eroded imperial authority throughout the 18th and 19th centuries.
+
+Despite 19th-century modernization reforms (Tanzimat), the empire sided with the Central Powers in World War I. Following defeat and Allied partition of its Middle Eastern territories, Turkish nationalist leader Mustafa Kemal Atatürk abolished the Ottoman Sultanate in 1922, founding the modern Republic of Turkey in 1923.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vRyoEoyXCEU?si=lp_LGw4RITOeokdt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/TDLmsiqhgns?si=nzISWPdCyr7ERwgW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=O1U71lZ7xTulb-3R&amp;list=PLaBYW76inbX5a-RL1iyG8L33BGCsrSH_0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+(list of reproduction)

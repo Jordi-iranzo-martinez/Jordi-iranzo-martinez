@@ -5,4 +5,5 @@ tags:
   - God_of_War
   - Marvel
   - Final_Fantasy
+  - Skyrim
 ---

@@ -7,6 +7,7 @@ tags:
   - Paleo
   - Prehistoric_Kingdom
   - Dawn_of_Man
+  - Skyrim
 ---
 The woolly mammoth (*Mammuthus primigenius*) is an extinct species of Ice Age elephant that roamed the cold northern grasslands—known as the "mammoth steppe"—across Eurasia ([[Europe]], [[Asia]]) and [[North America]] from roughly 400,000 years ago until its final disappearance around 4,000 years ago.
 

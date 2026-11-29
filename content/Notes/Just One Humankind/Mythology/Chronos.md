@@ -5,4 +5,5 @@ tags:
   - Hades
   - Age_of_Mythology
   - Smite
+  - Skyrim
 ---

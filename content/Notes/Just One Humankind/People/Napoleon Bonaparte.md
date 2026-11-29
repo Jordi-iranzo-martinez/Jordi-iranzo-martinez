@@ -5,6 +5,7 @@ tags:
   - We_The_Revolution
   - Pokémon
   - Cossaks
+  - Civilization
 ---
 Napoleon Bonaparte (1769–1821) was a French military commander and political leader who rose to prominence during the French Revolution and eventually crowned himself Emperor of the French. He is widely regarded as one of the greatest military tacticians in history, reshaping the political and legal map of Europe.
 
@@ -23,3 +24,6 @@ In 1799, he staged a political coup (Coup of 18 Brumaire) that overthrew the uns
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8aq_gRfmjgY?si=7MQDNKMX34_ND55x" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/HCU_cuAfkuc?si=j5fvX7gcyx-FrpGy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+

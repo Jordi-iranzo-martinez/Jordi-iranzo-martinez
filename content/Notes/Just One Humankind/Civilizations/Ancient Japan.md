@@ -6,6 +6,7 @@ tags:
   - Game_of_Thrones
   - Ghost_of_Tsushima
   - Pokémon
+  - Skyrim
 ---
 
 

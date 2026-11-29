@@ -1,6 +1,6 @@
 ---
 tags:
-  - Just_One_Humankind
+  - Civilization
 ---
 The Terracotta Warriors and Horses (commonly known as the Terracotta Army) is an immense collection of life-sized clay sculptures depicting the armies of Qin Shi Huang, the first Emperor of [[China]].
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - Pokémon
+  - Skyrim
 year: "1934"
 ---
 ![[Web/content/Visual/photography_ness-lake-monster.png|509x377]]

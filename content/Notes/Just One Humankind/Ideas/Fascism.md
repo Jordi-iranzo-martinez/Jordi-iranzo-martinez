@@ -26,4 +26,4 @@ Historians and political scientists generally identify several defining features
 
 - **Nazi [[Germany]]** (1933–1945). Adolf Hitler's National Socialism adapted Italian fascism with an extreme biological racism and virulent antisemitism at its core, culminating in World War II in Europe and the Holocaust.
 
-*During the 1930s and 1940s, fascist and fascist-aligned movements—such as [[Francisco Franco]]'s Falangist regime in Spain, António de Oliveira Salazar's Estado Novo in Portugal, the Iron Guard in Romania, and the Ustaše in Croatia—shared many anti-democratic, ultranationalist, and militaristic traits, though historians debate the exact boundaries between classical fascism and conservative authoritarianism.*
+*During the 1930s and 1940s, fascist and fascist-aligned movements—such as [[Web/content/Notes/Francisco Franco]]'s Falangist regime in Spain, António de Oliveira Salazar's Estado Novo in Portugal, the Iron Guard in Romania, and the Ustaše in Croatia—shared many anti-democratic, ultranationalist, and militaristic traits, though historians debate the exact boundaries between classical fascism and conservative authoritarianism.*

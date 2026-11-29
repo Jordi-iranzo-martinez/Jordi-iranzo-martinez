@@ -2,6 +2,7 @@
 tags:
   - Animal_Crossing
   - Dawn_of_Man
+  - Skyrim
 ---
 The reindeer (*Rangifer tarandus*), known as caribou in North America, is a species of [[Arctic]] and subarctic deer uniquely adapted to survive extreme cold, snow, and long-distance migrations across Northern [[Europe]], [[Siberia]], and [[North America]].
 

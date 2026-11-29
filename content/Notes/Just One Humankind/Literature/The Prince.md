@@ -1,8 +1,6 @@
 ---
 tags:
-  - Just_One_Humankind
-  - Just_One_Life
-  - Smart_Digest
+  - Game_of_Thrones
 author: Niccolò Machiavelli
 year: "1513"
 ---

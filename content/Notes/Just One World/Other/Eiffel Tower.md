@@ -1,4 +1,5 @@
 ---
 tags:
   - Pokémon
+  - Civilization
 ---

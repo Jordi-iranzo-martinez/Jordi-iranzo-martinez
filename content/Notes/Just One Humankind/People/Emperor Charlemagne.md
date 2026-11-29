@@ -1,4 +1,0 @@
----
-tags:
-  - Final_Fantasy
----

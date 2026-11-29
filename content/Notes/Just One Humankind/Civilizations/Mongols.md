@@ -4,6 +4,7 @@ tags:
   - Mount_and_Blade
   - Civilization
   - Game_of_Thrones
+  - Skyrim
 ---
 
 Mongols

@@ -3,6 +3,7 @@ tags:
   - DreamWorks
   - Pokémon
   - Megaquarium
+  - Skyrim
 ---
 
 The polar bear (*Ursus maritimus*) is a hypercarnivorous bear native to the [[Arctic]] Circle and the largest extant land carnivore on Earth (rivaled in size only by the Kodiak brown bear). 

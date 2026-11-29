@@ -7,6 +7,7 @@ tags:
   - Star_Wars
   - Animal_Crossing
   - Dawn_of_Man
+  - Skyrim
 ---
 
 The Horse (*Equus caballus*) 

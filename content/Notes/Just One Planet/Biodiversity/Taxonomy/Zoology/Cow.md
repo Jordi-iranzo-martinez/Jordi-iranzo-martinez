@@ -3,6 +3,7 @@ tags:
   - Pokémon
   - Animal_Crossing
   - Dawn_of_Man
+  - Skyrim
 ---
 Cow (*Bos taurus*) are large, domesticated ungulates and the most widespread livestock species on Earth.
 

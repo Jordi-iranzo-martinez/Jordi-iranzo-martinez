@@ -6,7 +6,7 @@ tags:
 
 The Arctic shrew (*Sorex arcticus*) is a small, insectivorous mammal native to the northern boreal forests and wetlands of [[North America]]. It is famous for its striking tricolor coat, high-speed metabolism, and restless activity throughout harsh northern winters.
 
-*[[Mammals]], [[Shrew]]*
+*[[Mammals]], [[Shrews]]*
 
 The Arctic shrew displays three sharply defined color bands. It features a dark brown or black back ("saddle"), lighter brown sides, and a greyish-brown belly, with a bicolored tail that is dark on top and pale underneath.
 

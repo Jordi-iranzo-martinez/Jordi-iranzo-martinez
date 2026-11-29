@@ -5,6 +5,7 @@ tags:
   - Assassins_Creed
   - Civilization
   - Game_of_Thrones
+  - Skyrim
 ---
 
 

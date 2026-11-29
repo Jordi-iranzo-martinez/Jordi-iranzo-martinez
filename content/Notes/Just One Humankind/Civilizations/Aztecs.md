@@ -5,6 +5,7 @@ tags:
   - Broken_Sword
   - Civilization
   - Pokémon
+  - Skyrim
 ---
 
 

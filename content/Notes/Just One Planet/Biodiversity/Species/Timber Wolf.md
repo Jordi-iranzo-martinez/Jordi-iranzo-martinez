@@ -5,6 +5,7 @@ tags:
   - Disney
   - Planet_Zoo
   - Red_Redemption
+  - Skyrim
 ---
 
 The Timber Wolf (*Canis lupus lycaon*)

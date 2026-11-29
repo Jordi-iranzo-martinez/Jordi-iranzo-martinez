@@ -1,6 +1,6 @@
 ---
 tags:
-  - Just_One_Humankind
+  - Civilization
 ---
 El Cristo Redentor (o Cristo do Corcovado) es una de las esculturas monumentales más famosas del mundo.
 
