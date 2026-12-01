@@ -25,6 +25,7 @@ Declarada Reserva Marina de Interés Pesquero en 1996, cuenta con una visibilida
 
 Sus fondos presentan impresionantes acantilados submarinos, cuevas, arcos y plataformas de lava. En ellos habita una biodiversidad única donde conviven especies atlánticas y tropicales, como meros gigantes, mantas diablo, tortugas, barracudas, tamboriles espinosos y, ocasionalmente, tiburones ballena o delfines.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9mfO_arUGdM?si=SZ9CAX0TZzhU-tW5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/wPTsWRyfwqQ?si=A9EwYr3pwCjfN6TZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

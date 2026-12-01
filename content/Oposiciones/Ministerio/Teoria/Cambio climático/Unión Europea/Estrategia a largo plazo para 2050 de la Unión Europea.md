@@ -1,4 +1,0 @@
----
-tags:
-  - Opo_Ministerio
----

@@ -70,11 +70,11 @@
 	
 	[[Reglamento CITES]]
 	
-	[[Convenio de Berna]]
+	[[Convenio Berna]]
 	
-	[[Convenio de Barcelona (Mar Mediterráneo)]]
+	[[Convenio Barcelona]]
 	
-	[[Convenio sobre la Diversidad Biológica]]
+	[[Convenio Diversidad Biológica]]
 	
 	[[Protocolo de Nagoya]]
 	
