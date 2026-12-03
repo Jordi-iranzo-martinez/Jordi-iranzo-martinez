@@ -17,7 +17,7 @@
 
 	[[Web/content/Normativa/Medio natural/Patrimonio natural/GVA/Ley Patrimonio Natural]]
 	
-	[[Web/content/Normativa/Medio natural/Patrimonio natural/Espana/Ley Patrimonio natural]]
+	[[Web/content/Notes/Consulta Natura/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
 
 
 3. La Ley 11/1994 de espacios naturales protegidos de la Comunitat Valenciana: declaración de Espacios Naturales protegidos y su procedimiento. Efectos de la declaración de espacio natural protegido. Protección preventiva y perimetral. 
@@ -52,7 +52,7 @@
 
 9. Disposiciones de la Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad, sobre especies amenazadas: Capítulos I- II y III del TÍTULO III “Conservación de la biodiversidad”. El Decreto 21/2012, de 27 de enero del Consell, por el que se regula el procedimiento de elaboración y aprobación de los planes de recuperación y conservación de especies catalogadas de fauna y flora silvestres, y el procedimiento de emisión de autorizaciones de afectación a especies silvestres. 
 
-	[[Web/content/Normativa/Medio natural/Patrimonio natural/Espana/Ley Patrimonio natural]]
+	[[Web/content/Notes/Consulta Natura/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
 	
 	[[Decreto Planes especies amenazadas]]
 
@@ -83,7 +83,7 @@
 
 12. Ley 42/2007: Capítulo III “Espacios protegidos Red Natura 2000” del Título II “Catalogación, conservación y restauración de hábitats y espacios del patrimonio natural”. Ley 11/1994: Título I Disposiciones generales: Capítulo II BIS del Régimen general de los Espacios Protegidos Red Natura 2000, Capítulo V “Efectos de la declaración de Espacios Protegidos Red Natura 2000”; Título II Declaración de Espacios Naturales Protegidos y de Espacios Protegidos Red Natura 2000: Capítulo III “Procedimiento de selección y declaración de Espacios Protegidos Red Natura 2000”; Título III Ordenación de recursos naturales, espacios naturales protegidos y espacios protegidos Red Natura 2000: Capítulo VI “Normas de gestión de zonas de la Red Natura 2000”. El Régimen especial de evaluación y autorizaciones de afección a la red Natura 2000 (Decreto 60/2012, de 5 de abril, del Consell). 
 
-	[[Web/content/Normativa/Medio natural/Patrimonio natural/Espana/Ley Patrimonio natural]]
+	[[Web/content/Notes/Consulta Natura/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
 	
 	[[Web/content/Normativa/Medio natural/Patrimonio natural/GVA/Ley Patrimonio Natural]]
 
@@ -93,13 +93,13 @@
 	
 	[[Decreto 91-2023 (Reglamento forestal GVA)]]
 	
-	[[Ley 3-1995 (vías pecuarias)]]
+	[[Ley Vias Pecuarias]]
 
 14. Ley 13/2004, de 27 de diciembre, de caza de la Comunitat Valenciana: disposiciones generales; ejercicio de la caza; de los espacios y la caza; planificación y ordenación de la actividad cinegética. Orden 30/2016 de 31 de octubre, de la Conselleria de Agricultura, Medio Ambiente, Cambio Climático y Desarrollo Rural por la que se fijan los periodos hábiles y las normas generales relacionadas con pesca recreativa en aguas continentales de la Comunitat Valenciana: especies objeto de pesca y tallas mínimas; limitaciones y prohibiciones de carácter general en la pesca. 
 
 	[[Ley Caza]]
 	
-	[[Orden 30-2016 (pesca continental recreativa)]]
+	[[Orden Pesca continental]]
 
 15. La evaluación ambiental estratégica en el contexto de la Ley 21/2013, de 9 de diciembre, de evaluación ambiental: Preámbulo; Título I Principios y disposiciones generales. Título II Capítulo I Evaluación ambiental estratégica. 
 
@@ -171,7 +171,7 @@
 
 	[[Ley Contaminacion Atmosferica]]
 	
-	[[Real decreto 100-2011]]
+	[[RD 100-2011]]
 
 30. Decreto 228/2018, de 14 de noviembre, del Consell por el que se regula el control de las actividades potencialmente contaminadoras de la atmósfera: Capítulo I Disposiciones generales, Capítulo II. Régimen de autorización o notificación de las actividades potencialmente contaminadoras de la atmósfera y Capítulo III. Prevención, control e inspección de la contaminación. 
 
@@ -186,7 +186,7 @@
 
 	[[Web/content/Normativa/Calidad ambiental/GVA/Ley Contaminacion Acustica]]
 	
-	[[Web/content/Normativa/Calidad ambiental/Espana/Acustica/Ley Contaminacion Acustica]]
+	[[Web/content/Notes/Consulta Natura/Normativa/Calidad ambiental/Acustica/Ley Contaminacion Acustica]]
 	
 	[[Decreto Contaminacion Acustica]]
 

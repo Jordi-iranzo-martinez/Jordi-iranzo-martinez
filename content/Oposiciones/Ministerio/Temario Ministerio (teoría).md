@@ -42,8 +42,8 @@
 ##### Otro
 
 - Igualdad
-	- [[Ley igualdad]]
-	- [[Ley igualdad]]
+	- [[Web/content/Normativa/Administracion/Espana/Ley igualdad]]
+	- [[Web/content/Normativa/Administracion/Espana/Ley igualdad]]
 	- [[Ley LGTBI]]
 - [[Gobierno Abierto]]
 
@@ -149,7 +149,7 @@
 
 #### España
 
-- [[Web/content/Normativa/Medio natural/Patrimonio natural/Espana/Ley Patrimonio natural]]
+- [[Web/content/Notes/Consulta Natura/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
 	- [[Ley 30-2014]]
 	- [[Plan Estratégico Estatal para el Patrimonio Natural y la Biodiversidad]]
 	- [[Especies protegidas]]

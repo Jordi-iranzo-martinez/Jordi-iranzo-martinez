@@ -35,7 +35,7 @@ Los efectos de la contaminación acústica sobre la salud y el medio ambiente in
 
 En Europa, se estima que la contaminación acústica causa unas 12.000 muertes prematuras y contribuye a 48.000 casos de cardiopatía isquémica al año, además de afectar a millones de personas con molestias crónicas y trastornos del sueño.
 
-[[Web/content/Normativa/Calidad ambiental/Espana/Acustica/Ley Contaminacion Acustica]]
+[[Web/content/Notes/Consulta Natura/Normativa/Calidad ambiental/Acustica/Ley Contaminacion Acustica]]
 
 
 ### La prevención de la contaminación acústica

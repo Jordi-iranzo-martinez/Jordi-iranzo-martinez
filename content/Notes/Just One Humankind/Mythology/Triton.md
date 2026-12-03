@@ -18,7 +18,7 @@ In Ovid’s [[Metamorphoses]], when [[Jupiter]] and [[Neptune]] decided to end t
 
 In Virgil’s [[Aeneid]], Aeneas's trumpeter, Misenus, boasted that he could play better than the gods. Outraged by the hubris, Triton drowned him among the rocks.
 
-When [[Heracles]] was searching for the Garden of the Hesperides, he encountered Triton. Heracles wrestled the sea god into submission until Triton revealed the secret path to the garden.
+When [[Web/content/Heracles]] was searching for the Garden of the Hesperides, he encountered Triton. Heracles wrestled the sea god into submission until Triton revealed the secret path to the garden.
 
 In some regional traditions, Triton raised the goddess Athena alongside his own daughter, Pallas, at Lake Tritonis.
 

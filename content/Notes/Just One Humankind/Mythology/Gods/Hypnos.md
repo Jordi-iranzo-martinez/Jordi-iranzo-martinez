@@ -8,7 +8,7 @@ Hypnos (known to the Romans as Somnus) is the primordial personification and god
 
 According to Hesiod's _Theogony_, Hypnos is the son of [[Nyx]] (the primordial goddess of Night) and [[Erebus]] (Darkness)—or born parthenogenetically from Nyx alone.
 
-Hypnos's inseparable twin brother is [[Thanatos]], the peaceful personification of non-violent death. In Homer's [[Iliad]], the two brothers work together to gently carry fallen heroes—such as Zeus's mortal son Sarpedon—off the battlefield for proper burial.
+Hypnos's inseparable twin brother is [[Thanatos]], the peaceful personification of non-violent death. In Homer's [[Web/content/Iliad]], the two brothers work together to gently carry fallen heroes—such as Zeus's mortal son Sarpedon—off the battlefield for proper burial.
 
 Hypnos is the father (or brother) of the Oneiroi, the thousand winged spirits of dreams—most famously Morpheus (who shapes human figures in dreams), Phobetor (who brings nightmares of beasts), and Phantasos (who creates surreal, inanimate dreamscapes).
 

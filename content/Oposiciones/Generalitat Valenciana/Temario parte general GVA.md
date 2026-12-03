@@ -134,9 +134,9 @@ F. MATERIAS TRANSVERSALES
 
 23. La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título preliminar, Objeto y ámbito de la Ley; Título I, El principio de igualdad y la tutela contra la discriminación; Título II, Políticas públicas para la igualdad. La Ley 9/2003, de 2 de abril, de la Generalitat, para la igualdad de mujeres y hombres. Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI: Deber de protección; Medidas en el ámbito administrativo. 
 
-	[[Ley igualdad]]
+	[[Web/content/Normativa/Administracion/Espana/Ley igualdad]]
 	
-	[[Ley 9-2003 (igualdad CV)]]
+	[[Web/content/Normativa/Administracion/GVA/Ley Igualdad]]
 
 
 24. La Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género: Título preliminar; Título I, Medidas de sensibilización, prevención y detección; Título II, Derechos de las mujeres víctimas de violencia de género. 

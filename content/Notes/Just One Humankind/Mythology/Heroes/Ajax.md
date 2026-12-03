@@ -10,7 +10,7 @@ Ajax (Ancient Greek: Aias) most famously refers to Ajax the Great, one of the gr
 
 Son of King Telamon of Salamis and cousin of [[Achilles]], Ajax was described by Homer as a towering giant—standing a head and shoulders taller than all other Greeks—carrying a massive seven-layered oxhide shield reinforced with bronze, likened to a city wall.
 
-Unlike most heroes in [[Homer]]'s [[Iliad]], Ajax fought entirely through sheer physical strength and courage without receiving direct magical aid from any Olympian god:
+Unlike most heroes in [[Homer]]'s [[Web/content/Iliad]], Ajax fought entirely through sheer physical strength and courage without receiving direct magical aid from any Olympian god:
 
 - **Duel with Hector**. Selected by lot to fight Troy's greatest warrior, Hector, Ajax knocked Hector down with a massive boulder; the two fought until nightfall and parted with mutual respect, exchanging gifts (Ajax gave Hector his purple belt; Hector gave Ajax his silver-studded sword).
 
