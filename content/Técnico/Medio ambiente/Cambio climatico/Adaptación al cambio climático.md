@@ -66,7 +66,7 @@ El Marco de Adaptación de Cancún. El objetivo global de adaptación del Acuerd
 
 La [Convención Marco de Lucha contra el Cambio Climático](https://unfccc.int/resource/docs/convkp/convsp.pdf) (UNFCCC por sus siglas en inglés) (1992) reconoce que todos los países son vulnerables a los impactos del cambio climático y enfatiza la necesidad de cooperación internacional, especialmente para apoyar a los países en desarrollo y más vulnerables (artículo 3.2), a través de medidas de cooperación financiera, tecnológica y de fortalecimiento de capacidades para facilitar la adaptación.
 
-[[UNFCCC]]
+[[Convenio Cambio Climatico]]
 
 Destacan numerosos instrumentos: fondos financieros, planes y programas de acción, programas de trabajo, cooperación internacional...
 
@@ -88,7 +88,7 @@ Destacan numerosos instrumentos: fondos financieros, planes y programas de acci�
 
 #### Contexto en el Acuerdo de París
 
-[[Acuerdo de París]]
+[[Acuerdo Paris]]
 
 - **Objetivo Global de Adaptación** (GGA)
 - Comunicaciones sobre Adaptación (*Adcoms*)

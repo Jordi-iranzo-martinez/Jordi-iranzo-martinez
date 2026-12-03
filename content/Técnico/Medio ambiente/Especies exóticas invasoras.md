@@ -19,6 +19,6 @@ Las causas de invasión son diversas (voluntarias e involuntarias):
 
 *Además, se ven facilitadas por otras, como son el cambio climático, la alteración de hábitats, la liberación accidental o voluntaria, y la conectividad ecológica.*
 
-Su gestión aparece en el [[Convenio Diversidad Biológica]] (1992) como medidas de conservación de la biodiversidad in situ (artículo 8.h): 
+Su gestión aparece en el [[Convenio Diversidad Biologica]] (1992) como medidas de conservación de la biodiversidad in situ (artículo 8.h): 
 
 >"(cada Parte) impedirá que se introduzcan, controlará o erradicará las especies exóticas que amenacen a ecosistemas, hábitats o especies" .

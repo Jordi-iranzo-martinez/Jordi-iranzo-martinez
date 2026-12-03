@@ -5,7 +5,7 @@ tags:
 
 Las medidas compensatorias son aquellas que se aplican de manera excepcional sobre hábitats o especies para equilibrar los impactos negativos residuales de planes o proyectos ([artículo 5.1.k de la Ley 21/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913&p=20230614&tn=1#a5), y [artículo 3.24 de la Ley 42/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490&p=20180721&tn=1#a3).
 
-Con relación a la [[Web/content/Oposiciones/Generalitat Valenciana/Específica/Red Natura 2000]], aparecen reguladas en el artículo [artículo 46 de la Ley 42/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490&p=20201231&tn=1#a46) ([[Ley 42-2007 (Patrimonio natural y biodiversidad)]] (que desarrolla el artículo 8 de la [[Directiva Hábitats]]):
+Con relación a la [[Web/content/Oposiciones/Generalitat Valenciana/Específica/Red Natura 2000]], aparecen reguladas en el artículo [artículo 46 de la Ley 42/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490&p=20201231&tn=1#a46) ([[Web/content/Normativa/Medio natural/Patrimonio natural/Espana/Ley Patrimonio natural]] (que desarrolla el artículo 8 de la [[Directiva Habitats]]):
 
 1. **Evaluación ambiental**: para cualquier plan, programa o proyecto ajeno que pueda tener efectos significativos sobre las especies o hábitats de los espacios (individualmente o en combinación con otros), se someterá a evaluación ambiental, de acuerdo a la legislación (estatal, autonómica), considerando los objetivos de conservación.
 

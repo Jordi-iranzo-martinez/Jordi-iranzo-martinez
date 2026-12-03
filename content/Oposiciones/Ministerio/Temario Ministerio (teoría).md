@@ -13,7 +13,7 @@
 #### España
 ##### Derecho constitucional
 
-- [[Constitución Española de 1978]]
+- [[Constitucion]]
 	- [[Derechos fundamentales]]
 	- [[Corona]]
 	- [[Tribunal Constitucional]]
@@ -42,9 +42,9 @@
 ##### Otro
 
 - Igualdad
-	- [[Ley Orgánica 3-2007 (igualdad)]]
-	- [[Ley Orgánica 3-2007 (igualdad)]]
-	- [[Ley 4-2023 (trans y LGTBI)]]
+	- [[Ley igualdad]]
+	- [[Ley igualdad]]
+	- [[Ley LGTBI]]
 - [[Gobierno Abierto]]
 
 
@@ -62,7 +62,7 @@
 		- [[Ministerio de MA]]
 		- [[Comunidades Autónomas]]
 		- [[Plan de Recuperación, Transformación y Resiliencia]]
-		- [[Ley 27-2006 (información MA, participación, justicia)]]
+		- [[Ley información MA]]
 		- [[Web/content/Técnico/Administrativo/CENEAM]]
 	- Internacional
 		- [[Programa de Naciones Unidas para el Medio Ambiente]]
@@ -76,21 +76,21 @@
 - [[Administración Pública del Agua en España]]
 - [[Dominio público hidráulico del Estado]]
 - [[Actividades humanas en medio marino]]
-- [[Real Decreto 79-2019 (informe de compatibilidad con estrategias marinas)]]
+- [[RD informe de compatibilidad con estrategias marinas]]
 - [[convenio de opar]]
 - [[barcelona convencion]]
-- [[Directiva 2008-56-CE (estrategias marinas)]]
-- [[Ley 41-2010 (medio marino)]]
+- [[Directiva Estrategias Marinas]]
+- [[Ley Medio Marino]]
 - [[Web/content/Técnico/Medio ambiente/Evaluación ambiental|Evaluación ambiental]]
-- [[Ley 21-2013 (evaluación ambiental)]]
-- [[Ley 26-2007 (Responsabilidad MA)]]
-- [[Convenio de Basilea]]
+- [[Ley Evaluacion Ambiental]]
+- [[Ley Responsabilidad Ambiental]]
+- [[Convenio Basilea]]
 
-- [[Ley 7-2022 (residuos)]]
+- [[Ley 7-2022]]
 
 ### Dominio público hidráulico
 
-- [[Ley de Aguas]]
+- [[Ley Aguas]]
 	- [[Dominio público hidráulico del Estado]]
 	- [[Comité de Autoridades Competentes]]
 	- [[Consejo Nacional del Agua]]
@@ -99,8 +99,8 @@
 - [[Estrategia Nacional de Restauración de Ríos]]
 ### Dominio público marítimo-terrestre
 
-- [[Ley de Costas]]
-- [[Real Decreto 876-2014 (Reglamento general de costas)]]
+- [[Ley Costas]]
+- [[Reglamento Costas]]
 
 - [[Contaminación marina accidental]]
 
@@ -116,8 +116,8 @@
 
 #### Internacional
 
-- [[Convenio Diversidad Biológica]]
-	- [[Protocolo de Nagoya]]
+- [[Convenio Diversidad Biologica]]
+	- [[Protocolo Nagoya]]
 	- [[Marco Kunming-Montreal]]
 - [[IUCN]]
 - [[IPBES|IPBES]]
@@ -127,10 +127,10 @@
 - [[Convenio Bonn]]
 - [[Convenio Berna]]
 - [[Convenio Barcelona]]
-- [[Convenio OSPAR (Océano Atlántico Noreste)]]
+- [[Convenio OSPAR]]
 - [[Convenio CITES]]
 - [[Convenio Ramsar]]
-- [[UNCCD]]
+- [[Convenio Desertificación]]
 
 
 #### Unión Europea
@@ -138,10 +138,10 @@
 - [[Estrategia UE biodiversidad para 2030]]
 
 - [[Reglamento eei]]
-- [[Reglamento 511-2014 (Nagoya)]]
+- [[Reglamento Nagoya]]
 
 - [[Web/content/Técnico/Medio ambiente/Red Natura 2000|Red Natura 2000]]
-	- [[Directiva Hábitats]]
+	- [[Directiva Habitats]]
 	- [[Directiva Aves]]
 	- [[Marco de Acción Prioritaria (Red Natura 2000)]]
 
@@ -149,13 +149,13 @@
 
 #### España
 
-- [[Ley 42-2007 (Patrimonio natural y biodiversidad)]]
-	- [[Ley 30-2014 (Parques Nacionales)]]
+- [[Web/content/Normativa/Medio natural/Patrimonio natural/Espana/Ley Patrimonio natural]]
+	- [[Ley 30-2014]]
 	- [[Plan Estratégico Estatal para el Patrimonio Natural y la Biodiversidad]]
 	- [[Especies protegidas]]
 		- [[LESRPE]]
 		- [[CEEA]]
-	- [[Real Decreto 124-2017 (Nagoya)]]
+	- [[RD Nagoya]]
 	- [[Inventario Español del Patrimonio Natural y la Biodiversidad]]
 	- [[Consejo Estatal del Patrimonio Natural y de la Biodiversidad]]
 	- [[Comisión Estatal del Patrimonio Natural]]
@@ -200,7 +200,7 @@
 
 #### España
 
-- [[Ley 43-2003 (Montes)]]
+- [[Ley Montes]]
 	- [[Normativa nacional en materia de conservación de recursos genéticos forestales]]
 
 - [[Web/content/Técnico/Medio ambiente/Incendios forestales]]
@@ -214,40 +214,40 @@
 
 #### Unión Europea
 
-- [[Directiva 2008-98-CE (residuos)]]
+- [[Directiva Residuos]]
 
-- [[Directiva 94-62-CE (envases)]]
-- [[Directiva 1999-31-CE (vertidos)]]
-- [[Directiva 2019-904-UE (plásticos)]]
+- [[Reglamento Envases]]
+- [[Directiva Vertidos]]
+- [[Directiva Plasticos]]
 
 - [[Plan de Acción de Economía Circular de la Comisión Europea]]
 
 #### España
 
-- [[Ley 7-2022 (residuos)]]
+- [[Ley 7-2022]]
 
 - [[Subproductos]]
 - [[Fin de condición de residuo]]
 
 - [[Ley 7-2022 - RAP]]
-	- [[Real Decreto 1055-2022 (envases)]]
-	- [[Real Decreto 106-2008 (pilas)]]
-	- [[Real Decreto 646-2020 (vertederos)]]
-	- [[Real Decreto 110-2015 (RAEE)]]
+	- [[RD Envases]]
+	- [[RD pilas]]
+	- [[RD Vertederos]]
+	- [[RD RAEE]]
 	- [[vfvu]]
-	- [[Real Decreto 679-2006 (aceites industriales)]]
+	- [[RD Aceites industriales]]
 	- [[rd tabaco]]
 
 - Otros (no RAP)
-	- [[Real Decreto 105-2008 (RCD)]]
-	- [[Real Decreto 1310-1990 (lodos depuradora)]]
-	- [[Real Decreto 975-2009 (industrias extractivas)]]
-	- [[Real Decreto 293-2018 (bolsas de plástico)]]
+	- [[RD RCD]]
+	- [[RD Lodos depuradora]]
+	- [[RD Mineria]]
+	- [[RD Bolsas plastico]]
 
 
 - [[Normativa española en materia de incineración de residuos]]
 
-- [[Real Decreto 9-2005 (suelos contaminados)]]
+- [[RD suelos contaminados]]
 
 - [[Estrategia Española de Economía Circular]]
 
@@ -261,22 +261,22 @@
 
 #### Internacional
 
-- [[Marco Global de Químicos de Naciones Unidas]]
+- [[Marco Global Químicos]]
 
-- [[Convenio de Viena (SAO)]]
+- [[Convenio Viena]]
 	- [[Protocolo de Montreal]]
-		- [[Enmienda de Kigali]]
+		- [[Enmienda Kigali]]
 
-- [[Convenio de Rotterdam (químicos)]]
-- [[Convenio de Minamata]]
-- [[Convenio de Basilea]]
-- [[Convenio de Estocolmo]]
+- [[Convenio Rotterdam]]
+- [[Convenio Minamata]]
+- [[Convenio Basilea]]
+- [[Convenio Estocolmo]]
 
 #### Unión europea
 
-- [[Reglamento 2017-852 (mercurio)]]
-- [[Real Decreto 553-2020 (transporte de residuos)]]
-- [[Reglamento 2024-1157 (transporte de residuos)]]
+- [[Reglamento Mercurio]]
+- [[RD Transporte residuos]]
+- [[Reglamento Transporte Residuos]]
 
 #### España
 
@@ -290,9 +290,9 @@
 - [[reglamento 649]]
 
 
-- [[Ley 34-2007 (contaminación atmosférica)]]
-- [[Real Decreto 102-2011 (calidad del aire)]]
-- [[Real Decreto 818-2018 (emisión)]]
+- [[Ley Contaminacion Atmosferica]]
+- [[RD Calidad Aire]]
+- [[RD Emision]]
 - [[rd mediana]]
 - [[Programa Nacional de Control de la Contaminación Atmosférica]]
 - [[Índice nacional de calidad del aire]]
@@ -315,10 +315,10 @@
 #### Internacional
 
 - [[IPCC]]
-- [[UNFCCC]]
+- [[Convenio Cambio Climatico]]
 	- [[Protocolo de Kioto]]
-		- [[Enmienda de Doha]]
-	- [[Acuerdo de París]]
+		- [[Enmienda Doha]]
+	- [[Acuerdo Paris]]
 		- [[Marco de Transparencia Mejorado del Acuerdo de París]]
 
 	- [[Marco de Adaptación de Cancún]]
@@ -338,19 +338,19 @@
 #### Unión Europea
 
 - [[Marco 2030 de Energía y Clima]]
-- [[Reglamento 2021-1119 (Ley Europea del Clima)]]
+- [[Ley Europea Clima]]
 - [[EU ETS]]
-	- [[Directiva 2003-87-CE (EU ETS)]]
-- [[Reglamento 2018-1999 (Gobernanza)]]
-- [[Estrategia cambio climatico de la Union Europea]]
-- [[Paquete «Fit for 55»]]
+	- [[Directiva EU ETS]]
+- [[Reglamento Gobernanza]]
+- [[Estrategia cambio climatico Union Europea]]
+- [[Fit for 55]]
 - [[2015/757]]
-- [[Directiva 2018-2001 (energías renovables)]]
-- [[Directiva 2023-1791 (eficiencia energética)]]
+- [[Directiva Energias Renovables]]
+- [[Directiva Eficiencia Energetica]]
 
 #### España
 
-- [[Ley 7-2021 (cambio climático)]]
+- [[Ley 7-2021]]
 - [[PNACC I]]
 - [[PNACC II]]
 - [[PNIEC]]
@@ -362,7 +362,7 @@
 - [[Comisión de Coordinación de Políticas de Cambio Climático]]
 - [[Oficina Española de Cambio Climático]]
 
-- [[Real Decreto 214-2025 (Huella de carbono)]]
-- [[Real Decreto 1494-2011 (Fondo de Carbono)]]
+- [[RD Huella Carbono]]
+- [[RD Fondo Carbono]]
 
 - [[RIOCC]]

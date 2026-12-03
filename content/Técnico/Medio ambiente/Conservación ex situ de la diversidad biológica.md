@@ -3,7 +3,7 @@ tags:
   - Opo_Ministerio
 ---
 
-En el [[Convenio Diversidad Biológica]] (1992) (se define la conservación *ex situ* de la diversidad biológica como "fuera de sus hábitats naturales" ([artículo 2](https://www.cbd.int/doc/legal/cbd-es.pdf)), y se especifica como una forma de complemento a la "*in situ*", con las siguientes medidas por las Partes (artículo 9): 
+En el [[Convenio Diversidad Biologica]] (1992) (se define la conservación *ex situ* de la diversidad biológica como "fuera de sus hábitats naturales" ([artículo 2](https://www.cbd.int/doc/legal/cbd-es.pdf)), y se especifica como una forma de complemento a la "*in situ*", con las siguientes medidas por las Partes (artículo 9): 
 
 - **Medidas de conservación**: preferiblemente en su país de origen
 - **Instalaciones e investigación**

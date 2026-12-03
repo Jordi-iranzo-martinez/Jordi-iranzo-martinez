@@ -22,7 +22,7 @@ Destacado es el Eco-parque industrial [Kalundborg Symbiosis](https://www.symbios
 
 ### Regulación en la Ley
 
-En España, los subproductos se regulan en el [artículo 4 de la Ley 7/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809&p=20250402&tn=1#a4) ([[Ley 7-2022 (residuos)]])
+En España, los subproductos se regulan en el [artículo 4 de la Ley 7/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809&p=20250402&tn=1#a4) ([[Ley 7-2022]])
 
 Los requisitos son los siguientes (4.1):
 
@@ -45,7 +45,7 @@ La aprobación y evaluación de subproductos se realizará por el [[Ministerio d
 
 ### Normativa nacional
 
-La normativa nacional sobre subproductos aparecen fundamentalmente en la [[Ley 7-2022 (residuos)]].
+La normativa nacional sobre subproductos aparecen fundamentalmente en la [[Ley 7-2022]].
 
 Ha sido desarrollado por orden ministerial:
 

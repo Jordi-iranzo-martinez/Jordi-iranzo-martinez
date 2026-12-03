@@ -105,5 +105,5 @@ El Mecanismo somete a todos los países al mismo mecanismo de revisión, aunque 
 *Evolución de los sistemas de Medida, Reporte y Verificación (MRV) de la Convención al Marco de Transparencia Mejorado (ETF) del Acuerdo de París. Fuente: [Mastering International Climate Negotiations: All You Need to Know](https://unccelearn.org/course/view.php?id=206&page=overview) (UN CC:e-Learn)*
 
 
-[[Acuerdo de París]]
+[[Acuerdo Paris]]
 

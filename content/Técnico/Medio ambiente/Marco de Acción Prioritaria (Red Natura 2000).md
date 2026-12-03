@@ -3,7 +3,7 @@ tags:
   - Opo_Ministerio
 ---
 
-El Marco de Acción Prioritaria (MAP) (artículo 8 de la [[Directiva Hábitats]]) es un instrumento de planificación estratégica plurianual para garantizar la financiación de las actividades de conservación de los hábitats y especies de interés comunitario en cada Estado Miembro en la [[Web/content/Oposiciones/Ministerio/Temario (conceptos)/Medio natural/Red Natura 2000/Red Natura 2000]].
+El Marco de Acción Prioritaria (MAP) (artículo 8 de la [[Directiva Habitats]]) es un instrumento de planificación estratégica plurianual para garantizar la financiación de las actividades de conservación de los hábitats y especies de interés comunitario en cada Estado Miembro en la [[Web/content/Oposiciones/Ministerio/Temario (conceptos)/Medio natural/Red Natura 2000/Red Natura 2000]].
 
 Cada Estado Miembro define las prioridades de conservación, las medidas de gestión, y los recursos estimados para periodo (generalmente seis años), y lo manda a la Comisión Europea.
 
