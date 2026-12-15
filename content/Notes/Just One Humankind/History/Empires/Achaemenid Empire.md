@@ -15,3 +15,6 @@ Stretching at its peak from the Balkans and Egypt in the west to the Indus Valle
 - **The Royal Road & Postal Network**. Stretching over 2,500 km (1,600 mi) from Susa in Persia to Sardis in western Anatolia, the Royal Road featured relay stations with fresh horses that allowed royal couriers to carry messages across the empire in about a week—inspiring Herodotus's famous praise of couriers stopped by _"neither snow nor rain nor heat nor gloom of night."_
 
 - **Greco-Persian Wars & Fall** (499–330 BCE). Under Darius I and his son [[Xerxes I]], the empire clashed with Greek city-states at famous battles including Marathon, Thermopylae, and Salamis. Though it remained a superpower for another century, internal succession crises weakened the dynasty until [[Alexander the Great]] invaded and conquered the empire under Darius III in 330 BCE.
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/34oQfaJiy7w?si=2q1T_D3EkxleDzGv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

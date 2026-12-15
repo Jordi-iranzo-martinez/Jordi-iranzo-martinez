@@ -14,6 +14,8 @@ Fenrir is also the father of the wolves [[Sköll]] and [[Hati]], who chase the s
 
 Forewarned that Loki's children would bring destruction to [[Asgard]], the [[Æsir]] gods brought Fenrir to live among them so they could keep watch over him. However, he grew at an alarming rate, and only [[Týr]], the god of war, was brave enough to feed him.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/-yJ8PfC0bVE?si=kuHr6YuL7m9_01MG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Fearing his strength, the gods challenged Fenrir to test his power against two massive iron fetters—Lœðingr and Drómi—both of which he shattered effortlessly.
 
 The gods commissioned the dwarves to forge Gleipnir, a deceptively thin, silky ribbon crafted from six impossible things (the sound of a cat's footfall, the beard of a woman, the roots of a mountain, the sinews of a bear, the breath of a fish, and the spittle of a bird). Sensing a trick, Fenrir agreed to be bound only if one of the gods placed their hand in his jaws as a pledge of good faith. Týr volunteered, and when Fenrir realized he could not break Gleipnir, he bit off Týr's right hand at the wrist.

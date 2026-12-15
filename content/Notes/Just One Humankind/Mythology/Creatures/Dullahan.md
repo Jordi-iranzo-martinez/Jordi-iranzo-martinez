@@ -11,3 +11,5 @@ Instead of a regular whip, he wields a whip made from a human spine—and accord
 No locked gate or barred door can stop a Dullahan; locks spring open at his approach. Wherever his horse stops riding, a mortal is doomed to die. He can only speak once per ride—to call out the name of the person whose soul he has come to claim.
 
 Despite being virtually unstoppable, the Dullahan has an irrational fear of gold. Dropping even a small gold coin or wearing a gold pin in his path is said to drive him away immediately.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/S91lr1mnF3o?si=anRtD90U9GCaR4WM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

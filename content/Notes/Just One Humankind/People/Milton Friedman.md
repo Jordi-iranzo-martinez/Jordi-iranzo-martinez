@@ -24,5 +24,5 @@ Friedman brought free-market ideas to mass audiences through bestselling books�
 
 Friedman served as an informal advisor to U.S. President [[Ronald Reagan]] and British Prime Minister [[Margaret Thatcher]], and his monetary framework heavily influenced Federal Reserve Chairman Paul Volcker in taming 1980s inflation, as well as economic reforms in post-Soviet Eastern [[Europe]] and [[China]].
 
-Friedman faced lasting controversy over his 1975 visit to [[Chile]] during [[General Augusto Pinochet]]'s military dictatorship, where Chilean economists trained at the University of Chicago (the "Chicago Boys") implemented sweeping free-market shock therapy—a link critics condemned as enabling authoritarianism, though Friedman argued that economic freedom would ultimately erode political dictatorship.
+Friedman faced lasting controversy over his 1975 visit to [[Chile]] during [[Augusto Pinochet]]'s military dictatorship, where Chilean economists trained at the University of Chicago (the "Chicago Boys") implemented sweeping free-market shock therapy—a link critics condemned as enabling authoritarianism, though Friedman argued that economic freedom would ultimately erode political dictatorship.
 

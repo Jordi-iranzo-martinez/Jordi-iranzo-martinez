@@ -11,6 +11,8 @@ First described in detail by Roman naturalist Pliny the Elder in his 1st-century
 
 By the Middle Ages, the basilisk merged with the cockatrice—becoming a monstrous hybrid with the head, legs, and wings of a rooster and the spiny, venomous tail of a serpent or dragon. According to medieval lore, it hatched from a yolkless rooster's egg incubated by a toad or serpent during the Dog Days of summer.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/CRpwhM9RScg?si=j2mfD_47pvhOOe9t" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Everything about the basilisk was fatal:
 
 - **Deadly Gaze**. Making direct eye contact killed instantly (or turned victims to stone, echoing the Gorgon Medusa).

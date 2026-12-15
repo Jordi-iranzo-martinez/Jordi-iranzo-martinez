@@ -17,6 +17,9 @@ tags:
 
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/qQ3rVlSaDy8?si=I2dWxqhJ2ayROYHq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 
 Grecia había sido invadida sucesivamente por pueblos a caballo que se establecieron en su territorio, en el 1200 AC. Los dorios se establecieron en lo que sería Esparta, los jonios que derrotaron a los dorios en el istmo de Corinto y se establecieron en el Ática y la isla Eubea, los tracios que se establecieron en el norte.
 

@@ -24,3 +24,5 @@ Unlike modern horror movies that depict banshees as rotting, skeletal monsters, 
 - **Animal Forms**. She was also believed to take the form of a hooded crow, stoat, hare, or weasel—animals closely associated with witchcraft and the Otherworld in Ireland.
 
 Similar death-heralding spirits appear across Celtic cultures, including the Scottish *bean-sìth* and *bean-nighe*, the Welsh cyhyraeth (a disembodied groaning voice heard before a death), and the Breton Ankou.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/r1c-ah112UM?si=Q1FxKGles1RKRrLA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

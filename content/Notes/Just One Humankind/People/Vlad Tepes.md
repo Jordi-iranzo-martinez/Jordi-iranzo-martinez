@@ -7,6 +7,8 @@ Vlad Țepeș ("Vlad the Impaler," born Vlad III Dracula, c. 1431–1476/1477) wa
 
 His patronymic "Dracula" ("son of the Dragon") famously inspired Irish author Bram Stoker to name his 1897 vampire novel [[Dracula]].
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2YhD3mpDIZQ?si=0mSoVPL3BO01p3Uy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Born around 1431 in Sighișoara, Transylvania, he was the second son of Vlad II Dracul, who received the epithet Dracul ("Dragon") after being inducted into Holy Roman Emperor Sigismund's Order of the Dragon.
 
 In 1442, to secure political loyalty, Vlad II sent young Vlad and his younger brother Radu as political hostages to the Ottoman court of Sultan Murad II. Held in Anatolia for roughly six years, Vlad learned Turkish, military tactics, and political survival—while witnessing his father and older brother Mircea murdered by rebellious Wallachian nobles (boyars) in 1447.

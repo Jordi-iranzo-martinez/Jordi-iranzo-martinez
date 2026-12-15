@@ -10,6 +10,8 @@ Apollo is one of the twelve Olympian deities in Greek and Roman mythology—wide
 
 Apollo is the son of [[Zeus]] and the Titaness [[Leto]], and the twin brother of Artemis (goddess of the hunt and wilderness). Because Zeus's jealous wife Hera forbade any land on Earth from giving Leto shelter, she gave birth to the twins on the floating island of Delos.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/695TunhNpuw?si=vO8wMdUvGQHeGKzx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 He is traditionally depicted as a beardless, athletic youth holding a golden lyre (invented by Hermes and traded to Apollo) or a silver bow and arrows, crowned with a laurel wreath—sacred to him after the nymph Daphne transformed into a laurel tree to escape his pursuit.
 
 Shortly after his birth, Apollo slew the monstrous serpent [[Python]] at Mount Parnassus and claimed its sacred shrine at Delphi. There, his high priestess—the Pythia—delivered cryptic prophecies to kings, generals, and citizens across the ancient Mediterranean.

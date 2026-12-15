@@ -16,3 +16,4 @@ He is typically depicted wearing a helmet and carrying a spear and shield. His s
 
 Despite his ferocity, Ares was frequently humbled in myth—such as being wounded by the mortal hero [[Diomedes]] (with Athena's help) during the Trojan War, or being trapped in an invisible net by Hephaestus during his affair with [[Aphrodite]].
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/D2pGMViJlVA?si=cJpXCnwFLjHlfZdE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

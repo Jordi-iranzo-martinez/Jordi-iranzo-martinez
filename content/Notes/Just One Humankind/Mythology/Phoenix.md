@@ -15,6 +15,8 @@ The Greek myth of the phoenix evolved largely from the ancient Egyptian Bennu—
 
 Classical writers including Herodotus, Ovid, and Pliny the Elder described the phoenix as an eagle-sized bird with dazzling crimson, purple, and gold plumage, living for 500 years (or 1,461 years in Egyptian Sothic cycles) in Arabia or Ethiopia.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fZRw7BOytKU?si=PcfejP3nxds6MunE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Sensing its death approaching, the phoenix builds a nest of aromatic spices—cinnamon, myrrh, frankincense, and nard—ignites it with the rays of the morning sun (or the beating of its wings), and is consumed in flames. From the ashes emerges a tiny worm or newly hatched phoenix, which embalms its parent's ashes inside an egg of myrrh and carries it to the Temple of the Sun in Heliopolis, Egypt.
 
 Similar sacred firebirds and solar birds appear independently across world traditions:
