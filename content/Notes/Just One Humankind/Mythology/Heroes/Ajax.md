@@ -21,3 +21,5 @@ Unlike most heroes in [[Homer]]'s [[Web/content/Iliad]], Ajax fought entirely th
 Following Achilles' funeral, both Ajax and [[Odysseus]] claimed Achilles' divine armor forged by Hephaestus. When the Greek leaders (or Athena) awarded the armor to Odysseus for his cunning, Ajax was humiliated and driven into a temporary madness by Athena—slaughtering a flock of sheep he mistook for the Greek commanders. 
 
 Upon regaining his sanity and realizing his disgrace, Ajax took his own life by falling upon the very sword Hector had given him (a tragedy immortalized in Sophocles' play Ajax).
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/sbXL50HhLrI?si=dSpg95E1vWtT_CnH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

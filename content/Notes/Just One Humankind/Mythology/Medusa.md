@@ -20,3 +20,8 @@ tags:
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/e6VqJUmZLI0?si=mrPBEmf2_w5k_TZw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/3qI5uWq5800?si=3euC6dMBc1jCENr6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

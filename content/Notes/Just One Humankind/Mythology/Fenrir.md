@@ -27,3 +27,5 @@ When Ragnarök begins, earthquakes shatter the earth, snapping Fenrir's bonds.
 He strides into battle at the Plain of Vígríðr with his lower jaw scraping the earth and his upper jaw touching the sky, devouring Odin whole.
 
 Immediately afterward, Odin's son Víðarr steps on Fenrir's lower jaw with a magical shoe made from discarded leather scraps, wrenches his upper jaw upward, and tears the giant wolf apart.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/eqzy1y2bbb4?si=7QCVFRAofzq56KP_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

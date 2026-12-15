@@ -2,7 +2,7 @@
 tags:
   - Smite
 ---
-Clíodhna (pronounced KLEE-nah, sometimes anglicized as Cleena) is an Irish goddess of love, beauty, and the sea, as well as the Queen of the [[Banshee]]s and the fairy folk (síoga) of South Munster.
+Clíodhna (pronounced KLEE-nah, sometimes anglicized as Cleena) is an Irish goddess of love, beauty, and the sea, as well as the Queen of the [[Banshees]]s and the fairy folk (síoga) of South Munster.
 
 A member of the Tuatha Dé Danann (the supernatural race of deities in Irish myth), she is often described as a daughter of Gebann (chief druid to the sea god Manannán mac Lir) or of Manannán himself. She is closely associated with County Cork, with her fairy palace hidden inside the rocky hill of Carrigcleena.
 

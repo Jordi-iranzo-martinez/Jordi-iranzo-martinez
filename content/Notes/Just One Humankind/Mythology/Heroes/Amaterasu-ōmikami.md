@@ -31,3 +31,5 @@ Amaterasu sent her grandson Ninigi-no-Mikoto down to earth to pacify and rule Ja
 - ***Kusanagi-no-Tsurugi*** (the legendary grass-cutting sword Susanoo found inside the eight-headed serpent Yamata no Orochi, representing valor)
 
 Her primary earthly sanctuary is the Inner Shrine (_Naikū_) at Ise in Mie Prefecture—Shinto's holiest site, which is ritually rebuilt from scratch every 20 years (_Shikinen Sengū_) to symbolize renewal and impermanence.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/RXRfGj_53Eg?si=XO5QMJmTsMyyE9_E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

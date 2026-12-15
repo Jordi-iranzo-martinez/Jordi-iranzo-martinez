@@ -22,3 +22,5 @@ When Queen Alcestis volunteered to die in place of her husband, King Admetus, He
 *His name is the root of words like euthanasia ("good death"), thanatology (the scientific study of death), and thanatophobia (fear of death).*
 
 Sigmund Freud used the term Thanatos to describe the "death drive"—an innate human impulse toward self-destruction and returning to an inanimate state, opposing Eros (the life drive).
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Z4CXL-r5nlA?si=ihpzZn37puaERM5A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

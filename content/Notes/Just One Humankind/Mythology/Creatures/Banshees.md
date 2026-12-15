@@ -13,6 +13,8 @@ In Celtic mythology, the _síde_ are ancient earthen mounds and burial barrows b
 
 Her wail echoes the real ancient Irish custom of keening—ritualized, sorrowful poetic lamentations sung by mourning women (*mná caointe*) at wakes and funerals.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8RAP_1E4rhc?si=YcvY2OqcvABGkSF_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 According to tradition, a banshee does not appear to everyone; she is tied to specific old Gaelic Irish families—historically those whose surnames begin with "O'" or "Mac" (such as O'Neill, O'Brien, O'Connor, and MacCarthy). When a member of that family is about to die, even overseas, the banshee sings her lament outside their window or along nearby rivers and crossroads.
 
 Unlike modern horror movies that depict banshees as rotting, skeletal monsters, traditional Irish folklore describes them in several distinct forms:
@@ -26,3 +28,4 @@ Unlike modern horror movies that depict banshees as rotting, skeletal monsters, 
 Similar death-heralding spirits appear across Celtic cultures, including the Scottish *bean-sìth* and *bean-nighe*, the Welsh cyhyraeth (a disembodied groaning voice heard before a death), and the Breton Ankou.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/r1c-ah112UM?si=Q1FxKGles1RKRrLA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+

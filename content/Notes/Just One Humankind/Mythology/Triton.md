@@ -27,3 +27,5 @@ During the Hellenistic and Roman eras, Triton was multiplied into a class of min
 They served as the male counterparts to the Nereids (sea nymphs).
 
 Classical art frequently shows groups of Tritons blowing conch shells, riding sea-horses (hippocampi), and forming the lively aquatic retinue for Poseidon, [[Amphitrite]], [[Aphrodite]], and [[Dionysus]].
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/JrtTOKRtG-U?si=5y2IEZ_gJVrVcKHL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

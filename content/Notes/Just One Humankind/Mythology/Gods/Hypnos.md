@@ -21,3 +21,5 @@ According to Ovid's [[Metamorphoses]], Hypnos lives in a dark, mist-filled caver
 Hypnos is one of the few deities capable of overpowering Zeus, king of the gods. Twice in the _Iliad_, Hera enlisted Hypnos to lull Zeus to sleep so she could intervene against the Trojans. The first time, Zeus woke up furious and nearly hurled Hypnos into the sea—stopping only because he feared offending Hypnos's mighty mother, Nyx.
 
 Hypnos loved the handsome mortal shepherd Endymion and granted him the gift of sleeping with his eyes open so Hypnos could admire his beauty eternally (a myth intertwined with the moon goddess Selene's love for Endymion).
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LlLdcHPZW8c?si=6mpcw2rY3UrE_9r1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
