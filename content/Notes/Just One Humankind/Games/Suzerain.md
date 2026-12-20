@@ -1,9 +1,15 @@
 ---
 tags:
-  - Just_One_Humankind
+  - ACABAR
 author: Torpor Games
 year: "2000"
 ---
+In Suzerain (2020) and its Kingdom of Rizia expansion, there are 2 playable nations (Sordland and Rizia), over 20 named fictional countries across the world map, and distinct political parties, noble houses, and ideological factions within each playable state.
+
+The developers (Torpor Games) intentionally blended multiple real-world nations, leaders, and historical events so that no country is a strict one-to-one copy.
+
+
+
 
 Está fuertemente inspirado en la historia real de la Turquía de mediados del siglo XX (con sus constantes tensiones entre la democracia, las crisis económicas y los golpes de Estado militares), debido a los orígenes del director del estudio, Ata Sergey Nowak.**
 

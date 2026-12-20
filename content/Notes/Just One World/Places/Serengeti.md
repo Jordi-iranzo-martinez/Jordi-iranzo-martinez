@@ -9,9 +9,9 @@ The Serengeti is the main stage for the Great Migration, the largest coordinated
 
 lion, leopard, African elephant, black rhinoceros, and Cape buffalo
 
-- [[Lion]]
+- [[African Lion]]
 - [[Leopard]]
-- [[African BushElephant]]
+- [[African Bush Elephant]]
 - Black [[Rhinoceros]]
 - [[Cape buffalo]]
 

@@ -1,7 +1,7 @@
 
 Ladon (also known as the Hesperian Dragon) is a gigantic, serpent-like dragon in Greek mythology tasked with guarding the Golden Apples in the Garden of the Hesperides at the western edge of the world.
 
-*[[Ancient Greeks]]*
+*[[Greeks]]*
 
 Coiled around the sacred apple tree—which [[Gaia]] gifted to [[Hera]] upon her marriage to [[Zeus]]—Ladon never slept.
 

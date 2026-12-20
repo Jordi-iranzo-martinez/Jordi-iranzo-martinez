@@ -18,7 +18,6 @@ Adults stand about 60 to 75 cm (24 to 30 inches) tall at the shoulder and weigh 
 
 Unlike domestic dogs, wolves, and foxes—which have five toes on their front feet—African wild dogs are the only living canids with just four toes on every foot, an adaptation that increases stride length and running speed.
 
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/h4SlAc2U1A4?si=tXyNRjw3R-mcLZXV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 African wild dogs live in highly cooperative packs usually ranging from 6 to 20 adults (and occasionally over 40), led by a monogamous breeding pair. Remarkably, it is the females that disperse upon reaching maturity to join new packs, while males stay with their birth pack.

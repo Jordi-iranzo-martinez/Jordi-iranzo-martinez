@@ -3,70 +3,75 @@ tags:
   - Just_One_Planet
   - Just_One_Humankind
 ---
+COMPLETAR
 
+[[African Savannah]]
 
-- 
+**Main Character Species**
 
+- **[[African Lion]]** (Panthera leo). Simba, Mufasa, Nala, Sarabi, Scar, Kiara, and Kovu are all lions, with Scar's leaner build and dark mane visually resembling an Asiatic lion.
 
-- [[Lion]]
-- [[Meerkat]]
-- Suricato
-- Hienas
-- Pájaro ese
-- Mono?
+- **[[Spotted Hyena]]** (Crocuta crocuta). Shenzi, Banzai, and Ed belong to this clan-living scavenger and predator species.
 
-jabalí verrugoso (_Phacochoerus africanus_).
+- **[[Common Warthog]]** (Phacochoerus africanus). Pumbaa is a warthog, known in the wild for curved tusks and a bristly mane.
 
-cálao de pico rojo (también llamado toco piquirrojo).
+- **[[Meerkat]]** (Suricata suricatta). Timon is a meerkat, a small burrowing mongoose native to southern Africa.
 
+- **[[Mandrill]]** (Mandrillus sphinx). Rafiki is modeled after a mandrill, though he is animated with a long baboon-like tail.
 
-Rafiki is a male mandrill
+- **[[Red-billed Hornbill]]** (Tockus erythrorhynchus). Zazu is a red-billed hornbill in the 1994 original and a yellow-billed hornbill in the 2019 remake.
 
+- **Plains Pocket Gopher**. The underground messenger who reports to Zazu in the original film is a gopher.
 
-- Elefantes.
-    
-- Jirafas.
-    
-- Cebras.
-    
-- Antílopes (como impalas y gacelas).
-    
-- Ñus – Muy importantes en la estampida.
+Notable Pride Lands & Movie Species
 
+**Large Herbivores**
+- **[[African Bush Elephant]]**
+- **[[Reticulated giraffe]]**
+- **[[Zebra]]****
+- **[[Blue Wildebeest]]**
+- **[[Hippopotamus]]**
+- **[[African Buffalo]]**
+- **[[White rhinoceros]]**
+- **[[Black rhinoceros]]**
 
-Baobabs
+**Antelopes & Gazelles**. 
+- Greater kudus
+- Thomson's gazelles
+- gemsboks
+- topis
+- Kirk's dik-diks
 
+**Predators & Small Mammals**.
+- **[[Cheetah]]**
+- **[[Leopard]]** 
+- Bat-eared foxes
+- African crested porcupines
+- vervet monkeys
+- olive baboons
+- Egyptian fruit bats
+- and black-and-rufous sengis appear across the films.
 
+**Birds**.
+- [[Common ostrich]]
+- white-backed vultures
+- grey crowned cranes
+- [[Shoebill]]
+- Southern carmine bee-eaters
+- African grey parrots
+- Black-headed weavers
+- Tickbirds
+- Yellow wagtails
 
-- Rinocerontes.
-    
-- Cocodrilos (brevemente en una escena).
-    
-- Monos y babuinos.
-
-
-Mandril 
-
-Insects (grillos, larvas, escarabajos, etc.).
-
-
-
-
-Además aparecen otros, como
-
-- **Avestruces** – Corren junto a otras especies en escenas musicales.
-    
-- **Flamencos** – En el estanque donde Simba se refleja.
-    
-- **Garzas** o cigüeñas – Sobrevuelan la sabana.
-    
-- **Tejedores amarillos** – Pájaros pequeños que aparecen en escenas de vegetación.
-**Serpientes**
-**Ranas**
-🦎 **Camaleones y lagartijas**
-**Tortugas**
-**Peces**
-**Murciélagos**
+**Reptiles & Invertebrates**. 
+- [[Nile crocodile]]
+- [[Nile monitor]]
+- [[Jackson's Chameleon]]
+- [[Tortoises]]
+- [[Scarab beetle]]
+- [[Termites]]
+- Scorpions
+- Grubs
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lFzVJEksoDY?si=3UCbqq6J3WRH_151" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

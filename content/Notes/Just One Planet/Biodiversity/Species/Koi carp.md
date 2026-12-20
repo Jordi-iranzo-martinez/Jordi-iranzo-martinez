@@ -3,6 +3,7 @@ tags:
   - Just_One_Planet
   - Pokémon
   - Gibhli
+  - Zelda
 ---
 
 The Koi Carp (*Cyprinus rubrofuscus*)

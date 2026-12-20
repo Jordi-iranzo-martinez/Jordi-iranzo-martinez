@@ -2,7 +2,6 @@
 tags:
   - Micro
 ---
-
 Nitrospira is a genus of widespread, Gram-negative, chemoautotrophic nitrifying bacteria (within the phylum Nitrospirota) that plays a vital role in Earth's global nitrogen cycle.
 
 Famous for overturning a century-old rule of microbiology, Nitrospira species are the dominant nitrite-oxidizing bacteria (NOB) in most natural and engineered ecosystems—and include remarkable "comammox" (complete ammonia oxidation) bacteria capable of carrying out the entire two-step nitrification process inside a single cell.
@@ -19,3 +18,4 @@ As chemolithoautotrophs, they obtain energy by oxidizing inorganic nitrogen comp
 
 Beyond nitrogen, some *Nitrospira* species can also oxidize hydrogen gas (H2) or formate for energy when nitrite is scarce, and can break down urea into ammonia to feed neighboring ammonia-Hoxidizing partners.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/n10oaR_FtXY?si=XFyrt4uC1bmfnO6H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -3,7 +3,7 @@ Garum was a pungent fermented fish sauce used as a staple condiment throughout a
 
 *Often called the "ketchup of the ancient world," it served as the primary source of salt and savory umami flavor in Roman cooking.*
 
-*[[Phoenicians]], [[Ancient Greeks]], [[Romans]], [[Byzantines]]*
+*[[Phoenicians]], [[Greeks]], [[Romans]], [[Byzantines]]*
 
 Producers layered small, oily fish (such as anchovies, sardines, mackerel, or tuna) and fish intestines with generous amounts of sea salt in large stone vats.
 

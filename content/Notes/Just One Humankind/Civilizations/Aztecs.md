@@ -6,6 +6,7 @@ tags:
   - Civilization
   - Pokémon
   - Skyrim
+  - Zelda
 ---
 
 

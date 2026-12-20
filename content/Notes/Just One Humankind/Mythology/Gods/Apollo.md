@@ -6,7 +6,7 @@ tags:
 ---
 Apollo is one of the twelve Olympian deities in Greek and Roman mythology—widely revered as the god of music, poetry, prophecy, archery, healing, plague, light, and truth. Unlike most Greek gods whose names changed in Rome, both Greeks and Romans called him Apollo (often titled Phoebus Apollo, meaning "Radiant Apollo").
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 Apollo is the son of [[Zeus]] and the Titaness [[Leto]], and the twin brother of Artemis (goddess of the hunt and wilderness). Because Zeus's jealous wife Hera forbade any land on Earth from giving Leto shelter, she gave birth to the twins on the floating island of Delos.
 

@@ -8,13 +8,94 @@ subtitle: A wildlife adventure
 year: "2020"
 ---
 
-Puedes fotografiar **flamencos comunes** en las marismas, garzas reales, **martines pescadores**, abubillas, cormoranes, halcones peregrinos, búhos chicos, cernícalos, gaviotas patiamarillas y aves urbanas comunes como gorriones, urracas o palomas
+In Alba: A Wildlife Adventure (2020), an ecological adventure game set on the Mediterranean island of Pinar del Mar (inspired by Valencia and the Balearic Islands), there are 67 photographable animal species in total (62 in the original release plus 5 added in free updates).
 
-**Mamíferos terrestres**: En los bosques y campos de la isla habitan **zorros**, tejones, conejos, ardillas, erizos, jabalíes y murciélagos. También puedes fotografiar animales domésticos como gatos, perros o gallinas de los corrales del pueblo.
+**Beach** (8)
+
+- **[[Audouin's Gull]]**
+- **[[Black-winged Stilt]]**
+- **[[Common Dolphin]]**
+- **[[Common Tern]]**
+- **[[Eleonora's Falcon]]**
+- **[[European Shag]]**
+- **[[Little Ringed Plover]]**
+- **[[Mediterranean Gull]]**
+
+**Farmland** (7)
+
+- **[[Cattle Egret]]**
+- **[[Domestic Chicken]]**
+- **[[Common Wood Pigeon]]**
+- **[[Donkey]]**
+- **[[Guirra Sheep]]**
+- **[[Red Fox]]**
+- **[[White Stork]]**
+
+**Forest** (8)
+
+- **[[Blue Tit]]**
+- **[[Coal Tit]]**
+- **[[Eurasian Collared-Dove]]**
+- **[[Crested Tit]]**
+- **[[Common Hoopoe]]**
+- **[[Eurasian Sparrowhawk]]**
+- **[[Great Tit]]**
+- **[[Red Squirrel]]**
 
 
-- [[Delfín]]
-- [[Lince ibérico]]
+**Marshland** (8)
 
-[[Web/content/Notes/Memorias Hispanas/Lugares/Valencia]] y en especial [[Albufera de Valencia]]
+- **[[Common Pochard]]**
+- **[[Common Teal]]**
+- **[[Grey Heron]]**
+- **[[House Martin]]**
+- **[[Mallard]]**
+- **[[Marsh Harrier]]**
+- **[[Northern Shoveler]]**
+- **[[Red-Crested Pochard]]**
+
+**Mountain** (7)
+
+- **[[Eurasian Eagle-Owl]]**
+- **[[European Rabbit]]**
+- **[[Iberian Lynx]]**
+- **[[Peregrine Falcon]]**
+- **[[Red-Legged Partridge]]**
+- **[[Spanish Imperial Eagle]]**
+- **[[Turtle Dove]]**
+
+**Ricefields** (8)
+
+- **Black-headed Gull**
+- **[[Cattle Egret]]**
+- **[[Common Kingfisher]]**
+- **Common Moorhen**
+- **Glossy Ibis**
+- **Great Cormorant**
+- **Greater Flamingo**
+- **Western Swamphen**
+
+**Terraces** (7)
+
+- **Common Wood Pigeon**
+- **European Bee Eater**
+- **European Greenfinch**
+- **European Hare**
+- **Guirra Sheep**
+- **Red Fox**
+- **Sardinian Warbler**
+
+**Town** (9)
+
+- **[[Barn Owl]]**
+- **Common Swift**
+- **Domestic Cat**
+- **Feral Pigeon**
+- **House Sparrow**
+- **Lesser Black-backed Gull**
+- **Moorish Gecko**
+- **Scottish Terrier**
+- **[[Yellow-legged Gull]]**
+
+
 

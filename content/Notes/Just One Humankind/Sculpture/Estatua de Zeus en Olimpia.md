@@ -1,4 +1,4 @@
 
 
 
-[[Ancient Greeks]]
+[[Greeks]]

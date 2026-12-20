@@ -4,6 +4,7 @@ tags:
   - Pokémon
   - Game_of_Thrones
   - Gibhli
+  - Zelda
 ---
 
 The Red Deer (*Cervus elaphus*)

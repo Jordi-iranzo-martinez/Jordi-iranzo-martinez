@@ -14,7 +14,7 @@ tags:
 
 [[Athenians]]
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 
 

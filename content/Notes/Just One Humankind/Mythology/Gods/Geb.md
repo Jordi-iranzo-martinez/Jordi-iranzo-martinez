@@ -4,7 +4,7 @@ tags:
 ---
 Geb is the Ancient Egyptian god of the earth, earthquakes, fertility, and vegetation, and a key member of the Great Ennead of Heliopolis.
 
-*[[Ancient Egypt]]*
+*[[Egyptians]]*
 
 Unlike most ancient mythologies that personify the earth as a mother goddess, the Egyptians viewed the earth as a male deity.
 

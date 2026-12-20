@@ -7,6 +7,7 @@ tags:
   - Marvel
   - Pokémon
   - Skyrim
+  - Zelda
 ---
 
 

@@ -8,7 +8,7 @@ tags:
 ---
 Ares is the Greek god of war, representing the raw, untamed, and brutal side of battle and bloodshed (as opposed to his sister Athena, who represented military strategy and wisdom).
 
-*[[Ancient Greeks]]*
+*[[Greeks]]*
 
 One of the Twelve Olympians, Ares is the son of [[Zeus]] (king of the gods) and [[Hera]] (queen of the gods). His Roman counterpart is Mars.
 

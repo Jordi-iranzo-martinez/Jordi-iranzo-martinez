@@ -98,4 +98,4 @@ The [United Nations Environmental Programme](https://www.unep.org/) (UNEP) is
 - [[Barcelona Convention]]
 - [[OSPAR Convention]]
 - [[BBNJ Treaty]]
-- [[Web/content/Notes/Just One Planet/MEAs/UNLoS]]
+- [[UNCLoS]]

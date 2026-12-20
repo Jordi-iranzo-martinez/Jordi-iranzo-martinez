@@ -2,6 +2,7 @@
 tags:
   - Pokémon
   - Animal_Crossing
+  - Zelda
 ---
 The walrus (*Odobenus rosmarus*) is a large flippered marine mammal (pinniped) native to the [[Arctic Ocean]] and subarctic seas of the Northern Hemisphere. 
 

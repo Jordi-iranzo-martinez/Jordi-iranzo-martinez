@@ -2,6 +2,7 @@
 tags:
   - Pokémon
   - Animal_Crossing
+  - Zelda
 ---
 
 Seals (family Phocidae)

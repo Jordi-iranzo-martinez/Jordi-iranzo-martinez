@@ -5,7 +5,7 @@ tags:
 ---
 Thanatos (known as Mors or Letum in Roman mythology) is the ancient Greek personification (daimon) of death—specifically peaceful, non-violent death.
 
-*[[Ancient Greeks]]*
+*[[Greeks]]*
 
 Rather than ruling the Underworld like Hades, Thanatos acted as the relentless spirit who appeared when a mortal's thread of life was cut by the Fates, severing a lock of hair to consecrate them to the dead before escorting their soul toward the Underworld.
 

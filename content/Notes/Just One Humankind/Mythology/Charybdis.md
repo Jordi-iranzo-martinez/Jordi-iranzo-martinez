@@ -5,7 +5,7 @@ tags:
 ---
 Charybdis is a terrifying sea monster in Greek mythology that took the form of a colossal, ship-swallowing whirlpool.
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 Born as a giant naiad (sea nymph) and daughter of [[Poseidon]] and [[Gaia]], she flooded lands to expand her father's kingdom until [[Zeus]] punished her by transforming her into a bloated, ravenous sea beast chained to the seabed.
 

@@ -4,6 +4,7 @@ tags:
   - Age_of_Empires_II
   - Civilization
   - Game_of_Thrones
+  - Zelda
 ---
 
 El ejército persa (_spada_) estaba mandado por un _spadapatis_. Se basaba en las levas de cada satrapía del imperio. Las tropas se organizaban en las siguientes unidades:

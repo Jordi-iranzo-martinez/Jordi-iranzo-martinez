@@ -4,7 +4,7 @@ tags:
 ---
 Hypnos (known to the Romans as Somnus) is the primordial personification and god of sleep in Greek mythology. A gentle, quiet deity who brings rest to both mortals and gods, he resides in a shadowy underworld cave where neither sunlight nor sound ever penetrates.
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 According to Hesiod's _Theogony_, Hypnos is the son of [[Nyx]] (the primordial goddess of Night) and [[Erebus]] (Darkness)—or born parthenogenetically from Nyx alone.
 

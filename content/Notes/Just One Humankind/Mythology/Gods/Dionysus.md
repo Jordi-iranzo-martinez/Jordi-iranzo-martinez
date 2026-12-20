@@ -8,7 +8,7 @@ Dionysus (known to the Romans as Bacchus or Liber) is the ancient Greek god of w
 
 Unique among the Twelve Olympians for having a mortal mother, he represents both the liberating joy of wine and celebration and the wild, untamed forces of nature and the human psyche.
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 Dionysus was the son of [[Zeus]] and [[Semele]], a mortal princess of Thebes. Tricked by a jealous Hera, Semele asked Zeus to reveal himself in his full divine glory; because no mortal could survive the sight of Zeus's lightning, Semele was incinerated.
 

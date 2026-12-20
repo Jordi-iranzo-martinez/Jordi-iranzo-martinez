@@ -6,16 +6,16 @@ Gorodki (literally meaning "little cities" or "townlets" in Russian) is a centur
 
 The main objective is to completely clear 15 specific formations made of wooden pins using the fewest possible number of throws.
 
-- **The Gorod (City):** The playing area is a **2-meter by 2-meter marked square**, typically set up on flat ground like asphalt, gravel, or concrete.
+- **The Gorod** (City): The playing area is a 2-meter by 2-meter marked square, typically set up on flat ground like asphalt, gravel, or concrete.
 
-- **The Gorodki (Pins):** Five cylindrical wooden pins, each about **20 centimeters long and 4.5–5 centimeters in diameter**.
+- **The Gorodki** (Pins): Five cylindrical wooden pins, each about 20 centimeters long and 4.5–5 centimeters in diameter.
 
-- **The Bats:** Heavy wooden rods or bats measuring just under **1 meter in length**.
+- **The Bats**: Heavy wooden rods or bats measuring just under 1 meter in length.
 
-- **Formations:** The 5 pins are stacked at the front edge of the "city" square to form one of **15 predefined structural shapes**. These shapes have traditional names like _The Cannon_, _The Well_, _The Arrow_, _The Airplane_, and _The Letter_.
+- **Formations:** The 5 pins are stacked at the front edge of the "city" square to form one of 15 predefined structural shapes. These shapes have traditional names like _The Cannon_, _The Well_, _The Arrow_, _The Airplane_, and _The Letter_.
 
 - **Throwing Distances:**
-    - Players begin throwing from the furthest distance line, called the **Kon**, located **13 meters away**.
+    - Players begin throwing from the furthest distance line, called the **Kon**, located 13 meters away.
     - Once a player manages to knock at least one pin completely out of the square, they are allowed to advance and take their remaining throws from a closer line, called the **Polukon** (half-kon), located **6.5 meters away**.
     - _(Exception: The final formation, "The Letter", must always be cleared entirely from the 13-meter line).
 

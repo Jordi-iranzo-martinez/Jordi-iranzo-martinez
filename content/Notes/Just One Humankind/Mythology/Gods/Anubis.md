@@ -9,7 +9,7 @@ He is universally depicted as a black jackal (African wolf) or a muscular man wi
 
 [[Jackal]]
 
-[[Ancient Egypt]]
+[[Egyptians]]
 
 Ancient Egyptians observed jackals and wild dogs scavenging around desert graveyards at night; by deifying the jackal, they sought to turn a threat into a divine protector of tombs. His fur is always painted jet black—not because jackals are black, but because black symbolized decay, resurrection, and the rich, fertile black silt of the Nile (representing rebirth in the afterlife).
 

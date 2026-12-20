@@ -2,6 +2,7 @@
 tags:
   - Bug_and_Seek
   - Skyrim
+  - Zelda
 ---
 
 

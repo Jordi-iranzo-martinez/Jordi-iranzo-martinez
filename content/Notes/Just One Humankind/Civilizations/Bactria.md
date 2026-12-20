@@ -7,7 +7,7 @@ Bactria (or Bactriana) was an ancient historical region in Central [[Asia]] situ
 
 Renowned for its fertile plains, mineral wealth, and strategic position along early [[Silk Road]] trade routes, it became a remarkable crossroads of Iranian, Greek, and Indian civilizations.
 
-*[[Iran]], [[Ancient Greeks]], [[Ancient India]]*
+*[[Iran]], [[Greeks]], [[Ancient India]]*
 
 Absorbed into the Persian Empire by [[Cyrus II the Great]] a an Achaemenid Satrapy (c. 540–330 BCE), Bactria served as a vital eastern province centered on its capital, Bactra (modern Balkh, Afghanistan). It was also an early stronghold of [[Zoroastrianism]].
 

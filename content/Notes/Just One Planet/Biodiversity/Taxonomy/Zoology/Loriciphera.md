@@ -1,6 +1,9 @@
+---
+tags:
+  - ACABAR
+---
 
-Loriciphera (from Latin *lorica*: "armor" and _ferre_ "bring")
-
+Loriciphera (from Latin *lorica*: "armor" and _ferre_ "bring") is a phylum of microscopic, marine sediment-dwelling animals discovered in 1983 by Danish biologist Reinhardt Kristensen.
 
 
 ### Loriciphera taxonomy

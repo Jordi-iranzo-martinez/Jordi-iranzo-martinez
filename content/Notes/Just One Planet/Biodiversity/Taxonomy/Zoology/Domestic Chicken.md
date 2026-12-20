@@ -6,6 +6,7 @@ tags:
   - Alba
   - Red_Redemption
   - Flags_and_Shields
+  - Zelda
 ---
 
 The domestic chicken (*Gallus gallus domesticus*)

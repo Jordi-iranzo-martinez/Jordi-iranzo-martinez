@@ -4,7 +4,7 @@ tags:
 ---
 Echidna (Ancient Greek: Ἔχιδνα, Ekhidna, meaning "she-viper") is a primordial half-woman, half-serpent monster in Greek mythology known as the "Mother of All Monsters."
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 Described by the poet Hesiod as having the upper body of a fair-cheeked nymph and the lower body of a massive, spotted, flesh-eating serpent, she dwelt alone in a deep cave in Cilicia (modern-day southern Turkey) called Arima.
 

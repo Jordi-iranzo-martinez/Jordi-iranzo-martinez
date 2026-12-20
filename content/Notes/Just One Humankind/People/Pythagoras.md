@@ -4,7 +4,7 @@ tags:
 ---
 Pythagoras of Samos (c. 570 – c. 495 BCE) was an ancient Ionian Greek philosopher, mathematician, and religious thinker who founded Pythagoreanism, a secretive philosophical and mystical movement that deeply influenced [[Plato]], [[Aristotle]], and Western science.
 
-*[[Ancient Greeks]]*
+*[[Greeks]]*
 
 The Pythagorean Theorem (a² + b² = c²), most famously associated with his name, this geometric rule states that in a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. (While Babylonian and Indian mathematicians knew the relationship earlier, the Pythagorean school is traditionally credited with its first formal deductive proof.)
 

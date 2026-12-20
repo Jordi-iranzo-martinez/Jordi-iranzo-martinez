@@ -12,7 +12,7 @@ The disease reached the doorstep of Europe via the Black Sea. In 1346, the Mongo
 
 Fleeing the siege, Genoese merchants boarded 12 trading galleys. In October 1347, these ships docked at the port of Messina (Sicily). Terrified locals found most of the sailors aboard either dead or dying, covered in black, oozing boils. The ships were cast out, but black rats with infected fleas scrambled ashore.
 
-The plague spread due to overcrowded medieval cities, constant trade ([[Patrician III]]), and lack of sanitation: in 1348 it arrived to Spain, France and England, in 1349 to Germany, the Netherlands and Scandinavia, and in 1351 arrive to remote borders in Russia.
+The plague spread due to overcrowded medieval cities, constant trade ([[Patrician]]), and lack of sanitation: in 1348 it arrived to Spain, France and England, in 1349 to Germany, the Netherlands and Scandinavia, and in 1351 arrive to remote borders in Russia.
 
 People thought that diseases were spread by bad smells and miasmas (foul air). Medical treatments include bphlebotomy (bloodletting) using leeches, lancing buboes and herbal remedies.
 

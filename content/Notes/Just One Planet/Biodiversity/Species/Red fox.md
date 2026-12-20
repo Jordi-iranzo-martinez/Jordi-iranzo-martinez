@@ -6,6 +6,7 @@ tags:
   - Alba
   - WolfQuest
   - Skyrim
+  - Zelda
 ---
 
 The Red fox (*Vulpes vulpes*)

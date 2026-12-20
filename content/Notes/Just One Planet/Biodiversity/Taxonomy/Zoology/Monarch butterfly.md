@@ -2,6 +2,7 @@
 tags:
   - Pixar
   - Bug_and_Seek
+  - Zelda
 ---
 
 The Monarch butterfly (*Danaus plexippus*)

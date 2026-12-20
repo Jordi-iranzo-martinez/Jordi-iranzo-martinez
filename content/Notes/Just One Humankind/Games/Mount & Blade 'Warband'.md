@@ -1,9 +1,28 @@
 ---
 tags:
-  - Just_One_Humankind
+  - ACABAR
 author: TaleWorlds Entertainment
 year: "2010"
 ---
+
+
+_Mount & Blade: Warband_ (6 Kingdoms — 1257 AD)
+
+- **Kingdom of Swadia** _(King Harlaus — Heavy cavalry and medieval Western European knights)_
+
+- **Kingdom of Vaegirs** _(King Yaroglek — Slavic-inspired archers and two-handed shock infantry)_
+
+- **Khergit Khanate** _(Sanjar Khan — Steppe horse archers and fast lancers)_
+
+- **Kingdom of Nords** _(King Ragnar — Viking-inspired heavy footmen and huscarls)_
+
+- **Kingdom of Rhodoks** _(King Graveth — Mountain spearmen, pikemen, and sharpshooters)_
+
+- **Sarranid Sultanate** _(Sultan Hakim — Desert cavalry, mamlukes, and archers; added in Warband over the 5 original Mount & Blade factions)_
+
+
+
+
 
 Baja Edad Media
 

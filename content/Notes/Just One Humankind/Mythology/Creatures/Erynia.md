@@ -4,7 +4,7 @@ tags:
 ---
 An Erinys (plural: Erinyes, also spelled Erynia and known to the Romans as the Furies) is a winged, vengeful underworld deity in Greek mythology who relentlessly pursues and punishes mortals guilty of heinous crimes—especially oath-breaking and murdering family members.
 
-[[Ancient Greeks]]
+[[Greeks]]
 
 According to Hesiod, they sprang from the drops of blood spilled onto [[Gaia]] (Earth) when Cronus castrated his father, [[Uranus]] (Sky).
 

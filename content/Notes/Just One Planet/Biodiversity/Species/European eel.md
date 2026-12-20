@@ -61,7 +61,7 @@ The European eel
 - [[CITES Convention]]
 - [[Barcelona Convention]]
 - [[OSPAR Convention]]
-- [[Web/content/Notes/Just One Planet/MEAs/UNLoS]]
+- [[UNCLoS]]
 - [[BBNJ Treaty]]
 
 

@@ -6,4 +6,4 @@ tags:
 ![[perseo-medusa.png]]
 
 
-[[Ancient Greeks]]
+[[Greeks]]

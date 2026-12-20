@@ -7,7 +7,7 @@ tags:
 ---
 The phoenix (from Ancient Greek phoînix) is an immortal, mythical bird originating in ancient Egyptian and Greco-Roman mythology, famous for cyclically bursting into flames at the end of its lifespan and rising reborn from its own ashes. 
 
-[[Ancient Greeks]], [[Ancient Egypt]]
+[[Greeks]], [[Egyptians]]
 
 Across centuries and cultures, it has served as an enduring symbol of the Sun, renewal, immortality, and resurrection.
 

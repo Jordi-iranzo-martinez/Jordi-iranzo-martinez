@@ -5,4 +5,4 @@ tags:
 
 
 
-[[Ancient Greeks]]
+[[Greeks]]
