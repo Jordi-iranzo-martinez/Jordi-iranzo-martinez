@@ -2,7 +2,6 @@
 tags:
   - Plant-based
 ---
-
 La sopa boba es uno de los platos históricos más humildes y emblemáticos de la gastronomía española (documentado desde el Siglo de Oro en obras literarias como [[El Buscón]] de [[Quevedo]]). 
 
 *Su nombre proviene de la comida gratuita y sencilla que los conventos y monasterios repartían diariamente a los pobres y estudiantes sin recursos (los sopistas), elaborada aprovechando los restos de pan duro del día anterior, agua, ajos, aceite de oliva (o manteca), un toque de pimentón y, cuando había suerte, el caldo de cocer verduras o huesos.*

@@ -22,11 +22,11 @@ During harsh northern winters, voles and mice tunnel beneath deep snow. Relying 
 Once it pinpoints its prey, the owl glides silently over the snow and dives headfirst, punching through hard snow crusts with its talons to snatch the rodent.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YvfSorXUE_g?si=loXQVOnWYuT047IX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Ykcs1U0lNtE?si=iG7ORrbT5hy9DWEe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Its ear openings are positioned at slightly different heights on its skull, allowing its brain to triangulate the exact horizontal and vertical location of faint sounds beneath the snow.
 
 It is the only owl species in the genus Strix found in both North America (across [[Canada]], [[Alaska]], and the northern [[Rocky Mountains]]) and Eurasia (across [[Scandinavia]], [[Russia]], and [[Siberia]]).
 
-It is the only owl species in the genus Strix found in both North America (across Canada, Alaska, and the northern Rocky Mountains) and Eurasia (across Scandinavia, Russia, and Siberia).
-
 Like other Strix owls, they do not build their own nests. Instead, they take over abandoned stick nests built by hawks, ravens, or eagles, or nest atop broken tree stumps.
+

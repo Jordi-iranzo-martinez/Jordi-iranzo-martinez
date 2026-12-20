@@ -10,7 +10,7 @@ Age of Mythology: Retold features 7 playable pantheons (civilizations) and 23 Ma
 
 **Greeks**
 
-- **Gods**: [[Zeus]], [[Hades]], [[Poseidon]], [[Demeter]] (added via God Pack DLC)
+- **Gods**: [[Zeus]], [[Web/content/Notes/Just One Humankind/Mythology/Hades]], [[Poseidon]], [[Demeter]] (added via God Pack DLC)
 
 - **Heroes**: [[Jason]], [[Heracles]], [[Odysseus]], [[Bellerophon]], [[Ajax]], [[Achilles]], [[Chiron]], [[Perseus]], [[Theseus]], [[Atalanta]], [[Hippolyta]], [[Polyphemus]], [[Orpheus]], [[Iolaus]], [[Icarus]], [[King Midas]], and [[The Argo]] (naval hero).
 

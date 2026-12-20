@@ -7,7 +7,7 @@ tags:
 
 [[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
 
-imilar to [[Butterfly]] but on the night
+imilar to [[Butterflies]] but on the night
 
 
 

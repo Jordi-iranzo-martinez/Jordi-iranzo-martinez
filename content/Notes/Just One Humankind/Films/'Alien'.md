@@ -1,6 +1,4 @@
 ---
-tags:
-  - Just_One_Planet
 direction: Ridley Scott
 year: "1979"
 ---
