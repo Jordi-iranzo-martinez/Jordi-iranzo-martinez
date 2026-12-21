@@ -1,5 +1,5 @@
 
-El mate es la infusión tradicional por excelencia del Cono Sur de Sudamérica —especialmente emblemática en [[Argentina]], [[Uruguay]], [[Paraguay]] y el sur de [[Brasil]]— elaborada con hojas secas, cortadas y ligeramente tostadas de yerba mate (*Ilex paraguariensis*), agua caliente (nunca hirviendo) y bebida a través de una pajilla metálica con filtro llamada bombilla dentro de un recipiente también llamado mate (tradicionalmente de calabaza curada, madera, vidrio o acero inoxidable).
+El mate es la infusión tradicional por excelencia del Cono Sur de Sudamérica —especialmente emblemática en [[República Argentina]], [[Uruguay]], [[Paraguay]] y el sur de [[Brasil]]— elaborada con hojas secas, cortadas y ligeramente tostadas de yerba mate (*Ilex paraguariensis*), agua caliente (nunca hirviendo) y bebida a través de una pajilla metálica con filtro llamada bombilla dentro de un recipiente también llamado mate (tradicionalmente de calabaza curada, madera, vidrio o acero inoxidable).
 
 *Más allá de su sabor herbáceo y ligeramente amargo, el mate es un ritual social de amistad y encuentro que se comparte en ronda siguiendo una serie de pasos muy concretos para que la yerba no se "lave" (pierda sabor rápido) ni se tape la bombilla.*
 

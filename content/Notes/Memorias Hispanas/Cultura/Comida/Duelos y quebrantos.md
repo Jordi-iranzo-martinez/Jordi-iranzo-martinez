@@ -1,5 +1,5 @@
 
-Los duelos y quebrantos son el plato más literario y tradicional de la gastronomía de [[Castilla-La Mancha]], inmortalizado por Miguel de [[Cervantes]] en el primer capítulo de [[Don Quijote de la Mancha]] como la comida habitual de los sábados del hidalgo. 
+Los duelos y quebrantos son el plato más literario y tradicional de la gastronomía de [[Castilla-La Mancha]], inmortalizado por Miguel de [[Miguel de Cervantes]] en el primer capítulo de [[Don Quijote de la Mancha]] como la comida habitual de los sábados del hidalgo. 
 
 Consiste en un revuelto jugoso y contundente de huevos, chorizo manchego, tocino de cerdo entreverado (panceta) y, en su receta histórica original, sesos de cordero (aunque hoy en día en muchos hogares y restaurantes se omiten o se sustituyen por jamón serrano).
 

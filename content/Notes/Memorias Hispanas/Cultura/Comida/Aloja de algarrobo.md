@@ -2,7 +2,7 @@
 tags:
   - Plant-based
 ---
-La aloja de algarrobo (o aloja de algarroba) es una bebida tradicional fermentada de baja graduación alcohólica, originaria del noroeste de [[Argentina]] y la región del Gran Chaco. Se elabora macerando y fermentando en agua las vainas maduras del algarrobo criollo (_Prosopis alba_ o _Prosopis nigra_), un árbol distinto al algarrobo mediterráneo.
+La aloja de algarrobo (o aloja de algarroba) es una bebida tradicional fermentada de baja graduación alcohólica, originaria del noroeste de [[República Argentina]] y la región del Gran Chaco. Se elabora macerando y fermentando en agua las vainas maduras del algarrobo criollo (_Prosopis alba_ o _Prosopis nigra_), un árbol distinto al algarrobo mediterráneo.
 
 Tiene un color turbio o lechoso (entre blanquecino y anaranjado), ligeramente espumoso. Al principio es dulce, con notas que recuerdan al cacao, la miel o la uva, y se vuelve más ácida y seca conforme avanza la fermentación.
 

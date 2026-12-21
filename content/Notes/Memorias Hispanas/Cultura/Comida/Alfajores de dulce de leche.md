@@ -3,7 +3,7 @@ tags:
   - Plant-based
 ---
 
-Los alfajores de dulce de leche (en su versión clásica de maicena, la más popular y casera en [[Argentina]] y [[Uruguay]]) son dos galletas suaves que se deshacen en la boca, unidas por un relleno generoso de dulce de leche y rebozadas en coco rallado.
+Los alfajores de dulce de leche (en su versión clásica de maicena, la más popular y casera en [[República Argentina]] y [[Uruguay]]) son dos galletas suaves que se deshacen en la boca, unidas por un relleno generoso de dulce de leche y rebozadas en coco rallado.
 
 Ingredientes (para unos 18-20 alfajores medianos)
 

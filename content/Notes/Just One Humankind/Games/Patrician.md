@@ -1,11 +1,21 @@
 ---
-tags:
-  - Just_One_Humankind
 author: Ascaron Entertainment
 year: "2002"
+tags:
+  - ACABAR
 ---
 
-Patrician III (2002) is set on the Hanseatic League between 13 and 14 centuries. In Patrician III (also known as Patrician II: Fortuna, Geld und Macht in Germany), the standard map features 24 starting northern European towns divided into three Hanseatic ranks, plus 30 discoverable Mediterranean ports via sea expeditions.
+Patrician is a landmark historical naval trading and economic simulation video game series developed by German studio Ascaron (beginning with The Patrician in 1992, peaking with Patrician II: Quest for Power in 2000 and Patrician III: Rise of the Hanse in 2003, and continuing with Patrician IV in 2010 from Gaming Minds Studios), set in 14th-century Northern Europe during the height of the Hanseatic League.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/eygOd36drnA?si=ygsV16dfXkYM8t8f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Starting as a modest merchant with a single cog in a Hanseatic port (such as Lübeck, Hamburg, Danzig, or Novgorod), players buy and sell over 20 regional commodities (grain, beer, timber, iron goods, wool, furs, wine, and spices), establish automated trade convoys, build workshops and counting houses, and navigate seasonal supply-and-demand shifts across the North Sea and Baltic Sea.
+
+Beyond profit, players rise through medieval guild ranks—financing city walls, cathedrals, hospitals, and feasts to gain reputation, win election as Mayor and Alderman of the Hanseatic League, repel besieging territorial princes, and hunt or hire pirates (such as the legendary Victual Brothers / Klaus Störtebeker) in real-time naval battles.
+
+### Historical references
+
+#### Cities
 
 - **Hanseatic Towns** (12 — Playable Starting Hometowns)
 	- **[[Bremen]]**

@@ -2,7 +2,6 @@
 tags:
   - Beyond_Blue
 ---
-
 The sperm whale (_Physeter macrocephalus_) is the world's largest toothed predator== and possesses the largest brain of any known animal
 
 *[[Cetaceans]]*

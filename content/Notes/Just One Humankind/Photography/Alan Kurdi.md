@@ -28,6 +28,6 @@ Abdullah moved to Erbil, Iraq (in the Kurdistan Region), where he established th
 - **School supplies and toys** to help restore a sense of normalcy to displaced families.
 - **Medical aid and food distribution** inside volunteer-run refugee centers.
 
-[[لاک‌پشت‌ها پرواز می‌کنند» به انگلیسی می‌شود (Turtles Can Fly)]]
+[[Turtles Can Fly]]
 
 Despite his charitable work, Abdullah has frequently expressed profound sorrow and frustration in interviews marking the anniversaries of the tragedy. He has stated that while the photograph of Alan briefly woke up the conscience of the world, very little has fundamentally changed. He remains vocal about the fact that the Syrian conflict continues, human smugglers are still active, and innocent children are still drowning in the Mediterranean Sea every year.

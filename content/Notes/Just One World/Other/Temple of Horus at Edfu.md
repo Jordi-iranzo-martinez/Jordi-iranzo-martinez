@@ -6,7 +6,7 @@ The Temple of Horus at Edfu is the best-preserved ancient temple in Egypt.
 
 Located on the west bank of the Nile between Luxor and Aswan, it was built during the Ptolemaic Kingdom between 237 and 57 BC and dedicated to [[Horus]] of Behdet, the falcon-headed god of kingship and protection.
 
-*[[Ptolemaics]]*
+*[[Ptolemaic Kingdom]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/U7AqkxSCRI4?si=jRPJgrajBCXDyIhW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Although built by the Greek-speaking Ptolemaic dynasty (started under Ptolemy III and completed under Ptolemy XII, father of Cleopatra VII), the temple strictly follows traditional pharaonic architectural rules—replacing an earlier New Kingdom shrine on the same site.

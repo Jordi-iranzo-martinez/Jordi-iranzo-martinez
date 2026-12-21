@@ -11,7 +11,7 @@ The manticore (from Old Persian martiyakhvāra, literally "man-eater") is a fear
 
 It is most famously depicted with the head of a human, the body of a red lion, and the tail of a scorpion (or bristling with venomous spines).
 
-[[Persians]], [[Greeks]], [[Romans]]
+[[Persians]], [[Greeks]], [[Just One Humankind/Civilizations/Romans]]
 
 The manticore first entered Western literature through Ctesias of Cnidus, a Greek physician at the Persian royal court of [[King Artaxerxes II]], who recorded travelers' tales of a terrifying beast native to India and Persia. Roman writers Pliny the Elder and Aelian later preserved and expanded his account.
 

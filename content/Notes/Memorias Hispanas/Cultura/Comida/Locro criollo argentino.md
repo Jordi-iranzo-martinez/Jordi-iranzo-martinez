@@ -1,5 +1,5 @@
 
-El locro criollo argentino es el plato nacional por excelencia de [[Argentina]] para las fechas patrias (especialmente el 25 de mayo y el 9 de julio) y los días fríos de invierno. 
+El locro criollo argentino es el plato nacional por excelencia de [[República Argentina]] para las fechas patrias (especialmente el 25 de mayo y el 9 de julio) y los días fríos de invierno. 
 
 Es un guiso espeso, cremoso y muy contundente de origen prehispánico e influencia criolla, elaborado a base de maíz blanco partido, porotos (alubias) blancos, zapallo (calabaza) —que se deshace para darle su textura aterciopelada y color dorado— y un abundante surtido de carnes y embutidos de cerdo y vaca, coronado al servir con una salsa sofrita picante llamada grasita colorada o quiquirimichi.
 

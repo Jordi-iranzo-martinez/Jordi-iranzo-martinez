@@ -3,70 +3,64 @@ tags:
   - Just_One_Humankind
   - ACABAR
 ---
-Age of Mythology: Retold features 7 playable pantheons (civilizations) and 23 Major Gods in total. Unlike the historical Age of Empires games, each pantheon is divided into 3 or 4 Major Gods that act as sub-factions with distinct bonuses and god powers.
+Age of Mythology is a 2002 mythological real-time strategy (RTS) spin-off of Age of Empires developed by Ensemble Studios (and remastered as Age of Mythology: Retold in 2024 by World's Edge and Forgotten Empires), blending classical [[Age of Empires]] base-building with ancient Greek, Egyptian, Norse, Atlantean, Chinese, and Japanese gods, heroes, and mythic creatures (Age of Mythology Official Website).
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YhoFR48tU48?si=OrlnjURrywLNf7JG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Following Atlantean admiral Arkantos as he defends [[Atlantis]] and travels through the [[Trojan War]], ancient Egypt, and the Norse underworld to stop the cyclops Gargarensis from freeing the Titan [[Chronos]] from [[Tartarus]], the campaign weaves together real ancient locations with famous myths.
+
+Instead of advancing purely through historical technology, players worship major and minor deities—gaining divine God Powers, recruiting human heroes, and summoning Myth Units (such as Minotaurs, Cyclopes, Anubites, Valkyries, and Frost Giants) powered by a fourth resource: Favor.
+
+Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egyptians]], [[Norse]], and [[Atlanteans]]), added [[Freyr]] as a fourth Norse major god, and expanded the game with Immortal Pillars (2025, introducing the [[Chinese]] pantheon) and Heavenly Spear (2025, introducing the [[Japanese]] pantheon).
+
+### Historical references
+
+#### Gods
+
+- **[[Greeks]]**: [[Zeus]], [[Hades]], [[Poseidon]], [[Demeter]]; [[Athena]], [[Hermes]], [[Ares]], [[Apollo]], [[Dionysus]], [[Aphrodite]], [[Hephaestus]], [[Hera]], [[Artemis]], [[Persephone]], [[Hestia]], [[Pan]]
+
+- **[[Egyptians]]**: [[Ra]], [[Isis]], [[Seth]]; [[Bast]], [[Ptah]], [[Anubis]], [[Hathor]], [[Sekhmet]], [[Nephthys]], [[Thoth]], [[Osiris]], [[Horus]]
+
+- **[[Norse]]**: [[Thor]], [[Odin]], [[Loki]], [[Freyr]]; [[Forseti]], [[Heimdall]], [[Freya]], [[Ullr]], [[Skadi]], [[Bragi]], [[Njord]], [[Aegir]], [[Baldr]], [[Tyr]], [[Hel]], [[Vidar]]
+
+- **Atlantean** (Titans & Primordials): [[Chronos]], [[Oranos]], [[Gaia]]; [[Oceanus]], [[Prometheus]], [[Leto]], [[Hyperion]], [[Rheia]], [[Theia]], [[Helios]], [[Hecate]], [[Atlas]]
+
+- **[[Chinese]]** (_Immortal Pillars_): [[Fuxi]], [[Nüwa]], [[Shennong]]; [[Houtu]], [[Chiyou]], [[Xuannü]], [[Goumang]], [[Nüba]], [[Rushou]], [[Zhurong]], [[Gonggong]], [[Huangdi]]
+
+- **[[Japanese]]** (_Heavenly Spear_): [[Amaterasu]], [[Tsukuyomi]], [[Susanoo]]; [[Inari Ōkami]], [[Ame-no-Uzume]], [[Minakatatomi]], [[Hachiman]], [[Fūjin]], [[Raijin]], [[Okuninushi]], [[Watatsumi]], [[Takemikazuchi]]
+
+- **[[Aztecs]]** Pantheon (_Obsidian Mirror_): [[Huitzilopochtli]], [[Tezcatlipoca]], [[Quetzalcoatl]]; [[Chalchiuhtlicue]], [[Xipe Totec]], [[Mayahuel]], [[Tlaloc]], [[Tonatiuh]], [[Mictlantecuhtli]], [[Coatlicue]], [[Xolotl]], [[Mixcoatl]]
+
+#### Heroes
+
+- **[[Greeks]]**: [[Jason]], [[Heracles]], [[Odysseus]], [[Bellerophon]], [[Ajax]], [[Achilles]], [[Chiron]], [[Perseus]], [[Theseus]], [[Atalanta]], [[Hippolyta]], [[Polyphemus]], [[Orpheus]], [[Iolaus]], [[Icarus]], [[King Midas]], and [[The Argo]] (naval hero).
+
+- **[[Egyptians]]**: 
+
+- **[[Norse]]**: [[Hersir]], [[Godi]], [[King Folstag]]
+
+- **Atlantean** (Titans & Primordials): 
+
+- **[[Chinese]]** (_Immortal Pillars_): [[Huangdi]], [[Yu the Great]], [[Li Jing]]
+
+- **[[Japanese]]** (_Heavenly Spear_): 
+
+- **[[Aztecs]]** Pantheon (_Obsidian Mirror_): [[Itzcoatl]], [[Tlacaelel]]
 
 
-**Greeks**
+### Creatures
 
-- **Gods**: [[Zeus]], [[Web/content/Notes/Just One Humankind/Mythology/Hades]], [[Poseidon]], [[Demeter]] (added via God Pack DLC)
+- **[[Greeks]]**:  [[Centaurs]], [[Cyclops]], [[Minotaur]], [[Lykaon]], [[Manticore]], [[Hydra]], [[Nemean Lion]], [[Hamadryad]], [[Chimera]], [[Sirens]], [[Colossus]], [[Medusa]], [[Scylla]], [[Carcinos]], and [[Pegasus]].
 
-- **Heroes**: [[Jason]], [[Heracles]], [[Odysseus]], [[Bellerophon]], [[Ajax]], [[Achilles]], [[Chiron]], [[Perseus]], [[Theseus]], [[Atalanta]], [[Hippolyta]], [[Polyphemus]], [[Orpheus]], [[Iolaus]], [[Icarus]], [[King Midas]], and [[The Argo]] (naval hero).
+- **[[Egyptians]]**: [[Sphinx]], [[Scorpion Man]], [[Phoenix]], [[Roc]], [[Leviathan]]
 
-- **Myth Units**: [[Centaurs]], [[Cyclops]], [[Minotaur]], [[Lykaon]], [[Manticore]], [[Hydra]], [[Nemean Lion]], [[Hamadryad]], [[Chimera]], [[Sirens]], [[Colossus]], [[Medusa]], [[Scylla]], [[Carcinos]], and [[Pegasus]].
+- **[[Norse]]**: [[Trolls]], [[Valkyrie]], [[Draugr]], [[Frost Giant]] (Jötunn), [[Fire Giant]] (Muspel), [[Mountain Giant]], [[Nidhogg]], [[Fafnir]], [[Kraken]], [[Jörmungandr]]
 
+- **Atlantean** (Titans & Primordials): [[Caladria]], [[Behemoth]], [[Stymphalian Bird]], Hekagigantes ([[Hecatoncheires]]), [[Nereids]]
 
-**Egyptians**
+- **[[Chinese]]** (_Immortal Pillars_): [[Qilin]], [[Yazi]], [[Pixiu]], [[Taotie]], [[Hundun]], [[Qiongqi]], [[Taowu]], [[Zhuque]], [[Qinglong]], [[Baihu]], [[Xuanwu]], [[Jiangshi]], [[Kui]], [[Chiwen]], [[Bixi]]
 
-- **Gods**: [[Ra]], [[Isis]], [[Seth]], [[Osiris]]
+- **[[Japanese]]** (_Heavenly Spear_): [[Kitsune]], [[Tengu]], [[Oni]], [[Jorōgumo]], [[Kamaitachi]], [[Kappas]], [[Wanyudo]], [[Yuki-onna]], [[Raiju]], [[Asura]], [[Yamata no Orochi]], [[Umibozu]], [[Wani]]
 
-- **Heroes**: Pharaoh, Priest, and Son of Osiris
-
-- **Myth Units**: Anubite, [[Sphinx]], [[Wadjet]], [[Petsuchos]], [[Scarab]], [[Scorpion Man]], [[Phoenix]], [[Mummy]], Avenger, [[Leviathan]], Sea Turtle, and [[Roc]]
-
-
-**Norse**
-
-- **God**: [[Thor]], [[Odin]], [[Loki]], [[Freyr]] (added via God Pack DLC)
-
-- **Heroes** (Trainable Warriors): [[Hersir]], Godi, Hero of Ragnarok (converted from gatherers/dwarves), and Gullinbursti (summoned boar).
-
-
-
-
-• **Atlanteans**: [[Chronos]], [[Oranos]], [[Gaia]]
-
-**Expansion Pantheons** (3)
-
-• **[[Chinese]]** (Immortal Pillars expansion): [[Fuxi]], [[Nüwa]], [[Shennong]]
-• **[[Japanese]]** (Heavenly Spear expansion): [[Amaterasu-ōmikami]], [[Tsukuyomi]], [[Susanoo-no-Mikoto]]
-• **[[Aztecs]]** (Obsidian Mirror expansion): [[Huitzilopochtli]], [[Tezcatlipoca]], [[Quetzalcoatl]]
-
-
-### Heroes
-
-• Heroes (Unique Named Figures): Jason, Heracles, Odysseus, Bellerophon, Ajax, Achilles, Chiron, Perseus, Theseus, Atalanta, Hippolyta, Polyphemus, Orpheus, Iolaus, Icarus, King Midas, and The Argo (naval hero).
-• Myth Units: Centaur, Cyclops, Minotaur, Lykaon, Manticore, Hydra, Nemean Lion, Hamadryad, Chimera, Siren, Colossus, Medusa, Scylla, Carcinos, and Pegasus.
-
-
-
-Atlanteans
-
-• Heroes (Promoted Human Units): Any standard human unit (Citizen, Murmillo, Arcus, Turma, Katapeltes, Contarius, Destroyer, Fanatic) can be promoted into a Hero version of itself, alongside the Oracle Hero.
-• Myth Units: Automaton, Promethean, Caladria, Behemoth, Satyr, Stymphalian Bird, Centimanus, Lampades, Argus, Servant, Nereid, and Man O' War.
-
-Chinese (Immortal Pillars)
-
-• Heroes: Nezha, Jiang Ziya, Yang Jian, Li Jing, and Pioneer (scout/hero).
-• Myth Units: Qilin, Qiongqi, Yazi, Taowu, Taotie, Baihu, Xuanwu, Zhuque, Hundun, Pixiu, and Qinglong.
-
-Japanese (Heavenly Spear)
-
-• Heroes: Miko (shrine maiden/healer), Onmyōji (mage hero), and legendary Samurai/Bushi heroes.
-• Myth Units: Kitsune, Jorōgumo, Oni, Shinigami, Tengu, Asura, Umibōzu, Wanyūdō, Kamaitachi, Kappa, and Honengyo.
-
-Aztecs (Obsidian Mirror)
-
-• Heroes: Warrior Priest, Teixiptla (transformed Warrior Priest), and Cuachicqueh.
-• Myth Units: Centzon Totochtin, Maquizcoatl, Large Scorpion, Obsidian Butterfly, Ahuizotl, Cipactli, Tzitzimitl, Quinametzin, and Nahual.
+- **[[Aztecs]]** Pantheon (_Obsidian Mirror_): [[Chaneque]], [[Ahuizotl]], [[Nagual]], [[Tzitzimitl]], [[Cipactli]], [[Xiuhcoatl]], [[Tlaloque]], [[Atotolin]]

@@ -6,72 +6,23 @@ subtitle: Rise of the Middle Kingdom
 author: Sierra Entertainment
 year: "2002"
 ---
-https://emperor.heavengames.com
+Emperor: Rise of the Middle Kingdom is a 2002 historical city-building video game developed by BreakAway Games and Impressions Games and published by Sierra Entertainment, serving as the fourth and final installment in Impressions' classic City Building Series (following Caesar III, Pharaoh, and Zeus: Master of Olympus) and focusing on ancient and medieval Chinese civilization from 2100 BC to 1234 AD.
 
-### Xia Dynasty
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/7nBzBjdfUFI?si=TtMsQ-A8fLgC3tvQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Xia Dynasty
+Spanning over three millennia across seven historical campaigns, players act as a regional magistrate and city planner under the Xia, Shang, Zhou, Qin, Han, Sui / Tang, and Song / Jin dynasties—constructing iconic monumental works such as the Great Wall of China, the Grand Canal, the Terracotta Army, and the Imperial Palace.
 
-Emperor Jim Wudi
+Setting it apart from earlier games in the series, Emperor introduces [[Feng Shui]] harmony placement for buildings, walled residential elite compounds, multi-ingredient Chinese cuisine, seasonal crop rotation, ancestral and Taoist/Confucian/Buddhist heroes (who physically walk the streets and bless industries), and a simplified diplomatic espionage/trade system.
 
-### Shang Dynasty
+### Historical references
 
-Shang Dynasty
+- **Dinasties**: [[Xia Dynasty]], [[Shang Dynasty]], [[Zhou Dynasty]], [[Han Dynasty]], [[Sui-Rang Dynasty]], [[Song Dynasty]], [[Jin Dynasty]]
 
+- **Heroes**: [[Huangdi]] (Yellow Emperor), [[Nüwa]] (Nü Wa), [[Shennong]] (Shen Nong),  [[Laozi]], [[Xiwangmu]] (Xi Wang Mu, Queen Mother of the West), [[Zao Jun]] (Zao Wang, Kitchen God), [[Confucius]], [[Mencius]], [[Sun Tzu]], [[Guanyin]], [[Bodhidharma]], [[Sun Wukong]]
 
-### Zhou Dynasty
+- **Wonders**: [[Great Wall of China]], [[Grand Canal]], [[Terracotta Army]], [[Giant Wild Goose Pagoda]], [[Epang Palace]], [[Su Song]]'s [[Astronomical Clock|Astronomical Clock Tower]]
 
-Zhou Dynasty
+- **Peoples**: [[Qin]], [[Chu]], [[Qi]], [[Yan]], [[Zhao]], [[Wei]], [[Han]], [[Shu]], [[Wu]], [[Western Xia]], [[Dali Kingdom]], [[Nanyue]], [[Xiongnu]], [[Rouran Khaganate|Rouran]], [[Göktürks]], [[Khitan people|Khitans]], [[Jurchens]], [[Mongols]], [[Tibetan Empire]], [[Tanguts]], [[Roman Empire]] (Daqin), [[Parthian Empire]], [[Sasanian Empire]], [[Kushan Empire]], [[Gupta Empire]], [[Goguryeo]], [[Baekje]], [[Silla]], [[Goryeo]], [[Japan]], [[Đại Việt]]
 
+- **Cities**: [[Banpo]], [[Erlitou]], [[Anyang|Yin]] (Anyang), [[Haojing]] (Zongzhou), [[Luoyang]] (Chengzhou), [[Qufu]], [[Handan]], [[Linzi]], [[Xianyang]], [[Chang'an]] (Xi'an), [[Dunhuang]], [[Guangzhou]] (Panyu) [[Yangzhou]], [[Kaifeng]] (Bianjing), [[Hangzhou]] (Lin'an), [[Beijing|Zhongdu]] (Beijing), [[Chengdu]], [[Nanjing]] (Jiankang), [[Suzhou]], [[Xiangyang]], [[Taiyuan]], [[Lanzhou]], [[Khotan]], [[Kashgar]], [[Turpan]], [[Lhasa]], [[Samarkand]], [[Bukhara]], [[Merv]], [[Ctesiphon]], [[Baghdad]], [[Damascus]], [[Antioch]], [[Constantinople]], [[Rome]], [[Pataliputra]], [[Nara]], [[Kyoto]], [[Pyongyang]], [[Gyeongju]], [[Hanoi|Thăng Long]]
 
-### Han Dynasty
-
-Han Dynasty
-
-[[Han Dynasty (0 AD)]]
-
-
-### Sui-Rang Dynasty
-
-Sui-Rang Dynasty
-
-
-### Song-Jin Dynasty
-
-Song-Jin Dynasty
-
-
-### Elements
-
-Feng shui
-
-
-#### Houses
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_commontab.gif)[Common Housing](https://emperor.heavengames.com/gameinfo/buildings/common/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_elitetab.gif)[Elite Housing](https://emperor.heavengames.com/gameinfo/buildings/elite/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_farmhousetab.gif)[The Agriculture Ministry](https://emperor.heavengames.com/gameinfo/buildings/agriculture/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_workshoptab.gif)[The Industrial Ministry](https://emperor.heavengames.com/gameinfo/buildings/industry/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_markettab.gif)[The Commerce Ministry](https://emperor.heavengames.com/gameinfo/buildings/commerce/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_inspectortab.gif)[The Safety Ministry](https://emperor.heavengames.com/gameinfo/buildings/safety/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_admincitytab.gif)[The Government Ministry](https://emperor.heavengames.com/gameinfo/buildings/government/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_theatretab.gif)[The Entertainment Ministry](https://emperor.heavengames.com/gameinfo/buildings/entertainment/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_ancestraltab.gif)[The Religion Ministry](https://emperor.heavengames.com/gameinfo/buildings/religion/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_fortificationtab.gif)[The Military Ministry](https://emperor.heavengames.com/gameinfo/buildings/military/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_gardenstab.gif)[The Aesthetics Ministry](https://emperor.heavengames.com/gameinfo/buildings/aesthetics/)
-
-![](https://emperor.heavengames.com/wp-content/uploads/sites/10/2021/04/icon_monumenttab2.gif)[The Monuments Ministry](https://emperor.heavengames.com/gameinfo/buildings/monuments/)
-
-
-
-####

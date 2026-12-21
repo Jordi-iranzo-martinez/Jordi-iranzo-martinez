@@ -1,5 +1,5 @@
 
-El chuño (del quechua *ch'uñu*, «papa helada» o «deshidratada») es el tubérculo deshidratado ancestral más importante de los Andes ([[Perú]], [[Bolivia]], norte de [[Chile]] y noroeste de [[Argentina]]), creado hace miles de años por las culturas preincaicas del altiplano para conservar las papas durante años.
+El chuño (del quechua *ch'uñu*, «papa helada» o «deshidratada») es el tubérculo deshidratado ancestral más importante de los Andes ([[Perú]], [[Bolivia]], norte de [[Chile]] y noroeste de [[República Argentina]]), creado hace miles de años por las culturas preincaicas del altiplano para conservar las papas durante años.
 
 Se elabora sometiendo variedades de papa andina (generalmente papas amargas) a ciclos naturales de congelación nocturna a más de 3.800 metros de altitud y deshidratación bajo el sol intenso del día, pisándolas después para extraer hasta la última gota de agua. 
 

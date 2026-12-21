@@ -1,5 +1,5 @@
 
-La añapa es una bebida tradicional ancestral del norte de [[Argentina]] (especialmente de Santiago del Estero, Catamarca, La Rioja, Salta y Tucumán) y de zonas del Gran Chaco. 
+La añapa es una bebida tradicional ancestral del norte de [[República Argentina]] (especialmente de Santiago del Estero, Catamarca, La Rioja, Salta y Tucumán) y de zonas del Gran Chaco. 
 
 Se elabora a partir de las vainas dulces del algarrobo criollo (*Prosopis alba* o *Prosopis nigra*) machacadas en mortero y mezcladas con agua fresca, obteniendo un refresco natural, dulce, espeso y muy nutritivo sin fermentación alcohólica.
 

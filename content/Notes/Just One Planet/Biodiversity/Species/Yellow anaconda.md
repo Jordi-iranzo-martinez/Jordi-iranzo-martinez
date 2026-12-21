@@ -12,7 +12,7 @@ Adults typically measure 3 to 4 meters (10 to 13 feet) long and weigh 25 to 35 k
 
 Its eyes and nostrils are positioned high on the top of its head, allowing the snake to breathe and watch for prey while keeping almost its entire body submerged underwater.
 
-Unlike the green anaconda of the Amazon basin, the yellow anaconda inhabits marshes, swamps, flooded grasslands, and slow-moving rivers farther south—across [[Paraguay]], [[Bolivia]], southern [[Brazil]] (especially the Pantanal), northeastern [[Argentina]], and northern [[Uruguay]].
+Unlike the green anaconda of the Amazon basin, the yellow anaconda inhabits marshes, swamps, flooded grasslands, and slow-moving rivers farther south—across [[Paraguay]], [[Bolivia]], southern [[Brazil]] (especially the Pantanal), northeastern [[República Argentina]], and northern [[Uruguay]].
 
 Non-venomous, it relies on stealth in murky water to ambush prey, wrapping its muscular coils around victims to suffocate or stop blood flow before swallowing them whole.
 

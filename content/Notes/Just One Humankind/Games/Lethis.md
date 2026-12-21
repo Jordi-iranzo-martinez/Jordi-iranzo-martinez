@@ -6,36 +6,13 @@ subtitle: Path of Progress
 author: Triskell Interactive
 year: "2015"
 ---
- La Época Victoriana fue el período de la historia del Reino Unido que coincide con el largo reinado de la Reina Victoria I, desde 1837 hasta 1901
+Lethis - Path of Progress is a 2015 Victorian steampunk city-building video game developed and published by French indie studio Triskell Interactive, directly inspired by Impressions Games' classic 2D isometric city-builders ([[Caesar]] III, [[Pharaoh]], and [[Zeus]]) and set in the fictional industrializing Empire of Lethis.
+
+ <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WhstAUv7Qcg?si=rSOYkKkQ5C45gynZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
  
- La Época Victoriana transformó por completo cómo vivía la humanidad gracias a la tecnología:
- 
- El carbón y las máquinas de vapor sustituyeron a la tracción animal. El nacimiento del ferrocarril y los barcos de vapor acortaron las distancias del mundo de forma masiva.
- 
- Millones de campesinos abandonaron el campo para mudarse a las ciudades a trabajar en las nuevas fábricas textiles y de fundición, transformando a Londres en la metrópolis más grande del mundo.
- 
-La brecha social en la Inglaterra victoriana era gigantesca
+Players construct and govern cities across a 26-mission campaign or sandbox mode, managing over 24 resources, 40+ building types, and Condensed Steam infrastructure to power factories, airship hangars, and automaton services while roaming "walkers" distribute goods and entertainment to evolve citizen housing.
 
-- **La Alta Burguesía:** Los dueños de las fábricas y los banqueros acumularon fortunas sin precedentes. Vivían en lujosas mansiones, vestían trajes elegantes con sombreros de copa, organizaban fastuosas cenas y presumían de su refinamiento.
+Cities culminate in constructing four massive Victorian-inspired monuments—including giant airship hangars and astronomical observatories—amid a [[Belle Époque]] and [[Industrial Revolution]] atmosphere
 
-- **La Clase Obrera:** Familias enteras vivían hacinadas en barrios marginales (_slums_) oscuros, insalubres y plagados de enfermedades como el cólera. Las jornadas laborales en las fábricas duraban hasta 14 horas y el **trabajo infantil** en las minas y chimeneas era completamente legal y común.
+.Triskell Interactive expanded the setting with the 2017 planetary exploration spin-off Lethis - Daring Discoverers, later applied its 2D isometric engine to develop the official remake Pharaoh: A New Era (2023), and began developing Lethis - Path of Progress II.
 
-[[My Fair Lady]]
-
-Los victorianos estaban obsesionados con las apariencias, el decoro y los valores morales estrictos:
-
-La religión protestante dictaba las normas puritanas: se reprimía duramente cualquier expresión pública de la sexualidad, el juego o el alcohol, dando pie a una sociedad de doble moral (donde la prostitución ilegal florecía en secreto).
-
-La mujer de clase alta era educada estrictamente para ser el "Ángel del Hogar": cuidar la casa, tocar el piano y ser una esposa sumisa. No tenían derecho al voto ni a la propiedad si estaban casadas.
-
-Estaban obsesionados con la muerte. Cuando alguien fallecía, era costumbre contratar fotógrafos para hacer fotografías post-mortem (retratar al cadáver vestido junto a su familia viva como recuerdo) y guardar mechones de pelo del difunto en joyas de luto.
-
-[[Cotton Mill Girl]]
-
-
----
-
-Gran Bretaña se convirtió en la máxima potencia mundial, liderando la Revolución Industrial y expandiendo un imperio colonial que cubría una cuarta parte del planeta. Por el otro, fue una época de extrema desigualdad social y una moralidad religiosa rígida y severa.
-
-
-El juego imita visual y culturalmente la época victoriana de la Inglaterra del siglo XIX y la Revolución Industrial. Verás chimeneas de fábricas, sombreros de copa, vestidos victorianos, carruajes y una marcada división entre la clase obrera y la alta burguesía.

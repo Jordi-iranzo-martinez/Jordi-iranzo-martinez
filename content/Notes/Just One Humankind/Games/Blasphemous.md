@@ -1,16 +1,15 @@
 ---
-tags:
-  - Just_One_Humankind
-  - Memorias_Hispanas
 author: The Game Kitchen
 year: "2019"
+tags:
+  - ACABAR
 ---
+Blasphemous is a critically acclaimed 2019 dark fantasy Metroidvania action-platformer video game developed by Seville-based Spanish indie studio The Game Kitchen and published by Team17, set in the cursed, plague-ridden land of Cvstodia where players control The Penitent One, the sole survivor of the Brotherhood of the Silent Sorrow
 
-- oda la estética del juego bebe directamente del **folclore del sur de España**, la imaginería religiosa, la iconografía de la **Semana Santa andaluza** (los capirotes, las procesiones), la arquitectura mudéjar e incluso la pintura barroca de artistas como **Francisco de Goya** o Diego Velázquez.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/T3SxYMu5qGY?si=fXlnQ7Pmc2Yd3txF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- **El cuadro de Goya**: El jefe _Ten Piedad_ (una criatura de piedra que te aplasta en una raíz) está inspirado en el cuadro **"Vuelo de Brujas"** de Francisco de Goya [es.wikipedia.org].
-- **La leyenda de Santa Ángela**: El jefe _Nuestra Señora de la Faz Tostada_ (una monja gigante con una cara quemada) se basa en la leyenda sevillana de **María Coronel**, una monja que se arrojó aceite hirviendo en el rostro para desfigurarse y evitar que el rey Pedro I la persiguiera.
-- **El cuadro de la lepra**: _Expósito, Vástago de la Abjuración_ (el bebé gigante ciego rodeado por un mimbre) está directamente inspirado en un famoso cuadro del pintor valenciano **José de Ribera** llamado _"El patizambo"_.
+Wielding the thorn-hilted sword Mea Culpa, The Penitent One embarks on a pilgrimage to break a supernatural curse known as The Grievous Miracle, battling grotesque monsters, zealots, and colossal bosses while uncovering cryptic lore and liberating tortured souls.
 
-La música, compuesta por **Carlos Viola**, es una parte fundamental de la experiencia. No utiliza los típicos coros góticos de los juegos de terror occidentales. En su lugar, la banda sonora está compuesta con **guitarras españolas, instrumentos de viento de la Semana Santa, saetas, palmas flamencas** y composiciones melancólicas que te transportan directamente al folclore del sur de España.
+Drawn directly from Andalusian Catholicism, Seville's Semana Santa (Holy Week) _capirote_ penitent hoods, Spanish Baroque religious iconography, and the dark paintings of Francisco Goya and José de Ribera, the game's hand-crafted pixel art and flamenco-infused classical guitar score (by Carlos Viola) set it apart from conventional Gothic dark fantasy.
 
+**Blasphemous 2 (2023) & DLC.** Following three free post-launch expansions (The Stir of Dawn, Strife & Ruin, and Wounds of Eventide), The Game Kitchen released Blasphemous 2 in August 2023 (expanded with the Mea Culpa DLC in 2024), introducing three distinct weapons and expanded vertical traversal.

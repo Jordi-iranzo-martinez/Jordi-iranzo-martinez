@@ -1,15 +1,11 @@
 ---
 tags:
-  - Just_One_Humankind
+  - ACABAR
 ---
 
+Chess Most historians trace chess back to India in the 6th century CE, where a game called chaturanga ("four divisions (of the military)") was played. It represented infantry, cavalry, elephants, and chariots — the precursors to today's pawns, knights, bishops, and rooks.
 
-Chess Most historians trace chess back to **India in the 6th century CE**, where a game called chaturanga ("four divisions (of the military)") was played. It represented infantry, cavalry, elephants, and chariots — the precursors to today's pawns, knights, bishops, and rooks.
-
-- Infantry
-- Cavalry
-- ***Gaja*** (elephants): 
-- ***Ratha*** (chariots): 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/K_Aheq5EYHg?si=q7fMgmpCz1AJyYNC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 In chaturanga, the queen was the _mantri_ (general or counselor) and moved only one square diagonally. In *shatranj*, it became the vizier (_firzān_), still a minister.
 

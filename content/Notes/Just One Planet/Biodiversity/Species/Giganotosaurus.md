@@ -5,7 +5,7 @@ tags:
   - Paleo
 ---
 
-Giganotosaurus carolinii ("giant southern lizard") was one of the largest terrestrial carnivorous dinosaurs to ever live, roaming modern-day Patagonia, [[Argentina]], between 99 and 95 million years ago during the Late [[Cretaceous]] period.
+Giganotosaurus carolinii ("giant southern lizard") was one of the largest terrestrial carnivorous dinosaurs to ever live, roaming modern-day Patagonia, [[República Argentina]], between 99 and 95 million years ago during the Late [[Cretaceous]] period.
 
 [[Reptiles]], [[Dinosaurs]]
 

@@ -24,7 +24,7 @@ Like woodpeckers and parrots, toucans have two toes facing forward and two facin
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9oBrE5DRLVY?si=aJSqpk-LU5IoRLhR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Unlike many other toucan species that stick strictly to deep, closed-canopy rainforests, the toco toucan prefers more open habitats across central and eastern [[South America]]—including [[Brazil]], Bolivia, Paraguay, northern [[Argentina]], and [[Peru]]. It thrives in savannas (_Cerrado_), gallery forests, woodland edges, palm groves, and orchards.
+Unlike many other toucan species that stick strictly to deep, closed-canopy rainforests, the toco toucan prefers more open habitats across central and eastern [[South America]]—including [[Brazil]], Bolivia, Paraguay, northern [[República Argentina]], and [[Peru]]. It thrives in savannas (_Cerrado_), gallery forests, woodland edges, palm groves, and orchards.
 
 They feed primarily on fruits (such as figs, passionfruit, and peppers), using their long, serrated bills to pluck berries and toss them back into their throats with a flick of the head. They also supplement their diet with insects, spiders, tree frogs, lizards, and the eggs or nestlings of smaller birds.
 

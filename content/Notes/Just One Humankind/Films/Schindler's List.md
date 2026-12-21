@@ -1,6 +1,22 @@
+---
+tags:
+  - ACABAR
+---
+
+Schindler's List is a landmark 1993 American historical drama film directed and co-produced by Steven Spielberg and written by Steven Zaillian, adapted from Thomas Keneally's 1982 non-fiction novel Schindler's Ark. Starring Liam Neeson, Ben Kingsley, and Ralph Fiennes, it chronicles how German industrialist Oskar Schindler transformed from an opportunistic war profiteer into a rescuer who saved the lives of more than 1,100 Polish-Jewish refugees during the Holocaust.
 
 
-**Key Historical Figures Featured**
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mxphAlJID9U?si=6QncIVu4r_lgTxt1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Arriving in German-occupied Kraków in 1939 to profit from World War II, Nazi Party member Oskar Schindler (Liam Neeson) acquires an enamelware factory staffed by Jewish workers with the help of his Jewish accountant, Itzhak Stern (Ben Kingsley).
+]
+Witnessing the brutal liquidation of the Kraków Ghetto and the atrocities committed by SS commandant Amon Göth (Ralph Fiennes) at the Płaszów concentration camp, Schindler spends his entire fortune bribing Nazi officials to compile a list of protected workers—the _Schindlerjuden_—saving them from extermination at Auschwitz.
+
+Initiated decades earlier by survivor Poldek Pfefferberg, the project led Spielberg to establish the USC Shoah Foundation in 1994 to record tens of thousands of audiovisual testimonies from Holocaust and genocide survivors.
+
+Shot on location in Poland in stark black-and-white by cinematographer Janusz Kamiński (punctuated famously by a young girl in a red coat) and featuring a poignant solo violin score by John Williams and Itzhak Perlman, the film won seven Academy Awards—including Best Picture and Best Director.
+
+### Key Historical Figures Featured
 
 - **[[Oskar Schindler]]** _(Sudeten German industrialist and Nazi Party member who saved roughly 1,200 Jews by employing them in his enamelware and munitions factories)_
 

@@ -22,7 +22,7 @@ Classified as Vulnerable on the IUCN Red List (with roughly 2,300 mature adults 
 
 - **Mainland Migratory**: Breeds in northeastern [[China]] and southeastern [[Russia]]; winters in coastal marshes of China and the Korean Peninsula (including the DMZ).
 
-- **Japanese Resident**: Lives year-round in the wetlands of Hokkaidō, northern [[Japan]].
+- **Japanese Resident**: Lives year-round in the wetlands of Hokkaidō, northern [[Just One World/Places/Japan]].
 
 In Japanese, Chinese, and Korean folklore, the crane is believed to live for a thousand years (*senbazuru*), frequently appearing in traditional ink paintings, kimono motifs, and origami.
 

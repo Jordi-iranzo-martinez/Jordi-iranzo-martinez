@@ -5,7 +5,7 @@ tags:
 ---
 Hedeby (known in German as Haithabu) was the most important Viking Age trading center and proto-urban settlement in Northern [[Europe]], flourishing between the 8th and 11th centuries at the southern base of the Jutland Peninsula (in present-day Schleswig-Holstein, northern Germany).
 
-[[Vikings]]
+[[Just One Humankind/Civilizations/Vikings]]
 
 Positioned at the head of the Schlei inlet (connected to the Baltic Sea) and less than 15 km from rivers flowing into the North Sea, Hedeby allowed merchants to haul goods and ships overland across a narrow neck of land—avoiding the long, dangerous sea voyage around the Jutland peninsula.
 

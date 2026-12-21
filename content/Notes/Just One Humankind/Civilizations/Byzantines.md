@@ -7,7 +7,7 @@ tags:
 ---
 The Byzantines were the citizens of the [[Byzantine Empire]] (also known as the Eastern Roman Empire), the Greek-speaking, Christian continuation of the Roman Empire centered in Constantinople that endured from 330 to 1453 AD.
 
-*Although modern historians use the label Byzantine (derived from the ancient Greek colony of Byzantium) (current [[Istanbul]]), its inhabitants referred to themselves as Romaioi—meaning [[Romans]].*
+*Although modern historians use the label Byzantine (derived from the ancient Greek colony of Byzantium) (current [[Istanbul]]), its inhabitants referred to themselves as Romaioi—meaning [[Just One Humankind/Civilizations/Romans]].*
 
 In 330 AD, Emperor Constantine the Great relocated the imperial capital to Byzantium, renaming it Constantinople (modern-day Istanbul) and establishing a strategic crossroads between Europe and Asia.
 

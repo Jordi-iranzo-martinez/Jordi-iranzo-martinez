@@ -21,7 +21,7 @@ Its jaw-closing muscles were relatively weak—producing a bite force far lower 
 Traditionally viewed as an ambush predator that pinned prey with its muscular forelimbs before delivering a precision slash to the throat, a 2020 biomechanical study noted that its teeth lacked bone-crushing strength and showed microscopic wear consistent with soft tissue, suggesting it may have specialized in slicing open carcasses to feed on internal organs.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pCtNcxWqZ0o?si=dX_BHHX6CJswwq-L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Fossils of *Thylacosmilus* are known primarily from northern [[Argentina]]. 
+Fossils of *Thylacosmilus* are known primarily from northern [[República Argentina]]. 
 
 For decades, scientists assumed it was driven to extinction by competition with North American saber-toothed cats (Smilodon) during the Great American Biotic Interchange. 
 

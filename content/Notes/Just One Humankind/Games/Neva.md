@@ -2,45 +2,12 @@
 tags:
   - Just_One_Life
 ---
-Parenthood
+Neva is a critically acclaimed 2024 action-adventure platformer video game developed by Barcelona-based Spanish studio Nomada Studio (creators of GRIS) and published by Devolver Digital, following a young woman named Alba and her lifelong bond with a curious wolf cub named Neva as they journey across a rapidly decaying world.
 
-Loss
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/I2cUHAlS8Nk?si=iB_aTuhCbXYROilv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Environmental decay
+Structured into four chapters—Summer, Autumn, Winter, and Spring—the story tracks Neva's physical and emotional growth from a vulnerable, playful cub into a fierce, majestic adult wolf as Alba teaches and protects her before eventually relying on her strength in return.
 
-Companionship
-.
+Expanding beyond GRIS's pure puzzle-platforming, Neva introduces fluid swordplay, aerial dashes, and partner mechanics—allowing Alba to call Neva to solve environmental puzzles, battle creeping dark-matter creatures, and later ride or fight alongside her.
 
-
-
-
-*The creature's design was inspired by the mythical forest gods in 
-[[もののけ姫 (Princess Mononoke)]]*.
-
-Humanity is forcing environmental decaying ([[Sustainability]]).
-
-Parenthood
-
-The cycle of life
-
-Seasons are caused by Earth's tilted axis as it orbits around the Sun.
-
-Earth spins on an axis that is permanently tilted at an angle of 23.5 degrees. As Earth travels around the Sun, this tilt always points in the exact same direction in space.
-
-Because of that, different parts of the planet receive different amounts of direct sunlight at different times of the year:
-
-- **Summer:** When a hemisphere (North or South) is tilted toward the Sun, it experiences summer. The sun's rays hit that part of Earth directly at a steep angle, concentrating the heat. The days also become longer, allowing the ground more time to warm up.
-
-- **Winter:** Six months later, when that same hemisphere is tilted away from the Sun, it experiences winter. The sunlight hits the surface at a shallow angle, spreading the same amount of solar energy over a much larger area, which lowers the temperature. The days also become shorter.
-
-Because of this geometric tilt, the Northern and Southern Hemispheres always experience opposite seasons:
-
-- When it is June, the Northern Hemisphere is tilted toward the Sun (Summer), while the Southern Hemisphere is tilted away (Winter).
-- When it is December, the situation reverses completely.
-
-Wolf pups are almost bornt in the spring ([[De lobos y hombres]], [[Lobo ibérico]]).
-
-
-Kids are weak and need protection. Teenagers are independent and stubborn, and mature people .
-
-Good relationships can save lives.
+Hand-crafted by visual artist Conrad Roset and scored by Spanish band Berlinist, Neva won the Games for Impact award at The Game Awards 2024 and a BAFTA Games Award for Artistic Achievement, followed in February 2026 by the prequel expansion Neva: Prologue (depicting how Alba and Neva first met).

@@ -14,7 +14,7 @@ Frente a los párrafos largos y retóricos del realismo del siglo XIX, Azorín c
 
 Su gran obsesión filosófica fue el tiempo, la memoria y el eterno retorno (Vivir es ver volver): la idea de que las personas pasan, pero los gestos sencillos, los objetos y los paisajes permanecen iguales siglo tras siglo.
 
-Al igual que sus compañeros de generación (Unamuno, Baroja o Antonio Machado), buscó la esencia de España en los pueblos y llanuras de Castilla (_Castilla_, _La ruta de Don Quijote_) y reinterpretó con sensibilidad moderna a autores clásicos como [[Cervantes]], Garcilaso de la Vega, Lope de Vega o Fray Luis de León.
+Al igual que sus compañeros de generación (Unamuno, Baroja o Antonio Machado), buscó la esencia de España en los pueblos y llanuras de Castilla (_Castilla_, _La ruta de Don Quijote_) y reinterpretó con sensibilidad moderna a autores clásicos como [[Miguel de Cervantes]], Garcilaso de la Vega, Lope de Vega o Fray Luis de León.
 
 Obras destacadas
 

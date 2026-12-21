@@ -4,49 +4,12 @@ tags:
 author: Nomada Studio
 year: "2018"
 ---
-GRIS (Nomada Studio, 2018) explores grief.
+GRIS is a critically acclaimed 2018 puzzle-platformer adventure video game developed by Barcelona-based Spanish studio Nomada Studio and published by Devolver Digital, following a young girl named Gris navigating a monochromatic, crumbling watercolor world as she processes grief and gradually restores color to her surroundings.
 
-The Five Stages of Grief (Kübler-Ross model) is a psychological framework that outlines the series of emotional states experienced by humans when facing death, terminal illness, or severe trauma.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xtWnBHG6dis?si=ENtKX3rjOPJv5Tnp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Elisabeth Kübler-Ross was a Swiss-American psychiatrist **. The _On Death and Dying_ **1969 book _On Death and Dying_**, 
+Opening with Gris losing her voice inside the palm of a crumbling stone statue, the game uses non-verbal visual storytelling to mirror the five stages of grief (denial, anger, bargaining, depression, and acceptance), with each chapter unlocking a new primary color—red, green, blue, and yellow—and a new ability in her flowing dress (such as turning into a heavy stone block or gliding).
 
-the model was originally based on her work with terminally ill patients. 
+Free of combat, game-over states, or dialogue, GRIS blends fluid platforming, light environmental puzzles, and surreal architectural landscapes with a sweeping chamber-pop and orchestral score by Spanish band Berlinist
 
-Over the decades, it has been widely adopted to explain the emotional journey of coping with any major, life-altering loss.
-
-Under the Kübler-Ross model represent the psuchological stages:
-
-1. **Denial**: a mind's defense mechanism that enters in a state of numbness by an overwhelming trauma.
-
-2. **Anger**: a redirection of pain to loved ones, doctors, fate, or oneself.
-
-3. **Bargaining**:
-
-4. **Depression**:
-
-5. **Acceptance**:
-
-As the masking effects of denial begin to wear off, the harsh reality resurfaces and causes immense pain. This pain is redirected and expressed externally as anger, aimed at loved ones, doctors, fate, or oneself.
-
-
-
-
-
-
-El duelo
-
-Cuatro etapas: 
-
-
-**Una metáfora del duelo:** La historia carece por completo de texto o diálogos. Sigue a una joven llamada Gris que ha perdido la voz tras sufrir una dolorosa experiencia existencial.
-
-A lo largo de su viaje, Gris es perseguida por una masa oscura y cambiante hecha de tinta negra (que a veces toma la forma de un pájaro gigante o de un moco marino). Este monstruo no representa a un enemigo real, sino a sus propios pensamientos negativos, la ansiedad y la depresión que intentan consumirla y evitar que avance.
-
-
-En el clímax del juego, Gris logra llegar hasta los restos restaurados de la estatua de su madre. Aunque la tinta negra inunda todo el escenario e intenta ahogarla por completo en la desesperación, Gris reúne las fuerzas para volver a cantar.
-
-La estatua de su madre "despierta" y canta junto a ella en un emotivo dúo que disuelve la oscuridad para siempre. Al final, Gris abraza la estatua, le da un beso de despedida y sube por un camino de constelaciones hacia la luz. Esto simboliza que ha logrado aceptar la muerte de su madre, permitiéndose perdonar, sanar y seguir adelante con su vida.
-
-
-
-**El regreso del color:** Al inicio de la aventura, el mundo es completamente en blanco, negro y gris. Conforme el jugador avanza y la protagonista supera las distintas **etapas del duelo** (negación, ira, negociación, depresión y aceptación), el mapa se va tiñendo gradualmente de colores: primero el **rojo**, luego el **verde**, el **azul** y finalmente el **amarillo**. [[1](https://www.google.com/goto?url=CAESYwHrOzAVYe_V4MMl8idXEpjshCSeJvBO6prhz8BLNOVCNJ8Dk46rrCQ7aBxBt-rUd1KHJh-zHvdOsXZLmPL4LXnHNgZPGSFgLUpyiQIfR4tx5BqEXvJ-5CZwsUMTeWGlmC3qQQ), [2](https://www.google.com/goto?url=CAESXwHrOzAVse86wlRMW5yO-jtxNkSqRySGO9168mHgVYfzKSpFVcj8PtIs3ifc5WxBsMploNC1MChrG2XsQ3ICJtI57PoJqjYU5vjPbUYPQUkmIED9ekMJaIxd09IfMdbU)]
+Hand-illustrated by visual artist Conrad Roset alongside founders Adrián Cuevas and Roger Mendoza, GRIS won the Games for Impact award at The Game Awards 2019, multiple Annie Awards for animation, and the Premio Nacional de Cultura in Catalonia, followed by Nomada Studio's 2024 follow-up [[Neva]].

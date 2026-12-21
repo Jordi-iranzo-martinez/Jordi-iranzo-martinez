@@ -30,6 +30,6 @@ Se retiró definitivamente en 1938, con un récord oficial de 52 victorias (27 p
 
 Tras retirarse definitivamente del cuadrilátero en 1938 tras ganarle a Tommy Farr, James J. Braddock demostró que su valentía no era solo deportiva:
 
-En 1942 se alistó voluntariamente en el Ejército de los Estados Unidos. Sirvió en el frente del Pacífico ([[The Pacific (2010)]]) como teniente, entrenando a los soldados en combate cuerpo a cuerpo.
+En 1942 se alistó voluntariamente en el Ejército de los Estados Unidos. Sirvió en el frente del Pacífico ([[The Pacific]]) como teniente, entrenando a los soldados en combate cuerpo a cuerpo.
 
 Al regresar de la guerra, operó maquinaria pesada y ayudó activamente en la construcción del famoso Puente Verrazano-Narrows en Nueva York.

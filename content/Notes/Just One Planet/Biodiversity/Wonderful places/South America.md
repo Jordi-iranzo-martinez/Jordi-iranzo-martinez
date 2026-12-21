@@ -17,7 +17,7 @@ South America comprises 12 **independent** nations plus French Guiana (an integr
 
 - **Portuguese-speaking**: [[Brazil]] (occupying nearly half the continent's landmass and population).
 
-- **Spanish-speaking**: [[Argentina]], [[Bolivia]], [[Chile]], [[Colombia]], [[Ecuador]], [[Paraguay]], [[Peru]], [[Uruguay]], and [[Venezuela]].
+- **Spanish-speaking**: [[República Argentina]], [[Bolivia]], [[Chile]], [[Colombia]], [[Ecuador]], [[Paraguay]], [[Peru]], [[Uruguay]], and [[Venezuela]].
 
 - **English- & Dutch-speaking** (The Guianas): Guyana (English), Suriname (Dutch), and French Guiana (French).
 

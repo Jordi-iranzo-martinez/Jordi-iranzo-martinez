@@ -4,6 +4,8 @@ tags:
 ---
 Gorodki (literally meaning "little cities" or "townlets" in Russian) is a centuries-old traditional Russian folk sport. It shares conceptual similarities with bowling, skittles, or horseshoes, but instead of rolling a ball, players throw a heavy wooden bat to knock structures out of a square zone.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ANv1U0wStnA?si=xyCTez-cj9s5WHie" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 The main objective is to completely clear 15 specific formations made of wooden pins using the fewest possible number of throws.
 
 - **The Gorod** (City): The playing area is a 2-meter by 2-meter marked square, typically set up on flat ground like asphalt, gravel, or concrete.

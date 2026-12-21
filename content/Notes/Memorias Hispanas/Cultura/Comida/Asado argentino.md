@@ -1,5 +1,5 @@
 
-El asado argentino es la insignia gastronómica y cultural de [[Argentina]], caracterizado por una cocción lenta sobre brasas de carbón vegetal y leña dura (como el quebracho blanco), el uso de parrillas con hierros en canaleta ("V") para evitar que la grasa caiga al fuego y genere humo negro, y una secuencia muy marcada que va desde las achuras hasta los cortes nobles de carne vacuna.
+El asado argentino es la insignia gastronómica y cultural de [[República Argentina]], caracterizado por una cocción lenta sobre brasas de carbón vegetal y leña dura (como el quebracho blanco), el uso de parrillas con hierros en canaleta ("V") para evitar que la grasa caiga al fuego y genere humo negro, y una secuencia muy marcada que va desde las achuras hasta los cortes nobles de carne vacuna.
 
 Rasgos distintivos del auténtico asado argentino
 

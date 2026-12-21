@@ -5,32 +5,12 @@ author: Thatgamecompany
 direction: Jenova Chen
 year: "2012"
 ---
+Journey is a critically acclaimed 2012 indie adventure video game developed by Thatgamecompany and directed by Jenova Chen (originally published by Sony Computer Entertainment for PlayStation 3, and later ported to PlayStation 4, Windows PC, and iOS), following a robed figure traveling across a vast desert toward a glowing, distant mountain.
 
-No hay objetivo.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mU3nNT4rcFg?si=9Ql4Y1p8VI77X0XD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-No tengas prisa. El camino es el viaje.
+Without spoken dialogue, text prompts, or combat, players traverse sand dunes, subterranean ruins, and windswept peaks, collecting glowing cloth symbols to lengthen their scarf—which grants brief flight—and uncovering murals depicting the rise and collapse of an ancient desert civilization.
 
-La soledad.
+While online, players can organically encounter one anonymous fellow traveler at a time; unable to speak or see each other's usernames until the credits roll, companions communicate solely through musical chimes and recharge each other's scarves by staying close together.
 
-Caminas hacia lo desconocido.
-
-El silencio como una forma de encontrarse a uno mismo.
-
-Cada uno tiene un viaje.
-
-Somos simples viajeros en este mundo. 
-
-
-El silencio.
-
-El juego está estructurado siguiendo el famoso concepto del **Mito del Héroe** de Joseph Campbell, sirviendo como una alegoría del ciclo vital: [[1](https://www.google.com/goto?url=CAESfAHrOzAVcH74xQ273hhEkknbfN97M282srLJL0-56rgcPl78u9rWppv8fO9Pq0vJr2O0jLPp5lRZrZdBCV-AFZZBe4hofnYmQ9SrrxyqsHqGVY8sDnp1dp0bMpsyUlS3sRzabISyG80pZD0GHgNkxMA0f2BgjMY3xqZFqkE), [2](https://www.google.com/goto?url=CAEShgEB6zswFf9H_gbkJF_h6Dmi1tGIj-moOK14HA2oicvfvh-OvP4oqHfCc2w8O0vDDe4zdHZBRKmyo77PqeRKmYCI7lKCsD-2MzqYCWaHbp02e8IGC0g9EXTs50GVu1G4XzX_bli-XA_lVUugxbisPhDKhTbETRQaZFX6sgDNgvlhge3_088tGw)]
-
-- **Infancia y Juventud (El Desierto):** Zonas luminosas, amplias, llenas de diversión al deslizarse por las dunas, inocencia y libertad. [[1](https://www.google.com/goto?url=CAEShgEB6zswFf9H_gbkJF_h6Dmi1tGIj-moOK14HA2oicvfvh-OvP4oqHfCc2w8O0vDDe4zdHZBRKmyo77PqeRKmYCI7lKCsD-2MzqYCWaHbp02e8IGC0g9EXTs50GVu1G4XzX_bli-XA_lVUugxbisPhDKhTbETRQaZFX6sgDNgvlhge3_088tGw), [2](https://www.google.com/goto?url=CAESaQHrOzAVWnnJheCRmaVUZIZ9q1_dIUdWqzKnUTSiQBi82XYK_NTwCjdspRYG20QPNMf7tUYqnwKcfWQYiK_Ilm0KeggLCTDwIcQxtJCs2CBsWSWlbgtKkjOJJZZGVtBAqHYCr-vVsyl-Kw)]
-- **Madurez y Crisis (El Inframundo):** Caes a cavernas oscuras y subterráneas, acechadas por monstruos mecánicos (los guardianes de piedra) que rasgan tu bufanda. Representa los miedos, la ansiedad y los golpes de la vida adulta. [[1](https://www.google.com/goto?url=CAESaQHrOzAVWnnJheCRmaVUZIZ9q1_dIUdWqzKnUTSiQBi82XYK_NTwCjdspRYG20QPNMf7tUYqnwKcfWQYiK_Ilm0KeggLCTDwIcQxtJCs2CBsWSWlbgtKkjOJJZZGVtBAqHYCr-vVsyl-Kw), [2](https://www.google.com/goto?url=CAESfAHrOzAVcH74xQ273hhEkknbfN97M282srLJL0-56rgcPl78u9rWppv8fO9Pq0vJr2O0jLPp5lRZrZdBCV-AFZZBe4hofnYmQ9SrrxyqsHqGVY8sDnp1dp0bMpsyUlS3sRzabISyG80pZD0GHgNkxMA0f2BgjMY3xqZFqkE), [3](https://www.google.com/goto?url=CAEShgEB6zswFf9H_gbkJF_h6Dmi1tGIj-moOK14HA2oicvfvh-OvP4oqHfCc2w8O0vDDe4zdHZBRKmyo77PqeRKmYCI7lKCsD-2MzqYCWaHbp02e8IGC0g9EXTs50GVu1G4XzX_bli-XA_lVUugxbisPhDKhTbETRQaZFX6sgDNgvlhge3_088tGw)]
-- **Vejez y Muerte (La Ventisca):** El ascenso final por la falda de la montaña es un entorno helado. Tu personaje avanza lento, perdiendo energía, tiritando contra el viento, hasta que finalmente colapsa en la nieve. [[1](https://www.google.com/goto?url=CAESZwHrOzAVuq0wzPDeado2PQxB37Q93A-lY8U2iY-FUgoBmnFPLavp81xsqmRopnPNtKmZZxVVL9gHSoE61a9wZlU-sSUSMqaRYR8gF3kMuxYzCpNafThInXzULaBJ6-W8aEjL6lQTOMs), [2](https://www.google.com/goto?url=CAESaQHrOzAVWnnJheCRmaVUZIZ9q1_dIUdWqzKnUTSiQBi82XYK_NTwCjdspRYG20QPNMf7tUYqnwKcfWQYiK_Ilm0KeggLCTDwIcQxtJCs2CBsWSWlbgtKkjOJJZZGVtBAqHYCr-vVsyl-Kw)]
-- **Trascendencia (El Epílogo):** El renacimiento del personaje volando libre hacia la luz de la cumbre. Puedes divulgar cómo un juego te hace experimentar la vejez y la aceptación del final a través del propio mando. [[1](https://www.google.com/goto?url=CAESaQHrOzAVWnnJheCRmaVUZIZ9q1_dIUdWqzKnUTSiQBi82XYK_NTwCjdspRYG20QPNMf7tUYqnwKcfWQYiK_Ilm0KeggLCTDwIcQxtJCs2CBsWSWlbgtKkjOJJZZGVtBAqHYCr-vVsyl-Kw), [2](https://www.google.com/goto?url=CAESZwHrOzAVuq0wzPDeado2PQxB37Q93A-lY8U2iY-FUgoBmnFPLavp81xsqmRopnPNtKmZZxVVL9gHSoE61a9wZlU-sSUSMqaRYR8gF3kMuxYzCpNafThInXzULaBJ6-W8aEjL6lQTOMs)]
-
-
-Si analizas los murales históricos ocultos que encuentras al meditar, la historia de fondo es una advertencia ecológica. Descubres que los antepasados de túnica blanca florecieron gracias a la energía de la tela, pero su **ambición y consumo desmedido los llevó a construir máquinas industriales de guerra**, desatando un colapso energético que convirtió su mundo fértil en el desierto estéril actual. Es un enfoque genial para hablar de sostenibilidad y el impacto climático reflejado en la ficción.
-
-
+Featuring an interactive orchestral score by Austin Wintory—the first video game soundtrack ever nominated for a Grammy Award—_Journey_ swept the 2013 D.I.C.E. Awards and BAFTA Games Awards (winning Game of the Year at both) and influenced later atmospheric titles like *Abzû* and *Sky: Children of the Light*.

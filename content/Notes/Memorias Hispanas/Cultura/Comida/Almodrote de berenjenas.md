@@ -1,5 +1,5 @@
 
-El almodrote de berenjenas es uno de los platos más emblemáticos y refinados de la cocina sefardí medieval y del Siglo de Oro español (heredero del moretum romano y del al-maṭrūq andalusí, recogido por autores como Ruperto de Nola, [[Cervantes]] y Francisco Martínez 
+El almodrote de berenjenas es uno de los platos más emblemáticos y refinados de la cocina sefardí medieval y del Siglo de Oro español (heredero del moretum romano y del al-maṭrūq andalusí, recogido por autores como Ruperto de Nola, [[Miguel de Cervantes]] y Francisco Martínez 
 
 *[[Judíos]], [[Sefarad]], [[Moretum]],* 
 

@@ -13,7 +13,7 @@ The Three Known Species
 
 - **Victoria amazonica** (Amazonian Waterlily): The best-known species, native to the shallow waters of the [[Amazon]] River basin, featuring upturned rims and leaves up to 2.5–3 meters across.
 
-- **Victoria cruziana** (Santa Cruz Waterlily): Slightly smaller and more cold-tolerant than its cousins, native to the Paraná–Paraguay river basin in [[Argentina]], [[Paraguay]], and [[Bolivia]].
+- **Victoria cruziana** (Santa Cruz Waterlily): Slightly smaller and more cold-tolerant than its cousins, native to the Paraná–Paraguay river basin in [[República Argentina]], [[Paraguay]], and [[Bolivia]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/TWSF3df6jUs?si=LT_bYnKeGklPQtnm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 The bottom of each circular pad is reinforced by a web-like network of spiny, hollow ribs that trap air for buoyancy and distribute weight evenly—a structure that famously inspired Joseph Paxton's iron-and-glass design for London's Crystal Palace in 1851.

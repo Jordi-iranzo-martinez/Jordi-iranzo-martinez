@@ -2,7 +2,7 @@
 tags:
   - Bug_and_Seek
 ---
-The Rose Hair Tarantula (also known as the Chilean Rose Tarantula, *Grammostola rosea*) is a docile, hardy terrestrial tarantula native to the arid scrublands and deserts of northern [[Chile]], [[Bolivia]], and [[Argentina]]. 
+The Rose Hair Tarantula (also known as the Chilean Rose Tarantula, *Grammostola rosea*) is a docile, hardy terrestrial tarantula native to the arid scrublands and deserts of northern [[Chile]], [[Bolivia]], and [[República Argentina]]. 
 
 Renowned for its calm temperament and low-maintenance care, it is one of the most popular beginner species in the exotic pet hobby.
 

@@ -1,91 +1,42 @@
 ---
-tags:
-  - Just_One_Humankind
 author: Nepos Games
 year: "2021"
+tags:
+  - ACABAR
 ---
+Nebuchadnezzar is a 2021 historical city-building video game developed and published by Czech indie studio Nepos Games, inspired by Impressions Games' classic isometric city-builders (Pharaoh, Caesar III, and Zeus) and set in ancient Mesopotamia—allowing players to design, govern, and expand iconic cities from the rise of Sumer and Akkad through the reign of Nebuchadnezzar II in the Neo-Babylonian Empire.
 
-Nebuchadnezzar (2021) está ambientado en la antigua Mesopotamia, desde la colonización inicial de las tierras hasta el apogeo cultural y militar de imperios como el babilónico o el caldeo, concluyendo con la caída de Babilonia ante los persas (siglo VI a. C.).
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Ixkin0dIeVc?si=PPaHsjv1w0VwVskw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+Across a 16-mission historical campaign covering over two millennia of Near Eastern history, players manage irrigation canals along the Tigris and Euphrates, agriculture, artisanal production chains, social classes (Commoners, Burgers, Aristocrats), and customizable walker routes with range limits.
 
-### Introducción
+A standout feature allows players to design and construct multi-tiered historical monuments—such as ziggurats, palaces, and temples—brick by brick, choosing their dimensions, colors, staircases, and decorative reliefs.
 
-Nabucodonosor II fue el rey más poderoso del Imperio Neobabilónico, famoso por expandir sus dominios, construir grandes obras en Babilonia y aparecer de forma destacada en relatos bíblicos. Gobernó durante más de cuatro décadas, desde el 605 a. C. hasta el 562 a. C.
+Expanded through major free updates (adding temples, gods, taxation, warfare, and diplomacy) and the 2023 DLC The Adventures of Sargon (focusing on Sargon of Akkad and the Akkadian Empire).
 
-- **Nombre real**: Nabucodonosor (o Nabucodrezar) significa «Nabu, protege a mi primogénito».
-- **Periodo de gobierno**: Reinó por **43 años**, siendo el monarca con más tiempo en el poder de su dinastía.
-- **Sucesión**: Hijo y heredero del rey Nabopolasar, fundador del imperio.
-- **Fin de su vida**: Murió en la ciudad de **Babilonia** en el año **562 a. C.** a una edad avanzada.
+### Historical references
 
-- **Conquista de Jerusalén**: En el año **587 a. C.** destruyó el primer Templo de Jerusalén y deportó a gran parte de la élite del reino de Judá hacia Mesopotamia.
+#### Cities
 
-- **Arquitectura de Babilonia**: Transformó su capital en una de las ciudades más espléndidas del mundo antiguo, asociándose su nombre a la construcción de la [Puerta de Ishtar](https://www.google.com/goto?url=CAESYQHrOzAVk-SdA-vMkG9IjJnTte83PtuKVIqX-w_ZuGWec7Ka6S0lxj2qex_80QUwX2XksJiz1GkyvzuUNCtQTIMqm0vECQ-PU9ZLHJJul4vNaTkd-y3qTla7BNp5zIkO8Ks) y los legendarios Jardines Colgantes
+- **Base Campaign** (Sumer, Akkad, Assyria & Babylon): [[Eridu]], [[Uruk]], [[Jemdet Nasr]], [[Ur]], [[Akkad|Akkad]], [[Nippur]], [[Babylon]], [[Dur-Kurigalzu]], [[Dur-Sharrukin]], [[Nineveh]].
 
-- **Campañas militares**: Llevó a cabo largos asedios y campañas en el Levante, incluyendo el control sobre ciudades fenicias como Tiro.
+- **The Adventures of Sargon** (Neo-Assyrian Campaigns): [[Kalhu]] (Nimrud), [[Assur]], [[Arpad]], [[Carchemish]], [[Damascus]], [[Samaria]], [[Gaza]], [[Musasir]]
 
-Libro de Daniel: Los textos bíblicos narran su soberbia, sus sueños interpretados por el profeta Daniel y un episodio de locura de siete años en el que vivió como una bestia hasta reconocer la soberanía divina.
+- **Major Trading & Rival Cities**: [[Lagash]], [[Kish]], [[Larsa]], [[Isin]], [[Sippar]], [[Eshnunna]], [[Mari]], [[Susa]], [[Byblos]], [[Tyre, Lebanon|Tyre]], [[Sidon]], [[Jerusalem]], [[Gibeon]], [[Hattusa]], [[Kanesh]], [[Just One World/Cities/Memphis]], [[Thebes]]
 
-Fue un estratega brillante y un constructor sin igual.
+#### Civilizations
 
-### Casas
+- **Playable**: [[Sumerians]], [[Akkadian Empire]], [[Third Dynasty of Ur]], [[Old Babylonian Empire]], [[Kassite Babylonia]], [[Middle Assyrian Empire]], [[Neo-Assyrian Empire]], [[Neo-Babylonian Empire]], [[Achaemenid Empire]].
 
-Las viviendas cambian por completo su aspecto visual y su tamaño según la clase social que las habite. Cada clase requiere suministros más complejos para no abandonar la ciudad:
-
-- **Casas de Plebeyos:** La mano de obra básica. Trabajan en las granjas, minas y talleres. Solo piden agua, pan y cerveza.
-
-- **Casas de Administradores (Escribas):** Gestionan la burocracia de la ciudad. Requieren bienes procesados como ropa fina, calzado y acceso a escuelas.
-
-- **Residencias de Aristócratas:** Los ciudadanos más ricos. No trabajan, pero pagan altos impuestos. Exigen lujos absolutos como vino importado, joyas, vajillas decoradas y servicios religiosos constantes.
-
-### Producción e Irrigación (Agricultura y Materias Primas)
-
-Mesopotamia dependía de la domesticación de los ríos, por lo que el agua es fundamental:
-
-- **Canales de Riego:** Estructuras que debes cavar desde el río para humedecer la tierra seca y permitir la agricultura.
-
-- **Granjas (Trigo, Dátiles, Lino):** Producen los alimentos básicos y las fibras textiles. Deben colocarse obligatoriamente junto a los canales.
-
-- **Pozos de Arcilla y Minas (Cobre, Hierro, Carbón):** Extraen los materiales de construcción y los metales para la industria.
-
-- **Pozos de Agua:** Suministran agua limpia directamente a los barrios.
-
-### Industria y Procesamiento
-
-Edificios donde los artesanos transforman las materias primas en bienes de consumo y lujo:
-
-- **Molinos y Panaderías:** Convierten el trigo de las granjas en harina y luego en pan.
-- **Talleres de Alfarería y Tejedurías:** Transforman la arcilla en cerámica y el lino en ropa.
-- **Cervecerías:** Utilizan el grano y el agua para producir la bebida favorita de los plebeyos.
-- **Fundiciones y Herrerías:** Procesan el metal para fabricar herramientas o armas para los cuarteles.
-
-### Logística y Servicios Urbanos
-
-Los edificios que mantienen la infraestructura en pie y las calles funcionando:
-
-- **Almacenes y Graneros:** Puntos críticos donde se guardan los recursos. Tienen filtros para decidir exactamente qué producto se acepta en cada uno.
-- **Mercados:** Los nodos desde donde salen los repartidores civiles a vender la comida y los bienes a las casas.
-- **Puestos de Vigilancia / Mantenimiento:** Evitan que los edificios colindantes se incendien o se derrumben.
-- **Clínicas:** Edificios médicos indispensables para frenar brotes de enfermedades.
-
-### Monumentos Religiosos
-
-Los zigurats eran colosales pirámides escalonadas mesopotámicas dedicadas a los dioses (como Marduk o Ishtar). Aumentan enormemente el prestigio de tu ciudad.
-
- Las Puertas Monumentales
- 
-  Réplicas de accesos imperiales como 
-  
-  
-  La Puerta de Ishtar, que sirven para embellecer las avenidas principales y atraer a los nobles.
+- **Neighboring**: [[Elam]], [[Mitanni]], [[Hittites]], [[Phoenicia]], [[Kingdom of Israel]], [[Kingdom of Judah|Judah]], [[Arameans]], [[Urartu]], [[Ancient Egypt]]
 
 
+#### Gods
 
+- **Sumerian, Akkadian & Babylonian Pantheon**: [[Anu]] (An), [[Enlil]], [[Enki]] (Ea), [[Marduk]], [[Ninhursag]], [[Inanna]] ([[Ishtar]]), [[Nanna (deity)|Nanna]] ([[Sin (mythology)|Sin]]), [[Utu]] ([[Shamash]]), [[Nabu]], [[Ninurta]], [[Nergal]], [[Ereshkigal]], [[Adad]] (Ishkur), [[Gula (goddess)|Gula]], [[Dumuzi]] (Tammuz), [[Nisaba]]
 
-Los elamitas
+- **Assyrian**: [[Ashur (god)|Ashur]] (Aššur)
 
-Los persas
+- **Elamite & Levantine**: [[Inshushinak]], [[Humban]], [[Baal|Ba'al]], [[Dagon]], [[Resheph]], [[Astarte]], [[Melqart]], [[Hadad]]
 
-
-
-Sargón II, el gran gobernante del Imperio Neoasirio.
-
+- **Hurrian, Urartian & Anatolian**: [[Teshub]], [[Hebat]], [[Khaldi]], [[Tarhunna]]

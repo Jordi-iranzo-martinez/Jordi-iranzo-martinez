@@ -1,2 +1,2 @@
 
-[[Argentina]]
+[[República Argentina]]

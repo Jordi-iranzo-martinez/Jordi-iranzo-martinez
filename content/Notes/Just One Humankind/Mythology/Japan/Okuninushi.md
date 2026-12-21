@@ -6,7 +6,7 @@ tags:
 
 *[[Ancient Japan]]*
 
-A descendant of the storm god [[Susanoo-no-Mikoto]], Ōkuninushi was originally a humble, kind-hearted younger brother (named Ōnamuji) who carried the heavy luggage for his eighty jealous elder brothers.
+A descendant of the storm god [[Susanoo]], Ōkuninushi was originally a humble, kind-hearted younger brother (named Ōnamuji) who carried the heavy luggage for his eighty jealous elder brothers.
 
 While traveling with his brothers to woo a princess, Ōkuninushi stopped to heal a skinned white rabbit that his cruel brothers had tricked. In gratitude, the rabbit prophesied that Ōkuninushi—not his brothers—would win the princess's hand.
 

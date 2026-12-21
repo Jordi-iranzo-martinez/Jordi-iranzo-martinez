@@ -1,5 +1,5 @@
 
-El salpicón de vaca (históricamente conocido como salpicón de vaca o salpicón castellano) es uno de los platos fríos más antiguos y tradicionales de la gastronomía española —inmortalizado por Miguel de [[Cervantes]] en el primer capítulo de [[Don Quijote de la Mancha]] como la cena habitual del hidalgo—.
+El salpicón de vaca (históricamente conocido como salpicón de vaca o salpicón castellano) es uno de los platos fríos más antiguos y tradicionales de la gastronomía española —inmortalizado por Miguel de [[Miguel de Cervantes]] en el primer capítulo de [[Don Quijote de la Mancha]] como la cena habitual del hidalgo—.
 
 Nació como un plato de aprovechamiento de las carnes sobrantes del cocido u olla: consiste en carne de ternera cocida (falda, morcillo o aguja) deshilachada o picada muy fina, aliñada en frío con una vinagreta clásica de cebolla, ajo, pimiento verde o rojo, perejil fresco, aceite de oliva virgen extra, vinagre de Jerez y pimienta negra (y en variantes posteriores, enriquecido con huevo duro, pepinillos o aceitunas).
 

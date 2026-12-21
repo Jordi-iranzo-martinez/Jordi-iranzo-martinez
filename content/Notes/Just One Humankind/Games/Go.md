@@ -2,35 +2,14 @@
 tags:
   - Just_One_Humankind
 ---
-Go (known as Weiqi in China, Igo in Japan, and Baduk in Korea) is an ancient, deeply complex abstract strategy game. Despite having astonishingly simple rules, the game possesses more legal board combinations than there are atoms in the observable universe.
+Go (known as Weiqi in China, Baduk in Korea, and Igo in Japan) is an ancient two-player abstract strategy board game played on a 19×19 grid of intersecting lines, in which players alternately place black and white stones to surround more territory than their opponent.
 
-The ultimate goal of Go is to surround more empty space (territory) on the board than your opponent.
+Players take turns placing a stone on any vacant intersection; connected stones of the same color form groups that require adjacent empty intersections (liberties) to stay on the board, and any group reduced to zero liberties is captured and removed.
 
-- **The Board (Goban):** Played on a grid of intersecting lines (traditionally a **19x19 grid**, though beginners often use 9x9 or 13x13 boards to learn).
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/cFVM_hwh56s?si=wRymRx7_T3BFeSpy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- **The Pieces (Stones):** One player uses **Black** stones, and the other uses **White**. Black always moves first.
+Governed by just a handful of rules—including the ko rule (preventing infinite repetition loops)—a standard 19×19 goban offers roughly 2.08 × 10¹⁷⁰ legal board positions, vastly exceeding the number of atoms in the observable universe and requiring deep spatial intuition, pattern recognition, and balance between local skirmishes and global influence.
 
-- **Line Intersections:** Unlike chess or checkers, stones are placed on the **intersections of the lines**, not inside the squares. Once a stone is placed on the board, it **never moves** unless it is captured and removed.
+Invented in ancient China more than 2,500 years ago (recorded in the Zuo Zhuan from the 4th century BC), Go was revered as one of the Four Arts of the Chinese scholar-gentleman before spreading to Korea and Japan, where feudal patrons funded professional Go academies during the Edo period (Britannica).
 
-
-- **Alternating Turns:** Players take turns placing one stone at a time on any vacant intersection.
-- **Liberties (Life Lines):** The vacant intersections directly adjacent to a stone (up, down, left, and right—not diagonally) are called its **liberties**.
-- **Capturing:** If a stone or a tightly connected group of stones is completely surrounded by enemy pieces so that it has **zero liberties left**, it is captured. The captured pieces are permanently removed from the board and kept as "prisoners."
-- **The Ko Rule:** To prevent a game from looping infinitely, a player cannot make a move that immediately recreates the exact same board state as the previous turn (a rule designed to prevent endless back-and-forth capturing of single stones).
-
-
-Originating in China over 3,000 to 4,000 years ago, Go is widely considered the oldest board game still played today in its original form.
-
-
-- **Ancient China:** Mythology attributes the game to the legendary Emperor Yao, who supposedly invented it to teach his son balance and discipline. It became one of the **Four Essential Arts** required of an aristocratic Chinese scholar (alongside calligraphy, painting, and playing the guqin lute).
-- **Arrival in Japan:** The game spread to Japan in the 7th century, where it was embraced by the samurai class and the imperial court. By the 16th century, the Japanese government established four major state-funded Go houses (schools), turning the game into a highly professional, esteemed discipline.
-- **The AI Revolution:** Because of its immense strategic depth, computers struggled to beat human masters for decades. That changed in **2016** when Google's AI, _AlphaGo_, defeated world champion Lee Sedol, marking a historic milestone in artificial intelligence.
-
-
-
-
-
-
-
-
----
+Long considered the ultimate grand challenge for artificial intelligence due to its immense branching factor, Go experienced a historic watershed in March 2016 when Google DeepMind's AlphaGo defeated 18-time world champion Lee Sedol 4–1 using deep neural networks and Monte Carlo tree search.

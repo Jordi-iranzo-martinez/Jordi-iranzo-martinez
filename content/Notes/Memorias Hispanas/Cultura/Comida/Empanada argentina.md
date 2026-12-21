@@ -1,5 +1,5 @@
 
-La empanada argentina (cuyo máximo exponente clásico es la empanada criolla de carne cortada a cuchillo, emblemática de Salta, Tucumán, Mendoza y Córdoba) es uno de los platos más tradicionales y festivos de la gastronomía de [[Argentina]].
+La empanada argentina (cuyo máximo exponente clásico es la empanada criolla de carne cortada a cuchillo, emblemática de Salta, Tucumán, Mendoza y Córdoba) es uno de los platos más tradicionales y festivos de la gastronomía de [[República Argentina]].
 
 Su secreto reside en dos pilares: una masa tierna y ligeramente hojaldrada elaborada con harina y grasa vacuna (o manteca de cerdo), y un relleno muy jugoso llamado pino o recado, hecho con carne de ternera cortada a cuchillo, abundante cebolla pochada, pimentón dulce, comino, ají molido, huevo duro, cebolla de verdeo (cebolleta) y aceitunas verdes.
 

@@ -4,19 +4,12 @@ tags:
 author: Rundisc
 year: "2023"
 ---
-The Tower of Babel is one of the most famous stories in the Bible (Genesis 11:1–9), meant to explain why humanity speaks different languages and is scattered across the globe.
+Chants of Sennaar is a critically acclaimed 2023 linguistic puzzle-adventure video game developed by French indie studio Rundisc and published by Focus Entertainment, inspired by the Myth of the Tower of Babel as players climb a labyrinthine tower and decipher five distinct constructed languages to reunite its divided peoples.
 
-Following the Great Flood, a unified humanity speaking a single language migrated to the land of Shinar (Babylonia). There, they decided to build a magnificent city and a tower with its top in the heavens. Their goals were to make a grand name for themselves, and to prevent being scattered across the earth.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/A2snVijCkgY?si=No4YzYmSk-mIYqfi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-However, God saw their project as an act of hubris and arrogance, believing that if humans succeeded, nothing would be impossible for them. To stop them, God confounded their speech so they could no longer understand one another. The project collapsed, the construction stopped, and humanity scattered across the earth.
+Playing as a cloaked Traveler ascending a towering city-state, you encounter five isolated cultures—Devotees, Warriors, Bards, Alchemists, and Anchorites—each speaking and writing in its own bespoke logographic/ideographic script (comprising ~200 unique glyphs across the game) with distinct grammar, syntax, and cultural worldview.
 
-The city was named Babel (derived from the Hebrew word balal, meaning "to jumble" or "confound").
+Through contextual observation, lip-reading gestures, murals, and environmental puzzles, players jot down hypotheses in an illustrated journal that automatically confirms entries once groups of glyphs are correctly deduced, eventually unlocking translation terminals that bridge communication between neighboring floors.
 
-Historians and archaeologists generally agree that the Tower of Babel narrative was inspired by the *Etemenanki* ("Temple of the Foundation of Heaven and Earth"): a massive ziggurat dedicated to Marduk, patron god of Babylon.
-
- It was a towering structure, reaching an estimated height of about 91 meters (300 feet), making it a true skyscraper of the ancient world.
-
-King Nebuchadnezzar II ([[Nebuchadnezzar]]) rebuilt and enlarged this ziggurat during the Neo-Babylonian Empire. During the Babylonian Captivity (6th century BC), thousands of Jewish people were exiled to Babylon. There, they witnessed the construction of this colossal tower and the diverse, multilingual crowds of the empire, which likely inspired the biblical story.
-
-[[Rosetta's Stone]]
-
+Illustrated by co-creator Julien Moya in crisp, sun-drenched architectural lines inspired by French-Belgian comics artists like Moebius (Jean Giraud) and Philippe Druillet, the game released on consoles and PC in 2023 and expanded to iOS and Android in August 2025—with Rundisc announcing its spiritual follow-up, The Fall of Sil Myrrha, at The Game Awards in December 2026.

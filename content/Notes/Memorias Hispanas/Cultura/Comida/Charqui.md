@@ -1,5 +1,5 @@
 
-El charqui (del quechua *ch'arki*, «carne seca» o «cecina») (palabra de la cual deriva también el inglés jerky) es una técnica ancestral de conservación de carne originaria de los Andes sudamericanos ([[Perú]], [[Bolivia]], [[Chile]], [[Argentina]] y [[Ecuador]]).
+El charqui (del quechua *ch'arki*, «carne seca» o «cecina») (palabra de la cual deriva también el inglés jerky) es una técnica ancestral de conservación de carne originaria de los Andes sudamericanos ([[Perú]], [[Bolivia]], [[Chile]], [[República Argentina]] y [[Ecuador]]).
 
 En la época prehispánica se elaboraba principalmente con carne de llama o alpaca, y tras la llegada de los españoles se extendió a la carne de vacuno (ternera) o equino. 
 

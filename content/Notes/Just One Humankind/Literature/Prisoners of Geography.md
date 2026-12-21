@@ -23,7 +23,7 @@ The book is structured into ten chapters, each pairing a regional map with a geo
 
 - **[[India]] and [[Pakistan]]**. The Himalayas act as a natural wall separating India from China, while partition left India and Pakistan locked in dispute over Kashmir and crucial river systems.
 
-- **[[Korea]] and [[Japan]]**. The Korean Peninsula sits trapped between larger neighbors, whereas Japan’s mountainous, resource-poor island geography drove both its isolation and historical expansion.
+- **[[Korea]] and [[Just One World/Places/Japan]]**. The Korean Peninsula sits trapped between larger neighbors, whereas Japan’s mountainous, resource-poor island geography drove both its isolation and historical expansion.
 
 - **[[Latin America]]**. The Andes Mountains and dense Amazon rainforest isolate populations from one another and limit inland infrastructure and farming.
 

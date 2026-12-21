@@ -5,22 +5,14 @@ direction: Brian De Palma
 year: "1987"
 ---
 
-The Untouchables (B. De Palma, 1987) se ambienta en las actuaciones del agente federal Eliot Ness y su equipo contra el gángster Al Capone ([[Al Capone Mug Shot]]) en el Chicago de los años 30 durante la "Ley Seca" en la que se prohibió el alcohol, y por lo tanto se comerciaba de contrabando.
+The Untouchables is a 1987 American crime drama film directed by Brian De Palma and written by David Mamet, loosely inspired by the 1957 memoir of Prohibition-era federal agent [[Eliot Ness]]. 
 
-El nombre deriva de la integridad de los agentes, habiendo rechazado intentos masivos de soborno de la mafia. Eran un total de 9 a 11 agentes.
+Starring Kevin Costner, Sean Connery (who won the Academy Award for Best Supporting Actor), Andy García, Charles Martin Smith, and Robert De Niro as gangster [[Al Capone,]] the film dramatizes the federal task force assembled to bring down Capone's bootlegging empire in 1930 [[Chicago]].
 
-Eliot Ness fue un excelente administrador y agente que se encargó de asfixiar económicamente a Al Capone destruyendo sus destilerías ilegales y camiones de cerveza. 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2cGat1xI8G8?si=zlFtxWz3g89K1dmv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Pero no le metió en la cárcel.
+Amid the rampant police and political corruption of [[Prohibition]], U.S. Treasury agent Eliot Ness (Kevin Costner) recruits a small, incorruptible squad—veteran beat cop Jimmy Malone (Sean Connery), sharpshooting trainee George Stone (Andy García), and Treasury accountant Oscar Wallace (Charles Martin Smith)—to dismantle Al Capone's illegal liquor network.
 
-El mérito fue de un agente encubierto llamado Frank J. Wilson, del Servicio de Impuestos Internos (IRS), quien pasó años revisando libros de contabilidad en la sombra.
+While the real Eliot Ness led a famous Treasury squad nicknamed "The Untouchables" that raided Capone's breweries and disrupted his income, Capone's 1931 conviction for tax evasion was primarily built by IRS Special Intelligence Unit investigators (such as Frank J. Wilson) rather than a single dramatic courtroom showdown—and characters like Jimmy Malone and the Union Station staircase shootout are fictional inventions by David Mamet.
 
-Tras el encarcelamiento de Capone, Nitti heredó el mando supremo del "Sindicato de Chicago" (The Chicago Outfit) y dirigió la mafia durante más de una década. Falleció en 1943, muchos años después, suicidándose cerca de una vía de tren cuando se enteró de que iba a ser procesado por el gobierno federal.
-
-Tras el éxito de Chicago fue un gran reformador policial en Cleveland, pero terminó cayendo en el alcoholismo, fracasó en la política y falleció arruinado en 1957, solo unos meses antes de que se publicaran las memorias que lo convirtieron en una leyenda póstuma de la cultura popular.
-
-ras el éxito mediático en Chicago contra Al Capone, fue nombrado Director de Seguridad Pública en Cleveland, donde hizo un gran trabajo combatiendo la corrupción policial. Sin embargo, su obsesión con el trabajo, el colapso de sus tres matrimonios y su fracaso rotundo al intentar postularse como alcalde lo sumieron en una profunda depresión. Pasó sus últimos años ahogando sus frustraciones en la bebida y falleció arruinado en su casa a los 54 años, sin un centavo en el banco y debiendo miles de dólares.
-
-
-
-
+Featuring an iconic score by [[Ennio Morricone]] and costume designs by [[Giorgio Armani]], the film is famous for its operatic set pieces—most notably the Union Station steps shootout paying homage to Sergei Eisenstein's [[Battleship Potemkin]] (1925).

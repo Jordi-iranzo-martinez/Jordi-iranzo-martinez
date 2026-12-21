@@ -1,5 +1,5 @@
 
-La milanesa a la napolitana es uno de los platos más emblemáticos y populares de la gastronomía de [[Argentina]] (y también de [[Uruguay]]). A pesar de su nombre, no procede de Nápoles, sino de Buenos Aires, y consiste en un filete de carne empanado y frito (o al horno), cubierto con salsa de tomate, jamón cocido y queso gratinado.
+La milanesa a la napolitana es uno de los platos más emblemáticos y populares de la gastronomía de [[República Argentina]] (y también de [[Uruguay]]). A pesar de su nombre, no procede de Nápoles, sino de Buenos Aires, y consiste en un filete de carne empanado y frito (o al horno), cubierto con salsa de tomate, jamón cocido y queso gratinado.
 
 Surgió a finales de la década de 1940 en la fonda o restaurante Nápoli de José Nápoli, situado frente al estadio Luna Park en Buenos Aires.
 
