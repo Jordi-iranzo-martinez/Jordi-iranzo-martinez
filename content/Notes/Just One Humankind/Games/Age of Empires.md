@@ -127,4 +127,4 @@ Base Game & Included Expansions (_Definitive Edition_)
 
 - **The Last Chieftains** (3): [[Ruka (architecture)|Ruka]], [[Sun Temple (Sogamoso)|Sun Temple of Sogamoso]], [[Oca (architecture)|Oca]].
 
-- **The Viking Sagas** (3): [[Yggdrasil]], [[All Saints' Church, Brixworth|All Saints' Church]], [[Gjellestad ship]].
+- **The Viking Sagas** (3): [[Yggdrasil]], [[All Saints' Church|All Saints' Church]], [[Gjellestad ship]].

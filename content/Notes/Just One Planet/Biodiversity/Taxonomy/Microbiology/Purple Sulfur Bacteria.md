@@ -1,3 +1,7 @@
+---
+tags:
+  - Micro
+---
 
 Purple sulfur bacteria (order Chromatiales, within the class Gammaproteobacteria) are a group of anaerobic or microaerophilic phototrophic bacteria that perform anoxygenic photosynthesis using reduced sulfur compounds as electron donors. 
 

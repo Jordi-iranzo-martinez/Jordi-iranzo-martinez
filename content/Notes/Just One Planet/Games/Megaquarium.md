@@ -3,12 +3,10 @@ tags:
   - ACABAR
 ---
 Megaquarium is a tycoon and business-simulation game from Twice Circled (the studio behind Big Pharma) where you design, build, and run a public aquarium.
-
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H2MSSMeJvSc?si=XrL-SBJR-R1SY2iK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 It originally launched on PC (Windows, macOS, and Linux) on September 13, 2018, and reached Nintendo Switch, PlayStation 4, and Xbox One on October 18, 2019.
 
 It includes over 200 total species with official DLCs (plus hundreds more via Steam Workshop mods). Every animal falls into distinct taxonomic and habitat groups with specific tank, temperature, and compatibility requirements.
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H2MSSMeJvSc?si=XrL-SBJR-R1SY2iK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Base Game (104 Species)
 

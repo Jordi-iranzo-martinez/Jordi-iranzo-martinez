@@ -2,7 +2,7 @@
 Finding Dory
 
 
-Main Characters & Their Species
+### Species
 
 - **[[Pacific Regal Blue Tang]]** (Paracanthurus hepatus): Dory, along with her parents Charlie and Jenny.
 

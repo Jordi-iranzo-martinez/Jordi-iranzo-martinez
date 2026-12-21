@@ -1,13 +1,14 @@
 ---
-tags:
-  - Just_One_Planet
-  - Just_One_Humankind
 direction: Steven Spielberg
 year: "1993"
+tags:
+  - ACABAR
 ---
 
 *Jurassic Park is the story about a dinosaur zoological park by cloning its DNA from mosquitos fossilized in amber...*
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Bim7RtKXv90?si=R3nTW3aMviT3QIHG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 The Mesozoic was the "Age of Reptiles" (252-66 million years ago), divided into three periods: Triassic, Jurassic, and Cretaceous. It was the era when reptiles dominated land, sea, and air.
@@ -17,6 +18,11 @@ The Cretaceous was the final and longest period of the Mesozoic Era (145-66 mill
 Reptiles are cold-blooded vertebrates with scaly skin that lay eggs. During the Mesozoic, they evolved into many forms and dominated all environments on Earth.
 
 Not all reptiles were dinosaurs - the Mesozoic also had marine reptiles (like mosasaurs and plesiosaurs), flying reptiles (pterosaurs), crocodiles, lizards, snakes, and turtles.
+
+
+
+### Species
+
 
 
 Pangea

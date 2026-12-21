@@ -41,3 +41,6 @@ The Monarch Butterfly (_Danaus plexippus_) is famous for its incredible multi-ge
 The Pill Bug (_Armadillidium vulgare_) is actually a terrestrial crustacean rather than an insect, belonging to the same group as lobsters and crabs. These decomposers play crucial roles in soil health by breaking down organic matter.
 
 The Aphid (_Aphis gossypii_) is a small, soft-bodied insect that feeds on plant sap and reproduces rapidly through parthenogenesis. While often considered pests, they are important food sources for many beneficial insects and birds.
+
+
+### Species

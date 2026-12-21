@@ -7,8 +7,9 @@ author: Panache Digital Games
 direction: Patrice Désilets
 year: "2019"
 ---
-
 In Ancestors: The Humankind Odyssey (2019), you evolve through 6 playable hominid species (plus 1 final unplayable ending species) while interacting with 24 distinct prehistoric animal species across Neogene Africa.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BIuuLBhDt9s?si=GhL7-7jCp4bCW184" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 **Playable Hominid Species** (Evolution Stages)

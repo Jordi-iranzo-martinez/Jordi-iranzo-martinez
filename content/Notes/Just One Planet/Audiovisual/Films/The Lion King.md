@@ -7,7 +7,8 @@ COMPLETAR
 
 [[African Savannah]]
 
-**Main Character Species**
+
+### Species
 
 - **[[African Lion]]** (Panthera leo). Simba, Mufasa, Nala, Sarabi, Scar, Kiara, and Kovu are all lions, with Scar's leaner build and dark mane visually resembling an Asiatic lion.
 

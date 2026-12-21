@@ -2,13 +2,11 @@
 tags:
   - Animal_Crossing
 ---
-
 Bears are large, heavy-bodied carnivoran mammals belonging to the family Ursidae. There are eight living species of bears found across [[North America]], [[South America]], [[Europe]], and [[Asia]], ranging from the tropical bamboo forests of [[China]] to the sea ice of the [[Arctic]].
 
 *[[Carnivores]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/yMDOin3yWhU?si=iWAwgqATxmnu80YM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 The 8 Living Bear Species
 
 - [[Brown Bear]] (*Ursus arctos*). The most widely distributed bear species, native to North America (including **grizzly** and **Kodiak** bears), Europe (such as the Cantabrian brown bear in Spain), and northern Asia.

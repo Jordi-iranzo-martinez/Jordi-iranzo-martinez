@@ -1,5 +1,13 @@
 
-Bug & Seek is a cozy, pixel-art creature-collector and simulation game made by the two-person indie studio So Peculiar (Chera and Craig), where you catch over 200 real-world arthropods to rebuild and expand the town insectarium in Buggburg.
+Bug & Seek is a cozy 2023 creature-collecting and insectarium management simulation video game developed and published by indie studio So Peculiar (initially on Windows/macOS in December 2023 and Nintendo Switch in June 2024, followed by mobile and Expedition Edition releases), where players restore a local bug zoo in the town of Buggburg while catching over 200 real-world insects and arachnids.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9NrpbVXb8ck?si=_zNFTpK82t1pE2wi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Exploring forests, wetlands, beaches, deserts, and caves across changing seasons, weather, and times of day, players swing their net to capture real insects, spiders, and terrestrial crustaceans—each accompanied by factual biological trivia written humorously from the bug's perspective.
+
+Captured specimens are displayed in customizable habitats and tanks to attract visitors and fund equipment upgrades, while players befriend 20+ quirky townsfolk and investigate the mystery of the Great Bug Heist that emptied the zoo a year earlier.
+
+Expanded with three downloadable bug packs—Isopods DLC, Weevils DLC, and the free fan-designed Community Collection.
+
+### Species
 
 - **[[Ants]]** (13): [[Black Garden Ant]], [[Carpenter Ant]], [[Fire Ants]], [[Ghost Ant]], [[Leaf Cutter Ant]], [[Pharaoh Ant]], [[Army Ant]], [[Tawny Crazy Ant]], [[Trap-Jaw Ant]], [[Weaver Ant]], [[Bullet Ant]], [[Honeypot Ant]], [[Giant Forest Ant]].
 
@@ -9,7 +17,7 @@ Bug & Seek is a cozy, pixel-art creature-collector and simulation game made by t
 
 - **[[Beetles]]** (17): [[Bess Beetle]], Black Oil Beetle, Bombardier Beetle, Colorado Potato Beetle, [[Dung Beetle]], Eastern Eyed Click Beetle, Firefly, Golden Stag Beetle, Golden Tortoise Beetle, Goliath Beetle, [[Hercules Beetle]], June Bug, Palawan Stag Beetle, Reddish-Brown Stag Beetle, Red-Speckled Jewel Beetle, [[Southern Rain Beetle]], [[Titan Beetle]]
 
-- **[[Ladybugs]]** (14): [[Adonis Ladybug]], [[Ashy Gray Ladybug]], Asian Ladybug, Convergent Ladybug, Fourteen Spot Ladybug, Headless Ladybug, Mealybug Destroyer, Pink Spotted Ladybug, Seven Spot Ladybug, Sixteen-Spot Ladybug, [[Steelblue Ladybug]], Twenty-Four Spot Ladybug, Twenty-Two Spot Ladybug, [[Twice-Stabbed Ladybug]].
+- **[[Ladybugs]]** (14): [[Adonis Ladybug]], [[Ashy Gray Ladybug]], Asian Ladybug, Convergent Ladybug, Fourteen Spot Ladybug, Headless Ladybug, Mealybug Destroyer, Pink Spotted Ladybug, Seven Spot Ladybug, Sixteen-Spot Ladybug, [[Steelblue Ladybug]], Twenty-Four Spot Ladybug, [[Twenty-Two Spot Ladybug]], [[Twice-Stabbed Ladybug]].
 
 - **[[Weevils]]** (20): [[Acorn Weevil]], Alfalfa Weevil, Apple Blossom Weevil, Bird-Dropping Weevil, Boll Weevil, Chestnut Weevil, Citrus Root Weevil, Elephant Weevil, [[Fuller's Rose Weevil]], [[Giraffe Weevil]], Granary Weevil, Green Immigrant Leaf Weevil, Hibiscus Bud Weevil, New Zealand Giraffe Weevil, Oak Leaf Rolling Weevil, [[Polka-Dotted Clown Weevil]], Red Cocklebur Weevil, Red Palm Weevil, Thistlehead Weevil, White Pine Weevil.
 

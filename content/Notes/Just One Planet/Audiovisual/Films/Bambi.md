@@ -4,30 +4,17 @@ tags:
 direction: David Hand
 year: "1942"
 ---
+Bambi is a landmark 1942 animated coming-of-age drama film produced by Walt Disney (the fifth Disney animated feature film), adapted from Austrian author Felix Salten's 1923 novel *Bambi, a Life in the Woods*, following a young white-tailed deer from birth through adulthood as he navigates nature, seasons, friendship, and human hunters.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/yDGv4GIR7A4?si=vu4dMmUd7tTOFiVu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Born as the "Young Prince of the Forest," Bambi grows up alongside his mother, his playful rabbit friend Thumper, the shy skunk Flower, and his childhood companion Faline, learning to walk, speak, and survive the changing seasons under the distant guidance of his father, the Great Prince of the Forest.
 
-Temperate Forest ecosystem
+Renowned for the off-screen death of Bambi's mother at the hands of hunters and a devastating forest fire triggered by an unattended campfire, the film departs from broad cartoon comedy in favor of poetic, naturalistic observation of wildlife.
+
+ Disney artists studied live deer brought to the studio and worked with wildlife illustrator Rico Lebrun to achieve unprecedented anatomical realism, while Chinese-American artist Tyrus Wong painted lush, impressionistic watercolor backgrounds inspired by Song-dynasty Chinese landscape painting—earning Bambi induction into the National Film Registry in 2011 and inspiring the 2006 midquel Bambi II.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/k73vgTDvRek?si=5lYFlNBSQEgr3oCk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### Species
 
 
-The White-tailed Deer (_Odocoileus virginianus_) is a medium-sized herbivore native to North American forests. These adaptable ungulates are known for their distinctive white tail patches used for alarm signals and their ability to leap up to 30 feet horizontally.
-
-The European Rabbit (_Oryctolagus cuniculus_) is a small herbivorous mammal that plays a crucial role in forest ecosystems as both prey species and habitat modifier. Their extensive burrow systems provide shelter for various other small animals.
-
-The Striped Skunk (_Mephitis mephitis_) is a nocturnal omnivore famous for its defensive spray mechanism. These black and white mammals are important pest controllers, consuming large quantities of insects, grubs, and small rodents.
-
-The Great Horned Owl (_Bubo virginianus_) is a powerful nocturnal predator with exceptional hearing and silent flight capabilities. These apex predators play crucial roles in controlling rodent populations and maintaining forest ecosystem balance.
-
-The North American Porcupine (_Erethizon dorsatum_) is a large, slow-moving rodent covered in approximately 30,000 defensive quills. These herbivores are excellent climbers and play important roles in forest regeneration through their feeding habits.
-
-The Red Squirrel (_Tamiasciurus hudsonicus_) is an energetic arboreal mammal known for its territorial behavior and complex caching strategies. These small mammals are important seed dispersers and prey species in forest food webs.
-
-The American Robin (_Turdus migratorius_) is a medium-sized songbird that serves as an important indicator of spring's arrival. These omnivorous birds help control insect populations while also dispersing seeds throughout the forest.
-
-The Eastern Chipmunk (_Tamias striatus_) is a small ground-dwelling squirrel known for its distinctive striped pattern and cheek pouches used for seed storage. These mammals are important seed dispersers and soil aerators through their extensive burrow systems.
-
-The American Beech (_Fagus grandifolia_) is a large deciduous tree that provides important wildlife habitat and food sources. Its smooth bark and dense canopy create unique microclimates that support diverse understory communities.
-
-The Sugar Maple (_Acer saccharum_) is renowned for its spectacular fall colors and syrup production. These trees are keystone species in temperate forests, supporting numerous insects, birds, and mammals.
-
-The Eastern White Pine (_Pinus strobus_) is a fast-growing conifer that can live for several centuries. These evergreens provide year-round shelter for wildlife and are important nesting sites for many bird species.
 
 
