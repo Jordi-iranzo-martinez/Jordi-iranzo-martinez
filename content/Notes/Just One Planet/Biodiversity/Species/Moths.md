@@ -5,7 +5,7 @@ tags:
   - Skyrim
 ---
 
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
+[[Insects]]
 
 imilar to [[Butterflies]] but on the night
 

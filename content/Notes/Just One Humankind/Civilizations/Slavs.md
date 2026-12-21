@@ -26,7 +26,7 @@ Between the 7th and 10th centuries, early Slavic states emerged, including Samo'
 
 Slavic peoples were Christianized between the 9th and 11th centuries from two competing centers—Rome and Constantinople—which shaped their religious and cultural trajectories:
 
-- **Eastern Orthodoxy** became predominant among most East and South Slavs ([[Russians]], [[Ukrainians]], [[Belarusians]], [[Serbs]], [[Bulgarians]], [[Just One Humankind/Civilizations/Macedonians]], [[Montenegrins]]).
+- **Eastern Orthodoxy** became predominant among most East and South Slavs ([[Russians]], [[Ukrainians]], [[Belarusians]], [[Serbs]], [[Bulgarians]], [[Just One Humankind/Civilizations/Macedonian Empire]], [[Montenegrins]]).
 
 - **Roman Catholicism** became predominant among West Slavs and northwestern South Slavs ([[Poles]], [[Czechs]], [[Slovaks]], [[Croats]], [[Slovenes]]).
 

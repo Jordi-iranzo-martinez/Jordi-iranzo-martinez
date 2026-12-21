@@ -6,7 +6,7 @@ tags:
 
 The cicada
 
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects|Insects]] (family Cicadidae)
+[[Insects|Insects]] (family Cicadidae)
 
 Nymphs (Cicadidae)
 

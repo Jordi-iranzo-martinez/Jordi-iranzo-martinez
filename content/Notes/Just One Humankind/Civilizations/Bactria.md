@@ -13,7 +13,7 @@ Absorbed into the Persian Empire by [[Cyrus II the Great]] a an Achaemenid Satra
 
 *[[Persians]], [[Achaemenid Empire]]*
 
-After the conquet by [[Just One Humankind/Civilizations/Macedonians]] under [[Alexander the Great]] (329–327 BCE), he faced fierce guerrilla resistance in Bactria and neighboring Sogdiana. To secure the region, he founded several Greek garrison cities (including Alexandria on the Oxus, identified with Ai-Khanoum) and married Roxana, a Bactrian noblewoman.
+After the conquet by [[Just One Humankind/Civilizations/Macedonian Empire]] under [[Alexander the Great]] (329–327 BCE), he faced fierce guerrilla resistance in Bactria and neighboring Sogdiana. To secure the region, he founded several Greek garrison cities (including Alexandria on the Oxus, identified with Ai-Khanoum) and married Roxana, a Bactrian noblewoman.
 
 After breaking away from the Seleucid Empire, Greek rulers forged a wealthy, independent Hellenistic kingdom in Central Asia: the Greco-Bactrian Kingdom (c. 256–125 BCE). Known for minting some of the finest portrait coins of the ancient world, Greco-Bactrian kings later expanded south across the Hindu Kush into northwestern India, giving rise to the Indo-Greek Kingdom.
 

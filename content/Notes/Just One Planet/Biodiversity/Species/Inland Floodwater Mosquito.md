@@ -6,4 +6,4 @@ tags:
 
 The Inland Floodwater Mosquito (*Aedes vexans*)
 
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
+[[Insects]]

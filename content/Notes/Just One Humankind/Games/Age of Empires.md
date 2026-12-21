@@ -1,8 +1,8 @@
 ---
-tags:
-  - Just_One_Humankind
 author: Ensemble Studios
 year: 1999 (remade on 2019)
+tags:
+  - ACABAR
 ---
 Age of Empires is a landmark historical real-time strategy (RTS) video game series created by Ensemble Studios in 1997 and published by Xbox Game Studios, spanning human history from the Stone Age to the Industrial Revolution through base-building, resource gathering, technological progression, and historical campaigns (Age of Empires Official Website).
 

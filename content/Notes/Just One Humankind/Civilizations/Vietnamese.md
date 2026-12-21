@@ -10,7 +10,7 @@ Historical Origins & Dynastic Golden Ages
 
 - **Ancient Roots** (Văn Lang & Âu Lạc). Archaeological cultures such as the Đông Sơn culture (c. 1000 BC – 1st century AD)—famous for their massive, intricately cast bronze drums—laid the foundation of early Vietnamese kingdoms under the legendary Hùng Kings.
 
-- **Thousand Years of Chinese Rule & Independence** (111 BC – AD 938). Conquered by the [[Han]] Dynasty, Vietnam endured over a millennium of Chinese imperial domination punctuated by heroic rebellions—most famously led by the Trưng Sisters (_Hai Bà Trưng_, AD 40) and Lady Triệu (_Bà Triệu_). General Ngô Quyền finally secured lasting independence in AD 938 by defeating the Southern Han fleet at the Battle of Bạch Đằng River using iron-tipped wooden stakes hidden beneath the high tide.
+- **Thousand Years of Chinese Rule & Independence** (111 BC – AD 938). Conquered by the [[Han Dinasty]] Dynasty, Vietnam endured over a millennium of Chinese imperial domination punctuated by heroic rebellions—most famously led by the Trưng Sisters (_Hai Bà Trưng_, AD 40) and Lady Triệu (_Bà Triệu_). General Ngô Quyền finally secured lasting independence in AD 938 by defeating the Southern Han fleet at the Battle of Bạch Đằng River using iron-tipped wooden stakes hidden beneath the high tide.
 
 - **Imperial Dynasties** (Đại Việt). Under the Lý, Trần, and Lê Dynasties, the kingdom of Đại Việt flourished as a regional power—notably repelling three massive Mongol invasions led by Kublai Khan in the 13th century under the brilliant commander Trần Hưng Đạo, and expanding southward (_Nam Tiến_) into the Champa and Mekong Delta regions.
 

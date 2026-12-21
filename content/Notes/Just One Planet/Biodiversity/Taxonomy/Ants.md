@@ -4,7 +4,7 @@ tags:
   - Pokémon
 ---
 
-Ant are [[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
+Ant are [[Insects]]
 
 family Formicidae.
 

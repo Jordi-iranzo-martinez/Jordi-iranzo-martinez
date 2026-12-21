@@ -10,4 +10,4 @@ Each side commands a General (Shuài / Jiàng), two Advisors (Shì), two Elephan
 
 The two Generals may never face each other directly along an open file without an intervening piece—a rule frequently used as an attacking weapon in endgames.
 
-Originating in China and standardized during the [[Song Dynasty]] (c. 11th century), Xiangqi shares a common ancestry with Indian [[chaturanga]], Western [[chess]], Japanese [[shogi]], and Korean [[janggi]], and symbolically commemorates the Chu–Han Contention (206–202 BC) on traditional boards engraved with Chǔ Hé, Hàn Jiè ("Chu River, Han Border"). (*[[Chu]], [[Han]]*)
+Originating in China and standardized during the [[Song Dynasty]] (c. 11th century), Xiangqi shares a common ancestry with Indian [[chaturanga]], Western [[chess]], Japanese [[shogi]], and Korean [[janggi]], and symbolically commemorates the Chu–Han Contention (206–202 BC) on traditional boards engraved with Chǔ Hé, Hàn Jiè ("Chu River, Han Border"). (*[[Chu]], [[Han Dinasty]]*)

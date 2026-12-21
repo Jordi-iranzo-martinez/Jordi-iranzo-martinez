@@ -4,6 +4,8 @@ tags:
 ---
 Los Amantes de Teruel (Isabel de Segura y Juan Diego de Marcilla) protagonizan la leyenda romántica medieval más célebre de España, ambientada en la ciudad aragonesa de [[Teruel]] a principios del siglo XIII (año 1217). 
 
+![[Los amantes de Teruel-1795882744735.webp]]
+
 Considerada la versión española (y anterior en el tiempo) de Romeo y Julieta, narra una historia de amor trágico que culmina con la muerte de ambos enamorados por amor.
 
 En el Teruel de principios del siglo XIII, Juan Diego de Marcilla (hijo segundón de una familia noble venida a menos) e Isabel de Segura (hija única de uno de los hombres más ricos de la ciudad) estaban profundamente enamorados.
@@ -23,5 +25,3 @@ Hoy sus restos descansan en el Mausoleo de los Amantes (anexo a la iglesia de Sa
 Cada mes de febrero, Teruel revive la leyenda con Las Bodas de Isabel de Segura, una fiesta de Interés Turístico Nacional en la que toda la ciudad se transforma en una villa medieval del siglo XIII con miles de vecinos caracterizados y representaciones teatrales al aire libre.
 
 La historia inspiró grandes obras del Siglo de Oro y del Romanticismo español, como la tragedia Los amantes de Teruel (1837) de Juan Eugenio Hartzenbusch, obras de Tirso de Molina y el famoso cuadro de Antonio Muñoz Degrain (1884, expuesto en el Museo del Prado).
-
-![[Los amantes de Teruel-1795882744735.webp]]

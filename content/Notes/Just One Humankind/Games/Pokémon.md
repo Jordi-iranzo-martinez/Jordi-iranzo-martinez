@@ -35,7 +35,7 @@
 - **Sharks & Rays:** Mantine, Mantyke, Carvanha, Sharpedo, Garchomp (hammerhead shark/jet).
 
 
-### [[Insects]], [[Arachnids]] & Other Invertebrates
+### [[Just One Life/Food/Insects]], [[Arachnids]] & Other Invertebrates
 
 - **Butterflies & Moths:** Caterpie, Metapod, Butterfree, Venonat, Venomoth, Wurmple, Silcoon, Beautifly, Cascoon, Dustox, Masquerain, Mothim, Volcarona, Scatterbug, Spewpa, Vivillon, Snom, Frosmoth, Slither Wing, Iron Moth.
 - **Beetles:** Pinsir, Heracross, Ledyba, Ledian, Volbeat, Illumise, Kricketot, Kricketune, Karrablast, Escavalier, Grubbin, Charjabug, Vikavolt, Blipbug, Dottler, Orbeetle, Rellor, Rabsca (dung beetle).

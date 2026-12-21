@@ -1,7 +1,7 @@
 
 Aphids (superfamily Aphidoidea), commonly known as greenflies or blackflies, are small, soft-bodied, sap-sucking insects that rank among the most destructive agricultural and garden pests worldwide.
 
-*[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects|Insects]]*
+*[[Insects|Insects]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/C0diDrYoGZs?si=3qWZ5w8FBZOUD6x3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Most aphids measure between 1 and 10 millimeters (0.04 to 0.4 inches) long and come in a wide range of colors—including green, yellow, black, brown, red, and white—often matching the plants they feed on.

@@ -7,7 +7,7 @@ tags:
 
 Alejandro III de Macedonia "Magno" (356 a.C - 323 a.C) fue un rey macedonio 
 
-[[Just One Humankind/Civilizations/Macedonians]]
+[[Just One Humankind/Civilizations/Macedonian Empire]]
 
 [[Persians]]
 

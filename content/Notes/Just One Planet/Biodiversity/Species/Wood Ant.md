@@ -6,4 +6,4 @@ tags:
 
 The Wood Ant (*Formica rufa*)
 
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects]]
+[[Insects]]

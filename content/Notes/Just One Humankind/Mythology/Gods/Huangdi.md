@@ -2,7 +2,7 @@
 tags:
   - Age_of_Mythology
 ---
-Huangdi (literally "Yellow Emperor") is a legendary sovereign, culture hero, and patron deity of [[Taoism]] in Chinese mythology and early historiography, traditionally revered as the founding ancestor of all [[Han]] Chinese civilization (who often call themselves "Descendants of Yan and Huang").
+Huangdi (literally "Yellow Emperor") is a legendary sovereign, culture hero, and patron deity of [[Taoism]] in Chinese mythology and early historiography, traditionally revered as the founding ancestor of all [[Han Dinasty]] Chinese civilization (who often call themselves "Descendants of Yan and Huang").
 
 According to traditional Chinese chronology (such as Sima Qian's Records of the Grand Historian), Huangdi ruled during the 27th century BC (c. 2697–2597 BC) as the first of the legendary Five Emperors (Wǔdì).
 

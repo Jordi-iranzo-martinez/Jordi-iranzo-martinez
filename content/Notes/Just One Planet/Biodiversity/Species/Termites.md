@@ -1,7 +1,7 @@
 
 Termites (infraorder Isoptera) are a group of eusocial insects that feed primarily on wood and other cellulose-rich materials.
 
-*[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Insects|Insects]]*
+*[[Insects|Insects]]*
 
 *Although they are sometimes called "white ants," they are not ants at all and are actually closely related to cockroaches.*
 
