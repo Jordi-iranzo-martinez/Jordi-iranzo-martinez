@@ -6,4 +6,4 @@ tags:
 
 The Wood Ant (*Formica rufa*)
 
-[[Insects]]
+[[Z/Insects]]

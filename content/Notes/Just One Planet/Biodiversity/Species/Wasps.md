@@ -1,7 +1,7 @@
 
 Wasps
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 
 

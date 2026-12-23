@@ -4,7 +4,7 @@ tags:
   - Green_Hell
 ---
 
-[[Insects]]
+[[Z/Insects]]
 
 worms
 

@@ -16,4 +16,4 @@ Tausret began constructing a royal tomb (KV14) as queen and expanded it into a f
 
 She commissioned a mortuary temple in western Thebes (now largely destroyed) and sponsored mining expeditions to the Sinai turquoise mines at Serabit el-Khadim.
 
-In Hellenistic historiography, the priest Manetho recorded her under the Greek name _Thuoris_—mistakenly identifying her as a male king—and linked her reign to the fall of Troy and Homer's Egyptian king Polybus ([[Iliad]])
+In Hellenistic historiography, the priest Manetho recorded her under the Greek name _Thuoris_—mistakenly identifying her as a male king—and linked her reign to the fall of Troy and Homer's Egyptian king Polybus ([[Web/content/Notes/Z/Iliad]])

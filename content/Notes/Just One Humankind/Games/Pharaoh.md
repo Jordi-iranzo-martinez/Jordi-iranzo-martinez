@@ -51,7 +51,7 @@ Players appease five major Egyptian deitiesâ€”Osiris, Ra, Ptah, Seth, and Bastâ€
 
 #### Cities: 
 
-- **Predynastic & Old Kingdom:** [[Nekhen]] (Hierakonpolis), [[Nubt]] (Naqada), [[Thinis]], [[Memphis|Memphis]], [[Saqqara]], [[Edfu]], [[Meidum]], [[Dahshur]], [[Giza]], [[Abusir]], [[Abu Gorab|Abu Ghurab]], [[Serabit el-Khadim]], [[Elephantine]] (Abu), [[Waset]]
+- **Predynastic & Old Kingdom:** [[Nekhen]] (Hierakonpolis), [[Nubt]] (Naqada), [[Thinis]], [[Z/Memphis|Memphis]], [[Saqqara]], [[Edfu]], [[Meidum]], [[Dahshur]], [[Giza]], [[Abusir]], [[Abu Gorab|Abu Ghurab]], [[Serabit el-Khadim]], [[Elephantine]] (Abu), [[Waset]]
 
 - **Middle Kingdom & Second Intermediate Period:** [[Itjtawy]], [[Beni Hasan]], [[Lahun|El-Lahun]], [[Buhen]], [[Semna (Nubia)|Semna]], [[Avaris]] (Hutwaret)
 
@@ -71,4 +71,4 @@ Players appease five major Egyptian deitiesâ€”Osiris, Ra, Ptah, Seth, and Bastâ€
 
 - **Mesopotamia & Persia:** [[Babylonians]], [[Assyrian Empire|Assyrians]], [[Achaemenid Persian Empire]]
 
-- **Mediterranean & Classical Powers:** [[Minoan Civilization|Minoans]], [[Mycenaean Greece|Mycenaeans]], [[Ancient Greece|Greeks]], [[Macedonians|Macedonians]], [[Romans]] (Republicans)
+- **Mediterranean & Classical Powers:** [[Minoan Civilization|Minoans]], [[Mycenaean Greece|Mycenaeans]], [[Ancient Greece|Greeks]], [[Macedonians|Macedonians]], [[Z/Romans]] (Republicans)

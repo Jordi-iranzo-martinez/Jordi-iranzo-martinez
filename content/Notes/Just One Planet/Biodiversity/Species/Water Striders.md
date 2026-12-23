@@ -6,4 +6,4 @@ tags:
 
 The Water Striders (family Gerridae)
 
-[[Insects]]
+[[Z/Insects]]

@@ -6,7 +6,7 @@ tags:
 
 The cicada
 
-[[Insects|Insects]] (family Cicadidae)
+[[Z/Insects|Insects]] (family Cicadidae)
 
 Nymphs (Cicadidae)
 

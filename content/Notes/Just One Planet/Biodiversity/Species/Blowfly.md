@@ -6,4 +6,4 @@ tags:
 
 Blowflie (*Lucilia sericata*)
 
-[[Insects]]
+[[Z/Insects]]

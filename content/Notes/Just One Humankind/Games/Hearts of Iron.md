@@ -38,7 +38,7 @@ While smaller countries without bespoke content use a shared Generic Focus Tree,
 
 - **Americas, Africa & Oceania**: [[Canada]], [[Mexico]], [[Brazil]], [[República Argentina]], [[Chile]], [[South Africa]], [[Ethiopia]], [[Australia]], [[New Zealand]].
 
-Over 200 additional tags—such as [[Ukraine]], [[Scotland]], [[Texas]], or [[Bavaria]]—can be liberated from existing empires or played via custom game rules.
+Over 200 additional tags—such as [[Ukraine 1]], [[Scotland]], [[Texas]], or [[Bavaria]]—can be liberated from existing empires or played via custom game rules.
 
 By conquering specific historical territories, certain countries can unite into super-states like the [[European Union]], [[Roman Empire]], [[Austria-Hungary]], or [[Byzantine Empire]].
 

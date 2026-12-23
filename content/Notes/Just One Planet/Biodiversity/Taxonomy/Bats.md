@@ -37,7 +37,7 @@ Most microbats navigate and hunt insects in total darkness using echolocation. T
 
 Diverse Diets and Ecological Importance
 
-- **Insectivores** (Pest Control). Around 70% of bat species eat insects. A single little brown bat can eat up to 1,000 mosquito-sized insects in an hour, saving farmers billions of dollars annually in crop protection and reducing insect-borne diseases. ([[Insects|Insects]])
+- **Insectivores** (Pest Control). Around 70% of bat species eat insects. A single little brown bat can eat up to 1,000 mosquito-sized insects in an hour, saving farmers billions of dollars annually in crop protection and reducing insect-borne diseases. ([[Z/Insects|Insects]])
 
 - **Frugivores** (Seed Dispersers). Fruit bats eat ripe fruit and disperse seeds across vast distances in flight, making them vital reforestation agents in tropical rainforests.
 

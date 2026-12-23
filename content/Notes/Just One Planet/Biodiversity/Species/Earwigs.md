@@ -1,7 +1,7 @@
 
 Earwigs 
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 
 

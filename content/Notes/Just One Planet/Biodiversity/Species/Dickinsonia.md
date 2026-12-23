@@ -19,7 +19,7 @@ It had no eyes, mouth, anus, skeleton, or digestive tract, growing continuously 
 
 During the Ediacaran Period, shallow seafloors were carpeted in thick, slimy mats of cyanobacteria and microbes. Dickinsonia rested directly atop these microbial mats, secreting digestive enzymes from its underside to absorb nutrients externally before slowly crawling to a fresh patch—leaving behind distinctive chains of trace footprints (Epibaion) in fossilized sandstone.
 
-First discovered in 1947 by Australian geologist Reg Sprigg in the Ediacara Hills of South [[Australia]]'s Flinders Ranges, it was named after Ben Dickinson, then Director of Mines for South Australia. Fossils have since been found in [[Russia]]'s White Sea, [[Ukraine]], [[China]], and [[Canada]].
+First discovered in 1947 by Australian geologist Reg Sprigg in the Ediacara Hills of South [[Australia]]'s Flinders Ranges, it was named after Ben Dickinson, then Director of Mines for South Australia. Fossils have since been found in [[Russia]]'s White Sea, [[Ukraine 1]], [[China]], and [[Canada]].
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/PGBf4Q2XWZo?si=xR1TU3KYBA5Tt2bA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

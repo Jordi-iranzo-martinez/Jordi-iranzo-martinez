@@ -11,7 +11,7 @@ Ragnarök (Old Norse for "Fate of the Gods" or "Twilight of the Gods") is the ca
 
 It encompasses a series of natural disasters, a colossal final battle between the Aesir gods and the forces of chaos, the death of major deities, the submersion of the earth in fire and water, and the eventual rebirth of a renewed world.
 
-The first sign of Ragnarök is the murder of Odin's beloved son [[Baldr]], orchestrated by the trickster god [[Loki]] using a mistletoe dart.
+The first sign of Ragnarök is the murder of Odin's beloved son [[Baldr 1]], orchestrated by the trickster god [[Loki]] using a mistletoe dart.
 
 - **Fimbulwinter (_Fimbulvetr_).** 
 Three consecutive, merciless winters strike with no summer in between, bringing biting winds, blinding snowstorms, famine, and global warfare in which brothers kill brothers and all moral bonds collapse.

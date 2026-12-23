@@ -6,7 +6,7 @@ tags:
 ---
 The Atlas moth (*Attacus atlas*) is one of the largest moths in the world, famous for its massive wingspan—which can reach up to 24–30 cm (9.5–12 inches)—and its curved forewing tips that closely resemble the heads of venomous snakes. 
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 Native to the tropical and subtropical forests of Southeast [[Asia]], it belongs to the giant silk moth family (Saturniidae).
 

@@ -1,5 +1,5 @@
 
-The Second Punic War (218–201 BC), also known as the Hannibalic War, was the monumental, seventeen-year conflict between the [[Roman Republic]] and the [[Carthaginian Empire]] for supremacy over the western Mediterranean. 
+The Second Punic War (218–201 BC), also known as the Hannibalic War, was the monumental, seventeen-year conflict between the [[Roman Republic 1]] and the [[Carthaginian Empire]] for supremacy over the western Mediterranean. 
 
 Marked by [[Hannibal Barca]]'s legendary alpine crossing into Italy, catastrophic Roman defeats at Trebia, Lake Trasimene, and Cannae, simultaneous multi-theater warfare across Iberia, Sicily, and Greece, and Scipio Africanus's decisive counter-invasion of North Africa, the war permanently shattered Carthage as a great power and established Rome as the undisputed hegemon of the Mediterranean world.
 
@@ -81,6 +81,6 @@ Under the Treaty of Zama (201 BC), Carthage was stripped of Iberia and all overs
 
 Controlling Italy, Sicily, Sardinia, Corsica, Iberia, and North African client states, Rome emerged as the unchallenged superpower of the western [[Mediterranean]]—rapidly turning eastward to conquer Macedonia, Greece, and Asia Minor within decades, before ultimately destroying [[Carthage]] completely in the Third Punic War (149–146 BC).
 
-Sixteen years of devastation in southern Italy ruined thousands of small family farms, accelerating the rise of vast slave-worked aristocratic estates (*latifundia*), mass urban migration to [[Rome]], and the bitter social and political crises that eventually toppled the [[Roman Republic]].
+Sixteen years of devastation in southern Italy ruined thousands of small family farms, accelerating the rise of vast slave-worked aristocratic estates (*latifundia*), mass urban migration to [[Rome]], and the bitter social and political crises that eventually toppled the [[Roman Republic 1]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/MZKcSWFYzBs?si=EmiN1MIchI_ixiDZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

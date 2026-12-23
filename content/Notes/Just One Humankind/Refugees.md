@@ -31,9 +31,9 @@ According to the UNHCR Global Trends Report (published in June 2026 covering dat
 
 - **Refugee Population**. 41.6 million people were refugees at the end of 2025 (including 35.6 million under UNHCR's mandate and 6 million Palestinian refugees under UNRWA), with children accounting for 39% of the total. Meanwhile, 68.7 million people remained internally displaced within their own borders.
 
-- **Origins**. Seven in ten refugees originated from just six countries—led by long-running crises in [[Afghanistan]], [[Syria]], [[Venezuela]], [[Ukraine]], [[Sudan]], and [[South Sudan]].
+- **Origins**. Seven in ten refugees originated from just six countries—led by long-running crises in [[Afghanistan]], [[Syria]], [[Venezuela]], [[Ukraine 1]], [[Sudan]], and [[South Sudan]].
 
-- **Host Countries**: Roughly 65% of refugees live in neighboring countries rather than distant wealthy nations, with major host countries including Colombia, [[Germany]], [[Turkey]], [[Uganda]], [[Iran]], [[Chad]], and [[Pakistan]].
+- **Host Countries**: Roughly 65% of refugees live in neighboring countries rather than distant wealthy nations, with major host countries including Colombia, [[Germany]], [[Turkey]], [[Uganda 1]], [[Iran]], [[Chad]], and [[Pakistan]].
 
 International agencies work toward three long-term ("durable") solutions for refugees: voluntary repatriation (returning home safely, which 4.4 million refugees did in 2025), local integration in the host country, or resettlement to a third country.
 

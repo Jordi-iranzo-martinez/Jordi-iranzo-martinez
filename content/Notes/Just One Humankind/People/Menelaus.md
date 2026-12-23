@@ -6,7 +6,7 @@ Menelaus most famously refers to the mythological king of Sparta and husband of 
 
 Born into the House of Atreus and younger brother of Mycenae's commander [[Agamemnon]], Menelaus became king of Sparta through marriage to Helen.
 
-Invoking the Oath of Tyndareus, Menelaus rallied Greek kings to recover Helen. In Homer's [[Iliad]], he is portrayed as a brave—if secondary—warrior who bests Paris in single combat before Aphrodite intervenes, fights fiercely over Patroclus's body, and later hides inside the Trojan Horse.
+Invoking the Oath of Tyndareus, Menelaus rallied Greek kings to recover Helen. In Homer's [[Web/content/Notes/Z/Iliad]], he is portrayed as a brave—if secondary—warrior who bests Paris in single combat before Aphrodite intervenes, fights fiercely over Patroclus's body, and later hides inside the Trojan Horse.
 
 Storms and delays diverted him to Egypt (where some traditions, like Euripides' Helen, say the real Helen had waited safely while a phantom went to Troy). In the Odyssey, he hosts Telemachus in Sparta and is prophesied a place in Elysium as Zeus's son-in-law.
 

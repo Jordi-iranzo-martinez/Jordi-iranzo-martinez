@@ -5,7 +5,7 @@ tags:
 ---
 Bagworm moths (family Psychidae) are a widespread group of lepidopterans whose caterpillars construct intricate, portable protective cases out of silk and natural debris. 
 
-*[[Insects|Insects]]*
+*[[Z/Insects|Insects]]*
 
 Named after these distinctive "bags," the family contains roughly 1,350 known species found worldwide.
 

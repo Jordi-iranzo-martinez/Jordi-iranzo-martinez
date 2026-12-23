@@ -37,7 +37,7 @@ In Cossacks: European Wars (including its expansions The Art of War and Back to 
 - [[Sweden]]
 - [[Switzerland]] (Back to War)
 - [[Turkey]]
-- [[Ukraine]]
+- [[Ukraine 1]]
 - [[Venice]]
 
 #### Cossacks II: Napoleonic Wars & Battle for Europe** (9 Nations Total)
@@ -50,7 +50,7 @@ In Cossacks: European Wars (including its expansions The Art of War and Back to 
 
 #### Cossacks 3 (21 Nations Total)
 
-- **Base Game** (12): [[Algeria]], [[Austria]], [[England]], [[France]], [[Poland]], [[Prussia]], [[Russia]], [[Spain]], [[Sweden]], [[Turkey]], [[Ukraine]], [[Venice]]
+- **Base Game** (12): [[Algeria]], [[Austria]], [[England]], [[France]], [[Poland]], [[Prussia]], [[Russia]], [[Spain]], [[Sweden]], [[Turkey]], [[Ukraine 1]], [[Venice]]
 
 - **Days of Brilliance DLC** (+2): [[Denmark]], [[Netherlands]]
 

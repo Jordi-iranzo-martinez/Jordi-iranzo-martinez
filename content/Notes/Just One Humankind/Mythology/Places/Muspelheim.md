@@ -3,7 +3,7 @@ tags:
   - God_of_War
   - Marvel
 ---
-Muspelheim (Old Norse: Múspellsheimr, also called Muspell) is the primordial realm of fire, heat, and blinding light in [[Norse]] mythology. 
+Muspelheim (Old Norse: Múspellsheimr, also called Muspell) is the primordial realm of fire, heat, and blinding light in [[Norse 1]] mythology. 
 
 Situated in the far south of the Norse cosmos, it is one of the Nine Worlds and one of the two primordial realms—alongside the icy realm of Niflheim—that existed before the creation of the world.
 

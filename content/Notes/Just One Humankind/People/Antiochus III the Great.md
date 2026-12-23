@@ -4,9 +4,9 @@ tags:
   - Age_of_Empires_II
   - Imperator_Rome
 ---
-Antiochus III the Great (241–187 BCE) was the sixth ruler of the Hellenistic [[Seleucid Empire]], reigning from 223 to 187 BCE. 
+Antiochus III the Great (241–187 BCE) was the sixth ruler of the Hellenistic [[Seleucid Empire 1]], reigning from 223 to 187 BCE. 
 
-Inheriting a fracturing realm at age 18, he restored Seleucid power across Asia through relentless military campaigns—earning the title "Megas" ("the Great")—before overextending into Greece and suffering a decisive defeat against the rising [[Romans]].
+Inheriting a fracturing realm at age 18, he restored Seleucid power across Asia through relentless military campaigns—earning the title "Megas" ("the Great")—before overextending into Greece and suffering a decisive defeat against the rising [[Z/Romans]].
 
 Emulating Alexander the Great, Antiochus launched a massive eastern expedition (Anabasis) to reassert control over breakaway territories. He forced the Parthians into submission, besieged Bactra (the capital of the Greco-Bactrian Kingdom) for two years before recognizing King Euthydemus I as a nominal vassal, and crossed the Hindu Kush to renew alliances and acquire war elephants in northwestern [[India]] (212–205 BCE).
 

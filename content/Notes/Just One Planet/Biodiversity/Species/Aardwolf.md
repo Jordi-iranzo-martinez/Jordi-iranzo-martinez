@@ -21,4 +21,4 @@ Aardwolves sleep in underground burrows during the day (often abandoned aardvark
 
 While they forage individually, adult aardwolves form monogamous breeding pairs that share and scent-mark a defined territory together, cooperating to raise their pups.
 
-They live in two distinct, separated populations across open, treeless plains and savannas: one in Southern Africa ([[South Africa]], [[Namibia]], [[Botswana]], [[Zimbabwe]]) and another in Eastern Africa ([[Tanzania]], [[Kenya]], [[Uganda]], [[Ethiopia]], [[Somalia]]).
+They live in two distinct, separated populations across open, treeless plains and savannas: one in Southern Africa ([[South Africa]], [[Namibia]], [[Botswana]], [[Zimbabwe]]) and another in Eastern Africa ([[Tanzania]], [[Kenya]], [[Uganda 1]], [[Ethiopia]], [[Somalia]]).

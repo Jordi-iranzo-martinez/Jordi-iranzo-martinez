@@ -6,7 +6,7 @@ tags:
 
 The Sacred Scarab (*Scarabaeus sacer*)
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 Ancient Egyptian Symbolism
 

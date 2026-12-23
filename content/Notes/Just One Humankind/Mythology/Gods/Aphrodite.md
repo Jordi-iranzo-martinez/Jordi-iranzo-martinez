@@ -11,7 +11,7 @@ Aphrodite is the ancient Greek Olympian goddess of love, beauty, pleasure, and p
 
  According to Hesiod's *[[Theogony]]*, Aphrodite emerged fully grown from the sea foam (aphros) generated when [[Chronos]] severed [[Uranus]]'s genitals and cast them into the ocean near Cyprus.
 
-In Homer's [[Iliad]], she is described instead as the daughter of Zeus and the Titaness Dione.
+In Homer's [[Web/content/Notes/Z/Iliad]], she is described instead as the daughter of Zeus and the Titaness Dione.
 
 Modern scholars trace her cult and iconography to earlier West Asian love-and-war goddesses, particularly the Phoenician [[Astarte]] and Mesopotamian [[Ishtar]].
 

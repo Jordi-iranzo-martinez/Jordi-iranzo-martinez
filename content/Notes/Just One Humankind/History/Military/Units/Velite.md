@@ -1,5 +1,5 @@
 
-Velites (Latin: *velites*, singular *veles*) were the light-infantry skirmishers of the [[Roman Republic]]an manipular legion, operating primarily from the [[Second Punic War]] (218–201 BC) until the Marian reforms at the end of the 2nd century BC. 
+Velites (Latin: *velites*, singular *veles*) were the light-infantry skirmishers of the [[Roman Republic 1]]an manipular legion, operating primarily from the [[Second Punic War]] (218–201 BC) until the Marian reforms at the end of the 2nd century BC. 
 
 Recruited from [[Rome]]'s youngest and poorest property-owning citizens, they screened the heavy infantry lines, disrupted enemy formations with javelin volleys, and countered war elephants before withdrawing through the legion's gaps.
 
@@ -47,5 +47,5 @@ Famous engagements include:
 
 By the late 2nd century BC, declining small-farmer recruitment forced Roman general [[Gaius Marius]] (c. 107 BC) to abolish property qualifications and standardize equipment across the legion. 
 
-The Marian reforms eliminated the socio-economic class divisions of velites, hastati, principes, and triarii, turning all Roman citizen soldiers into uniformly equipped heavy [[legionaries]]—while delegating light skirmishing and missile roles to non-citizen auxiliaries (*auxilia*), such as [[Balearic slingers]] and [[Cretan archers]].
+The Marian reforms eliminated the socio-economic class divisions of velites, hastati, principes, and triarii, turning all Roman citizen soldiers into uniformly equipped heavy [[Legionaries]]—while delegating light skirmishing and missile roles to non-citizen auxiliaries (*auxilia*), such as [[Balearic slingers]] and [[Cretan archers]].
 

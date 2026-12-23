@@ -3,7 +3,7 @@ The Australian walking stick (Extatosoma tiaratum — also known as the giant pr
 
 Renowned for its leaf-like body flaps, defensive scorpion posture, and unusual life cycle involving ants, it is one of the most popular stick insects kept in zoos and terrariums worldwide.
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/80vOSPvlz_Y?si=3oeQjPuA6iA7CBgf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Females are bulky, flightless, and reach up to 20 cm (8 inches) long, covered in thorn-like spines and broad, leaf-shaped leg flanges. Males are much slimmer, measure around 11 cm (4.3 inches), and possess long wings capable of sustained flight.

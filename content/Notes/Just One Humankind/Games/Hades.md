@@ -23,7 +23,7 @@ Hades is a critically acclaimed 2020 roguelike action role-playing video game de
 
 - **First Game**: [[Achilles]], [[Patroclus]], [[Orpheus]], [[Eurydice]], [[Sisyphus]], and [[Theseus]].
 
-- **Added in Hades II**: [[Odysseus]], [[Heracles]], [[Icarus]], [[Circe]], [[Medea]], [[Arachne]], [[Narcissus]], and [[Echo]].
+- **Added in Hades II**: [[Odysseus]], [[Web/content/Notes/Z/Heracles]], [[Icarus]], [[Circe]], [[Medea]], [[Arachne]], [[Narcissus]], and [[Echo]].
 
 
 ### Mythological Monsters, Bosses & Companions

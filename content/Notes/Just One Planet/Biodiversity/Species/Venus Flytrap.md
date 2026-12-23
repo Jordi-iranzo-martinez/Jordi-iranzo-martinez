@@ -17,7 +17,7 @@ They thrive in wet, acidic soils composed mostly of peat moss and sand. These so
 
 
 
-[[Insects|Insects]] such a [[Ants]], [[Beetles]], [[Field crickets]]... but alo [[Flie]], [[Web/content/Notes/Just One Planet/Biodiversity/Species/Mosquito]], [[Wasps]], and even [[Arachnids]] like spiders
+[[Z/Insects|Insects]] such a [[Ants]], [[Beetles]], [[Field crickets]]... but alo [[Flie]], [[Web/content/Notes/Just One Planet/Biodiversity/Species/Mosquito]], [[Wasps]], and even [[Arachnids]] like spiders
 
 
 

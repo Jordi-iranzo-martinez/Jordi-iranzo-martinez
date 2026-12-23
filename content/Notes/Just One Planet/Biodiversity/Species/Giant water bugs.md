@@ -1,7 +1,7 @@
 
 Giant water bugs
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 
 

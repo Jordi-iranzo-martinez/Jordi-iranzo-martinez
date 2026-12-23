@@ -1,4 +1,4 @@
 
 Flie
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]

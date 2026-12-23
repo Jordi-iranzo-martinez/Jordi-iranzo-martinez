@@ -1,7 +1,7 @@
 
 A wormlion is the predatory larva of a slender, long-legged true fly in the family Vermileonidae (order Diptera). 
 
-*[[Insects|Insects]]*
+*[[Z/Insects|Insects]]*
 
 Wormlion larvae dig conical pit traps in fine sand or dust to ambush ants and other small crawling insects—independently evolving the exact same hunting strategy as the unrelated antlion (a lacewing larva).
 

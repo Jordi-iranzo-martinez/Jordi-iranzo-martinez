@@ -6,4 +6,4 @@ tags:
 
 The machaca (*Fulgora laternaria*)
 
-[[Insects]]
+[[Z/Insects]]

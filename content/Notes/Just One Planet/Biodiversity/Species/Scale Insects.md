@@ -7,5 +7,5 @@ tags:
 
 Scale Insects (_Coccidae_)
 
-[[Insects]]
+[[Z/Insects]]
 

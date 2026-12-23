@@ -12,6 +12,6 @@ Played with flat, pointed wooden tiles oriented toward the opponent rather than 
 
 Reaching the last three ranks of the board allows most pieces to flip over and promote into stronger ranks—including Dragon King (Promoted Rook) and Dragon Horse (Promoted Bishop).
 
-Descending from Indian [[chaturanga]] via [[China]] and Southeast [[Asia]], Shogi evolved in [[Heian-period Japan]] (11th–12th century) and reached its modern 9×9 ruleset—including the drop rule, likely inspired by 15th-century Japanese mercenary warfare—in the 16th century, receiving official state patronage under the [[Tokugawa shogunate]].
+Descending from Indian [[chaturanga]] via [[China]] and Southeast [[Asia]], Shogi evolved in [[Heian-period Japan]] (11th–12th century) and reached its modern 9×9 ruleset—including the drop rule, likely inspired by 15th-century Japanese mercenary warfare—in the 16th century, receiving official state patronage under the [[Tokugawa Shogunate 1]].
 
 Because the drop rule dramatically increases game-tree complexity over Western chess, Shogi long resisted brute-force engines until the 2010s, culminating in DeepMind's AlphaZero (2017) and open-source NNUE engines such as YaneuraOu.

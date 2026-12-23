@@ -6,5 +6,5 @@ tags:
 
 Migratory locust (*Locusta migratoria*)
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 

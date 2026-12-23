@@ -5,7 +5,7 @@ tags:
 
 Beetles 
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 
 

@@ -6,7 +6,7 @@ tags:
 
 The Camel Cricket (family Rhaphidophoridae)
 
-[[Insects|Insects]]
+[[Z/Insects|Insects]]
 
 
 
