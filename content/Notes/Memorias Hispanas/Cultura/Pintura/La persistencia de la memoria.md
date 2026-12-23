@@ -4,7 +4,7 @@ tags:
 ---
 ![[Web/content/Visual/Pasted image 20260821002359.png]]
 
-La persistencia de la memoria (1931) es la obra más famosa del pintor surrealista español [[Salvador Dalí]] y uno de los iconos más reconocibles del arte del siglo XX.
+La persistencia de la memoria (1931) es la obra más famosa del pintor surrealista español [[Web/content/Notes/Memorias Hispanas/Personas/Salvador Dalí]] y uno de los iconos más reconocibles del arte del siglo XX.
 
 Tres relojes de bolsillo aparecen deformados y derritiéndose sobre una rama seca, un bloque rectangular y una extraña criatura en el centro.
 
