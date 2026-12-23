@@ -33,7 +33,7 @@ Available exclusively on PC (Windows) via Steam, with previously planned macOS a
 
 - **[[Amphibians]]**: [[Habrosaurus]]
 
-- **[[Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes|Fishes]]**: [[Lepisosteus]], [[Melvius]]
+- **[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes|Fishes]]**: [[Lepisosteus]], [[Melvius]]
 
 - **[[Crustaceans]]**: [[Casterolimulus]]
 
