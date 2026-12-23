@@ -7,7 +7,7 @@ tags:
 
 The Koala (*Phascolarctos cinereus*) 
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 [[Australia]]
 

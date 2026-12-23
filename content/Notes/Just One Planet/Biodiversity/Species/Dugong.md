@@ -9,7 +9,7 @@ The dugong (*Dugong dugon*) is a medium-sized, strictly herbivorous marine mamma
 
 Often called a "sea cow," it is the only living member of the family Dugongidae and one of just four surviving species in the order Sirenia (alongside three species of manatees).
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YProaycNpHE?si=IwLK8oylkYy3G57p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

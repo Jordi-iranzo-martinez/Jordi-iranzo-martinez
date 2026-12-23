@@ -13,6 +13,6 @@ by Rouran invaders
 
 [[China]]
 
-[[Han Dinasty]]
+[[Hans]]
 
 

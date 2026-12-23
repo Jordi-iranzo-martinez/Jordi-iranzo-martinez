@@ -13,7 +13,7 @@ The woolly mammoth (*Mammuthus primigenius*) is an extinct species of Ice Age el
 
 Closely related to modern Asian elephants (sharing more than 99% of their DNA), woolly mammoths are among the best-understood prehistoric animals thanks to frozen carcasses preserved in Arctic permafrost and depictions in Paleolithic cave art.
 
-[[Cenozoic]] [[Mammalia]]
+[[Cenozoic]] [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 Roughly comparable in height to modern African elephants, males reached 2.7 to 3.4 meters (9 to 11 feet) at the shoulder and weighed up to 6 metric tons. They had a high, domed skull, a sloping back, and a fatty hump behind the neck for energy storage.
 

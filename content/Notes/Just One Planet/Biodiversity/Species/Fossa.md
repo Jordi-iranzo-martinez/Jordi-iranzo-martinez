@@ -6,7 +6,7 @@ tags:
 
 The Fossa (*Cryptoprocta ferox*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 [[Ring-tailed lemur]]
 

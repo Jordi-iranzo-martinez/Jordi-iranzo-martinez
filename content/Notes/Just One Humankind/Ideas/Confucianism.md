@@ -1,7 +1,7 @@
 
 
 
-[[Han Dinasty]]
+[[Hans]]
 
 
-[[Han Dinasty]]
+[[Hans]]

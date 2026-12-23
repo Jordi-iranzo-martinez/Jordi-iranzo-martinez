@@ -8,4 +8,4 @@ tags:
 
 The Atlantic Blue Crab (*Callinectes sapidus*)
 
-[[Crustacea]]
+[[Crustaceans]]

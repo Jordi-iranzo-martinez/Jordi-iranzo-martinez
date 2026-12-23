@@ -1,5 +1,5 @@
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 They are the only mammals capable of true, sustained flight, and they represent roughly 20% of all classified mammal species on Earth.
 

@@ -8,7 +8,7 @@ Mantis shrimp (stomatopods) are aggressive marine crustaceans famous for having 
 
 *Despite their name, they are neither true shrimp nor praying mantises, having evolved independently for roughly 400 million years.*
 
-[[Crustacea]]
+[[Crustaceans]]
 
 Mantis shrimp are categorized into two groups based on the specialized second pair of raptorial appendages tucked beneath their bodies:
 

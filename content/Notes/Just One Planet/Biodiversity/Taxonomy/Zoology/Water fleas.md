@@ -1,7 +1,7 @@
 
 Water fleas (order Cladocera, most famously the genus *Daphnia*) are tiny, planktonic freshwater crustaceans—not insects—named for their jerky, hopping swimming motion. 
 
-*[[Crustacea]]*
+*[[Crustaceans]]*
 
 Measuring roughly 0.2 to 6 mm long, they are a cornerstone of freshwater food webs and one of the most widely studied organisms in biology and environmental science
 

@@ -1,5 +1,12 @@
 
+The Armenian genocide was the systematic deportation, forced assimilation, and mass murder of Ottoman Armenians by the government of the [[Ottoman Empire]] during [[World War I]]—centered in 1915–1917, with continuing expulsions and violence through the collapse of the empire and the [[Turkish War of Independence]] up to 1923.
 
+Orchestrated by the ruling Committee of Union and Progress (the "Young Turks")—notably Talaat Pasha, Enver Pasha, and Djemal Pasha—the campaign began in earnest on April 24, 1915, with the arrest and deportation of hundreds of Armenian intellectuals and community leaders in Constantinople. Wartime paranoia following the Ottoman defeat at Sarıkamış and Pan-Turkist state-building goals fueled the policy.
 
+Under deportation laws, hundreds of thousands of Armenians were driven on death marches toward the Syrian desert amid starvation, dehydration, disease, and paramilitary attacks, while conscripted men were disarmed and killed or worked to death. Most scholarly estimates place the death toll between 600,000 and 1.5 million (with roughly 100,000–200,000 women and children forcibly converted or absorbed into Muslim households).
+
+Armenian homes, businesses, and land were confiscated and redistributed, erasing centuries of Armenian presence in eastern Anatolia. Postwar Ottoman courts-martial convicted key leaders in absentia, though most fled abroad (and Talaat was assassinated in Berlin in 1921 under Operation Nemesis).
+
+Mainstream international historians and dozens of governments (including the United States) recognize the events as genocide, whereas the government of Turkey rejects the "genocide" label and characterizes the deportations as wartime security measures. Spain's national government has not officially recognized it as genocide, though several Spanish provinces and municipalities have adopted recognition motions.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/DXgrI8GlUB8?si=eKYzVCBKC794zwyt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

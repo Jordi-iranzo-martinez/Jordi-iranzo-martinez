@@ -6,4 +6,4 @@ tags:
 
 The Père David's deer (*Elaphurus davidianus*)
 
-[[Mammals|Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]

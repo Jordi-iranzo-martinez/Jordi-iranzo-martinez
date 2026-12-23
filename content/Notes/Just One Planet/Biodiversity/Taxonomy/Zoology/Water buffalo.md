@@ -7,4 +7,4 @@ tags:
 
 The Water buffalo (*Bubalus bubalis*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

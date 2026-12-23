@@ -9,7 +9,7 @@ tags:
 
 Famous for its remarkably long, saber-toothed canines and narrow snout, it gained widespread pop-culture fame upon its description in 2011 for its uncanny resemblance to Scrat, the fictional "saber-toothed squirrel" from the Ice Age films.
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 Measuring only about 10 to 15 centimeters (4 to 6 inches) in body length with a skull roughly 27 millimeters long, Cronopio was a tiny, nocturnal creature.
 

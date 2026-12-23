@@ -2,7 +2,7 @@
 Flying foxes
 
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 [[Australia]]
 

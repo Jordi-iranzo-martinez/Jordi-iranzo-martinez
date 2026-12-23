@@ -4,5 +4,5 @@ tags:
   - Pokémon
 ---
 
-Sea lice (Cirolanidae) are isopods ([[Crustacea]])
+Sea lice (Cirolanidae) are isopods ([[Crustaceans]])
 

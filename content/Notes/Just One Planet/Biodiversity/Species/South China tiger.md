@@ -6,4 +6,4 @@ tags:
 
 The South China tiger (*Panthera tigris amoyensis*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]

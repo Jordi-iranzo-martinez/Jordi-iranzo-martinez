@@ -4,7 +4,7 @@ tags:
 ---
 
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 
 Rhinos (family Rhinocerotidae) are massive megaherbivores easily recognized by their prominent horns and thick, armor-like ski They are among the largest remaining land mammals, but today, they face a severe survival crisis.

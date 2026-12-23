@@ -5,7 +5,7 @@ direction: Daniel Rasmussen
 year: "2024"
 ---
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 
 

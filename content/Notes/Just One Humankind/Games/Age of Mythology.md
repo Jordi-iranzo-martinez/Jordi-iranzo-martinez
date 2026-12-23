@@ -18,7 +18,7 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 #### Gods
 
-- **[[Greeks]]**: [[Zeus]], [[Hades]], [[Poseidon]], [[Demeter]]; [[Athena]], [[Hermes]], [[Ares]], [[Apollo]], [[Dionysus]], [[Aphrodite]], [[Hephaestus]], [[Hera]], [[Artemis]], [[Persephone]], [[Hestia]], [[Pan]]
+- **[[Greeks]]**: [[Zeus]], [[Just One Humankind/Games/Hades]], [[Poseidon]], [[Demeter]]; [[Athena]], [[Hermes]], [[Ares]], [[Apollo]], [[Dionysus]], [[Aphrodite]], [[Hephaestus]], [[Hera]], [[Artemis]], [[Persephone]], [[Hestia]], [[Pan]]
 
 - **[[Egyptians]]**: [[Ra]], [[Isis]], [[Seth]]; [[Bast]], [[Ptah]], [[Anubis]], [[Hathor]], [[Sekhmet]], [[Nephthys]], [[Thoth]], [[Osiris]], [[Horus]]
 
@@ -51,7 +51,7 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 ### Creatures
 
-- **[[Greeks]]**:  [[Centaurs]], [[Cyclops]], [[Minotaur]], [[Lykaon]], [[Manticore]], [[Hydra]], [[Nemean Lion]], [[Hamadryad]], [[Chimera]], [[Sirens]], [[Colossus]], [[Medusa]], [[Scylla]], [[Carcinos]], and [[Pegasus]].
+- **[[Greeks]]**:  [[Centaurs]], [[Cyclops]], [[Minotaur]], [[Lykaon]], [[Manticore]], [[Lernaean Hydra]], [[Nemean Lion]], [[Hamadryad]], [[Chimera]], [[Sirens]], [[Colossus]], [[Medusa]], [[Scylla]], [[Carcinos]], and [[Pegasus]].
 
 - **[[Egyptians]]**: [[Sphinx]], [[Scorpion Man]], [[Phoenix]], [[Roc]], [[Leviathan]]
 

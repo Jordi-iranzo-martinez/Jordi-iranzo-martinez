@@ -1,0 +1,11 @@
+
+The Daylamite Guards (also spelled Dailamites) were elite close-combat infantrymen from the mountainous Daylam region of northern Iran (south of the Caspian Sea), renowned from late antiquity through the medieval Islamic era as royal bodyguards and shock troops for the [[Sasanian Empire]], the [[Abbasid Caliphate]], and the [[Buyid Dynasty]].
+
+Hailing from rugged, unconquered highlands, Daylamite mountaineers served as prized mercenaries and household guards under Sasanian rulers such as Khosrow II (who maintained a 4,000-strong Daylamite guard detachment). Contemporary Byzantine historians like Procopius and Agathias noted their ferocity in close quarters, comparing their discipline and heavy-infantry capability to Roman legionaries.
+
+Fighting almost exclusively on foot, Daylamites carried large, brightly painted shields (*turs*), swords, battle-axes (*tabarzin*), and two or three short, double-pronged javelins (*zhūpīn* / *mizrāq*) that could be either hurled or thrust. In battle, they advanced in a tight, unbroken shield wall, throwing javelins to disrupt enemy ranks before closing in with axes and swords.
+
+After resisting the initial Arab conquest longer than most of Iran, many Daylamites entered service as elite palace guards for the Abbasid Caliphate in Baghdad alongside Turkic slave-soldiers (ghulāms). In the 930s and 940s, Daylamite warlords—most notably the Buyid dynasty—seized control of western Iran and Iraq, ruling as de facto overlords of the Abbasid caliphs until the arrival of the Seljuk Turks in the mid-11th century.
+
+Even after the fall of the Buyids, Daylamite infantry contingents continued to serve as valued specialists in siege warfare and rough terrain for the Ghaznavids, Fatimids, and Seljuks.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/el3g4dIiOeo?si=b4kOL-RTHuxyKJS2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

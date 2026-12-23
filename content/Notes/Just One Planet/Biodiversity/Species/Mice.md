@@ -5,5 +5,5 @@ tags:
 
 
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 

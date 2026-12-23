@@ -3,7 +3,7 @@ tags:
   - Flags_and_Shields
 ---
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 
 

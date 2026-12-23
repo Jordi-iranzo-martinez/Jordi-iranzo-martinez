@@ -5,7 +5,7 @@ tags:
 
 European bison (*Bison bonasus*), also known as the wisent or żubr, is the heaviest surviving wild land mammal in Europe and one of conservation's greatest comeback stories.
 
-[[Mammalia|Mammalia]], [[Europe]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]], [[Europe]]
 
 Adult males (bulls) typically weigh between 600 and 1,000 kg (1,300–2,200 lbs) and stand nearly 2 meters (6.5 feet) tall at the shoulder.
 

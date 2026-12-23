@@ -7,7 +7,7 @@ tags:
 
 The Giant Panda (*Ailuropoda melanoleuca*) is a world-famous bear species native to the mountain ranges of central [[China]], primarily in the Sichuan, Shaanxi, and Gansu provinces
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 Bamboo makes up over 99% of a giant panda's daily diet. An adult panda must spend up to 12 to 16 hours a day eating to meet its nutritional needs.
 

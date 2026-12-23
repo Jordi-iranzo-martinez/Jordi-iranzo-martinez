@@ -1,5 +1,5 @@
 
-Hades is a critically acclaimed 2020 roguelike action role-playing video game developed and published by Supergiant Games, in which players control [[Zagreus]], the rebellious son of [[Hades]], as he fights his way out of the Greek Underworld.
+Hades is a critically acclaimed 2020 roguelike action role-playing video game developed and published by Supergiant Games, in which players control [[Zagreus]], the rebellious son of [[Just One Humankind/Games/Hades]], as he fights his way out of the Greek Underworld.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/91t0ha9x0AE?si=c73eqfgqu_0fHtvF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -11,7 +11,7 @@ Hades is a critically acclaimed 2020 roguelike action role-playing video game de
 
 ### Chthonic Gods, Primordials & Titans
 
-- **Underworld Royals & Protagonists**: [[Hades]], [[Persephone]], [[Zagreus]], and [[Melinoë]] (Hades II).
+- **Underworld Royals & Protagonists**: [[Just One Humankind/Games/Hades]], [[Persephone]], [[Zagreus]], and [[Melinoë]] (Hades II).
 
 - **Primordial & Night Deities**: [[Chaos]] (primordial creator), [[Nyx]], [[Thanatos]], [[Hypnos]] (Sleep), [[Charon]], [[Moros]] (Doom, Hades II), [[Nemesis]] (Hades II), [[Eris]] (Hades II), and The Fates ([[Clotho]], [[Lachesis]], and [[Atropos]]).
 
@@ -28,7 +28,7 @@ Hades is a critically acclaimed 2020 roguelike action role-playing video game de
 
 ### Mythological Monsters, Bosses & Companions
 
-- **Major Bosses & Beasts**: [[Cerberus]], Lernaean Bone [[Hydra]] ("Lernie"), [[Asterius]] (the Minotaur of Elysium), [[Polyphemus]] (Hades II), [[Scylla]] and the [[Sirens]] (Hades II), [[Charybdis]] (Hades II), [[Erymanthian Boar]] (Hades II), [[Talos]] (Hades II), and [[Typhon]] (Hades II).
+- **Major Bosses & Beasts**: [[Cerberus]], Lernaean Bone [[Lernaean Hydra]] ("Lernie"), [[Asterius]] (the Minotaur of Elysium), [[Polyphemus]] (Hades II), [[Scylla]] and the [[Sirens]] (Hades II), [[Charybdis]] (Hades II), [[Erymanthian Boar]] (Hades II), [[Talos]] (Hades II), and [[Typhon]] (Hades II).
 
 - **Animal Familiars** (Hades II): Frinos (toad), Toula (cat), Raki (raven), Hecuba (hound), and Gale (polecat).
 

@@ -9,3 +9,6 @@ Louisiana Voodoo (New Orleans Voodoo) is an adaptation evolved in United States 
  
 *In traditional Haitian Vodou, sticking pins into dolls to cause harm is not a standard practice. This concept was heavily sensationalized by Hollywood and actually stems from European folk magic and American Hoodoo (a separate system of folk magic), rather than the formal Voodoo religion.*
 
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/wh9jd8qghtY?si=VOYCDoXZYB1RZ9cd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -11,7 +11,7 @@ Renowned for its fertile plains, mineral wealth, and strategic position along ea
 
 Absorbed into the Persian Empire by [[Cyrus II the Great]] a an Achaemenid Satrapy (c. 540–330 BCE), Bactria served as a vital eastern province centered on its capital, Bactra (modern Balkh, Afghanistan). It was also an early stronghold of [[Zoroastrianism]].
 
-*[[Persians]], [[Achaemenid Empire]]*
+*[[Persians]], [[Achaemenid Persian Empire]]*
 
 After the conquet by [[Just One Humankind/Civilizations/Macedonian Empire]] under [[Alexander the Great]] (329–327 BCE), he faced fierce guerrilla resistance in Bactria and neighboring Sogdiana. To secure the region, he founded several Greek garrison cities (including Alexandria on the Oxus, identified with Ai-Khanoum) and married Roxana, a Bactrian noblewoman.
 

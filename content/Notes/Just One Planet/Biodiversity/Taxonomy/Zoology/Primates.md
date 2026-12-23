@@ -1,5 +1,5 @@
 
-Primates [[Mammalia]]
+Primates [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 
 

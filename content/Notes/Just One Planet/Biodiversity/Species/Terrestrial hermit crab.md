@@ -5,7 +5,7 @@ tags:
   - Pixar
 ---
 
-The terrestrial hermit crab (family Coenobitidae) is an amphibious [[Crustacea]]n that lives its adult life on land but remains biologically tethered to the sea. 
+The terrestrial hermit crab (family Coenobitidae) is an amphibious [[Crustaceans]]n that lives its adult life on land but remains biologically tethered to the sea. 
 
 Found along tropical coastlines worldwide, these highly social scavengers are famous for their unique lifestyle of reclaiming abandoned snail shells to protect their soft, vulnerable bodies.
 

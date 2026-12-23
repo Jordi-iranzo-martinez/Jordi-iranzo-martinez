@@ -7,7 +7,7 @@ tags:
 
 The yak (Bos grunniens for the domestic form, and Bos mutus for the wild form) is a large, long-haired bovine native to the high-altitude plateaus and mountain ranges of Central [[Asia]], primarily the Tibetan Plateau and the Himalayas. Essential to high-altitude human survival for millennia, it is uniquely adapted to freezing temperatures and thin, oxygen-poor air.
 
-*[[Tibet]], [[Himalayas]], [[Mammalia]]*
+*[[Tibet]], [[Himalayas]], [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 Wild yaks are massive, standing up to 2 to 2.2 meters (6.5 to 7.2 feet) tall at the shoulder and weighing up to 1,000 kg (2,200 lbs), whereas domestic yaks are noticeably smaller (typically 350 to 580 kg) and display varied coat colors (black, brown, white, or piebald).
 

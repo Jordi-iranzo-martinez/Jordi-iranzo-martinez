@@ -65,7 +65,7 @@ Age of Empires is a landmark historical real-time strategy (RTS) video game seri
 
 - **The Conquerors:** [[Attila the Hun]], [[El Cid]], [[Moctezuma II|Montezuma]], plus Battles of the Conquerors protagonists ([[Eric the Red]], [[Henry V of England]], [[Yi Sun-sin]], [[Minamoto no Yoritomo]], [[Charles Martel]], [[William the Conqueror]], [[Vasco da Gama]])
 
-- **The Forgotten:** [[Alaric I]], [[Francesco I Sforza]], [[Vlad the Impaler|Vlad Dracula]], [[bari]] (Byzantine family saga in Bari), [[Prithviraj Chauhan]], [[Pachacuti]], plus Battles of the Forgotten protagonists ([[Alexander Nevsky]], [[Stephen III of Moldavia|Stephen the Great]], [[Khosrow I]], [[Chandra Gupta II]], [[Richard the Lionheart]], [[Oda Nobunaga]], [[Selim I|Selim the Grim]], [[Darius the Great|Darius I]])
+- **The Forgotten:** [[Alaric I]], [[Francesco I Sforza]], [[Vlad the Impaler|Vlad Dracula]], [[bari]] (Byzantine family saga in Bari), [[Prithviraj Chauhan]], [[Pachacuti]], plus Battles of the Forgotten protagonists ([[Just One Humankind/Films/Alexander Nevsky]], [[Stephen III of Moldavia|Stephen the Great]], [[Khosrow I]], [[Chandra Gupta II]], [[Richard the Lionheart]], [[Oda Nobunaga]], [[Selim I|Selim the Grim]], [[Darius the Great|Darius I]])
 
 - **The African Kingdoms:** [[Tariq ibn Ziyad]], [[Sundiata Keita]], [[Francisco de Almeida]], [[Yodit]]
 

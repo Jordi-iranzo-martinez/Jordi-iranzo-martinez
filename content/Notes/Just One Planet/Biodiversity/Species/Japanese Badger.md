@@ -6,4 +6,4 @@ tags:
 
 The Japanese Badger (*Meles anakuma*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]

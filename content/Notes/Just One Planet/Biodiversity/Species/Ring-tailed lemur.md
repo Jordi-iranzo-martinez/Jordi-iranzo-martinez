@@ -8,7 +8,7 @@ tags:
 
 The Ring-tailed lemur (*Lemur catta*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 [[Web/content/Notes/Just One Humankind/Places/Madagascar]]
 

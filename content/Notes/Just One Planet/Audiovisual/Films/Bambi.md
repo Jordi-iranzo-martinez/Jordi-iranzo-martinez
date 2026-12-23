@@ -11,10 +11,14 @@ Born as the "Young Prince of the Forest," Bambi grows up alongside his mother, h
 Renowned for the off-screen death of Bambi's mother at the hands of hunters and a devastating forest fire triggered by an unattended campfire, the film departs from broad cartoon comedy in favor of poetic, naturalistic observation of wildlife.
 
  Disney artists studied live deer brought to the studio and worked with wildlife illustrator Rico Lebrun to achieve unprecedented anatomical realism, while Chinese-American artist Tyrus Wong painted lush, impressionistic watercolor backgrounds inspired by Song-dynasty Chinese landscape painting—earning Bambi induction into the National Film Registry in 2011 and inspiring the 2006 midquel Bambi II.
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/k73vgTDvRek?si=5lYFlNBSQEgr3oCk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ### Species
 
+- **[[Mammals]]**: [[White-tailed deer]], Eastern cottontail [[rabbits]], [[Striped skunk]] [[Virginia opossum]], Eastern [[Mole]], [[Eastern gray squirrel]], [[Eastern chipmunk]], [[Raccoons]], [[Red Fox]], [[Groundhogs]], [[Dog]], North American [[Porcupines]]
 
+- **[[Birds]]**: [[Great horned owl]], [[California quail]], [[Bluebirds]], [[Cardinal]], [[Pheasant]].
 
+- **[[Reptiles]]**: [[Turtles]]
+
+- **[[Amphibians]]**: [[Frogs]]
 

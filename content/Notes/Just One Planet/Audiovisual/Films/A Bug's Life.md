@@ -1,46 +1,46 @@
----
-tags:
-  - Just_One_Planet
----
-A Bug's Life
 
-[[Web/content/Notes/Just One Life/Food/Insects|Insects]]
+A Bug's Life is a 1998 American computer-animated comedy film produced by Pixar Animation Studios for Walt Disney Pictures. Directed by John Lasseter and co-directed by Andrew Stanton, it was Pixar's second feature-length film following Toy Story (1995).
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mE35XQFxbeo?si=eLCQBPAlYW3349Hj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Insects are 
+The film's narrative combines elements of [[Aesop]]'s fable The Ant and the Grasshopper with Akira Kurosawa's 1954 film [[Seven Samurai]]. Screenwriters Andrew Stanton, Donald McEnery, and Bob Shaw developed the story, focusing on themes of cooperation, innovation, and standing up to tyranny. Randy Newman composed the original score, earning a Grammy Award for Best Instrumental Composition Written for a Motion Picture, Television or Other Visual Media.
 
-The Harvester Ant (_Pogonomyrmex barbatus_) is a social insect species that forms large colonies in arid and semi-arid regions. These ants are known for their seed-harvesting behavior and complex social structure with distinct castes including workers, soldiers, and reproductive individuals.
+Every year, a colony of ants living on Ant Island must gather food as an offering for a dominant gang of grasshoppers led by Hopper. When Flik, an eccentric and clumsy inventor ant, accidentally knocks the entire food pile into a stream, Hopper doubles the quota and threatens the colony if it is not met by the end of autumn.
 
-The Desert Locust (_Schistocerca gregaria_) is a large grasshopper species capable of forming devastating swarms that can travel hundreds of miles. These insects are primarily herbivorous and play a significant role as both agricultural pests and important food sources for many predators.
+To redeem himself, Flik travels to a nearby city to recruit "warrior bugs" capable of fighting off the grasshoppers. Due to a series of misunderstandings, he mistakenly hires a troupe of recently fired circus bugs who believe he is booking them for a performance. Flik brings the unwitting performers back to Ant Island, setting off a chain of events that tests the colony's survival.
 
-
-The Praying Mantis (_Mantis religiosa_) is an ambush predator known for its distinctive prayer-like posture and powerful raptorial forelegs. These insects are beneficial predators that help control pest populations in gardens and agricultural areas.
-
-The Stick Insect (_Phasma gigas_) is a master of camouflage, perfectly mimicking twigs and branches to avoid detection by predators. These herbivorous insects demonstrate one of nature's most remarkable examples of cryptic coloration.
-
-The Black Widow Spider (_Latrodectus mactans_) is a venomous arachnid known for the distinctive red hourglass marking on its abdomen. Despite their fearsome reputation, these spiders are beneficial predators that control insect populations.
-
-The Rhinoceros Beetle (_Dynastes hercules_) is one of the strongest insects on Earth, capable of lifting objects 850 times their own body weight. These beetles play important roles in forest ecosystems by decomposing dead wood and organic matter.
-
-The Seven-spot Ladybug (_Coccinella septempunctata_) is a voracious predator of aphids and other soft-bodied insects. A single ladybug can consume up to 5,000 aphids during its lifetime, making them valuable biological control agents.
-
-The Monarch Butterfly (_Danaus plexippus_) is famous for its incredible multi-generational migration spanning thousands of miles. These butterflies demonstrate complex life cycles and are important pollinators while also serving as indicators of ecosystem health.
-
-The Praying Mantis (_Mantis religiosa_) is an ambush predator known for its distinctive prayer-like posture and powerful raptorial forelegs. These insects are beneficial predators that help control pest populations in gardens and agricultural areas.
-
-The Stick Insect (_Phasma gigas_) is a master of camouflage, perfectly mimicking twigs and branches to avoid detection by predators. These herbivorous insects demonstrate one of nature's most remarkable examples of cryptic coloration.
-
-The Black Widow Spider (_Latrodectus mactans_) is a venomous arachnid known for the distinctive red hourglass marking on its abdomen. Despite their fearsome reputation, these spiders are beneficial predators that control insect populations.
-
-The Rhinoceros Beetle (_Dynastes hercules_) is one of the strongest insects on Earth, capable of lifting objects 850 times their own body weight. These beetles play important roles in forest ecosystems by decomposing dead wood and organic matter.
-
-The Seven-spot Ladybug (_Coccinella septempunctata_) is a voracious predator of aphids and other soft-bodied insects. A single ladybug can consume up to 5,000 aphids during its lifetime, making them valuable biological control agents.
-
-The Monarch Butterfly (_Danaus plexippus_) is famous for its incredible multi-generational migration spanning thousands of miles. These butterflies demonstrate complex life cycles and are important pollinators while also serving as indicators of ecosystem health.
-
-The Pill Bug (_Armadillidium vulgare_) is actually a terrestrial crustacean rather than an insect, belonging to the same group as lobsters and crabs. These decomposers play crucial roles in soil health by breaking down organic matter.
-
-The Aphid (_Aphis gossypii_) is a small, soft-bodied insect that feeds on plant sap and reproduces rapidly through parthenogenesis. While often considered pests, they are important food sources for many beneficial insects and birds.
-
+*A Bug's Life was released in North America on November 25, 1998, accompanied by the Academy Award-winning Pixar short Geri's Game. Its release was notably marked by a public feud between Pixar and DreamWorks Animation, which released its own ant-themed animated film, Antz, just weeks earlier. Despite the competition, A Bug's Life was a major commercial success, grossing over $363 million worldwide against a $120 million budget. It received positive reviews from critics, who praised its animation, voice acting, and humor, and it was nominated for Best Original Musical or Comedy Score at the 71st Academy Awards.*
 
 ### Species
+
+**Colony & Grasshoppers**
+
+- **Flik, Princess Atta, Dot, and the Queen**: [[Ants]] (commonly identified in fan wikis as Argentine ants, *Linepithema humile*).
+
+- **Aphie**: Pea aphid (*Acyrthosiphon pisum*).
+
+- **Hopper, Molt, and Thumper**: [[Grasshoppers]] (often listed as Carolina grasshoppers, Dissosteira carolina).
+
+**Circus Troupe & Ringmaster**
+
+- **Dim**: [[Rhinoceros beetle]] (often matched to European rhinoceros beetle, Oryctes nasicornis).
+
+- **Rosie**: [[Black widow]] (frequently listed as western black widow, *Latrodectus hesperus*).
+
+- **Francis**: [[Ladybugs]] / ladybird beetle (often cited as nine-spotted ladybug, Coccinella novemnotata).
+
+- **Slim**: Walking stick / stick insect (commonly matched to common walkingstick, Diapheromera femorata).
+
+- **Heimlich**: Caterpillar (often identified as a Promethea silkmoth larva, Callosamia promethea).
+
+- **Manny**: [[Praying mantis]] (often linked to Carolina mantis, Stagmomantis carolina).
+
+- **Gypsy**: [[Moths]] (commonly identified as gypsy moth, Lymantria dispar).
+
+- **Tuck and Roll**: Pill bugs / woodlice (commonly matched to Armadillidium vulgare).
+
+- **P.T. Flea**: [[Flea]] (often listed as dog flea, Ctenocephalides canis).
+
+**Background & Other Fauna**
+
+• Circus flies, bar patrons, mosquitoes, millipedes, fireflies, slugs, and birds: House flies, mosquitoes, millipedes, fireflies, slugs, and songbirds appear in crowd and background roles (with exact sub-species varying across fan wikis).

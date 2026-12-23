@@ -7,7 +7,7 @@ Shrews (family Soricidae) are small, mouse-sized insectivorous mammals found acr
 
 Although their pointed snouts and furry bodies make them look like rodents, they are not related to mice—instead, they belong to the order Eulipotyphla, making their closest living relatives moles and hedgehogs.
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aFBp-iNTwBc?si=GlWYRExYYzTEUu8j" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -6,7 +6,7 @@ tags:
 
 The Giant isopod (*Bathynomus* spp., most famously *Bathynomus giganteus*) is a large, bottom-dwelling marine crustacean related to shrimp, crabs, and terrestrial pill bugs (woodlice).
 
-*[[Crustacea]], [[Deep Ocean]]*
+*[[Crustaceans]], [[Deep Ocean]]*
 
 While "giant" species typically measure 3 to 6 inches (8–15 cm), "supergiant" species like _B. giganteus_ commonly reach 7.5 to 14 inches (19–36 cm), with confirmed specimens up to 20 inches (50 cm). They have a tough, segmented exoskeleton and can curl into a protective ball when threatened.
 

@@ -6,4 +6,4 @@ tags:
 
 The African buffalo (*Syncerus caffer*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]

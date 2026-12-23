@@ -1,7 +1,7 @@
 
 The Siberian flying squirrel (*Pteromys volans*) is a small, nocturnal, tree-dwelling rodent native to the boreal forests of northern Eurasia.
 
-*[[Europe]], [[Asia]], [[Mammalia]]*
+*[[Europe]], [[Asia]], [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 It is the only species of flying squirrel native to Europe, famous for its large black eyes, soft gray-white fur, and ability to glide long distances between trees.
 

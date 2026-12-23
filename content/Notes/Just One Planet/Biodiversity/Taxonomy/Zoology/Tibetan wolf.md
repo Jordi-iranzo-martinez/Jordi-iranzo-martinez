@@ -6,4 +6,4 @@ tags:
 
 The Tibetan wolf (*Canis lupus chanco*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

@@ -7,4 +7,4 @@ tags:
 
 The Thomson's gazelle (*Eudorcas thomsonii*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

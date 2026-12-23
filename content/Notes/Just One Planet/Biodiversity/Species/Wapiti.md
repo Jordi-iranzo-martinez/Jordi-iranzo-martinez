@@ -6,4 +6,4 @@ tags:
 
 The Wapiti (*Cervus canadensis*)
 
-[[Mammals|Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]

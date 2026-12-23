@@ -6,10 +6,15 @@ author: Ron Fricke
 year: "1992"
 ---
 
-Baraka (R. Fricke, 1992)
+Baraka is a 1992 American non-narrative documentary film directed by Ron Fricke, best known for its wordless 70mm time-lapse cinematography across 24 countries.
 
-El nombre deriva del árabe y sufí y significa "bendición", "aliento" o "esencia de la vida".
+*The title derives from a Sufi/Islamic concept meaning "blessing" or "essence/breath of life".*
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LKGpHu9IONc?si=Ky8BtHa9tsGqN64E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Shot in 65 mm Todd-AO over 14 months and later became the first film restored and scanned at 8K resolution.
 
+Features a score by Michael Stearns alongside pieces by artists including Dead Can Dance, L. Subramaniam, and David Hykes.
 
-Aclamado documental sobre la naturaleza del planeta Tierra. Rodada en 24 países diferentes, trata de captar la esencia de la naturaleza y la cultura de la humanidad y sus costumbres, al tiempo que señala las formas en las que el ser humano se relaciona con su medio ambiente. La aparente fragilidad de la vida humana es contrastada con la grandeza de sus obras, subrayándose la desigual relación entre hombre y naturaleza. Baraka no tiene argumento lineal, ni personajes ni diálogos, pero, en medio de estos enormes contrastes, la espiritualidad de la humanidad surge como el elemento más importante que la distingue de otras especies. Un mundo más allá de las palabras. (FILMAFFINITY)
+It is often grouped with Koyaanisqatsi (1982) and followed by Samsara (2011).
+
+Rather than a traditional plot or voice-over, the film pairs natural landscapes, ancient sites, religious rituals, urban life, and industrial scenes to explore humanity's relationship with Earth.

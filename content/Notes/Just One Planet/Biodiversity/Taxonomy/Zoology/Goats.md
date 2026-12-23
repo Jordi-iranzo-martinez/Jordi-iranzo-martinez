@@ -8,7 +8,7 @@ tags:
 ---
 Goats (*Capra hircus*) are agile, intelligent ruminant mammals domesticated roughly 10,000 years ago in the Zagros Mountains of western [[Asia]], making them one of humanity's oldest livestock species. 
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 Adapted to rugged, arid, and mountainous terrain, they are kept worldwide for milk, meat, fiber (such as cashmere and mohair), and brush control.
 

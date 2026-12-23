@@ -22,3 +22,5 @@ Notable Scholars and Contributions
 The institution was destroyed when the Mongol armies of Hulagu Khan sacked Baghdad (1258). Historical accounts describe priceless manuscripts being burned or thrown into the Tigris River.
 
 Despite the loss of the physical library, copies of its translated and original works spread across the Islamic world—inspiring centers like Cairo's _Dar al-Hikma_ and libraries in Córdoba—and later reached medieval Europe via translation hubs like Toledo, helping spark the Renaissance.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Hm4Sg086uLg?si=GRaxossZF71qOQf_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

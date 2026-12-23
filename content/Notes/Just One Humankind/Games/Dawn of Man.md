@@ -34,7 +34,7 @@ Societies construct spiritual and communal landmarks—including menhirs, dolmen
 
 - **Extinct Pleistocene Megafauna** (5): [[Woolly Mammoth]], [[Woolly Rhinoceros]], [[Cave Bear]], [[Cave Hyena]], [[Cave Lion]], and [[Megaloceros]] _(Irish Elk — 6 extinct species total)_
 
-- **Wild Ungulates & Predators** (12): [[Aurochs]] _(wild ancestor of domestic cattle)_, [[Wild Boar]], [[Horse]], [[Mouflon]] _(wild ancestor of domestic sheep)_, [[Ibex]], [[Reindeer]], [[Red Deer]], [[European bison]] _(Steppe/European bison)_, [[Wolf]], [[Brown Bear]], [[Red fox]], and [[Ferret]]
+- **Wild Ungulates & Predators** (12): [[Aurochs]] _(wild ancestor of domestic cattle)_, [[Wild Boar]], [[Horse]], [[Mouflon]] _(wild ancestor of domestic sheep)_, [[Ibex]], [[Reindeer]], [[Red Deer]], [[European bison]] _(Steppe/European bison)_, [[Wolf]], [[Brown Bear]], [[Red Fox]], and [[Ferret]]
 
 #### Domesticated Animals & Crops (Neolithic Revolution)
 

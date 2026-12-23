@@ -20,7 +20,7 @@ Following the 2D Metroidvania prequel God of War: Sons of Sparta in February 202
 
 #### Greek Pantheon & Civilization
 
-- **Major Olympians**. [[Zeus]], [[Athena]], [[Ares]], [[Poseidon]], [[Hades]], [[Hermes]], [[Helios]], [[Hephaestus]], [[Hera]], [[Aphrodite]], [[Persephone]], and [[Apollo]] (referenced/statue).
+- **Major Olympians**. [[Zeus]], [[Athena]], [[Ares]], [[Poseidon]], [[Just One Humankind/Games/Hades]], [[Hermes]], [[Helios]], [[Hephaestus]], [[Hera]], [[Aphrodite]], [[Persephone]], and [[Apollo]] (referenced/statue).
 
 - **Lesser Deities & Fates**. [[Thanatos]] (God of Death), [[Morpheus]], [[Deimos]] (Kratos's brother), [[Eos]], [[Perseus]], [[Hercules]], [[Theseus]], and the Sisters of Fate ([[Clotho]], [[Lachesis]], [[Atropos]]).
 

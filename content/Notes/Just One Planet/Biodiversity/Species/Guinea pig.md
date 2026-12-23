@@ -6,4 +6,4 @@ tags:
 
 The Guinea pig (*Cavia porcellus*)
 
-[[Mammals|Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]

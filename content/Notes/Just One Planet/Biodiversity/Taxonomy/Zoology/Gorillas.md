@@ -16,7 +16,7 @@ the largest living primates on Earth, native to the tropical forests of equatori
 They are highly intelligent, peaceful herbivores that share roughly **98% of their DNA** with humans, making them one of our closest living relatives
 
 
-[[Mammalia|Mammalia]] ([[Primates|Primates]])
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]] ([[Primates|Primates]])
 
 [[Primates|Primates]]
 

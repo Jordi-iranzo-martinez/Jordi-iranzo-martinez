@@ -3,10 +3,14 @@ tags:
   - Just_One_Planet
   - Just_One_Humankind
 ---
-COMPLETAR
+The Lion King is a 1994 Disney animated musical drama directed by Roger Allers and Rob Minkoff, loosely inspired by William [[Shakespeare]]'s [[Hamlet]].
 
-[[African Savannah]]
 
+In the African Pride Lands ([[African Savannah]]), young lion cub Simba is born heir to King Mufasa, sparking envy in Mufasa's scheming brother, Scar. Scar orchestrates a wildebeest stampede that kills Mufasa and tricks Simba into believing he caused his father's death.
+
+Fleeing into the desert, Simba is rescued by a carefree meerkat named Timon and a warthog named Pumbaa, growing up alongside them under their worry-free motto, "Hakuna Matata".
+
+Years later, Simba reunites with his childhood friend Nala and the wise shaman Rafiki, inspiring him to return home, confront Scar's tyranny, and reclaim his rightful place as king.
 
 ### Species
 

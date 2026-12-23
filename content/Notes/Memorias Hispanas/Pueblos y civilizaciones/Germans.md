@@ -19,6 +19,9 @@ Un grupo de estos pueblos, los denominados germanos, se asentaron en el sur de l
 - Los germanos del centro como los _suevos, marcómanos, hermanduros y cuados_ se dirigieron hacia el sur a la zona de entre el Rin y el Danubio.
 - Los germanos occidentales o del oeste migraron hacia el sur, hacia el norte del Rin, desplazando a los celtas y a la influencia que estos ejercían hasta la fecha en la región, entre ellos se encuentran los _frisones, queruscos, catos y téncteros_.
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/DK1c4Bz01MU?si=nWU-KGhP6hDEWei9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 El avance germánico se produjo a costa de los pueblos celtas, se fueron expandiendo hasta el Rin, que fue cuando Julio César establece contacto con ellos por primera vez, sobre todo con los _suevos_ a los que derrotó.
 
 Los primeros contactos con el Imperio romano comenzaron en el siglo I AC, en las guerras de los _cimbrios y teutones_, que fueron derrotados por Cayo Mario. Aunque en aquella ocasión fueron vencidos, el flujo de las tribus no cesó en los siglos siguientes.

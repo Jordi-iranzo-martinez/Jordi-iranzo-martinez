@@ -6,7 +6,7 @@ tags:
 
 The Corsac fox (*Vulpes corsac*) is a medium-sized fox native to the steppes, semi-deserts, and deserts of Central [[Asia]].
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 [[Desert]]
 

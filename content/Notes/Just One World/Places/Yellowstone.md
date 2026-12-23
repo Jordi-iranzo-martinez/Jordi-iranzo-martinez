@@ -13,6 +13,7 @@ tags:
 
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=wYVOObfFNujnRys2&amp;list=PL50KW6aT4UgycBco0MF9lPpw-OLG5c2a5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/yrreLJD1hP4?si=4GrG6XLup0NUwM35" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

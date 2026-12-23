@@ -8,7 +8,7 @@ The white-tailed deer (*Odocoileus virginianus*), commonly known as the whitetai
 
 Named for the bright white underside of its tail—which it raises like a warning flag when startled—it is the most widely distributed and abundant wild ungulate in the Americas.
 
-*[[Mammals]]*
+*[[Just One Planet/Audiovisual/Documentaries/Mammals]]*
 
 Its fur changes color twice a year for camouflage. In spring and summer, it sports a thin, reddish-brown coat; in autumn and winter, it sheds into a thicker, hollow-haired greyish-brown coat that provides heavy insulation.
 

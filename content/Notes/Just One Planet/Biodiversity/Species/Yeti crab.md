@@ -6,7 +6,7 @@ tags:
 
 The yeti crab (genus *Kiwa*) is a genus of deep-sea decapod crustaceans—specifically squat lobsters—famous for the dense, silky, hair-like bristles covering their claws and legs. 
 
-*[[Deep Ocean]], [[Crustacea]]*
+*[[Deep Ocean]], [[Crustaceans]]*
 
 First discovered in 2005 near hydrothermal vents in the South [[Pacific Ocean]], they are so anatomically distinct that scientists placed them in their own new family, Kiwaidae.
 

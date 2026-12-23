@@ -8,7 +8,7 @@ The fennec fox (*Vulpes zerda*) is a small crepuscular and nocturnal fox native 
 
 It is the smallest of all wild canids, instantly recognizable by its disproportionately large ears, which serve both to dissipate excess body heat and to detect subterranean prey.
 
-[[Mammals|Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
 
 Measuring 10 to 15 cm (4–6 inches)—nearly half the length of its body—its ears radiate body heat through an extensive network of blood vessels close to the skin and provide acute hearing capable of detecting insects and small rodents moving beneath the sand.
 

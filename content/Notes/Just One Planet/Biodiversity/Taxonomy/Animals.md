@@ -48,7 +48,7 @@ https://paleozoo.com.au
 - [[Hemichordata]]
 - [[Chaetonatha]]
 - [[Echinodermata]]
-- [[Mammalia]]
+- [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 - [[Birds]]
 - [[Reptiles]]
 - [[Amphibians]]

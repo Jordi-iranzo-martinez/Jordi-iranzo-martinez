@@ -7,7 +7,7 @@ tags:
 
 Hedgehogs (subfamily Erinaceinae) are small, nocturnal, spiny mammal belonging to the subfamily Erinaceinae. 
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 Native to parts of [[Europe]], [[Asia]], and [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa]]—and introduced to New Zealand—there are 17 recognized species of hedgehogs, best known for their protective coat of sharp spines and their ability to curl into a tight, defensive ball.
 

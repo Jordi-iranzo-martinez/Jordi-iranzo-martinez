@@ -6,4 +6,4 @@ tags:
 
 The Zebu cattle (*Bos primigenius indicus*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

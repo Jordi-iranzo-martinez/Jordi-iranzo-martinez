@@ -7,4 +7,4 @@ tags:
 
 The Arctic fox (*Vulpes lagopus*)
 
-[[Mammals|Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]

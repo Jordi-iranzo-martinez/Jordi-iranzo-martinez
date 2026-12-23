@@ -6,7 +6,7 @@ The Sonoran pronghorn (Antilocapra americana sonoriensis) is a rare, endangered 
 
 As the fastest land mammal in [[North America]]—capable of reaching speeds up to 55–60 mph—it has evolved specialized traits to survive in one of the continent's hottest, driest ecosystems.
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 Sonoran pronghorns are noticeably smaller and paler than their northern grassland relatives, weighing 20 to 40 pounds less. Their lighter tan coat reflects intense desert sunlight, while hollow, stiff hairs can be raised in patches to release trapped body heat.
 

@@ -4,7 +4,7 @@ tags:
 direction: David Attenborough
 ---
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 1. **A Winning Design**: 
 

@@ -1,6 +1,6 @@
 
 
-[[תּוֹרָה (Torah)]]
+[[Torah]]
 
 
 Judaism

@@ -6,7 +6,7 @@ tags:
 
 Chimpanzee (*Pan troglodytes*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 [[Primates]]
 

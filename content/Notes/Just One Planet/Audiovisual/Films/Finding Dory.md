@@ -1,6 +1,9 @@
 
-Finding Dory
+Finding Dory (titled Buscando a Dory in Spain) is a 2016 Disney·Pixar animated adventure film directed by Andrew Stanton.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/JhvrQeY3doI?si=mw_lMsgOT_xu7RYX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+One year after helping Marlin rescue Nemo, Dory—a regal blue tang with short-term memory loss—suddenly remembers fragmented details about her childhood and parents in Morro Bay, California. Accompanied by Marlin and Nemo, she travels across the ocean to find them. Along the way, Dory is captured and taken to the Marine Life Institute, a rehabilitation center and aquarium. Inside, she teams up with new friends—including a grumpy octopus named Hank, a nearsighted whale shark named Destiny, and a beluga whale named Bailey—to navigate the facility and reunite with her family.
 
 ### Species
 

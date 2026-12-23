@@ -7,5 +7,5 @@ tags:
 
 The Virginia opossum (*Didelphis virginiana*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 

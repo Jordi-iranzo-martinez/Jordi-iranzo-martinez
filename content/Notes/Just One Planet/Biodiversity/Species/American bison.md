@@ -8,7 +8,7 @@ tags:
 
 The American bison (*Bison bison*) —commonly called the American buffalo—is the largest land mammal in [[North America]] and a keystone species of the continent's grasslands
 
-*[[Mammalia]]], [[Great American Prairie]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]], [[Great American Prairie]]*
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SyU5g6BL92s?si=Omd8v07CFkEn4Rog" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Adult bulls can stand up to 2 meters (6.5 feet) at the shoulder and weigh up to 900–1,000 kg (2,000–2,200 pounds). They feature a massive muscular shoulder hump that allows them to sweep their heads side-to-side like a snowplow to uncover buried grass in winter, along with a thick, two-layered coat built for extreme cold. Despite their bulk, they can run up to 56 km/h (35 mph).
 

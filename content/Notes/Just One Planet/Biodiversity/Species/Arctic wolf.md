@@ -2,7 +2,7 @@
 Arctic wolf (*Canis lupus arctos*)
 
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 
 

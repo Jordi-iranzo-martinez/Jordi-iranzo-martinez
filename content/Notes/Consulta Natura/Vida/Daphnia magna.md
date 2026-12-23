@@ -1,7 +1,7 @@
 
 *Daphnia magna* is a species of freshwater planktonic crustacean, commonly known as the giant water flea, widely used as a model organism in scientific research, ecotoxicology, and aquariums.
 
-*[[Crustacea]]*
+*[[Crustaceans]]*
 
 Despite its common name, it is not an insect, but a small branchiopod crustacean of the order Cladocera:
 

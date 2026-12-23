@@ -1,13 +1,13 @@
 ---
 tags:
-  - Just_One_Planet
 ---
-[Komodo](https://www.google.com/maps/place/Komodo+National+Park/@-8.527716,119.4833198,779m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2db4f8f329ac91b9:0xb1a1078870e0d162!8m2!3d-8.527716!4d119.4833198!16zL20vMDJ6cGhm?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D) is an extraordinary Indonesian archipelago located between the islands of Sumbawa and Flores.
+[Komodo National Park](https://www.google.com/maps/place/Komodo+National+Park/@-8.527716,119.4833198,779m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2db4f8f329ac91b9:0xb1a1078870e0d162!8m2!3d-8.527716!4d119.4833198!16zL20vMDJ6cGhm?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D) is a UNESCO World Heritage Site in Indonesia—spanning 1,733 km² across 29 volcanic islands in the Lesser Sunda archipelago ([[Island Ecosystems]]) —established in 1980 to protect the endangered [[Komodo dragon]] (*Varanus komodoensis*) and the surrounding marine ecosystems of the [[Coral Triangle]].
 
-Established in 1980, the park spans over 1,700 square kilometers of volcanic islands, rugged savannahs, and some of the most biodiverse marine habitats on Earth. It is famously the only place in the world where you can see Komodo dragons in their native wild habitat.
+Anchored by the three large islands of Komodo, Rinca, and Padar alongside 26 smaller islets between Sumbawa and Flores, the park combines dry savanna hills and monsoon forests with white- and pink-sand beaches.
 
-[[Island Ecosystems]]
+The park harbors the majority of the world's remaining wild population of Komodo dragons—the largest living lizards on Earth, reaching up to 3 meters in length—primarily on [Komodo](https://www.google.com/maps/place/Komodo+Island/@-8.5253567,119.3633346,17z/data=!3m1!4b1!4m6!3m5!1s0x2db5ada92a52a3a5:0xe9e06cbb76876cf1!8m2!3d-8.5253696!4d119.3658661!16s%2Fg%2F1hm1_n30j?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Rinca](https://www.google.com/maps/place/Rinca/@-8.5253567,119.3633346,17z/data=!4m6!3m5!1s0x2db4f3fba608209b:0x9440c95e547d243d!8m2!3d-8.7329076!4d119.6615055!16zL20vMDNxbWN5?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Gili Motang](https://www.google.com/maps/place/Gili+Motang/@-8.808568,119.7660671,14z/data=!3m1!4b1!4m6!3m5!1s0x2db492d00f71c03b:0x76e5eb90b72b17af!8m2!3d-8.8086111!4d119.7866667!16zL20vMDV6eG01?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), and [Nusa Kode](https://www.google.com/maps/place/Gili+Dasami/@-8.7999569,119.6294004,14z/data=!3m1!4b1!4m6!3m5!1s0x2db4ee34d55d375f:0xe6c36a076bed1a96!8m2!3d-8.8!4d119.65!16s%2Fg%2F120ldjpf?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), where they hunt [[Timor deer]], [[Wild Boar]], and [[Water buffalo]].
 
-It was designated a UNESCO World Heritage Site in 1986
+Located at the confluence of the Indian and Pacific Oceans within the Coral Triangle, the park's nutrient-rich currents support over 1,000 species of fish, 260 species of reef-building coral, manta rays, 
 
+Inscribed on the UNESCO World Heritage List in 1991 (and previously named a Biosphere Reserve in 1977), the park is accessed primarily via the gateway port of Labuan Bajo on Flores under managed visitor quotas and ranger supervision.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H5SOvHu10OQ?si=vNW9xg0s_5C-qjYT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

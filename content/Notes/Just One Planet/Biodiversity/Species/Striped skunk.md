@@ -7,4 +7,4 @@ tags:
 
 The Striped skunk (*Mephitis mephitis*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

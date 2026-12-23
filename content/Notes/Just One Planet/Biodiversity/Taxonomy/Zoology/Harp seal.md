@@ -6,4 +6,4 @@ tags:
 
 The Harp seal (*Pagophilus groenlandicus*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

@@ -6,7 +6,7 @@ tags:
 
 A pika (genus *Ochotona*) is a small, mountain-dwelling mammal closely related to rabbits and hares (order Lagomorpha), rather than rodents.
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 Native to cold, rocky regions of [[Asia]] and [[North America]], pikas are famous for their round, hamster-like appearance, high-pitched alarm whistles, and habit of harvesting wildflowers to store as "haypiles" for winter.
 

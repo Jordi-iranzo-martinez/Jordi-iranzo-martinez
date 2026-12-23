@@ -1,5 +1,5 @@
 
-Pentastomida (from Greek *πέντε* "five" and *στόma* "mouth"), knon a tongue worms, [[Crustacea]]
+Pentastomida (from Greek *πέντε* "five" and *στόma* "mouth"), knon a tongue worms, [[Crustaceans]]
 
 
 ### Pentastomida taxonomy

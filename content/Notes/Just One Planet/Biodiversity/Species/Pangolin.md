@@ -14,7 +14,7 @@ Often nicknamed "scaly anteaters" (though they are actually more closely related
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/gz4HXyxcess?si=BN9E6-dIeuNIVWyJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa|Africa]]
 

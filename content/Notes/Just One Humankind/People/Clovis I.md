@@ -2,9 +2,11 @@
 tags:
   - Total_War
 ---
-Clovis I (c. 466 – November 27, 511; Frankish: Chlodovech, French: Clovis, Spanish: Clodoveo) was the first king to unite all of the Frankish tribes under a single ruler and the true founder of the Merovingian dynasty. 
+Clovis I (c. 466 – November 27, 511) was the first king to unite all of the Frankish tribes under a single ruler and the true founder of the [[Merovingian dynasty]]. 
 
-Widely regarded as the founding father of what would become France, he transformed a fragmented collection of Germanic warrior bands into the dominant kingdom of post-Roman Western Europe and established a lasting alliance with the Catholic Church.
+Widely regarded as the founding father of what would become France, he transformed a fragmented collection of Germanic warrior bands into the dominant kingdom of post-Roman Western [[Europe]] and established a lasting alliance with the [[Catholic Church]].
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/RMNOVlq29Vg?si=xAoPUjKpZrUJxctq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Inheriting kingship of the Salian Franks around Tournai (modern Belgium) at age 15 from his father Childeric I, Clovis defeated Syagrius, the last Roman ruler in northern Gaul in the Battle of Soissons (486), eliminating the final remnant of the Western Roman Empire.
 

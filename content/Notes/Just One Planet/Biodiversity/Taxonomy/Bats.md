@@ -8,7 +8,7 @@ tags:
 ---
 Bats (order Chiroptera) are the only mammals capable of true, sustained flight.
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 *The order name Chiroptera comes from Greek words meaning "hand-wing."* 
 

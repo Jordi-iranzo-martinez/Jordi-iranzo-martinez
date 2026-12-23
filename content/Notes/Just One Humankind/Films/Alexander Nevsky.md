@@ -4,7 +4,7 @@ tags:
 direction: Serguéi Eisenstein
 year: "1938"
 ---
-Alexander Nevsky is a landmark 1938 Soviet historical drama film directed by [[Sergei Eisenstein]] (co-directed by Dmitri Vasilyev) with an iconic cantata score by [[Sergei Prokofiev]], dramatizing the 13th-century defense of the [[Novgorod]] Republic by Prince [[Alexander Nevsky]] (Nikolai Cherkasov) against the invading [[Teutonic Knights]]
+Alexander Nevsky is a landmark 1938 Soviet historical drama film directed by [[Sergei Eisenstein]] (co-directed by Dmitri Vasilyev) with an iconic cantata score by [[Sergei Prokofiev]], dramatizing the 13th-century defense of the [[Novgorod]] Republic by Prince [[Just One Humankind/Films/Alexander Nevsky]] (Nikolai Cherkasov) against the invading [[Teutonic Knights]]
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kDwYISQAakM?si=xgBeawsLnqirRXpm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

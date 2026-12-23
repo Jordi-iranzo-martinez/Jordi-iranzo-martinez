@@ -1,6 +1,6 @@
 
 
-### Mammals ([[Mammalia]])
+### Mammals ([[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]])
 
 - **Rodents & Lagomorphs (Mice, Rats, Squirrels, Rabbits, Pikas):** Rattata, Raticate, Pikachu, Raichu, Nidoran♀/♂, Sandslash (hedgehog traits), Cyndaquil (porcupine/echidna), Sentret, Furret, Marill, Azumarill, Zigzagoon, Linoone, Plusle, Minun, Bidoof, Bibarel, Pachirisu, Buneary, Lopunny, Patrat, Watchog, Minccino, Cinccino, Emolga, Bunnelby, Diggersby, Dedenne, Togedemaru, Komala (koala—marsupial), Skwovet, Greedent, Morpeko, Tandemaus, Maushold, Pawmi, Pawmo, Pawmot.
 - **Canids (Foxes, Wolves, Dogs, Jackals):** Vulpix, Ninetales, Growlithe, Arcanine, Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, Sylveon, Houndour, Houndoom, Poochyena, Mightyena, Electrike, Manectric, Riolu, Lucario, Zorua, Zoroark, Fennekin, Braixen, Delphox, Furfrou, Rockruff, Lycanroc, Yamper, Boltund, Zacian, Zamazenta, Nickit, Thievul, Fidough, Dachsbun, Maschiff, Mabosstiff, Greavard, Houndstone, Okidogi.

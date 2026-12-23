@@ -20,5 +20,5 @@ Vertebrata
 
 - **[[Birds]]**: Endothermic, feathered avian dinosaurs equipped with highly kinetic skulls, toothless beaks, and wings adapted for powered flight.
 
-- **[[Mammalia|Mammalia]]**: Advanced endothermic vertebrates characterized by the possession of mammary glands that produce milk, body hair or fur, and three specialized middle ear bones.
+- **[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]**: Advanced endothermic vertebrates characterized by the possession of mammary glands that produce milk, body hair or fur, and three specialized middle ear bones.
 

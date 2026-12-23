@@ -7,7 +7,7 @@ tags:
 
 Seals (family Phocidae)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 
 [[Arctic]] and [[Antarctica]]

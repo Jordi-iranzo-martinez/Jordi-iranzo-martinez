@@ -5,9 +5,9 @@ tags:
   - Star_Wars
 ---
 
-The Blue Whale (*Balaenoptera musculus*) ([[Cetaceans]], [[Mammalia|Mammalia]])
+The Blue Whale (*Balaenoptera musculus*) ([[Cetaceans]], [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]])
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 
 the bigget animal that ever eited

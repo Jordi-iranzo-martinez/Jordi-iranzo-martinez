@@ -9,4 +9,4 @@ tags:
 
 The Red Panda (*Ailurus fulgens*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]

@@ -7,5 +7,5 @@ tags:
 
 The Atlantic horseshoe crab (*Limulus polyphemus*)
 
-[[Crustacea]]
+[[Crustaceans]]
 

@@ -22,11 +22,11 @@ Expanded through major free updates (adding temples, gods, taxation, warfare, an
 
 - **The Adventures of Sargon** (Neo-Assyrian Campaigns): [[Kalhu]] (Nimrud), [[Assur]], [[Arpad]], [[Carchemish]], [[Damascus]], [[Samaria]], [[Gaza]], [[Musasir]]
 
-- **Major Trading & Rival Cities**: [[Lagash]], [[Kish]], [[Larsa]], [[Isin]], [[Sippar]], [[Eshnunna]], [[Mari]], [[Susa]], [[Byblos]], [[Tyre, Lebanon|Tyre]], [[Sidon]], [[Jerusalem]], [[Gibeon]], [[Hattusa]], [[Kanesh]], [[Just One World/Cities/Memphis]], [[Thebes]]
+- **Major Trading & Rival Cities**: [[Lagash]], [[Kish]], [[Larsa]], [[Isin]], [[Sippar]], [[Eshnunna]], [[Mari]], [[Susa]], [[Byblos]], [[Tyre, Lebanon|Tyre]], [[Sidon]], [[Jerusalem]], [[Gibeon]], [[Hattusa]], [[Kanesh]], [[Just One World/Cities/Memphis]], [[Just One World/Cities/Thebes]]
 
 #### Civilizations
 
-- **Playable**: [[Sumerians]], [[Akkadian Empire]], [[Third Dynasty of Ur]], [[Old Babylonian Empire]], [[Kassite Babylonia]], [[Middle Assyrian Empire]], [[Neo-Assyrian Empire]], [[Neo-Babylonian Empire]], [[Achaemenid Empire]].
+- **Playable**: [[Sumerians]], [[Akkadian Empire]], [[Third Dynasty of Ur]], [[Old Babylonian Empire]], [[Kassite Babylonia]], [[Middle Assyrian Empire]], [[Neo-Assyrian Empire]], [[Neo-Babylonian Empire]], [[Achaemenid Persian Empire]].
 
 - **Neighboring**: [[Elam]], [[Mitanni]], [[Hittites]], [[Phoenicia]], [[Kingdom of Israel]], [[Kingdom of Judah|Judah]], [[Arameans]], [[Urartu]], [[Ancient Egypt]]
 

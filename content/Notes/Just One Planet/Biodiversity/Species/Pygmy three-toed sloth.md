@@ -5,7 +5,7 @@ Endemic to a single tiny island off the [[Caribbean]] coast of Panama, it is an 
 
 [[Island Ecosystems]]
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 It evolved after rising sea levels separated Isla Escudo de Veraguas from mainland Panama roughly 8,900 years ago. Measuring just 48 to 53 cm (19–21 in) in length and weighing 2.5 to 3.5 kg (5.5–7.7 lb), it is roughly 40% smaller in body mass than its closest mainland relative, the brown-throated three-toed sloth (_Bradypus variegatus_).
 

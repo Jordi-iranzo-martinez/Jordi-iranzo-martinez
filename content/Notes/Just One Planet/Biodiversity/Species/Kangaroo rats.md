@@ -3,7 +3,7 @@ A kangaroo rat (genus *Dipodomys*) is a small, nocturnal rodent native to the de
 
 Despite its name, it is neither a kangaroo nor a true rat—it gets its name from its oversized hind legs and bipedal hopping motion, which lets it leap up to 2.7 meters (9 feet) in a single bound.
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ATlgTOtLaVk?si=YqESBIHhvZTyd9-Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Kangaroo rats can live their entire lives without ever drinking free water. Instead, their bodies metabolize water directly from the dry seeds they eat, backed by ultra-efficient kidneys that produce concentrated urine and specialized nasal passages that recapture moisture from their breath.

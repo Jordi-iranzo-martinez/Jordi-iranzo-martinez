@@ -8,7 +8,7 @@ tags:
 
 The Moose (*Alces alces*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 The The Alaskan moose (*Alces alces gigas*) is the biggest subsçpecie of the orld.
 

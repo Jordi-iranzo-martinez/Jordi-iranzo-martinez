@@ -6,4 +6,4 @@ tags:
 
 The Eastern chipmunk (*Tamias striatus*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]

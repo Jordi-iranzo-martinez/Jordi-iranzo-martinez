@@ -3,7 +3,7 @@ The bobcat (*Lynx rufus*) is a medium-sized wild cat native to North America, ra
 
 *Named for its short, "bobbed" tail, it is the most abundant and adaptable wild feline in North America—roughly twice the size of an average domestic house cat.*
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 Adults typically measure 65 to 105 cm (26 to 41 inches) in body length, stand about 50 cm (20 inches) tall at the shoulder, and weigh between 6 and 14 kg (13 to 30 lbs).
 

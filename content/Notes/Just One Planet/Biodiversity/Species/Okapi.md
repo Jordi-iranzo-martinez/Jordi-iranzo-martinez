@@ -5,7 +5,7 @@ tags:
 
 The Okapi (*Okapia johnstoni*)
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 República Democrática del Congo, en el centro de África
 

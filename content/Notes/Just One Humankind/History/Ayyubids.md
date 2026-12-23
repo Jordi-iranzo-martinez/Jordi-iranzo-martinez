@@ -4,5 +4,5 @@ tags:
 ---
 
 
-[[Abbasid Dynasty]]
+[[Abbasid Caliphate]]
 

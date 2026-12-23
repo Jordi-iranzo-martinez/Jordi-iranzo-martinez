@@ -6,7 +6,7 @@ tags:
 
 The Asian badger (*Meles leucurus*) -also known as the sand badger- is a burrowing omnivorous mammal belonging to the weasel family (Mustelidae).
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/TWSkjYC5ceg?si=rU_BKySu5I2O7TfT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

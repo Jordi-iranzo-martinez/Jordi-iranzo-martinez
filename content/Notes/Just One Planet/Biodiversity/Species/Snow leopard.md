@@ -9,7 +9,7 @@ tags:
 
 The Snow Leopard (*Panthera uncia*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]
 
 Snow leopards (scientifically named *Panthera uncia*) are large predatory cats native to the mountain ranges of Central and South Asia. [[Carnivores]]
 

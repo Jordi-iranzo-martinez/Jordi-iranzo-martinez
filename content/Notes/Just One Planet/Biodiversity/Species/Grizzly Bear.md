@@ -14,7 +14,7 @@ The grizzly bear (*Ursus arctos horribilis*), also known as the North American b
 
 Famous for its muscular shoulder hump, dish-shaped facial profile, and silver-tipped fur, it is one of North America's most iconic apex predators.
 
-*[[Mammalia]]*
+*[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]*
 
 Adult males typically weigh between 180 and 360 kilograms (400 to 800 pounds), while females weigh between 130 and 200 kilograms (290 to 440 pounds). Coastal brown bears (which feed heavily on salmon) can grow even larger, exceeding 450 kilograms (1,000 pounds).
 

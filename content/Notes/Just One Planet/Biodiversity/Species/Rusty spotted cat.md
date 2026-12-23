@@ -1,7 +1,7 @@
 
 The rusty spotted cat (*Prionailurus rubiginosus*)
 
-[[Mammalia|Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
 
 
 

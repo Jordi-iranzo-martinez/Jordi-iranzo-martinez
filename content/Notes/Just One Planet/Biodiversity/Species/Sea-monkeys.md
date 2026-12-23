@@ -4,7 +4,7 @@ Sea-Monkey (*Artemia salina*) Sea-Monkeys are a novelty aquarium pet consisting 
 
 Created in 1957 by American inventor Harold von Braunhut, they became a pop-culture phenomenon in the 1960s and 1970s through iconic comic book advertisements.
 
-*[[Crustacea]]*
+*[[Crustaceans]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/f3Z_dsUp2VM?si=v5zk1PBntAe8sAim" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

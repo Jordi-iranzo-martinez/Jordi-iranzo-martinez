@@ -9,7 +9,7 @@ Cow (*Bos taurus*) are large, domesticated ungulates and the most widespread liv
 
 Raised for milk, meat (beef), leather, and draft labor, they have been central to human agriculture and civilization for roughly 10,500 years.
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 Modern cattle were domesticated from the wild aurochs (*Bos primigenius*)—a massive, extinct wild ox—in at least two separate events: taurine cattle in the Near East (modern Turkey/Iraq) around 8500 BC, and humped zebu cattle in the Indus Valley.
 

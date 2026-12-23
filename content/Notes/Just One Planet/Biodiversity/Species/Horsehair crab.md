@@ -6,5 +6,5 @@ tags:
 
 The Horsehair crab (*Erimacrus isenbeckii*)
 
-[[Crustacea]]
+[[Crustaceans]]
 

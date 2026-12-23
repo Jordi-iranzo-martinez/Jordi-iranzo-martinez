@@ -9,7 +9,7 @@ tags:
 
 THe Hippopotamus (*Hippopotamus amphibius*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]
 
 [[Wetlands]]
 

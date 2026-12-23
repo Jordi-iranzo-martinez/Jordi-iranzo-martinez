@@ -10,7 +10,7 @@ Fue fundada por el general cartaginés Asdrúbal el Bello con el nombre de _Qart
 
 Conquistada por el general romano Escipión el Africano durante la segunda guerra púnica en el 209 a. C., prosperó hasta convertirse en una gran metrópoli mediterránea y capital provincial (_Carthaginensis_).
 
-*[[Scipio Africanus]]*
+*[[Publius Cornelius Scipio]]*
 
 Cartagena fue famosa en todo el Imperio romano por elaborar el _garum sociorum_ («garum de los aliados»), una prestigiosa salsa de caballa fermentada que se exportaba en ánforas desde su puerto hasta Roma y otras provincias.
 

@@ -7,4 +7,4 @@ tags:
 The House mouse (*Mus musculus*)
 
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

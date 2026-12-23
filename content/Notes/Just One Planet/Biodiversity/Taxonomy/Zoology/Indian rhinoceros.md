@@ -7,4 +7,4 @@ tags:
 
 The Indian rhinoceros (*Rhinoceros unicornis*)
 
-[[Mammalia]]
+[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals]]

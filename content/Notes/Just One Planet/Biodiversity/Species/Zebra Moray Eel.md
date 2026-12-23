@@ -17,7 +17,7 @@ It inhabits rocky reefs, rubble bottoms, and coral crevices at depths from 1 to 
 
 Shy and nocturnal, it hides deep inside reef crevices by day and emerges at night to hunt by smell, feeding almost exclusively on crabs (especially xanthid crabs), shrimp, mollusks, and sea urchins.
 
-*[[Crustacea]], [[Mollusks]], [[Sea urchins]]*
+*[[Crustaceans]], [[Mollusks]], [[Sea urchins]]*
 
 *Because it has no interest in eating fish and possesses blunt teeth rather than fangs, it is considered harmless to divers and is one of the few moray species commonly kept in saltwater aquariums without threatening tank-mate fish.*
 

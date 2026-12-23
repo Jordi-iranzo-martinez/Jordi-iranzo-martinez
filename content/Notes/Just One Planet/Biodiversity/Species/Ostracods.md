@@ -1,7 +1,7 @@
 
 Ostracods (class Ostracoda, commonly known as seed shrimp) are a large, ancient class of microscopic crustaceans enclosed within a hinged, clam-like bivalve shell. 
 
-*[[Crustacea]]*
+*[[Crustaceans]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9wLcTs3TWr4?si=if7ENFGEJ2X26bks" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

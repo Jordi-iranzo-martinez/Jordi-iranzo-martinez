@@ -5,7 +5,7 @@ tags:
 ---
 A pistol shrimp (family Alpheidae, also called a snapping shrimp) is a small marine crustacean famous for possessing one dramatically oversized claw capable of snapping shut so fast that it creates a high-pressure cavitation bubble, producing one of the loudest sounds in the ocean and stunning prey with a shockwave
 
-*[[Crustacea]], [[Ocean]]*
+*[[Crustaceans]], [[Ocean]]*
 
 Measuring only 3 to 5 cm (1.2 to 2 inches) in body length, the pistol shrimp features one normal pincer and one massive, specialized snapping claw that can grow up to half the length of its entire body.
 

@@ -9,4 +9,4 @@ tags:
 
 The Wild Boar (*Sus scrofa*)
 
-[[Mammals]]
+[[Just One Planet/Audiovisual/Documentaries/Mammals]]

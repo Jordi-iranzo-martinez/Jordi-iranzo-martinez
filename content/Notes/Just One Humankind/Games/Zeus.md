@@ -18,16 +18,16 @@ Poseidon: Master of Atlantis (2001) adds the sunken continent of Atlantis, ring-
 
 ### Historical references
 
-- **Gods**: [[Zeus]], [[Poseidon]], [[Hades]], [[Athena]], [[Apollo]], [[Artemis]], [[Ares]], [[Aphrodite]], [[Hephaestus]], [[Hermes]], [[Dionysus]], [[Demeter]], [[Hera]] (Poseidon), [[Atlas]] (Poseidon)
+- **Gods**: [[Zeus]], [[Poseidon]], [[Just One Humankind/Games/Hades]], [[Athena]], [[Apollo]], [[Artemis]], [[Ares]], [[Aphrodite]], [[Hephaestus]], [[Hermes]], [[Dionysus]], [[Demeter]], [[Hera]] (Poseidon), [[Atlas]] (Poseidon)
 
 - **Heroes**: [[Heracles]], [[Perseus]], [[Achilles]], [[Jason]], [[Theseus]], [[Odysseus]], [[Bellerophon]] (Poseidon), [[Atalanta]] (Poseidon)
 
-- **Creatures**: [[Medusa]], [[Just One Humankind/Mythology/Hydra|Hydra]], [[Minotaur]], [[Cyclops]], [[Cerberus]], [[Nemean Lion]], [[Calydonian Boar]], [[Maenads]], [[Talos]], [[Kraken]], [[Hector]], [[Dragons]], [[Chimera]] (Poseidon), [[Sphinx]] (Poseidon), [[Harpies]] (Poseidon), [[Just One Humankind/Mythology/Creatures/Echidna|Echidna]] (Poseidon).
+- **Creatures**: [[Medusa]], [[Lernaean Hydra|Lernaean Hydra]], [[Minotaur]], [[Cyclops]], [[Cerberus]], [[Nemean Lion]], [[Calydonian Boar]], [[Maenads]], [[Talos]], [[Kraken]], [[Hector]], [[Dragons]], [[Chimera]] (Poseidon), [[Sphinx]] (Poseidon), [[Harpies]] (Poseidon), [[Just One Humankind/Mythology/Creatures/Echidna|Echidna]] (Poseidon).
 
 
-- **Cities**: [[Athens]], [[Sparta]], [[Thebes]], [[Corinth]], [[Argos]], [[Olympia]], [[Delphi]], [[Mycenae]], [[Marathon]], [[Iolcos]], [[Calydon]], [[Knossos]] ([[Crete]]), [[Rhodes]], [[Miletus]], [[Ephesus]], [[Halicarnassus]], [[Syracuse]], [[Byzantium]]. [[Troy]], [[Achaemenid Empire|Persia]], [[Ancient Egypt|Egypt]], [[Phoenicia]], [[Carthage]], [[Etruscan Civilization|Etruria]], [[Rome]], [[Scythia]], [[Colchis]], [[Mayans]] (featured in Poseidon), [[Atlantis]] (mythological).
+- **Cities**: [[Athens]], [[Sparta]], [[Just One World/Cities/Thebes]], [[Corinth]], [[Argos]], [[Olympia]], [[Delphi]], [[Mycenae]], [[Marathon]], [[Iolcos]], [[Calydon]], [[Knossos]] ([[Crete]]), [[Rhodes]], [[Miletus]], [[Ephesus]], [[Halicarnassus]], [[Syracuse]], [[Byzantium]]. [[Troy]], [[Achaemenid Persian Empire|Persia]], [[Ancient Egypt|Egypt]], [[Phoenicia]], [[Carthage]], [[Etruscan Civilization|Etruria]], [[Rome]], [[Scythia]], [[Colchis]], [[Mayans]] (featured in Poseidon), [[Atlantis]] (mythological).
 
-- **Civilizations**: [[Greeks]], [[Mayans]], [[Achaemenid Empire]], [[Egyptians]], [[Phoenicians]], [[Carthaginians]], [[Etruriams]], [[Just One Humankind/Civilizations/Romans]], [[Scythians]], [[Colchis]], [[Atlantis]]
+- **Civilizations**: [[Greeks]], [[Mayans]], [[Achaemenid Persian Empire]], [[Egyptians]], [[Phoenicians]], [[Carthaginians]], [[Etruriams]], [[Just One Humankind/Civilizations/Romans]], [[Scythians]], [[Colchis]], [[Atlantis]]
 
 
 
