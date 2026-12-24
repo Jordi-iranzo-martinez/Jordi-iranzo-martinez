@@ -21,5 +21,5 @@ El [Real Decreto 159/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-3717)
 
 [[Ley Montes]]
 
-[[Web/content/Notes/Consulta Natura/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
+[[Web/content/Oposiciones/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
 

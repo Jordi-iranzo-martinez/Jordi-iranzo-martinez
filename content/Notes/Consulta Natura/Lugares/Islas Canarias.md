@@ -59,7 +59,7 @@ Y la canaria alrededor del archipiélago canario. Las aguas son cálidas subtrop
 Meros, abades, sargos, viejas, atunes, pez espada, barracudas, tiburones, tortugas marinas, cetáceos, aves marinas
 
 
-Algunos lugares patrimonio mundial de la UNESCO, incluyendo [[Parque Nacional]], como:
+Algunos lugares patrimonio mundial de la UNESCO, incluyendo [[Parques Nacionales]], como:
 
 - Paisaje cultural del Risco Caído y montaás sagradas de Gran Canaria
 - Parque Nacional de Garajonay

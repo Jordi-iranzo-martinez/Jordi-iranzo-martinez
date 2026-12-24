@@ -1,151 +1,79 @@
+---
+tags:
+  - Parque_Nacional
+  - Humedal_Ramsar
+---
 
-[Parque Nacional de Doñana](https://www.google.es/maps/place/Parque+Nacional+de+Do%C3%B1ana/@37.0427456,-6.4447464,15z/data=!3m1!4b1!4m6!3m5!1s0xd0de32f27593173:0x911fa776d6087aef!8m2!3d37.0427289!4d-6.4344467!16zL20vMGZkeWI?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D)
+El [Parque Nacional de Doñana](https://www.google.es/maps/place/Parque+Nacional+de+Do%C3%B1ana/@37.0427456,-6.4447464,15z/data=!3m1!4b1!4m6!3m5!1s0xd0de32f27593173:0x911fa776d6087aef!8m2!3d37.0427289!4d-6.4344467!16zL20vMGZkeWI?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es el humedal más emblemático de Europa y una pieza clave de biodiversidad entre las provincias de Huelva, Sevilla y Cádiz, con 54.252 hectáreas de Parque Nacional rodeadas por otras 74.278 hectáreas de zona periférica y Parque Natural (conformando un Espacio Natural protegido de más de 128.000 hectáreas). 
 
+Declarado Parque Nacional en 1969, Reserva de la Biosfera en 1981, Humedal Ramsar en 1982 y Patrimonio de la Humanidad por la UNESCO en 1994, actúa como encrucijada vital para las rutas migratorias entre Europa y África.
 
-Reserva natural y ecosistema de humedales con linces y zonas de anidación y reproducción de aves migratorias.
+#### Geología, hidrología y los grandes ecosistemas
 
+Situado en la margen derecha de la desembocadura del río Guadalquivir, Doñana se originó a partir de la colmatación de un antiguo estuario marino cerrado progresivamente por una gran flecha litoral de arena. 
 
-[[Lince ibérico]]
+Su riqueza reside en la convivencia en pocos kilómetros de ecosistemas muy contrastados regulados por el agua dulce (lluvias, arroyos como La Rocina y el acuífero Almonte-Marismas) y las mareas atlánticas:
 
-[[Humedales]]
+- **La Marisma** (~27.000 ha en el interior): Llanura arcillosa de estacionalidad extrema: se inunda en otoño-invierno, estalla de flores y aves en primavera y se agrieta como un desierto de barro seco en verano.
 
+- **Las Dunas Móviles** (Franja costera entre Matalascañas y Sanlúcar): Trenes de dunas vivas empujadas por el viento del suroeste hacia el interior que sepultan bosques de pinos (corrales), los cuales rebrotan cuando la duna pasa.
 
+- **Los Cotos** (Monte Mediterráneo): Arenas estabilizadas del interior	Matorral de monte blanco (jaras, romero, lavanda) y monte negro (brezos y helechos en zonas más húmedas) salpicado de alcornoques centenarios («pajareras») y pinos piñoneros.
 
-# Introducción
+- **La Vera** (Ecotono entre las arenas y la marisma): Franja estrecha de pastizales húmedos y juncales que concentra la mayor densidad de fauna al reunir agua, alimento y refugio forestal.
 
+- **Playas y Acantilados** (~30 km de litoral virgen): Playas arenosas abiertas al Atlántico y el acantilado fósil del Asperillo (declarado Monumento Natural).
 
-Es el ecosistema acuático más grande de Europa. 
+#### Biodiversidad: el santuario del lince y las aves
 
-El [Parque Nacional de Doñana](https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/donana.html) contiene el humedal más importante de Europa: la marisma del Guadalquivir. También ecosistemas diversos relacionados con este, como la desembocadura, la playa, las dunas, y el matorral mediterráneo.
+Doñana constituye el principal refugio de fauna amenazada de la Península Ibérica y una estación de descanso, invernada y cría imprescindible en el corredor migratorio del Atlántico oriental:
 
-- Humedales costeros y marismas litorales
-- Depósitos y formas con modelado singular de origen fluvial o eólico
-- Costas, acantilados, dunas y depósitos litorales
-- Pinares, sabinares y enebrales.
-- Lagunas de agua dulce, carrizales, espadañales y juncales, y herbazales de tabla con encharcamiento temporal
-- Lagunas halófilas, saladares y aljezares
-- Encinares, carrascales, alcornocales y acebuchales
-- Sistemas y formaciones asociadas a las cuencas terciarias continentales y marinas
-- Cursos de agua y bosques de ribera
+- **Santuario de aves acuáticas**. Cada invierno acoge entre 200.000 y 500.000 aves acuáticas pertenecientes a más de 300 especies. Sobresalen el [[flamenco común]], la [[espátula común]], la [[malvasía cabeciblanca]], la [[cerceta pardilla]] (en peligro crítico), el [[porrón pardo]], la [[garza imperial]], la [[pagaza piconegra]] y miles de [[ganso]]s (ánsar común) y limícolas.
 
-Se sitúa próxima a África, al sur de las provincias de Huelva y de Sevilla. Es lugar de invernada, paso y cría de millones de aves migratorias. Destacan otras acuáticas, el lince ibérico y el águila imperial ibérica, dos de las especies más escasas y amenazadas del planeta. También grandes ungulados como ciervos.
+- **Grandes especies emblemáticas**. Fue el último bastión mundial que evitó la extinción del [[lince ibérico]] (*Lynx pardinus*) y del [[águila imperial ibérica]] (*Aquila adalberti*), cuyos programas de cría y conservación en Doñana permitieron salvar ambas especies y reintroducirlas en otros puntos de España y Portugal. También habitan el [[meloncillo]], el [[tejón]], la [[nutria]], el [[ciervo]], el [[gamo]], el [[jabalí]] y reptiles como la [[tortuga mora]] (*Testudo graeca*).
 
-Su nombre se debe al palacio de Doña Ana Gómez de Mendoza y Silva, esposa del séptimo duque de Medina-Sidonia.
+- **Flora singular y endemismos**. Alberga más de 900 especies de plantas vasculares, destacando el [[enebro marítimo]] (*Juniperus macrocarpa*) en las dunas costeras, el [[alcornoque]], la [[sabina negra]], la [[castañuela]] (*Scirpus maritimus*) en la marisma y endemismos del suroeste ibérico como *Armeria gaditana*, *Vulpia fontquerana* o *Linaria tursica*.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/19qHUd064Gk?si=JPQrzc-x_yDYyPat" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mzDs2n3Gb3Q?si=C2h-9zLxgWtw9xGo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2zix-deVVng?si=TqoBgVK0zsUcmexU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/5-KFC29KEfU?si=jQeTvXwpf38RKa02" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Historia de su conservación: de coto real a Parque Nacional
+
+La conservación de Doñana es un hito en la historia del ecologismo europeo:
+
+- **De coto de caza a estación biológica**. Desde el siglo XIII fue coto real de caza (de donde toma su nombre, vinculado a Doña Ana de Silva y Mendoza en el siglo XVI). A mediados del siglo XX, ante los planes estatales de desecar la marisma y plantar millones de eucaliptos, naturalistas españoles como José Antonio Valverde y científicos internacionales (que fundaron WWF en 1961 precisamente para comprar tierras en Doñana) lograron frenar su destrucción.
+
+- **Hitos institucionales**. En 1964 se creó la Estación Biológica de Doñana (EBD-CSIC), uno de los centros de investigación ecológica más prestigiosos de Europa, y en 1969 se declaró oficialmente el Parque Nacional. En 1998 sufrió el grave desastre ecológico de la rotura de la balsa minera de Aznalcóllar (vertido tóxico del río Guadiamar), que dio lugar al ambicioso proyecto de restauración del Corredor Verde del Guadiamar.
 
 ![[Web/content/Visual/Pasted image 20250213214226.png]]
-"Romería del Rocío" (Hacia 1897) - Salvador Viniegra y Lasso de la Vega
-Fuente: Museo del Prado
-
-
+*"Romería del Rocío" (Hacia 1897) - Salvador Viniegra y Lasso de la Vega Fuente: Museo del Prado*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xnulBW-dsDo?si=M-FXYYsKWfzliIZi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-https://www.youtube.com/watch?v=xnulBW-dsDo
+
+#### Crisis hídrica y amenazas actuales (situación 2025–2026)
+
+A pesar de sus máximas figuras de protección, Doñana atraviesa la mayor crisis ecológica de su historia, motivo por el cual la UNESCO mantiene una vigilancia estricta y advierte reiteradamente de su posible inclusión en la Lista del Patrimonio Mundial en Peligro:
+
+- **Sobreexplotación del acuífero**. La extracción masiva de agua subterránea (tanto legal como mediante más de un millar de pozos ilegales destinados al regadío intensivo de frutos rojos en el entorno y al abastecimiento turístico de Matalascañas) ha provocado el descenso histórico del nivel freático, secando lagunas permanentes como la de Santa Olalla y reduciendo los periodos de inundación de la marisma.
+
+- **Cambio climático y eventos extremos**. El aumento de las temperaturas y la irregularidad de las precipitaciones reducen la recarga natural del acuífero y prolongan los periodos de sequía estival, haciendo que las lluvias puntuales de invierno actúen a veces como un mero espejismo superficial si no se resuelve el déficit hídrico estructural.
+
+- **Presiones externas e infraestructuras**. Persisten focos de alerta científica y ecologista en torno a la calidad de las aguas que llegan a la marisma, el impacto de proyectos mineros aguas arriba (como la reapertura de la mina de Aznalcóllar) y los debates administrativos sobre el deslinde marítimo-terrestre y la ordenación agraria del entorno.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9NHBpPxWyeE?si=BOyzYctOjyxGhMi8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#### Guía práctica para visitar Doñana de forma responsable
+
+El interior del Parque Nacional tiene un acceso muy restringido para proteger a la fauna sensible, pero puede conocerse a través de sus centros públicos y visitas guiadas autorizadas (información y reservas en la Ventana del Visitante de la Junta de Andalucía):
+
+- **Centros de Visitantes de acceso libre**. Destacan [El Acebuche](https://www.google.es/maps/place/El+Acebuche/@39.3422134,-8.4367486,6z/data=!4m10!1m2!2m1!1sEl+Acebuche!3m6!1s0xd11fc2857422ecd:0xcee95ad30835b012!8m2!3d37.0463985!4d-6.5661868!15sCgtFbCBBY2VidWNoZVoNIgtlbCBhY2VidWNoZZIBDnZpc2l0b3JfY2VudGVymgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU14Y21KZmMxRm5FQUXgAQD6AQQIRxA-!16s%2Fg%2F11b8v9h56m?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) (Matalascañas, punto de salida de las rutas por el interior y con observatorios sobre lagunas), [La Rocina](https://www.google.es/maps/place/Centro+de+Visitantes+La+Rocina/@39.1210542,-8.4374964,6z/data=!4m10!1m2!2m1!1sLa+Rocina!3m6!1s0xd11fdfe916691bd:0x607dc07bca1a24d7!8m2!3d37.1238042!4d-6.4965446!15sCglMYSBSb2NpbmFaCyIJbGEgcm9jaW5hkgEOdmlzaXRvcl9jZW50ZXKaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhPYTJNeGFHNWhhekZ1WVd4c1FsRXpaRXRXU0hCVlZHcENiMDlZWXhBQuABAPoBBAhgEEE!16s%2Fg%2F11c523cq70?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) y [Palacio del Acebrón](https://www.google.es/maps/place/Centro+de+visitantes+Palacio+del+Acebr%C3%B3n/@37.1403309,-6.56025,14.25z/data=!4m10!1m2!2m1!1sPalacio+del+Acebr%C3%B3n!3m6!1s0xd11fd11a5185747:0xcb9740cbdb76ba8b!8m2!3d37.1451002!4d-6.5484624!15sChRQYWxhY2lvIGRlbCBBY2VicsOzbloWIhRwYWxhY2lvIGRlbCBhY2VicsOzbpIBDnZpc2l0b3JfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJTY2twaGJtcEJSUkFC4AEA-gEFCNQBEEI!16s%2Fg%2F11xxc1ntc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) (junto a El Rocío, con pasarelas de madera entre bosques de ribera y alcornoques), [José Antonio Valverde](https://www.google.es/maps/place/Centro+de+Visitantes+Jos%C3%A9+Antonio+Valverde/@38.8991105,-8.4385265,1294900m/data=!3m1!1e3!4m10!1m2!2m1!1scentro+de+visitantes+cerca+de+Calle+Jos%C3%A9+Antonio+Valverde,+Berja!3m6!1s0xd0dfe501f7ab395:0x3897fd8b7f652fc4!8m2!3d37.0738712!4d-6.3773785!15sCkFjZW50cm8gZGUgdmlzaXRhbnRlcyBjZXJjYSBkZSBDYWxsZSBKb3PDqSBBbnRvbmlvIFZhbHZlcmRlLCBCZXJqYVpCIkBjZW50cm8gZGUgdmlzaXRhbnRlcyBjZXJjYSBkZSBjYWxsZSBqb3PDqSBhbnRvbmlvIHZhbHZlcmRlIGJlcmphkgEOdmlzaXRvcl9jZW50ZXKaASNDaFpEU1VoTk1HOW5TMFZKTWpNeE9XRkNNMkp0Y2xkQkVBReABAPoBBAgAEEY!16s%2Fg%2F11bwh5rtp4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) (en plena marisma de Cerrado Garrido) y [Fábrica de Hielo](https://www.google.es/maps/place/F%C3%A1brica+de+Hielo/@36.7885251,-6.3626825,2603m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd0de09cf26c0aeb:0xfe999e2c01d2aa0f!8m2!3d36.7885084!4d-6.3523828!16s%2Fg%2F11b7t_9xcs?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) (en Sanlúcar de Barrameda, Cádiz).
+
+- **Visitas guiadas al interior del Parque Nacional**. Para recorrer las dunas móviles, la playa virgen y la vera del interior es obligatorio contratar las visitas en vehículos todoterreno autorizados desde [El Acebuche](https://www.google.es/maps/place/El+Acebuche/@37.1533168,-7.0715471,82883m/data=!3m1!1e3!4m10!1m2!2m1!1sEl+Acebuche!3m6!1s0xd11fc2857422ecd:0xcee95ad30835b012!8m2!3d37.0463985!4d-6.5661868!15sCgtFbCBBY2VidWNoZVoNIgtlbCBhY2VidWNoZZIBDnZpc2l0b3JfY2VudGVymgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU14Y21KZmMxRm5FQUXgAQD6AQQIRxA-!16s%2Fg%2F11b8v9h56m?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) o mediante el buque Real Fernando desde Sanlúcar de Barrameda.
+
+- **Normas ambientales**. Está prohibido salir de los senderos autorizados, circular en vehículo privado por pistas interiores, llevar perros sueltos, recolectar plantas o fauna y volar drones sin permiso expreso.
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/MnBFW-LWVWo?si=S9LqMVhHsJaOC4Oo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
-
-El [Parque Nacional de Doñana](https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/donana.html) contiene el humedal más importante de Europa: la marisma del Guadalquivir. 
-
-
-Se declaró mediante el [Decreto 2412/1969](https://www.boe.es/buscar/act.php?id=BOE-A-1969-1252), del Ministerio de Agricultura. 
-
-# Conclusiones
-
-Es uno de los [[Humedales]] más importantes de la región biogeográfica del [[El Hombre y la Tierra]] (aunque está más próximo al [[Artículos/1. Borradores/North-East Atlantic Ocean]])
-
-
-
-
-# Bibliografía y enlaces de interés
-
-- [Ficha de Doñana en el Convenio de Ramsar](https://rsis.ramsar.org/es/ris/234?language=es)
-- [Doñana en la Lista del patrimonio Munidla de la UNESCO](https://whc.unesco.org/es/list/685/)
-- https://www.nationalgeographic.es/medio-ambiente/parque-nacional-de-donana
-
-
-## Documentos técnicos
-
-- Informe de situación Doñana enero del 2024
-- Marco de actuaciones prioritarias de doñana
-
-Doñana es el primer humedal incluido por España en la Lista de Humedales de Importancia Internacional
-
-- Nombre por Doña Ana de Silva.
-Su nombre deriva de Doña Ana de Silva.
-
-
-
-Doñana se sitúa entre las provincias de Huelva y Sevilla, a caballo entre ambas, y desde 1969 protege un mosaico de ecosistemas representados por las marismas del Guadalquivir, justo en la desembocadura de este río en el océano Atlántico. 
-
-Es el resultado de un delta fluvial atrapado entre el mar y el río: se sitúa sobre el sistema acuífero de Almonte-Marismas, que ocupa una extensión de unos 3.400 km² en el valle inferior del Guadalquivir, y del que dependen directamente sus principales ecosistemas.
-
-No es un humedal homogéneo, sino un mosaico de tres ambientes que se entrelazan:
-
-- **Marismas** — la parte más característica, llanuras encharcables estacionalmente
-
-- **Dunas móviles** — un sistema dunar activo, único en Europa por su tamaño y dinamismo
-
-- **Arenas estabilizadas** — con vegetación mediterránea fijada (el "coto")
-
-Ocupa una extensión de 730 km²
-
-Ha sido designado como Reserva de la Biosfera de la UNESCO (1980), incluyendo 77.260 hectáreas, y el Parque Nacional como zona núcleo y el parque natural como zona tampón.
-
-En 1982 fue incluido en la lista de humedales del Convenio de Ramsar, el tratado internacional de referencia para la protección de humedales 
-
-- [**Parque Nacional de Doñana**](https://parquenacional.es/esp/donana/) (1969)
-
-
-
-- Reserva de la biosfera y Patrimonio de la Humanidad (UNESCO).
-- Santuario de aves migratorias como los flamencos.
-- Hábitat del lince ibérico y el águila imperial.
-
-Fue un [antiguo coto de caza noble (siglo XIII)](https://parquenacional.es/antiguo-secreto-nobleza-destino-descubrir/).
-
-Incluye 
-
-- Más de 300 especies de aves.
-
-- Leyendas sobre una ciudad hundida en las marismas.
-
-
-El Acebuche es el primer centro en el mundo sobre la cría en cautividad del lince ibérico, donde nacen los métodos de trabajo para el control de las poblaciones de linces salvajes.
-
-**Biodiversidad única**
-
-Es el hogar del lince ibérico, el águila imperial y más de 300 especies de aves.
-
-Supone un punto clave para la migración, cría e invernada de aves entre Europa y África (Convenio de Bonn, Acuerdo de Aves Migratorias de Eurasia)
-
-Su geografía y paisajes incluyen marismas, dunas, cotonas y pinares, y ecosistemas diversos que sostienen una rica fauna y flora.
-
-Se realizan actividades como recuperación del lince ibérico, control de acuíferos, restauración de marismas.
-
-Es el humedal más importante de España y de toda Europa. 
-
-
-Más de 900 especies de plantas vasculares y helechos 
-Unas 80 especies de vertebrados entre herbívoros y depredadores 
-Alberga especies emblemáticas en peligro crítico como el lince ibérico y el águila imperial ibérica 
-
-
-Su posición geográfica es clave: al sur de Europa, muy cerca de África, lo que la convierte en zona de invernada, paso y cría de cientos de especies migratorias cada año, siendo uno de los puntos de escala más importantes del continente para las aves que cruzan el Estrecho de Gibraltar. 
-
-Doñana funciona con un ritmo muy marcado de inundación-sequía: en invierno la marisma se llena de agua (lluvias y aportes del Guadalquivir), atrayendo a cientos de miles de aves acuáticas; en verano se seca casi por completo, un ciclo natural al que toda la fauna está adaptada. Es precisamente ese pulso el que da lugar a la enorme productividad biológica del sistema.
-
-El humedal depende críticamente de ese acuífero subterráneo, y lleva años bajo fuerte presión. Según un informe reciente de la Estación Biológica de Doñana (CSIC), tras más de diez años de lluvias insuficientes, con sequías especialmente duras en 2022 y 2023, el ciclo hidrológico 2024-2025 trajo un cambio notable, con 675 mm de precipitación, por encima de la media histórica, lo que permitió que la marisma se inundara casi por completo. 
-
-Sin embargo, solo el 36% de las lagunas alcanzaron inundación durante el último ciclo, debido a las extracciones de agua subterránea y la degradación del acuífero, y las zonas no inundadas presentan una colonización progresiva por vegetación terrestre que sustituye a los pastizales húmedos.
-
-El propio director de la Estación Biológica advirtió que persisten "problemas muy importantes que requieren esfuerzos constantes a largo plazo y que no se solucionan con un año bueno de lluvias, ni con dos". 
-
-La causa de fondo es la agricultura intensiva de regadío (sobre todo el cultivo de fresas) en los alrededores del parque, que ha llevado a la Unesco a advertir formalmente sobre el estado del parque: en un informe de julio de 2026, la Unesco exige clausurar todos los pozos ilegales, recortar el consumo y calcular con rigor científico la verdadera recuperación de las reservas de agua, señalando que tres de las cinco masas de agua subterránea continúan en mal estado cuantitativo. A esto se suma la preocupación por los planes para reactivar la mina de Aznalcóllar, por el riesgo de filtraciones tóxicas y metales pesados que contaminen los cauces fluviales que abastecen al ecosistema.
-
-Atraviesa un momento crítico: ecológicamente extraordinario pero estructuralmente amenazado por la sobreexplotación de su recurso más básico, el agua subterránea.
-
-el cambio climático
-
-Sobreexplotación del acuífero de Doñana por la agricultura intensiva de fresas en Huelva.
 

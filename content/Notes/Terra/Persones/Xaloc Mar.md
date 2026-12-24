@@ -11,7 +11,7 @@ Principales líneas de acción y proyectos
 
 - **Protección de tortugas marinas**. Desarrollan campañas como _Alerta Tortuga_ y organizan campamentos de vigilancia 24 horas para custodiar los nidos de tortuga boba (_Caretta caretta_) en las playas de la Comunitat Valenciana hasta que nacen las crías y llegan al mar. También colaboran en santuarios de reintroducción para la tortuga mediterránea (_Testudo hermanni_) en el Parque Natural de l'Albufera
 
-	[[Parc Natural de l'Albufera]]
+	[[Albufera de València]]
 
 - **Limpieza de playas y residuos**. Organizan jornadas periódicas de voluntariado para retirar plásticos y microplásticos del litoral y transformar parte de esos residuos en nuevos productos.
 

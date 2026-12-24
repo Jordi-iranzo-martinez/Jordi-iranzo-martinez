@@ -1,4 +1,7 @@
-
+---
+tags:
+  - Geoparque
+---
 [Volcanes de Calatrava](https://www.google.es/maps/place/Volcanes+de+Calatrava/@38.8445348,-3.883751,39248m/data=!3m1!1e3!4m10!1m2!2m1!1sVolcanes+de+Calatrava!3m6!1s0xd6be30098b24e0f:0xcae500a0618547a1!8m2!3d38.8131364!4d-3.7617707!15sChVWb2xjYW5lcyBkZSBDYWxhdHJhdmGSARJ0b3VyaXN0X2F0dHJhY3Rpb27gAQA!16s%2Fg%2F11kjyjjh_w?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) son una región volcánica extinta o latente situada en el centro y suroeste de la provincia de Ciudad Real (Castilla-La Mancha, España), declarada Geoparque Mundial de la UNESCO en 2024 (Geoparque Volcanes de Calatrava. Ciudad Real).
 
 Abarca unos 4.383 km² de geoparque (con un campo volcánico de alrededor de 5.000–5.500 km²) y reúne cientos de edificios volcánicos —entre conos y cráteres— que conviven con castillos, lagunas y yacimientos históricos.
