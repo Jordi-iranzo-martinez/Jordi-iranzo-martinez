@@ -21,7 +21,7 @@ Despite the toxic chemicals, crushing pressure, and intense thermal gradients, h
 
 - **Giant Tube Worms** (_Riftia pachyptila_): Growing up to 2.4 meters (8 feet) in length, these worms have completely lost their mouths, eyes, and digestive tracts over evolutionary history. Instead, they house an internal organ packed with billions of symbiotic bacteria that feed the worm directly by processing hydrogen sulfide from the vent.
 
-- [[Yeti crab]] (*Kiwa hirsuta*): These crustaceans feature arms covered in dense, hair-like bristles. They use these bristles to systematically "farm" and cultivate massive colonies of chemosynthetic bacteria, which the crab then scrapes off and consumes as its primary meal.
+- [[Yeti Crab]] (*Kiwa hirsuta*): These crustaceans feature arms covered in dense, hair-like bristles. They use these bristles to systematically "farm" and cultivate massive colonies of chemosynthetic bacteria, which the crab then scrapes off and consumes as its primary meal.
 
 - **Hyperthermophilic [[Archaea]]**: Single-celled extreme survivors belonging to the domain _Archaea_, such as the genera _**Pyrolobus**_ and _**Thermococcus**_. These organisms are uniquely engineered to reproduce and function optimally at temperatures exceeding 110°C (230°F)—an environment that would instantly denature and destroy the cellular membranes of any ordinary living thing.
 

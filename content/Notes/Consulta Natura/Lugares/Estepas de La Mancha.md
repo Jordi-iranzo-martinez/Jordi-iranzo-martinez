@@ -36,11 +36,11 @@ Las estepas manchegas sostienen uno de los núcleos de avifauna esteparia más r
 
 - **Grandes aves terrestres**. La [[avutarda común]] (*Otis tarda*) —el ave voladora más pesada del mundo— concentra aquí una parte sustancial de su población ibérica y mundial, acompañada por el [[sisón común]] (*Tetrax tetrax*), cuya población ha sufrido un fuerte declive en las últimas décadas.
 
-- **Pteróclidos y limícolas terrestres**. Destacan la [[ganga ibérica]] (*Pterocles alchata*) y la [[ganga ortega]] (*Pterocles orientalis*), perfectamente camufladas y capaces de transportar agua en el plumaje pectoral para sus pollos, junto al [[alcaraván común]] (*Burhinus oedicnemus*), de hábitos crepusculares.
+- **Pteróclidos y limícolas terrestres**. Destacan la [[ganga ibérica]] (*Pterocles alchata*) y la [[ganga ortega]] (*Pterocles orientalis*), perfectamente camufladas y capaces de transportar agua en el plumaje pectoral para sus pollos, junto al [[Alcaraván común]] (*Burhinus oedicnemus*), de hábitos crepusculares.
 
-- **Rapaces esteparias**. El [[aguilucho cenizo]] (*Circus pygargus*) nidifica directamente en el suelo entre los cultivos de cereal; en invierno se suma el [[aguilucho pálido]] (*Circus cyaneus*), mientras que el [[cernícalo primilla]] (*Falco naumanni*) cría en colonias en construcciones rurales (quinterías y palomares).
+- **Rapaces esteparias**. El [[Aguilucho cenizo]] (*Circus pygargus*) nidifica directamente en el suelo entre los cultivos de cereal; en invierno se suma el [[Aguilucho pálido]] (*Circus cyaneus*), mientras que el [[cernícalo primilla]] (*Falco naumanni*) cría en colonias en construcciones rurales (quinterías y palomares).
 
-- **Aláudidos y fauna asociada**. Abundan la [[alondra ricotí]] (*Chersophilus duponti*) en páramos y tomillares, la [[calandria común]], la [[terrera común]] y la [[cogujada montesina]], además de mamíferos como la [[liebre ibérica]] (*Lepus granatensis*), el [[conejo de monte]] y el [[topillo campesino]].
+- **Aláudidos y fauna asociada**. Abundan la [[Alondra ricotí]] (*Chersophilus duponti*) en páramos y tomillares, la [[calandria común]], la [[terrera común]] y la [[cogujada montesina]], además de mamíferos como la [[liebre ibérica]] (*Lepus granatensis*), el [[conejo de monte]] y el [[topillo campesino]].
 
 #### Espacios Protegidos y Conservación
 

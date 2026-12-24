@@ -9,7 +9,7 @@ Although their stout, pig-like bodies and short, flexible snouts make them look 
 
 The Four Living Species
 
-- **Malayan Tapir** (*Tapirus indicus*). The largest of the four species (weighing up to 320 kg / 700 lbs) and the only one native to Asia (found in [[Myanmar]], [[Thailand]], [[Malaysia 1]], and [[Sumatra]]). It is instantly recognizable by its striking black-and-white color pattern, which breaks up its outline in moonlit forests.
+- **Malayan Tapir** (*Tapirus indicus*). The largest of the four species (weighing up to 320 kg / 700 lbs) and the only one native to Asia (found in [[Myanmar]], [[Thailand]], [[Malaysia]], and [[Sumatra]]). It is instantly recognizable by its striking black-and-white color pattern, which breaks up its outline in moonlit forests.
 
 - **Baird's Tapir** (*Tapirus bairdii*). The largest native land mammal in Central and South America, ranging from southern [[Mexico]] through Central America to Colombia and Ecuador. It has a dark brown coat with a cream-colored throat and cheek patches.
 

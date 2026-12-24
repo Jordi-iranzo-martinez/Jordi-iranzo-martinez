@@ -22,7 +22,7 @@ Years later, Simba reunites with his childhood friend Nala and the wise shaman R
 
 - **[[Meerkat]]** (Suricata suricatta). Timon is a meerkat, a small burrowing mongoose native to southern Africa.
 
-- **[[Mandrill]]** (Mandrillus sphinx). Rafiki is modeled after a mandrill, though he is animated with a long baboon-like tail.
+- **[[Mandrills]]** (Mandrillus sphinx). Rafiki is modeled after a mandrill, though he is animated with a long baboon-like tail.
 
 - **[[Red-billed Hornbill]]** (Tockus erythrorhynchus). Zazu is a red-billed hornbill in the 1994 original and a yellow-billed hornbill in the 2019 remake.
 

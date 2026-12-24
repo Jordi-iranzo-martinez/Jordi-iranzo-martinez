@@ -22,7 +22,7 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 - **[[Egyptians]]**: [[Ra]], [[Isis]], [[Seth]]; [[Bast]], [[Ptah]], [[Anubis]], [[Hathor]], [[Sekhmet]], [[Nephthys]], [[Thoth]], [[Osiris]], [[Horus]]
 
-- **[[Norse]]**: [[Thor]], [[Odin]], [[Loki]], [[Freyr]]; [[Forseti]], [[Heimdall]], [[Freya]], [[Ullr]], [[Skadi]], [[Bragi]], [[Njord]], [[Aegir]], [[Baldr 1]], [[Tyr]], [[Hel]], [[Vidar]]
+- **[[Norse]]**: [[Thor]], [[Odin]], [[Loki]], [[Freyr]]; [[Forseti]], [[Heimdall]], [[Freya]], [[Ullr]], [[Skadi]], [[Bragi]], [[Njord]], [[Aegir]], [[Baldr]], [[Tyr]], [[Hel]], [[Vidar]]
 
 - **Atlantean** (Titans & Primordials): [[Chronos]], [[Oranos]], [[Gaia]]; [[Oceanus]], [[Prometheus]], [[Leto]], [[Hyperion]], [[Rheia]], [[Theia]], [[Helios]], [[Hecate]], [[Atlas]]
 

@@ -5,50 +5,27 @@ tags:
 direction: Akira Kurosawa
 year: "1975"
 ---
-Дерсу Узала (Dersu Uzalá) (A. Kurosawa, 1975) is about the life of Дерсу Узала (Dersu Uzalá) (ca. 1849-1908), a native hunter of the Taiga forest in the frontier between Russia and China.
+Dersu Uzala (1975) is a Soviet-Japanese epic biographical drama directed by Akira Kurosawa, celebrated for its breathtaking cinematography and its profound meditation on friendship and nature.
 
-*The film is based on the book "Dersu Uzala" (1923), writed by Vladimir Klavdiyevich.*
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/adiSoh_u7eQ?si=VPG7f92Z3HJty458" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-The Taiga 
+Russian explorer Captain [[Vladimir Arsenyev]] meets Dersu Uzala (1902), an elderly nomadic [[Nanai]] hunter, during a military surveying expedition in the uncharted Ussuri region.
 
-Дерсу Узала (Dersu Uzalá) (ca. 1849-1908) belonged to Nanai people: an indigenous minorities of the Russian Far East and Northeast China, deeply connected to the ecosystems of the Amur and Ussuri river basins.
+Dersu joins the expedition as a guide, earning the soldiers' deep respect through his unmatched tracking skills and his survival during a deadly blizzard on the frozen Lake Khanka.
 
-Nanai people were animist. For them, all elements of nature have a spirit, conscience and an inner life. For them, all elements in the universe are "people": Sun, Moon, Fire, Wind, Water...
+Five years later (1907), Arsenyev returns to the [[taiga]] and reunites with Dersu, only to discover that his friend's eyesight is failing, stripping him of his ability to hunt and survive alone.
 
-Влади́мир Кла́вдиевич Арсе́ньев (Vladimir Klavdiyevich Arseniev) (1872-1930) was a Russian explorer of the Far East. He had a humanist sensitivity and respect for the indigenous Siberian people. He met Dersu from 1902 to 1907.
-
-Vladimir was first to describe numerous species of [Siberian](https://en.wikipedia.org/wiki/Siberia "Siberia") flora and the lifestyles of the local ethnic groups.
-
-Ussuri
-
-The Hunhuzi were bandits who assault native assentments in the frontier region between Russia and China, stealing leather, raping women and killing men.
-
-Tiger
-
-in Хабаровск (Khabarovsk) 
-
-He also managed the [Museum of Khabarovsk](https://museumkhv.ru/?en) twice, 
-
-Around 1907, Dersu started to have problems with his eyes, so pointing with his rifle was hard. For a nomadic hunter in the siberian taiga, that meant a death sentence.
-
-Arséniev invited him to his house in the city of Jabárovsk. However, that was shocking for Dersu, which felt deeply imprioned between walls. He didn't understand why society banned him to cut wood in the parks, start a fire on the treet or to shoot.
-
-In the Spring of 1908, Dersu begged Arséniev to let him go back to the forest. Arséniev agreed with sorrow and gave him as a good-bye present a modern and valuous militar rifle Mosin-Nagant.
-
-A few days later enter the taiga, Dersu camped close to the village of Korfovski. Bandits (presumibly attracted by the rifle) assassinated him while he was sleeping to steal it.
-
-Arséniev received the notice of a unidentified corpse of a native and came alone to identify the corpse.
-
-Dersu was buried in an anonymous tomb in the taiga. That disappeared soon later due to the indutrial development of the region.
-
-Vladimir wrote around of 60 books and scientific treats backed on geography, botanic, meteorology and etnography. He documented and preserved the languages, ritual and traditions of original siberian ethnics (uch a udejé and nanai) before were changed by soviet colectivizations.
-
-Vladimir died from neumonia in Владивосток (Vladivostok) in 1930. Soon after his death, Soviet services accused Vladimir to had been an spy and saboteur in desguised for the Japanese Army.
-
-Margarita Arsénieva, his widow, was arrested and executed in 1938. 
+Arsenyev brings Dersu to live with his family in the city of Khabarovsk, where the woodsman grows deeply unhappy with urban restrictions, eventually returning to the forest only to be murdered for his modern rifle.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/sFaL03SKEzE?si=sStnDRa4hvWXeWV0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Also available with subtitles in [Spanish](https://www.youtube.com/watch?v=W8X1rTHeGGs), French, 
 
 ### Species
 
+- **[[Mammals]]**: [[Siberian Tiger]] (*Amba*), [[Ussuri Brown Bear]], [[Eurasian Black Bear]], [[Amur Leopard]], [[Siberian Roe Deer]], [[Manchurian Wapiti]], [[Sika Deer]], [[Wild Boar]], [[Sable]], [[Gray Wolf]], [[Eurasian Lynx]], [[Raccoon Dog]].
+
+- **[[Birds]]**: [[Steller's Sea Eagle]], [[Golden Eagle]], [[Blakiston's Fish Owl]], [[Hazel Grouse]], [[Whooper Swan]], [[Mandarin Duck]].
+
+- **[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes|Fishes]]**: [[Chum Salmon]], [[Pink Salmon]], [[Amur Pike]], [[Taimen]].
+
+- **[[Plants]]**: [[Korean Pine]], [[Manchurian Ash]], [[Silver Birch]], [[Dahurian Larch]], [[Siberian Ginseng]].

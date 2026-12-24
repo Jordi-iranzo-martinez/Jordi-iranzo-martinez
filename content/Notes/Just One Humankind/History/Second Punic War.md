@@ -1,5 +1,5 @@
 
-The Second Punic War (218–201 BC), also known as the Hannibalic War, was the monumental, seventeen-year conflict between the [[Roman Republic 1]] and the [[Carthaginian Empire]] for supremacy over the western Mediterranean. 
+The Second Punic War (218–201 BC), also known as the Hannibalic War, was the monumental, seventeen-year conflict between the [[Roman Republic 1]] and the [[Carthaginians]] for supremacy over the western Mediterranean. 
 
 Marked by [[Hannibal Barca]]'s legendary alpine crossing into Italy, catastrophic Roman defeats at Trebia, Lake Trasimene, and Cannae, simultaneous multi-theater warfare across Iberia, Sicily, and Greece, and Scipio Africanus's decisive counter-invasion of North Africa, the war permanently shattered Carthage as a great power and established Rome as the undisputed hegemon of the Mediterranean world.
 
