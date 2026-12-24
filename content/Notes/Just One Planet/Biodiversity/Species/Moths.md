@@ -5,7 +5,7 @@ tags:
   - Skyrim
 ---
 
-[[Z/Insects]]
+[[Web/content/Notes/Z/Insects]]
 
 imilar to [[Butterflies]] but on the night
 

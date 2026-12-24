@@ -12,7 +12,7 @@ Following Atlantean admiral Arkantos as he defends [[Atlantis]] and travels thro
 
 Instead of advancing purely through historical technology, players worship major and minor deities—gaining divine God Powers, recruiting human heroes, and summoning Myth Units (such as Minotaurs, Cyclopes, Anubites, Valkyries, and Frost Giants) powered by a fourth resource: Favor.
 
-Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egyptians]], [[Norse 1]], and [[Atlanteans]]), added [[Freyr]] as a fourth Norse major god, and expanded the game with Immortal Pillars (2025, introducing the [[Chinese]] pantheon) and Heavenly Spear (2025, introducing the [[Japanese]] pantheon).
+Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egyptians]], [[Norse]], and [[Atlanteans]]), added [[Freyr]] as a fourth Norse major god, and expanded the game with Immortal Pillars (2025, introducing the [[Chinese]] pantheon) and Heavenly Spear (2025, introducing the [[Japanese]] pantheon).
 
 ### Historical references
 
@@ -22,7 +22,7 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 - **[[Egyptians]]**: [[Ra]], [[Isis]], [[Seth]]; [[Bast]], [[Ptah]], [[Anubis]], [[Hathor]], [[Sekhmet]], [[Nephthys]], [[Thoth]], [[Osiris]], [[Horus]]
 
-- **[[Norse 1]]**: [[Thor]], [[Odin]], [[Loki]], [[Freyr]]; [[Forseti]], [[Heimdall]], [[Freya]], [[Ullr]], [[Skadi]], [[Bragi]], [[Njord]], [[Aegir]], [[Baldr 1]], [[Tyr]], [[Hel]], [[Vidar]]
+- **[[Norse]]**: [[Thor]], [[Odin]], [[Loki]], [[Freyr]]; [[Forseti]], [[Heimdall]], [[Freya]], [[Ullr]], [[Skadi]], [[Bragi]], [[Njord]], [[Aegir]], [[Baldr 1]], [[Tyr]], [[Hel]], [[Vidar]]
 
 - **Atlantean** (Titans & Primordials): [[Chronos]], [[Oranos]], [[Gaia]]; [[Oceanus]], [[Prometheus]], [[Leto]], [[Hyperion]], [[Rheia]], [[Theia]], [[Helios]], [[Hecate]], [[Atlas]]
 
@@ -38,7 +38,7 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 - **[[Egyptians]]**: 
 
-- **[[Norse 1]]**: [[Hersir]], [[Godi]], [[King Folstag]]
+- **[[Norse]]**: [[Hersir]], [[Godi]], [[King Folstag]]
 
 - **Atlantean** (Titans & Primordials): 
 
@@ -55,7 +55,7 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 - **[[Egyptians]]**: [[Sphinx]], [[Scorpion Man]], [[Phoenix]], [[Roc]], [[Leviathan]]
 
-- **[[Norse 1]]**: [[Trolls]], [[Valkyrie]], [[Draugr]], [[Frost Giant]] (Jötunn), [[Fire Giant]] (Muspel), [[Mountain Giant]], [[Nidhogg]], [[Fafnir]], [[Kraken]], [[Jörmungandr]]
+- **[[Norse]]**: [[Trolls]], [[Valkyrie]], [[Draugr]], [[Frost Giant]] (Jötunn), [[Fire Giant]] (Muspel), [[Mountain Giant]], [[Nidhogg]], [[Fafnir]], [[Kraken]], [[Jörmungandr]]
 
 - **Atlantean** (Titans & Primordials): [[Caladria]], [[Behemoth]], [[Stymphalian Bird]], Hekagigantes ([[Hecatoncheires]]), [[Nereids]]
 

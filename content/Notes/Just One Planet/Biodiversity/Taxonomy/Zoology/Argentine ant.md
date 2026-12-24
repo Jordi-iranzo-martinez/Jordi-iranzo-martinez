@@ -6,4 +6,4 @@ tags:
 
 The Argentine ant (*Linepithema humile*)
 
-[[Z/Insects]]
+[[Web/content/Notes/Z/Insects]]

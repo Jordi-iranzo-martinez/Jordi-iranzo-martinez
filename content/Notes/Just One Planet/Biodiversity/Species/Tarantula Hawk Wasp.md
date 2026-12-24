@@ -6,4 +6,4 @@ tags:
 
 The Tarantula Hawk Wasp (*Pepsis grossa*)
 
-[[Z/Insects]]
+[[Web/content/Notes/Z/Insects]]

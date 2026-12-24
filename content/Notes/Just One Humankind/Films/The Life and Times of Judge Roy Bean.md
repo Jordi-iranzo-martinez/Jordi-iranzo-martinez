@@ -5,5 +5,5 @@ Roy Bean
 
 Lillie Langtry
 
-[[Bear (American black)]]
+[[American Black Bear]]
 

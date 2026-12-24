@@ -6,7 +6,7 @@ tags:
 
 The Dung beetle 
 
-[[Z/Insects|Insects]]
+[[Web/content/Notes/Z/Insects|Insects]]
 
 
 

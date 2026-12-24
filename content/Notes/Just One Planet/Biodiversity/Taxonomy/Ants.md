@@ -4,7 +4,7 @@ tags:
   - Pokémon
 ---
 
-Ant are [[Z/Insects]]
+Ant are [[Web/content/Notes/Z/Insects]]
 
 family Formicidae.
 

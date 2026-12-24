@@ -2,10 +2,16 @@
 tags:
   - Just_One_Planet
 ---
+Sustainability is the capacity of ecological, social, and economic systems to endure, regenerate, and thrive over the long term without depleting the biophysical foundations on which life depends. 
+
+In contemporary policy and science, it is most widely anchored to the 1987 Brundtland Report (Our Common Future), which defined sustainable development as "development that meets the needs of the present without compromising the ability of future generations to meet their own needs".
 
 Sustainability
 
 The [IUCN Global Standard for Nature-based Solutions](https://portals.iucn.org/library/sites/library/files/documents/2020-020-En.pdf) (2020) 
+
+
+
 
 <div style="max-width:1024px"><div style="position:relative;height:0;padding-bottom:56.25%"><iframe src="https://embed.ted.com/talks/dame_ellen_macarthur_the_surprising_thing_i_learned_sailing_solo_around_the_world" width="1024px" height="576px" title="The surprising thing I learned sailing solo around the world" style="position:absolute;left:0;top:0;width:100%;height:100%"  frameborder="0" scrolling="no" allowfullscreen onload="window.parent.postMessage('iframeLoaded', 'https://embed.ted.com')"></iframe></div></div>
 

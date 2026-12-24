@@ -41,7 +41,7 @@ Antigonus then broke up the unit permanently, dispatching the most unruly vetera
 
 Although Alexander's original veterans perished in the East, their legendary reputation inspired later armies to revive the name:
 
-- **[[Seleucid Empire 1]]**. The Seleucid kings maintained an elite royal guard corps of Argyraspides (numbering 5,000 to 10,000 picked men armed in the Macedonian phalanx style—and later partially re-equipped in Roman legionary fashion under Antiochus IV) who fought at the Battle of Raphia (217 BC) and the Battle of Magnesia (190 BC).
+- **[[Seleucid Empire]]**. The Seleucid kings maintained an elite royal guard corps of Argyraspides (numbering 5,000 to 10,000 picked men armed in the Macedonian phalanx style—and later partially re-equipped in Roman legionary fashion under Antiochus IV) who fought at the Battle of Raphia (217 BC) and the Battle of Magnesia (190 BC).
 
 - **[[Roman Empire]]**. In the 3rd century AD, Roman Emperor Alexander Severus—consciously imitating Alexander the Great—formed elite imperial guard units named the *Argyraspides* ("Silver Shields") and *Chrysaspides* ("Golden Shields").
 

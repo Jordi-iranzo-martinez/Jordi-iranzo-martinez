@@ -7,7 +7,7 @@ year: "1987"
 
 The Untouchables is a 1987 American crime drama film directed by Brian De Palma and written by David Mamet, loosely inspired by the 1957 memoir of Prohibition-era federal agent [[Eliot Ness]]. 
 
-Starring Kevin Costner, Sean Connery (who won the Academy Award for Best Supporting Actor), Andy García, Charles Martin Smith, and Robert De Niro as gangster [[Z/Al Capone]] the film dramatizes the federal task force assembled to bring down Capone's bootlegging empire in 1930 [[Chicago]].
+Starring Kevin Costner, Sean Connery (who won the Academy Award for Best Supporting Actor), Andy García, Charles Martin Smith, and Robert De Niro as gangster [[Web/content/Notes/Z/Al Capone]] the film dramatizes the federal task force assembled to bring down Capone's bootlegging empire in 1930 [[Chicago]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2cGat1xI8G8?si=zlFtxWz3g89K1dmv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Amid the rampant police and political corruption of [[Prohibition]], U.S. Treasury agent Eliot Ness (Kevin Costner) recruits a small, incorruptible squad—veteran beat cop Jimmy Malone (Sean Connery), sharpshooting trainee George Stone (Andy García), and Treasury accountant Oscar Wallace (Charles Martin Smith)—to dismantle Al Capone's illegal liquor network.

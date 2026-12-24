@@ -6,5 +6,5 @@ tags:
 
 Longhorn beetles (family Cerambycidae).
 
-[[Z/Insects]]
+[[Web/content/Notes/Z/Insects]]
 

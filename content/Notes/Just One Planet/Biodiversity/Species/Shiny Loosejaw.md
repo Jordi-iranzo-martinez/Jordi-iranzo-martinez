@@ -1,5 +1,5 @@
 
-Aristostomias scintillans, commonly known as the shiny loosejaw, is a deep-sea barbeled dragonfish (family Stomiidae) native to the eastern Pacific Ocean, famous for its invisible "night-vision" red bioluminescence and nanostructured transparent teeth.
+*Aristostomias scintillans*, commonly known as the shiny loosejaw, is a deep-sea barbeled dragonfish (family Stomiidae) native to the eastern Pacific Ocean, famous for its invisible "night-vision" red bioluminescence and nanostructured transparent teeth.
 
 *[[Deep Ocean]] [[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes|Fishes]]*
 

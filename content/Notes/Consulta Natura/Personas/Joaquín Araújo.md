@@ -4,7 +4,7 @@ tags:
 ---
 Joaquín Araújo Ponciano (Madrid, 31 de diciembre de 1947) es un naturalista, escritor, guionista, divulgador ambiental y agricultor ecológico español, considerado uno de los referentes históricos de la defensa de los bosques y la biodiversidad en España.
 
-En los años 1970 colaboró con [[Félix Rodríguez de la Fuente]]—incluyendo participaciones recordadas en _El hombre y la Tierra_— y coeditó obras de referencia como la _Enciclopedia Salvat de la fauna ibérica y europea_.
+En los años 1970 colaboró con [[Web/content/Notes/Z/Félix Rodríguez de la Fuente]]—incluyendo participaciones recordadas en _El hombre y la Tierra_— y coeditó obras de referencia como la _Enciclopedia Salvat de la fauna ibérica y europea_.
 
 Ha combinado prensa, radio, exposiciones y documentales (participando en el equipo español de _Nómadas del viento_), además de presidir iniciativas como Proyecto Gran Simio en España.
 

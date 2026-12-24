@@ -11,7 +11,7 @@ Expanded with three downloadable bug packs—Isopods DLC, Weevils DLC, and the f
 
 - **[[Ants]]** (13): [[Black Garden Ant]], [[Carpenter Ant]], [[Fire Ants]], [[Ghost Ant]], [[Leaf Cutter Ant]], [[Pharaoh Ant]], [[Army Ant]], [[Tawny Crazy Ant]], [[Trap-Jaw Ant]], [[Weaver Ant]], [[Bullet Ant]], [[Honeypot Ant]], [[Giant Forest Ant]].
 
-- **[[Bees]]** (14): [[Africanized Honeybee]], [[Blue-Banded Bee]], Blueberry Bee, Bumble Bee, Carpenter Bee, European Honey Bee, Giant Honey Bee, Green-Eyed Flower Bee, Leafcutting Bee, [[Mason Bee]], [[Orchid Bee]], Squash Bee, Sugarbag Bee, Sweat Bee.
+- **[[Bees]]** (14): [[Africanized Honeybee]], [[Blue-Banded Bee]], [[Blueberry Bee]], [[Bumblebee]], [[Carpenter Bee]], [[European Honey Bee]], [[Giant Honey Bee]], [[Green-Eyed Flower Bee]], [[Leafcutting Bee]], [[Mason Bee]], [[Orchid Bee]], [[Squash Bee]], [[Sugarbag Bee]], [[Sweat Bee]].
 
 - **[[Wasps]]** (14): [[Asian Giant Hornet]], [[Bald-Faced Hornet]], [[Cicada Killer]], [[Cuckoo Wasp]], [[European Hornet]], [[Executioner Wasp]], [[Mud Dauber]], [[Orange Potter Wasp]], [[Panda Ant]], [[Red Paper Wasp]], [[Red Velvet Ant]], [[Tarantula Hawk Wasp]], [[Warrior Wasp]], [[Yellow Jacket]]
 
@@ -23,15 +23,17 @@ Expanded with three downloadable bug packs—Isopods DLC, Weevils DLC, and the f
 
 - **[[Butterflies]]** (14): [[Black Swallowtail]], [[Black-Veined White Butterfly]], [[Blue Morpho Butterfly]], [[Brown Argus]], [[Cabbage White Butterfly]], [[California Dog Face Butterfly]], [[Eastern Tiger Swallowtail]], [[Giant Blue Swallowtail]], [[Monarch Butterfly]], [[Orange-Tip Butterfly]], [[Painted Lady Butterfly]], [[Queen Alexandra's Birdwing]], [[Red Lacewing Butterfly]], [[Sauron Butterfly]]
 
-- **[[Moths]]** (15): [[Atlas Moth]], [[Cecropia Moth]], [[Cinnabar Moth]], [[Common Clothes Moth]], [[Death's Head Hawkmoth]], [[Garden Tiger Moth]], Giant Leopard Moth, Herald Moth, Hummingbird Moth, [[Luna Moth]], Peppered Moth, Picasso Moth, Regal Moth, Rosy Maple Moth, [[Wallich's Owl Moth]].
+- **[[Moths]]** (15): [[Atlas Moth]], [[Cecropia Moth]], [[Cinnabar Moth]], [[Common Clothes Moth]], [[Death's Head Hawkmoth]], [[Garden Tiger Moth]], [[Giant Leopard Moth]], [[Herald Moth]], [[Hummingbird Moth]], [[Luna Moth]], [[Peppered Moth]], [[Picasso Moth]], [[Regal Moth]], [[Rosy Maple Moth]], [[Wallich's Owl Moth]].
 
-- **[[Spiders]]** (17): [[Barn Funnel Weaver]], [[Black Widow]], [[Brazilian Wandering Spider]], [[Brown Recluse]], Brown Widow, Coastal Peacock Spider, Giant Huntsman Spider, Golden Silk Orb Weaver, Gooty Sapphire Tarantula, Joro Spider, Rose Hair Tarantula, Six-Spotted Fishing Spider, Spiny Orb Weaver, Sydney Funnel Web Spider, Tan Jumping Spider, Wolf Spider, Yellow Garden Spider.
+- **[[Spiders]]** (17): [[Barn Funnel Weaver]], [[Black Widow]], [[Brazilian Wandering Spider]], [[Brown Recluse]], [[Brown Widow]], [[Coastal Peacock Spider]], [[Giant Huntsman Spider]], [[Golden Silk Orb Weaver]], [[Gooty Sapphire Tarantula]], [[Joro Spider]], [[Rose Hair Tarantula]], [[Six-Spotted Fishing Spider]], [[Spiny Orb Weaver]], [[Sydney Funnel Web Spider]], [[Tan Jumping Spider]], [[Wolf Spider]], [[Yellow Garden Spider]].
 
-- **[[Mantids]]** (13): [[African Mantis]], [[Carolina Mantis]], [[Chinese Mantis]], [[Conehead Mantis]], [[Dead Leaf Mantis]], [[Devil's Flower Mantis]], [[Dragon Mantis]], [[European Mantis]], [[Iridescent Bark Mantis]], [[Narrow-Winged Mantis]], [[Pink Orchid Mantis]], Spiny Flower Mantis, [[Wandering Violin Mantis]].
+- **[[Mantids]]** (13): [[African Mantis]], [[Carolina Mantis]], [[Chinese Mantis]], [[Conehead Mantis]], [[Dead Leaf Mantis]], [[Devil's Flower Mantis]], [[Dragon Mantis]], [[European Mantis]], [[Iridescent Bark Mantis]], [[Narrow-Winged Mantis]], [[Pink Orchid Mantis]], [[Spiny Flower Mantis]], [[Wandering Violin Mantis]].
 
-- **[[Dragonflies]]** (14): [[Black Saddlebags Dragonfly]], [[Blue-Spotted Hawker]], Crimson Marsh Glider, Emperor Dragonfly, [[Flame Skimmer]], Giant Darner, Golden Ringed Dragonfly, [[Grizzled Pintail]], [[Hine's Emerald Dragonfly]], Phantom Flutterer, [[Roseate Skimmer]], Sapphire Flutterer, Scarlet Darter, Tiger Spiketail
+- **[[Dragonflies]]** (14): [[Black Saddlebags Dragonfly]], [[Blue-Spotted Hawker]], [[Crimson Marsh Glider]], [[Emperor Dragonfly]], [[Flame Skimmer]], [[Giant Darner]], [[Golden Ringed Dragonfly]], [[Grizzled Pintail]], [[Hine's Emerald Dragonfly]], [[Phantom Flutterer]], [[Roseate Skimmer]], [[Sapphire Flutterer]], [[Scarlet Darter]], [[Tiger Spiketail]]
 
-- **[[Isopods]]** (2+20): [[Black Saddlebags Dragonfly]], [[Blue-Spotted Hawker]], [[Crimson Marsh Glider]], [[Emperor Dragonfly]], Flame Skimmer, [[Giant Darner]], [[Golden Ringed Dragonfly]], Grizzled Pintail, Hine's Emerald Dragonfly, [[Phantom Flutterer]], Roseate Skimmer, Sapphire Flutterer, Scarlet Darter, Tiger Spiketail
+- **[[Isopods]]** (2+20): [[Common Pill Bug]], [[Rubber Ducky Isopod]], [[Ant Woodlouse]], [[Clown Isopod]], [[Common Shiny Woodlouse]], [[Dairy Cow Isopod]], [[Florida Fast Isopod]], [[Giant Canyon Isopod]], [[High Yellow Isopod]], [[Japanese Magic Potion Isopod]], [[Lava Isopod]], [[Orange Vigor Isopod]], [[Pak Chong Isopod]], [[Panda King Isopod]], [[Papaya Isopod]], [[Red Tiger Isopod]], [[Rosy Woodlouse]], [[Rough Woodlouse]], [[Sea Slater]], [[Swift Woodlouse]], [[Yellow Tiger Isopod]], [[Zebra Isopod]].
 
-- **[[Flies]] & Other invertebrates** (35+): 
+- **[[Flies]]** (3+4): [[Horsefly]], [[Housefly]], [[Hoverfly]], [[Bee Fly]], [[Green Bottle Fly]], [[Lovebug]], [[Robber Fly]]
+
+- **Other Bugs** (23+6): [[Aphids]], [[Asian Giant Centipede]], [[Assassin Bug]], [[Boxelder Bug]], [[Bush Cricket]], [[Camel Cricket]], [[Cicada]], [[Cockroach]], [[Common Walkingstick]], [[Earwig]], [[Emperor Scorpion]], [[Field Cricket]], [[Giant Desert Hairy Scorpion]], [[Giant Jungle Nymph]], [[Giant Water Bug]], [[Green Grasshopper]], [[House Centipede]], [[Leaf Insects]], [[Mole Cricket]], [[Mosquito]], [[Praying Mantis]], [[Silverfish]], [[Termites]], [[Acorn Barnacles]], [[Desert Millipede]], [[Lanternfly]], [[Meadow Spittlebug]], [[Spotted Lanterfly]], [[Yellow-Spotted Millipede]].
 

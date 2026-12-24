@@ -5,7 +5,7 @@ tags:
 ---
 Field crickets (subfamily Gryllinae, primarily genus Gryllus) are stout, dark brown or black insects belonging to the true cricket family (Gryllidae) and order Orthoptera (alongside grasshoppers and katydids).
 
-*[[Z/Insects|Insects]]*
+*[[Web/content/Notes/Z/Insects|Insects]]*
 
 Ranging from 1.5 to 2.5 cm (0.6 to 1 inch) long, they are found in pastures, meadows, gardens, and roadsides worldwide.
 

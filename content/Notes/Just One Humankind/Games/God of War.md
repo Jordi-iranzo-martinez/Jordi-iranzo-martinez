@@ -27,7 +27,7 @@ Following the 2D Metroidvania prequel God of War: Sons of Sparta in February 202
 
 - **Lesser Deities & Fates**. [[Thanatos]] (God of Death), [[Morpheus]], [[Deimos]] (Kratos's brother), [[Eos]], [[Perseus]], [[Hercules]], [[Theseus]], and the Sisters of Fate ([[Clotho]], [[Lachesis]], [[Atropos]]).
 
-- **Titans & Primordials**. [[Chronos]], [[Gaia]], [[Atlas]], [[Prometheus]], [[Hyperion]], [[Perses]], [[Epimetheus]], and the [[Z/Furies]] (Megaera, Tisiphone, Alecto).
+- **Titans & Primordials**. [[Chronos]], [[Gaia]], [[Atlas]], [[Prometheus]], [[Hyperion]], [[Perses]], [[Epimetheus]], and the [[Web/content/Notes/Z/Furies]] (Megaera, Tisiphone, Alecto).
 
 #### Norse Pantheon & Civilization
 

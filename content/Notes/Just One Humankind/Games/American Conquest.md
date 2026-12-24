@@ -21,7 +21,7 @@ Covers key historical conflicts including Christopher Columbus's arrival in the 
 Base Game: _American Conquest_ (12)
 
 - **European & Colonial** (4): [[Britain]], [[France]], [[Spain]], [[USA]]
-- **Native American** (8): [[Aztecs]], [[Delawares]], [[Hurons]], [[Incas]], [[Iroquois]], [[Maya]], [[Pueblos]], [[Sioux]]
+- **Native American** (8): [[Aztecs]], [[Delawares]], [[Hurons]], [[Web/content/Notes/Z/Incas]], [[Iroquois]], [[Maya]], [[Pueblos]], [[Sioux]]
 
 Expansion 1: American Conquest: Fight Back (+5)
 

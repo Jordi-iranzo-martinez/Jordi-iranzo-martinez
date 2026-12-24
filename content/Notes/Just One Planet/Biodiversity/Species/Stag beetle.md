@@ -6,5 +6,5 @@ tags:
   - Zelda
 ---
 
-The stag beetle (*Lucanus cervus*) is the biggest beatle on Europe ([[Z/Insects|Insects]]), from 3 to 9 cm long. Males are bigger and have a huge red mandibles which look like deer antlers.
+The stag beetle (*Lucanus cervus*) is the biggest beatle on Europe ([[Web/content/Notes/Z/Insects|Insects]]), from 3 to 9 cm long. Males are bigger and have a huge red mandibles which look like deer antlers.
 
