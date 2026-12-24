@@ -1,3 +1,7 @@
+---
+tags:
+  - Situación_crítica
+---
 
 La **[Margaritona](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/margaritiferaauricularia_tcm30-483582.pdf)** o náyade auriculada (*Margaritifera auricularia*)
 

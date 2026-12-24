@@ -26,23 +26,23 @@ A pesar de representar apenas el 0,01 % de la superficie de la región mediterr�
 
 Durante las glaciaciones actuó como refugio para especies árticas y alpinas que, al retirarse el hielo, quedaron aisladas en sus cumbres evolucionando hacia especies propias.
 
-- **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[tomillo]], [[jara]], [[retama]]).
+- **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[Tomillo]], [[Jara]], [[Retama]]).
 
 - **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[melojo]] (*Quercus pyrenaica*), [[castaño]], [[arces]], [[serbal]]es y pinares autóctonos de [[pino silvestre]] nevadense.
 
-- **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[piorno azul]], [[enebro rastrero]], [[sabina rastrera]] y [[agracejo]].
+- **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[Piorno azul]], [[enebro rastrero]], [[sabina rastrera]] y [[Agracejo]].
 
-- **Crioromediterráneo** (Más de 2.800 m): Desierto frío de pedregales y borreguiles donde sobreviven joyas endémicas como la [[estrella de las nieves]] (*Plantago nivalis*), la [[violeta de Sierra Nevada]] (*Viola crassiuscula*), la [[manzanilla real]] (*Artemisia granatensis*, en peligro crítico) y el [[narciso de Sierra Nevada]] (*Narcissus nevadensis*).
+- **Crioromediterráneo** (Más de 2.800 m): Desierto frío de pedregales y borreguiles donde sobreviven joyas endémicas como la [[Estrella de las nieves]] (*Plantago nivalis*), la [[Violeta de Sierra Nevada]] (*Viola crassiuscula*), la [[Manzanilla real]] (*Artemisia granatensis*, en peligro crítico) y el [[Narciso de Sierra Nevada]] (*Narcissus nevadensis*).
 
 #### Fauna adaptada a la alta montaña mediterránea
 
 El aislamiento geográfico y la variedad de pisos ecológicos sostienen una rica fauna con cerca de 80 endemismos animales exclusivos, especialmente entre los invertebrados (mariposas diurnas, escarabajos y ortópteros):
 
-- **Mamíferos emblemáticos**. El rey de las cumbres es la [[cabra montés]] (Capra pyrenaica hispanica), que cuenta aquí con una de sus poblaciones más numerosas y fáciles de observar en España. En los bosques habitan el [[jabalí]], el [[zorro]], el [[tejón]], la [[garduña]], el [[gato montés]], la [[jineta]] y el [[topillo nival]] (*Chionomys nivalis*), relicto de la época glaciar.
+- **Mamíferos emblemáticos**. El rey de las cumbres es la [[cabra montés]] (Capra pyrenaica hispanica), que cuenta aquí con una de sus poblaciones más numerosas y fáciles de observar en España. En los bosques habitan el [[jabalí]], el [[zorro]], el [[tejón]], la [[garduña]], el [[gato montés]], la [[jineta]] y el [[Topillo nival]] (*Chionomys nivalis*), relicto de la época glaciar.
 
-- **Aves de cumbre y bosque**. En las zonas más altas nidifican el [[acentor alpino]], la [[chova piquirroja]], la [[chova piquigualda]], el [[roquero rojo]] y la [[collalba gris]]. En los cortados y bosques campean grandes rapaces como el [[águila real]], el [[águila perdicera]], el [[azor]], el [[búho real]] y el [[buitre leonado]].
+- **Aves de cumbre y bosque**. En las zonas más altas nidifican el [[Acentor alpino]], la [[Chova piquirroja]], la [[chova piquigualda]], el [[Roquero rojo]] y la [[Collalba gris]]. En los cortados y bosques campean grandes rapaces como el [[águila real]], el [[águila perdicera]], el [[azor]], el [[búho real]] y el [[buitre leonado]].
 
-- **Anfibios, reptiles y mariposas**. En los arroyos limpios habita la [[trucha común]] (con poblaciones genéticamente puras en cabeceras aisladas), el [[sapo partero bético]] y la [[víbora hocicuda]]. Destaca especialmente la [[niña de Sierra Nevada]] (*Polyommatus golgus*), una mariposa endémica considerada una de las más amenazadas de Europa.
+- **Anfibios, reptiles y mariposas**. En los arroyos limpios habita la [[trucha común]] (con poblaciones genéticamente puras en cabeceras aisladas), el [[sapo partero bético]] y la [[víbora hocicuda]]. Destaca especialmente la [[Niña de Sierra Nevada]] (*Polyommatus golgus*), una mariposa endémica considerada una de las más amenazadas de Europa.
 
 #### Patrimonio cultural y gestión histórica del agua
 

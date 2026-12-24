@@ -22,7 +22,7 @@ Para reflejar los problemas reales que provocan el declive de los polinizadores 
 
 - **Productos químicos**. La contaminación causada por pesticidas agrícolas.
 
-- **Especies invasoras y parásitos**. La presencia de depredadores exóticos como la [[avispa asiática]] (*Vespa velutina*) y parásitos como el ácaro *[[Varroa]]*.
+- **Especies invasoras y parásitos**. La presencia de depredadores exóticos como la [[Avispa asiática]] (*Vespa velutina*) y parásitos como el ácaro *[[Varroa]]*.
 
 - **Depredadores naturales**. El ataque de aves insectívoras y otros animales silvestres propios del ecosistema.
 

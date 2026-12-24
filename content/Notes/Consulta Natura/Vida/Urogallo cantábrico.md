@@ -1,3 +1,7 @@
+---
+tags:
+  - Situación_crítica
+---
 
 El **[Urogallo cantábrico](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/tetraourogalluscantabricus_tcm30-483585.pdf)** (*Tetrao urogallus cantabricus*)
 

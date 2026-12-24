@@ -1,3 +1,7 @@
+---
+tags:
+  - Situación_crítica
+---
 
 El **[Alcaudón chico](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/laniusminor_tcm30-483581.pdf)** (*Lanius minor*)
 

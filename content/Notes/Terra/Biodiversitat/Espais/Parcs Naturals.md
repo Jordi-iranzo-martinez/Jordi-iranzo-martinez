@@ -6,7 +6,7 @@ Els Parcs Naturals
 - **[[Serra Calderona]]**: 
 - **[[Serra d'Irta]]**: 
 - **[[Prat de Cabanes-Torreblanca]]**: 
-- **[[Illes Columbretes]]**: 
+- **[[Islas Columbretes]]**: 
 - **[[Desert de les Palmes]]**: 
 - **[[Tinença de Benifassà]]**: 
 - **L'[[Albufera de Valencia]]**: 
@@ -17,8 +17,8 @@ Els Parcs Naturals
 - **[[Puebla de San Miguel]]**: 
 - **[[Serra Mariola]]**: 
 - **[[El Fondo]]**: 
-- **[[Les Salines de Santa Pola]]**: 
-- **[[Llacunes de La Mata i Torrevella]]**: 
+- **[[Salinas de Santa Pola]]**: 
+- **[[Lagunas de La Mata y Torrevieja]]**: 
 - **[[Penyal d'Ifac]]**: 
 - **[[El Montgó]]**: 
 - **[[Serra Gelada]]**: 

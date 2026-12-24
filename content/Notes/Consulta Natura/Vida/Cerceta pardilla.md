@@ -1,3 +1,7 @@
+---
+tags:
+  - Situación_crítica
+---
 
 La [cerceta pardilla](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/marmaronettaangustirostris_tcm30-483586.pdf) (*Marmaronetta angustirostris*)
 

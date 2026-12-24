@@ -1,3 +1,7 @@
+---
+tags:
+  - Situación_crítica
+---
 
 El desmán ibérico (Galemys pyrenaicus), también conocido como desmán de los Pirineos, almizclera o «rata trompetera», es un pequeño mamífero semiacuático emparentado con los topos (familia Talpidae) y endémico de la mitad norte de la península ibérica y los Pirineos. Es un animal de hábitos nocturnos y extremadamente esquivo que actúa como un bioindicador clave de la salud y pureza de los ríos de montaña.
 

@@ -1,8 +1,6 @@
 ---
-title: El visón europeo
-subtitle: El mamífero más amenazado de Europa
 tags:
-  - Consulta_Natura
+  - Situación_crítica
 ---
 
 El [**Visón europeo](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/mustelalutreola_tcm30-483583.pdf)** (*Mustela lutreola*)
