@@ -43,6 +43,6 @@ El recinto de El Palmar está diseñado para simular tanto las condiciones contr
 
 #### Relación con el Parque Natural de l'Albufera y Divulgación
 
-Su emplazamiento en El Palmar facilita la conexión directa con los ullales restaurados del Parque Natural de l'Albufera (como el Ullal de Baldoví o los reservorios del [[Tancat de la Pipa]] y Tancat de Milia), donde se realizan sueltas periódicas de samaruc y seguimiento científico.
+Su emplazamiento en El Palmar facilita la conexión directa con los ullales restaurados del Parque Natural de l'Albufera (como el Ullal de Baldoví o los reservorios del [[Web/content/Notes/Consulta Natura/Lugares/Tancat de la Pipa]] y Tancat de Milia), donde se realizan sueltas periódicas de samaruc y seguimiento científico.
 
 El centro colabora en actividades divulgativas y jornadas técnicas para concienciar sobre el impacto devastador de liberar mascotas o peces exóticos en ríos y acequias (como la [[Gambusia]], el [[Pez sol]], la [[Carpa común]], el [[Cangrejo rojo americano]] o el [[Galápago de Florida]]).

@@ -2,7 +2,6 @@
 tags:
   - ACABAR
 ---
-
 Beyond Blue is an educational underwater exploration and narrative adventure video game released in 2020, developed and published by American studio E-Line Media (creators of Never Alone) in collaboration with BBC Studios—inspired by the landmark documentary series Blue Planet II—and OceanX Media, casting players as Mirai, a deep-sea marine biologist researching ocean life in the near future.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pOAWBCXpo6k?si=jvBiMmyBGO_5K3b4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Free of combat or stressful oxygen timers, players embark on eight dives spanning coral reefs, kelp forests, and the bathypelagic midnight zone—scanning real marine wildlife (including sperm whales, humpback whales, bottlenose dolphins, tiger sharks, manta rays, giant octopuses, and bioluminescent siphonophores) and recording whale vocalizations and social behaviors (Wikipedia).

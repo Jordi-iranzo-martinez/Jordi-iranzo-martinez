@@ -1,7 +1,7 @@
 
 The mudskipper (subfamily Oxudercinae) is an amphibious fish that can spend up to 90% of its life outside of water.
 
-Found in tropical, subtropical, and temperate regions across the Indo-Pacific and Atlantic coasts of [[Web/content/Notes/Just One Planet/Audiovisual/Documentaries/Africa]], it is globally famous for its ability to walk, skip, and climb on land.
+Found in tropical, subtropical, and temperate regions across the Indo-Pacific and Atlantic coasts of [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], it is globally famous for its ability to walk, skip, and climb on land.
 
 
 [[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes]]

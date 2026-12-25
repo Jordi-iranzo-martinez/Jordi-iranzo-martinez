@@ -1,9 +1,54 @@
----
-tags:
-  - Consulta_Natura
+
+La contaminación atmosférica en España sigue siendo uno de los principales problemas ambientales y de salud pública, ya que dos de cada tres españoles respiran aire con niveles de contaminantes que superan los futuros límites legales europeos. Aunque las emisiones de ciertos gases vinculados al tráfico han descendido en los últimos años, el aumento de temperaturas y fenómenos meteorológicos extremos agrava otros contaminantes clave.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/e6rglsLy1Ys?si=tI2Cd7wmp1uO3eCV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+Situación general y datos clave
+
+Según los informes anuales de Ecologistas en Acción y los registros oficiales del Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO):
+• Población expuesta. Alrededor de 33 millones de personas (dos tercios de la población) estuvieron expuestas en 2025 a niveles de contaminación que exceden los límites aprobados por la Unión Europea para 2030 (Directiva 2024/2881). Si se aplican las recomendaciones más estrictas de la Organización Mundial de la Salud (OMS), prácticamente el 100 % de la población respira aire perjudicial.
+• Territorio afectado. Cerca del 85 % del territorio español (unos 430.000 km²) soporta niveles de contaminación que dañan la vegetación y los ecosistemas naturales.
+• Tendencia desigual. Mientras que las concentraciones de dióxido de nitrógeno (NO₂) se han reducido en torno a un 30 % respecto a la década anterior gracias a la renovación del parque móvil y las restricciones urbanas, el ozono troposférico ha repuntado hasta alcanzar sus valores más altos desde 2015.
+
+Principales contaminantes y sus fuentes
+
+La calidad del aire en España está determinada principalmente por cuatro contaminantes críticos:
+
+Contaminante	Origen principal	Comportamiento y zonas afectadas
+Partículas en suspensión (PM₁₀ y \(\text{PM}_{2,5}\))	Tráfico rodado (desgaste de frenos, neumáticos y tubos de escape), industria, construcción, calefacciones y polvo sahariano.	Las partículas finas (\(\text{PM}_{2,5}\)) penetran profundamente en los pulmones. Afectan tanto a grandes áreas metropolitanas como a zonas industriales y puertos.
+Dióxido de nitrógeno (NO₂)	Combustión de vehículos motorizados (especialmente diésel) y procesos industriales.	Es un contaminante eminentemente urbano. Aunque cumple los antiguos límites legales, grandes ciudades como Madrid y Barcelona siguen superando los nuevos umbrales europeos de 2030.
+Ozono troposférico (O₃)	Contaminante secundario formado por la reacción química de óxidos de nitrógeno y compuestos orgánicos volátiles bajo fuerte radiación solar.	Afecta sobre todo a zonas suburbanas y rurales a sotavento de las grandes ciudades durante la primavera y el verano, disparándose con las olas de calor.
+Dióxido de azufre (SO₂) y otros	Quema de combustibles fósiles con azufre, refinerías, centrales térmicas y tráfico marítimo.	Sus niveles han caído drásticamente tras el cierre de las centrales de carbón, quedando focalizados en polos industriales y zonas portuarias.
+
+
+Factores agravantes en España
+
+• Condiciones climáticas y geográficas. El clima mediterráneo, con alta insolación y escasas precipitaciones en verano, favorece la formación de ozono troposférico y la acumulación de contaminantes por episodios de estabilidad atmosférica (anticiclones invernales que crean "boinas" de polución en ciudades como Madrid o Barcelona).
+• Intrusiones de polvo africano. La cercanía al desierto del Sáhara provoca episodios recurrentes de calima que disparan de forma natural las concentraciones de partículas PM₁₀ en todo el país, sumándose a las emisiones humanas.
+• Contaminación difusa. Más allá de las grandes chimeneas, las emisiones dispersas procedentes del transporte por carretera, la agricultura intensiva (amoníaco) y el sector residencial suponen un reto complejo en más de 200 municipios españoles.
+
+Impacto en la salud y la economía
+
+• Mortalidad prematura. La Agencia Europea de Medio Ambiente (AEMA) estima en torno a 24.000 muertes prematuras anuales en España atribuibles a la mala calidad del aire (más de 13.000 por partículas \(\text{PM}_{2,5}\) y más de 4.000 por NO₂). Otros estudios científicos elevan esta cifra hasta las 48.000 muertes anuales al incluir todas las fuentes difusas.
+• Morbilidad y hospitalizaciones. Provoca decenas de miles de ingresos hospitalarios urgentes cada año por enfermedades cardiovasculares, ictus, cáncer de pulmón, asma y afecciones respiratorias crónicas, afectando especialmente a niños, embarazadas, personas mayores y pacientes con patologías previas.
+• Coste económico. El Banco Mundial cifra en unos 38.000 millones de euros anuales el impacto económico en España derivado de los gastos sanitarios, la pérdida de productividad y los días de baja laboral asociados a la polución.
+
+#### Medidas vigentes y marco regulatorio
+
+1. **Zonas de Bajas Emisiones** (ZBE). La Ley de Cambio Climático y Transición Energética obliga a todos los municipios españoles de más de 50.000 habitantes (y a los de más de 20.000 que superen ciertos umbrales de polución) a implantar ZBE que restrinjan el acceso a los vehículos más contaminantes. Sin embargo, su aplicación avanza de forma desigual y con retrasos en numerosas ciudades.
+
+2. **Nueva Directiva Europea de Calidad del Aire** (2024/2881). Establece límites legales mucho más estrictos para 2030, acercándose a las directrices de la OMS y obligando a las administraciones españolas a redoblar sus planes de acción urbana.
+
+3. **Programa Nacional de Control de la Contaminación Atmosférica** (PNCCA). Hoja de ruta estatal que coordina medidas en transporte, industria, energía (impulso a las renovables, que ya cubren más de la mitad de la generación eléctrica) y agricultura para reducir las emisiones nacionales de contaminantes clave.
+
+4. **Redes de vigilancia e información**. España cuenta con cerca de 600 a 780 estaciones de medición repartidas por todas las comunidades autónomas, cuyos datos en tiempo real alimentan el Índice Nacional de Calidad del Aire del MITECO para alertar a la población durante episodios de alta contaminación.
+
+
 ---
 
-# Introducción
+
 
 La contaminación atmosférica es la alternación humana del aire exterior a través de sustancias, que provoca un perjuicio para el medio ambiente o la salud humana. 
 
@@ -35,18 +80,18 @@ Algunos contaminantes se emiten directamente (primarios) y otros se forman por r
 
 Los principales son los siguientes: 
 
-- **[[Dióxido de azufre (SO₂)]]**: combustión de combustibles fósiles con azufre
-- **[[Óxidos de nitrógeno (NOₓ)]]**: combustión a alta temperatura, vehículos
-- **[[Monóxido de carbono (CO)]]**: combustión incompleta
-- **[[Dióxido de carbono (CO₂)]]**: combustión de combustibles fósiles
-- **[[Metano (CH₄)]]**: ganadería, descomposición orgánica, fugas de gas
+- **[[Dióxido de azufre]]**: combustión de combustibles fósiles con azufre
+- **[[Óxidos de nitrógeno]]**: combustión a alta temperatura, vehículos
+- **[[Monóxido de carbono]]**: combustión incompleta
+- **[[Dióxido de carbono]]**: combustión de combustibles fósiles
+- **[[Metano]]**: ganadería, descomposición orgánica, fugas de gas
 - **[[Compuestos orgánicos volátiles]] (COV)**: disolventes, gasolina, industria química
-- **[[Partículas]] y PM2.5**: hollín, polvo, aerosoles de diversas fuentes
-- **[[Ozono troposférico (O₃)]]**: reacción entre NOₓ y COV con luz solar
+- **[[Partículas finas]] y PM2.5**: hollín, polvo, aerosoles de diversas fuentes
+- **[[Ozono troposférico]]**: reacción entre NOₓ y COV con luz solar
 - **[[Ácido sulfúrico]] y [[Ácido nítrico]]**: oxidación de SO₂ y NOₓ
-- **[[Amoníaco (NH₃)]]**: agricultura, ganadería
-- **[[Sulfuro de hidrógeno (H₂S)]]**: procesos industriales, descomposición
-- **Metales pesados**: [[plomo]], [[mercurio]], [[cadmio]](industria, combustión)
+- **[[Amoníaco]]**: agricultura, ganadería
+- **[[Sulfuro de hidrógeno]]**: procesos industriales, descomposición
+- **Metales pesados**: [[Plomo]], [[mercurio]], [[Cadmio]](industria, combustión)
 
 Los más problemáticos para la salud suelen ser las partículas finas (PM2.5), el ozono troposférico y los óxidos de nitrógeno. Además, se puede considerar la contaminación biológica, causada por esporas, polen, bacterias, y virus en el aire.
 
@@ -85,15 +130,15 @@ El Gobierno establece los [objetivos de calidad del aire](https://www.boe.es/bus
 
 - **Partículas muy finas** (PM2,5): partículas con diámetro ≤2,5 micras. Se forman principalmente en la combustión (tráfico, calefacción, industria...). Son más peligrosas que las PM10 porque penetran hasta los alvéolos pulmonares y pasan al torrente sanguíneo. Están relacionadas con cáncer, infartos, ictus.
 
-- [[Plomo (Pb)]]: Metal pesado neurotóxico. Antes abundante por la gasolina con plomo (ya prohibida), y ahora incluido en la industria, baterías, y fundiciones. Se acumula en huesos y tejidos, y causa daños neurológicos irreversibles, especialmente en niños.
+- [[Plomo]]: Metal pesado neurotóxico. Antes abundante por la gasolina con plomo (ya prohibida), y ahora incluido en la industria, baterías, y fundiciones. Se acumula en huesos y tejidos, y causa daños neurológicos irreversibles, especialmente en niños.
 
-- [[Benceno (C6H6)]]: Hidrocarburo aromático líquido e incoloro. Proviene del tráfico, las refinerías, y la industria petroquímica, así como del humo del tabaco. Es cancerígeno (leucemia). Se absorbe por inhalación y piel.
+- [[Benceno]]: Hidrocarburo aromático líquido e incoloro. Proviene del tráfico, las refinerías, y la industria petroquímica, así como del humo del tabaco. Es cancerígeno (leucemia). Se absorbe por inhalación y piel.
 
-- [[Monóxido de carbono (CO)]]: gas incoloro, inodoro. Proviene de la combustiones incompletas (tráfico, calefacciones defectuosas). Es extremadamente tóxico: se une a hemoglobina impidiendo transporte de oxígeno. Letal en espacios cerrados.
+- [[Monóxido de carbono]]: gas incoloro, inodoro. Proviene de la combustiones incompletas (tráfico, calefacciones defectuosas). Es extremadamente tóxico: se une a hemoglobina impidiendo transporte de oxígeno. Letal en espacios cerrados.
 
 - **Ozono troposférico** (O3): gas azulado, de olor característico. Es un contaminante secundario, formado por reacción fotoquímica entre los NOₓ y los COV con la luz solar. Es también un fuerte oxidante, que irrita el sistema respiratorio y daña la vegetación. 
 
-- [[Arsénico (As)]], [[Cadmio (Cd)]], [[Níquel (Ni)]] y [[Benzo(a)pireno]]: 
+- [[Arsénico]], [[Cadmio]], [[Níquel]] y [[Benzo(a)pireno]]: 
 	- **Arsénico**: metaloide cancerígeno, de fundiciones y combustión de carbón
 	- **Cadmio**: metal pesado, de industria y baterías, daña riñones
 	- **Níquel**: metal cancerígeno por inhalación, de combustión y metalurgia

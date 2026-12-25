@@ -2,7 +2,6 @@
 tags:
   - Situación_crítica
 ---
-
 El [alcaudón chico](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/laniusminor_tcm30-483581.pdf) (*Lanius minor*), conocido en Cataluña como trenca, es un ave paseriforme migratoria de largo recorrido catalogada En Peligro de Extinción y declarada oficialmente En Situación Crítica en España, donde está considerada el vertebrado terrestre más amenazado de la península ibérica al sobrevivir apenas unas pocas parejas reproductoras restringidas a la provincia de Lleida.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/AcTKEEVzL30?si=9OCgrfPVQkbpAzyv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

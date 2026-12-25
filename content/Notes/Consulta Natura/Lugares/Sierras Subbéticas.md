@@ -29,7 +29,7 @@ Situadas en el centro geográfico de Andalucía, estas sierras actúan como una 
 
 - **Referente micológico europeo**. El geoparque alberga La Trufa (en Zagrilla, Priego de Córdoba), el primer jardín micológico de Europa, un centro dedicado a la conservación, investigación y divulgación de la diversidad de hongos y trufas en ocho ecosistemas andaluces recreados.
 
-- **Fauna rupícola y cavernícola**. Los tajos calizos sirven de refugio y área de cría para una notable comunidad de aves rapaces: [[buitre leonado]], [[halcón peregrino]], [[águila real]], [[águila perdicera]], [[alimoche]] y [[Búho real 1]], además de la [[chova piquirroja]] y el [[Roquero solitario]]. Las múltiples simas y cuevas kársticas refugian importantes colonias de murciélagos cavernícolas protegidos, junto a poblaciones de [[cabra montés]], [[gato montés]] y [[jineta]] en las zonas forestales.
+- **Fauna rupícola y cavernícola**. Los tajos calizos sirven de refugio y área de cría para una notable comunidad de aves rapaces: [[buitre leonado]], [[halcón peregrino]], [[águila real]], [[águila perdicera]], [[alimoche]] y [[Búho real]], además de la [[chova piquirroja]] y el [[Roquero solitario]]. Las múltiples simas y cuevas kársticas refugian importantes colonias de murciélagos cavernícolas protegidos, junto a poblaciones de [[cabra montés]], [[gato montés]] y [[Gineta]] en las zonas forestales.
 
 - **Cultura del olivar y piedra seca**. El entorno rural mantiene un paisaje agroforestal histórico ligado al cultivo tradicional del olivar de montaña (amparado por denominaciones de origen como Priego de Córdoba y Baena), arquitectura defensiva medieval enriscada en los peñones calizos (como los castillos de Zuheros, Luque o Iznájar) y construcciones tradicionales de piedra seca.
 

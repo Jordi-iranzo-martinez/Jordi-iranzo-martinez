@@ -5,7 +5,7 @@ tags:
 ---
 Coffee is a brewed beverage and major global agricultural commodity prepared from the roasted, ground seeds (commonly called beans) of flowering shrubs in the genus *Coffea*.
 
-Native to tropical [[Africa]] and [[Madagascar]], it is now cultivated across the equatorial "coffee belt" and is prized primarily for its aroma, complex flavor profile, and mild psychoactive stimulation from caffeine.
+Native to tropical [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]] and [[Web/content/Notes/Just One Planet/Films/Madagascar]], it is now cultivated across the equatorial "coffee belt" and is prized primarily for its aroma, complex flavor profile, and mild psychoactive stimulation from caffeine.
 
 
 #### Botany and Species

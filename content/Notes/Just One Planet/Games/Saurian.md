@@ -27,7 +27,7 @@ Available exclusively on PC (Windows) via Steam, with previously planned macOS a
 
 
 
-- **Early [[Mammals]]**: [[Didelphodon]], [[Meniscoessus]], [[Cimolestes]], [[Cimolopteryx]], [[Lamarqueavis]], and [[Brodavis]].
+- **Early [[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]**: [[Didelphodon]], [[Meniscoessus]], [[Cimolestes]], [[Cimolopteryx]], [[Lamarqueavis]], and [[Brodavis]].
 
 - **Early [[Birds]]**: [[Avisaurus]], [[Brodavis]] (early [[Birds]])
 

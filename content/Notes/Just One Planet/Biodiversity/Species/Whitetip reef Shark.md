@@ -19,6 +19,6 @@ After dusk, they become active hunters. Their slender, flexible bodies allow the
 
 Generally shy and non-aggressive toward humans, they are a favorite sight for scuba divers and snorkelers across Hawaii, French Polynesia, the Great Barrier Reef, and the Red Sea. Bites are rare and typically happen only when a shark is provoked, cornered, or attracted by spearfishing.
 
-Found in clear tropical waters from the [[Red Sea]] and East [[Africa]] across the [[Indian Ocean]] and [[Pacific Ocean]] to [[Hawaii]], the [[Galápagos Islands]], and [[Central America]], typically at depths of 8 to 40 meters.
+Found in clear tropical waters from the [[Red Sea]] and East [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]] across the [[Indian Ocean]] and [[Pacific Ocean]] to [[Hawaii]], the [[Galápagos Islands]], and [[Central America]], typically at depths of 8 to 40 meters.
 
 *Listed as Vulnerable on the IUCN Red List (previously Near Threatened), its populations face growing pressure from overfishing, coral reef degradation, and its slow reproductive rate (females give birth to just 1 to 5 live pups every two years).*

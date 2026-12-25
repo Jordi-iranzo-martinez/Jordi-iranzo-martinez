@@ -6,5 +6,5 @@ tags:
 
 The Indian Leopard (*Panthera pardus fusca*)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]
 

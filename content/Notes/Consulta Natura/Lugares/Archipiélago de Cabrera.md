@@ -38,6 +38,10 @@ La [[Lagartija balear]] (*Podarcis lilfordi*) es el vertebrado terrestre más em
 
 Situado en plena ruta migratoria entre África y Europa, sirve de escala para más de 150 especies de aves. En sus acantilados crían colonias de enorme valor global de [[pardela balear]] (*Puffinus mauretanicus*, especie en peligro crítico de extinción), [[Pardela cenicienta]], [[Paíño europeo]], [[gaviota de Audouin]] (*Larus audouinii*), [[cormorán moñudo]] y rapaces como el [[Halcón de Eleonora]] (*Falco eleonorae*) y el [[Águila pescadora]].
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/CD02nHzzwtw?si=ESp54QSr6sRkJB4u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/nOawhOlJxhY?si=NnimFnFZXFvfeK0l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 #### Historia y paradoja de su conservación
 
 La excepcional integridad ecológica de Cabrera se explica en gran medida por su aislamiento histórico y su pasado militar:

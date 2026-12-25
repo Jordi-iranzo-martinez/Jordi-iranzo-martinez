@@ -1,5 +1,5 @@
 
-The cuckoo catfish (*Synodontis multipunctatus*), also called the cuckoo squeaker, is a spotted freshwater catfish endemic to East [[Africa]]'s Lake Tanganyika, famous as the only known obligate brood parasite among fish.
+The cuckoo catfish (*Synodontis multipunctatus*), also called the cuckoo squeaker, is a spotted freshwater catfish endemic to East [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]'s Lake Tanganyika, famous as the only known obligate brood parasite among fish.
 
 *Named after cuckoo birds, it tricks mouthbrooding cichlids into incubating its eggs inside their mouths—where the catfish young hatch early and devour the host's own offspring.*
 

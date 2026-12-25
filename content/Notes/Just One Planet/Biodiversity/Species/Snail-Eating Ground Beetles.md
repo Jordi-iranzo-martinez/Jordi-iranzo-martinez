@@ -7,5 +7,5 @@ tags:
 The Snail-Eating Ground Beetles (family Carabidae)
 
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]
 

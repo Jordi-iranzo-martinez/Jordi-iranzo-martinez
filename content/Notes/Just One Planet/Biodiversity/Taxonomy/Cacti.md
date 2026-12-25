@@ -3,7 +3,7 @@ Cacti (members of the plant family Cactaceae) are spiny, water-storing succulent
 
 [[North America]], [[South America]]
 
-*(Only one genus, Rhipsalis, occurs naturally outside the Americas, in parts of [[Africa]] and [[Sri Lanka]])*
+*(Only one genus, Rhipsalis, occurs naturally outside the Americas, in parts of [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]] and [[Sri Lanka]])*
 
 While all cacti are succulents, not all succulents (like agaves, aloes, or euphorbias) are cacti. True cacti are defined by:
 

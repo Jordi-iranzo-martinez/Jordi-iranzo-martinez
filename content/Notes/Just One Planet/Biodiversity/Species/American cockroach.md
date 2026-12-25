@@ -13,7 +13,7 @@ Among common pest cockroaches, Periplaneta americana has the longest life cycle.
 
 American cockroaches prefer dark, moist, warm places such as sewers, drains, basements, boiler rooms, and mulch beds. They often enter buildings through plumbing pipes, floor drains, or gaps under doors during extreme weather.
 
-[[Web/content/Notes/Z/Insects|Insects]]
+[[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 They are nocturnal omnivores that eat almost anything, including decaying organic matter, food crumbs, starches, paper glue, and fabrics.
 

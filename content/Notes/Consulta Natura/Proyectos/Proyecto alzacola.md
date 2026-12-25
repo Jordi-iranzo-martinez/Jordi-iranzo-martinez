@@ -1,8 +1,4 @@
----
-tags:
-  - Consulta_Natura
----
-El Proyecto Alzacola es una iniciativa de conservación ambiental y agraria dedicada a frenar el drástico declive del alzacola rojizo (Cercotrichas galactotes), un pequeño pájaro insectívoro estival que depende casi por completo de los viñedos y olivares tradicionales de secano en el sur y este de España.
+El Proyecto Alzacola es una iniciativa de conservación ambiental y agraria dedicada a frenar el drástico declive del alzacola rojizo (*Cercotrichas galactotes*), un pequeño pájaro insectívoro estival que depende casi por completo de los viñedos y olivares tradicionales de secano en el sur y este de España.
 
 [[ANSE]] y [[SEO-Birdlife]]
 

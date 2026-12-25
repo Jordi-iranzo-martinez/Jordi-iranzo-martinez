@@ -3,7 +3,7 @@ tags:
   - Plant-based
 ---
 
-El zarangollo murciano es el plato de huerta más emblemático y popular de la [[Región de Murcia]]. 
+El zarangollo murciano es el plato de huerta más emblemático y popular de la [[Web/content/Notes/Memorias Hispanas/Región de Murcia]]. 
 
 Consiste en un revuelto sumamente tierno, jugoso y meloso elaborado pochando muy lentamente en abundante aceite de oliva virgen extra calabacín y cebolla cortados muy finos (en algunas casas se añade también un poco de patata), cuajados al final con huevos batidos a fuego muy suave para que quede una textura cremosa, dulce y ligera.
 

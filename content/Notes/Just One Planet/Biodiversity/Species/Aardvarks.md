@@ -2,7 +2,7 @@
 tags:
   - Planet_Zoo
 ---
-Aardvark (*Orycteropus afer*), meaning "earth pig" in Afrikaans, is a medium-sized, burrowing, nocturnal mammal native to sub-Saharan [[Africa]]. 
+Aardvark (*Orycteropus afer*), meaning "earth pig" in Afrikaans, is a medium-sized, burrowing, nocturnal mammal native to sub-Saharan [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]. 
 
 It is the sole living representative of both the mammalian order Tubulidentata and the family *Orycteropodidae*, making it an evolutionary "living fossil" with no close living look-alikes. 
 

@@ -7,7 +7,7 @@ tags:
 
 The Blue Whale (*Balaenoptera musculus*) ([[Cetaceans]], [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]])
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]
 
 
 the bigget animal that ever eited

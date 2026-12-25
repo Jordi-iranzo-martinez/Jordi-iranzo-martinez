@@ -36,7 +36,7 @@ El clima es de alta montaña pirenaica, con inviernos largos y fríos (el manto 
 
 La diversidad de hábitats sostiene alrededor de 340 especies de vertebrados, muchas de ellas supervivientes de climas fríos que quedaron aisladas en estas cumbres tras el retroceso de los glaciares:
 
-- **Aves de bosque y alta montaña**. En los bosques maduros de [[Pino negro]] y [[Abeto]] sobreviven poblaciones muy sensibles de [[Urogallo pirenaico]] pirenaico (*Tetrao urogallus aquitanicus*), [[pito negro]] y el raro [[Mochuelo boreal]] (*Aegolius funereus*). En los roquedos y cumbres habitan el [[quebrantahuesos]], el [[águila real]], el lagópodo alpino ([[Perdiz alpina]] que cambia su plumaje en invierno), el [[treparriscos]] y la [[chova piquigualda]].
+- **Aves de bosque y alta montaña**. En los bosques maduros de [[Pino negro]] y [[Abeto]] sobreviven poblaciones muy sensibles de [[Urogallo pirenaico]] pirenaico (*Tetrao urogallus aquitanicus*), [[pito negro]] y el raro [[Mochuelo boreal]] (*Aegolius funereus*). En los roquedos y cumbres habitan el [[quebrantahuesos]], el [[águila real]], el lagópodo alpino ([[Lagópodo alpino]] que cambia su plumaje en invierno), el [[treparriscos]] y la [[chova piquigualda]].
 
 - **Mamíferos**. En las praderas y crestas es habitual observar al [[sarrio]] (isard, *Rupicapra pyrenaica pyrenaica*) y la [[marmota alpina]] (reintroducida en los Pirineos en el siglo XX). En los bosques y torrentes habitan el [[corzo]], el [[ciervo]], el [[Armiño]], la [[Marta]] y el amenazado [[desmán ibérico]] (almesquera).
 

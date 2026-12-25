@@ -17,7 +17,7 @@ The book is structured into ten chapters, each pairing a regional map with a geo
 
 - **Western [[Europe]]**. Navigable rivers and mild climates fostered early trade and wealth, though mountain ranges divided the continent into competing nation-states.
 
-- **[[Africa]]**. Isolation caused by the Sahara Desert, non-navigable rivers with waterfalls, and arbitrary colonial borders have hindered continental integration and economic development.
+- **[[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]**. Isolation caused by the Sahara Desert, non-navigable rivers with waterfalls, and arbitrary colonial borders have hindered continental integration and economic development.
 
 - **The [[Middle East]]**. Artificial borders drawn by European powers ignored ethnic and sectarian realities, worsening conflicts across deserts and river valleys.
 

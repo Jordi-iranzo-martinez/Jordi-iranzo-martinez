@@ -8,7 +8,7 @@ tags:
 
 Belladona or Deadly Nightshade (*Atropa belladonna*) is one of the most famously toxic perennial herbaceous [[Plants]] in the world.
 
-Native to [[Europe]], North [[Web/content/Notes/Just One Planet/Audiovisual/Documentaries/Africa]], and Western [[Asia]], it belongs to the Solanaceae (nightshade) family, sharing a botanical lineage with tomatoes, potatoes, and eggplants
+Native to [[Europe]], North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], and Western [[Asia]], it belongs to the Solanaceae (nightshade) family, sharing a botanical lineage with tomatoes, potatoes, and eggplants
 
 Every single part of the belladonna plant is saturated with highly toxic chemical compounds known as tropane alkaloids. The three primary active compounds are:
 

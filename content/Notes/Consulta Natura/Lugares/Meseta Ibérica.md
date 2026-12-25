@@ -46,7 +46,7 @@ La baja densidad de población humana y el aislamiento histórico de La Raya fro
 
 - **El santuario del lobo ibérico**. La Sierra de la Culebra y las sierras colindantes de Trás-os-Montes albergan una de las mayores densidades de [[lobo ibérico]] (*Canis lupus signatus*) de toda Europa occidental, conviviendo con importantes poblaciones de [[Ciervo]], [[Corzo]] y [[Jabalí]].
 
-- **Aves rupícolas de los cañones**. Los cortados verticales de los Arribes y el Douro Internacional constituyen una Zona de Especial Protección para las Aves (ZEPA) de primer orden, donde nidifican especies en peligro como la [[Cigüeña negra]] (*Ciconia nigra*), el [[Águila perdicera]] el [[Alimoche]] (*Neophron percnopterus*), el [[Buitre leonado]], el [[Águila real]] y el [[Web/content/Notes/Consulta Natura/Vida/Búho real]].
+- **Aves rupícolas de los cañones**. Los cortados verticales de los Arribes y el Douro Internacional constituyen una Zona de Especial Protección para las Aves (ZEPA) de primer orden, donde nidifican especies en peligro como la [[Cigüeña negra]] (*Ciconia nigra*), el [[Águila perdicera]] el [[Alimoche]] (*Neophron percnopterus*), el [[Buitre leonado]], el [[Águila real]] y el [[Búho real]].
 
 - **Fauna acuática e invertebrados**. En sus ríos limpios habita la [[Nutria]] europea, el [[desmán ibérico]] y poblaciones relictas de [[Náyade]] o mejillón de río (*Margaritifera margaritifera*), además de una notable riqueza de mariposas diurnas y anfibios endémicos.
 

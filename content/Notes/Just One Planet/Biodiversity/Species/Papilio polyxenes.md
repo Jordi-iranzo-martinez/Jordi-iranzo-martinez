@@ -6,5 +6,5 @@ tags:
 
 *Papilio polyxenes*
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]
 

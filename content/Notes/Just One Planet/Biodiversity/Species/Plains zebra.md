@@ -7,4 +7,4 @@ tags:
 
 The Plains zebra (*Equus quagga boehmi*)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]

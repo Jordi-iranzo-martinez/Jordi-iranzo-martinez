@@ -7,7 +7,7 @@ tags:
   - Fallout
 ---
 
-The American Black Bear (*Ursus americanus*) is the smallest and most widely distributed bear species ([[Just One Planet/Audiovisual/Documentaries/Mammals]]) in [[North America]].
+The American Black Bear (*Ursus americanus*) is the smallest and most widely distributed bear species ([[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]) in [[North America]].
 
 Up to 85% of their diet consists of plant matter, including berries, nuts, roots, grasses, and insects, supplemented occasionally by fish, carrion, and newborn deer or elk.
 

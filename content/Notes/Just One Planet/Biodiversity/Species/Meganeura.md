@@ -7,5 +7,5 @@ tags:
 
 Meganeura (*Meganeura* spp.)
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]
 

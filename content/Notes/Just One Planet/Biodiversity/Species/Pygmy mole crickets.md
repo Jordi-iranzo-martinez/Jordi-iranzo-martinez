@@ -1,5 +1,5 @@
 
 The pygmy mole crickets (genu *Xya*)
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]
 

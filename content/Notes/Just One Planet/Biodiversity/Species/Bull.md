@@ -7,5 +7,5 @@ tags:
 
 The Bull (*Bos taurus*)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals|Mammals]]
 

@@ -2,7 +2,7 @@
 tags:
   - Situación_crítica
 ---
-La anguila europea (*Anguilla anguilla*) es un pez osteíctio migrador catádromo catalogado En Peligro Crítico (CR) en la Lista Roja de la UICN tras sufrir un colapso poblacional superior al 90 % en las últimas cuatro décadas, protagonista de uno de los ciclos biológicos más extraordinarios del planeta entre el mar de los Sargazos y los ríos y humedales mediterráneos y atlánticos de España (como l'[[Albufera de València]], el [[Delta del Ebro]], el [[Mar Menor]] y las [[marismas del Guadalquivir]]).
+La anguila europea (*Anguilla anguilla*) es un pez osteíctio migrador catádromo catalogado En Peligro Crítico (CR) en la Lista Roja de la UICN tras sufrir un colapso poblacional superior al 90 % en las últimas cuatro décadas, protagonista de uno de los ciclos biológicos más extraordinarios del planeta entre el mar de los Sargazos y los ríos y humedales mediterráneos y atlánticos de España (como l'[[Albufera de València]], el [[Delta del Ebro]], el [[Mar Menor]] y las [[Marismas del Guadalquivir]]).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/s1GCQyNDu2U?si=g3FqOvRXcNklbmOI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

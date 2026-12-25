@@ -23,7 +23,7 @@ From his cave on Mount Pelion—where he lived peacefully with his nymph wife Ch
 
 - **[[Jason]]**: Leadership, navigation, wilderness survival, and diplomacy.
 
-- **[[Web/content/Notes/Z/Heracles]]**: Archery, wrestling, and astronomy (in later classical traditions).
+- **[[Web/content/Notes/Just One Humankind/Heracles]]**: Archery, wrestling, and astronomy (in later classical traditions).
 
 - **[[Actaeon]] & [[Aristaeus]]**: Hunting with hounds (Actaeon); beekeeping, cheesemaking, and olive cultivation (Aristaeus).
 

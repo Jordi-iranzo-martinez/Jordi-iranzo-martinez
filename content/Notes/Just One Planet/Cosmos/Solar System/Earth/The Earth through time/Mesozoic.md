@@ -3,7 +3,7 @@ The Mesozoic Era (from Greek *mesos* "middle" and *zōon* "animal", meaning "Mid
 
 Sitting between the [[Paleozoic]] and [[Cenozoic]] eras, it witnessed the breakup of the supercontinent Pangaea, the dominance of dinosaurs, and the emergence of the first birds, mammals, and flowering plants.
 
-*[[Dinosaurs]], [[Birds]], [[Just One Planet/Audiovisual/Documentaries/Mammals]], and flowering [[Plants]]*
+*[[Dinosaurs]], [[Birds]], [[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]], and flowering [[Plants]]*
 
 At the start of the Mesozoic, Earth's landmasses were fused into the single supercontinent Pangaea, surrounded by the Panthalassa Ocean. Tectonic rifting gradually opened the Atlantic and Indian oceans, increasing coastline length and moderating continental interiors.
 

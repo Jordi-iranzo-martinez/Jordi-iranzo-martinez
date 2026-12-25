@@ -3,7 +3,7 @@ Jerusalem crickets (genera Ammopelmatus and Stenopelmatus, family Stenopelmatida
 
 Despite their name, they are neither native to Jerusalem nor true crickets—and are often called "potato bugs" or "children of the earth" (niños de la tierra) due to their soil-dwelling habits and round, eerily human-like heads.
 
-[[Web/content/Notes/Z/Insects|Insects]]
+[[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 Measuring 5 to 7.5 cm (2–3 inches) long, they feature a large, smooth, amber-orange head with tiny black eyes, powerful mandibles, and a plump, striped abdomen banded in black and amber.
 

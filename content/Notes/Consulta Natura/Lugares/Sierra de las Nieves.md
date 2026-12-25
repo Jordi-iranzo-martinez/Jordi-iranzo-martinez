@@ -29,9 +29,9 @@ Con más de 1.400 especies de plantas vasculares (alrededor del 13,5 % de toda l
 
 El parque reúne cerca de 200 especies de vertebrados, favorecidos por la transición entre la media montaña mediterránea y las cumbres escarpadas:
 
-- **Mamíferos**. La cabra montés (con una importante población de subespecie bética) es habitual en los roquedos de cumbre, acompañada en los bosques por el [[Corzo morisco]], el [[Ciervo]], el [[Jabalí]], el [[Gato montés]], la [[Jineta]] y la [[Garduña]].
+- **Mamíferos**. La cabra montés (con una importante población de subespecie bética) es habitual en los roquedos de cumbre, acompañada en los bosques por el [[Corzo morisco]], el [[Ciervo]], el [[Jabalí]], el [[Gato montés]], la [[Gineta]] y la [[Garduña]].
 
-- **Aves y fauna fluvial**. En sus cielos vuelan grandes rapaces como el [[Águila real]], el [[Águila perdicera]] ([[Águila de Bonelli]]), el [[Buitre leonado]], el [[Web/content/Notes/Consulta Natura/Vida/Búho real]] y el [[quebrantahuesos]] (en proceso de reintroducción en las sierras andaluzas). En los bosques habitan el [[Pito real]], el [[Trepador azul]] y el [[Colirrojo real]], mientras que sus ríos de aguas limpias (como el Turón, el Verde o el Guadaiza) conservan poblaciones del escaso [[Cangrejo de río]] autóctono y de [[Nutria]].
+- **Aves y fauna fluvial**. En sus cielos vuelan grandes rapaces como el [[Águila real]], el [[Águila perdicera]] ([[Águila de Bonelli]]), el [[Buitre leonado]], el [[Búho real]] y el [[quebrantahuesos]] (en proceso de reintroducción en las sierras andaluzas). En los bosques habitan el [[Pito real]], el [[Trepador azul]] y el [[Colirrojo real]], mientras que sus ríos de aguas limpias (como el Turón, el Verde o el Guadaiza) conservan poblaciones del escaso [[Cangrejo de río ibérico]] autóctono y de [[Nutria]].
 
 #### Historia y Cultura de los Neveros
 

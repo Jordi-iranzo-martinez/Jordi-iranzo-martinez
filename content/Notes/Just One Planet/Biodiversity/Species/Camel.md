@@ -1,7 +1,7 @@
 
 Camels (genus Camelus) are large, even-toed ungulates famous for their distinctive fatty back humps and extraordinary physiological adaptations to harsh, arid environments.
 
-Originating in [[North America]] millions of years ago before migrating across the Bering land bridge into [[Asia]] and [[Africa]]—and south into [[South America]], where their relatives evolved into llamas, alpacas, vicuñas, and guanacos—modern camels serve as vital pack animals and sources of milk, meat, and wool across the Old World.
+Originating in [[North America]] millions of years ago before migrating across the Bering land bridge into [[Asia]] and [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]—and south into [[South America]], where their relatives evolved into llamas, alpacas, vicuñas, and guanacos—modern camels serve as vital pack animals and sources of milk, meat, and wool across the Old World.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/_z7kpemfqlg?si=R_RnrCGxiFfUBakp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 The Three Living Species
 

@@ -69,34 +69,34 @@ After discovering that the corrupt mayor plans to pave over the island's neglect
 
 - **Ricefields** (8)
 
-	- **Black-headed Gull**
+	- **[[Black-headed Gull]]**
 	- **[[Cattle Egret]]**
 	- **[[Common Kingfisher]]**
-	- **Common Moorhen**
-	- **Glossy Ibis**
-	- **Great Cormorant**
-	- **Greater Flamingo**
-	- **Western Swamphen**
+	- **[[Common Moorhen]]**
+	- **[[Glossy Ibis]]**
+	- **[[Great Cormorant]]**
+	- **[[Greater Flamingo]]**
+	- **[[Western Swamphen]]**
 
 - **Terraces** (7)
 
-- **Common Wood Pigeon**
-- **European Bee Eater**
-- **European Greenfinch**
-- **European Hare**
-- **Guirra Sheep**
-- **Red Fox**
-- **Sardinian Warbler**
+	- **[[Common Wood Pigeon]]**
+	- **[[European Bee-eater]]**
+	- **[[European Greenfinch]]**
+	- **[[European Hare]]**
+	- **[[Guirra Sheep]]**
+	- **[[Red Fox]]**
+	- **[[Sardinian Warbler]]**
 
 - **Town** (9)
 
 	- **[[Barn Owl]]**
-	- **Common Swift**
+	- **[[Common Swift]]**
 	- **Domestic Cat**
-	- **Feral Pigeon**
-	- **House Sparrow**
-	- **Lesser Black-backed Gull**
-	- **Moorish Gecko**
+	- **[[Feral Pigeon]]**
+	- **[[House Sparrow]]**
+	- **[[Lesser Black-backed Gull]]**
+	- **[[Moorish Gecko]]**
 	- **Scottish Terrier**
 	- **[[Yellow-legged Gull]]**
 

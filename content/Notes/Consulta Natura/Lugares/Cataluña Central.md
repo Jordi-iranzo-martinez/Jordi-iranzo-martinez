@@ -26,7 +26,7 @@ El territorio presenta un paisaje en mosaico típico de la Cataluña media, marc
 
 - **Paisaje agroforestal y piedra seca**. Destaca la integración histórica entre agricultura de secano (viñedos de la DO Pla de Bages y olivares) y bosque, conservando una de las mayores concentraciones de construcciones de piedra seca (barracas de viña y tinas) de Europa.
 
-- **Fauna**. En los cantiles nidifican aves rupícolas como el [[águila perdicera]] (Aquila fasciata), el [[halcón peregrino]], el [[Vencejo real]] y el [[treparriscos]] (en invierno). En las zonas boscosas habitan el [[jabalí]], el [[corzo]], la [[jineta]] y diversas especies de murciélagos cavernícolas protegidos en las cuevas del geoparque.
+- **Fauna**. En los cantiles nidifican aves rupícolas como el [[águila perdicera]] (Aquila fasciata), el [[halcón peregrino]], el [[Vencejo real]] y el [[treparriscos]] (en invierno). En las zonas boscosas habitan el [[jabalí]], el [[corzo]], la [[Gineta]] y diversas especies de murciélagos cavernícolas protegidos en las cuevas del geoparque.
 
 #### Retos Ambientales y Gestión Sostenible
 

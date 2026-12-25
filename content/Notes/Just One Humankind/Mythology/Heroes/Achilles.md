@@ -13,7 +13,7 @@ According to later Roman accounts (such as Statius's _Achilleid_), Thetis attemp
 
 Raised alongside his close companion Patroclus and tutored in combat, music, and medicine by the wise centaur Chiron, Achilles was given a prophecy: he could live a long, quiet, forgotten life at home, or fight at Troy and achieve eternal fame while dying young. He chose glory.
 
-The [[Web/content/Notes/Z/Iliad]] opens in the ninth year of the Trojan War, when Greek commander Agamemnon dishonors Achilles by seizing his war prize, Briseis. Furious, Achilles withdraws from battle, allowing Trojan forces to push the Greeks to the brink of defeat.
+The [[Web/content/Notes/Just One Humankind/Iliad]] opens in the ninth year of the Trojan War, when Greek commander Agamemnon dishonors Achilles by seizing his war prize, Briseis. Furious, Achilles withdraws from battle, allowing Trojan forces to push the Greeks to the brink of defeat.
 
 When Trojans set fire to the Greek ships, Patroclus enters battle wearing Achilles' armor to rally the troops, only to be slain by the Trojan prince Hector. 
 

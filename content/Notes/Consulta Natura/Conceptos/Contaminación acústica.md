@@ -1,7 +1,3 @@
----
-tags:
-  - Consulta_Natura
----
 # Introducción
 
 La contaminación acústica (del griego *akoustikós*: capacidad de oír) es el sonido perjudicial o molesto, transmitido mediante ondas. 

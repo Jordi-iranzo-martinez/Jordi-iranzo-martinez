@@ -1,5 +1,5 @@
 
-Ghost of Tsushima is a 2020 open-world action-adventure video game developed by Sucker Punch Productions and published by Sony Interactive Entertainment, set in 13th-century feudal [[Japan]] during the first [[Mongols]] invasion.
+Ghost of Tsushima is a 2020 open-world action-adventure video game developed by Sucker Punch Productions and published by Sony Interactive Entertainment, set in 13th-century feudal [[Web/content/Notes/Just One World/Japan]] during the first [[Mongols]] invasion.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/iqysmS4lxwQ?si=loKgVnnjhvwHRV6C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -2,7 +2,7 @@
 tags:
   - Kingdome_Come
 ---
-Stinging nettle (*Urtica dioica)* is a perennial flowering plant in the family Urticaceae known for the microscopic, needle-like stinging hairs covering its stems and leaves. Native to [[Europe]], temperate [[Asia]], and western North [[Africa]]—and now naturalized worldwide—it thrives in damp, nitrogen-rich soils.
+Stinging nettle (*Urtica dioica)* is a perennial flowering plant in the family Urticaceae known for the microscopic, needle-like stinging hairs covering its stems and leaves. Native to [[Europe]], temperate [[Asia]], and western North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]—and now naturalized worldwide—it thrives in damp, nitrogen-rich soils.
 
 Grows 1 to 2 meters (3 to 6.5 feet) tall in dense colonies from spreading, bright-yellow underground rhizomes.
 

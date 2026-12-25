@@ -18,7 +18,7 @@ Far Cry is an anthology first-person shooter franchise published by Ubisoft (ori
 
 ### Species
 
-- **Far Cry 3** (Rook Islands): [[Eurasian Black Bear]], [[Bull Shark]], [[Cassowary]], [[Crow]], [[Dingo]], [[Galapagos Tortoise]], [[Goats]], [[Great White Shark]], [[Green Iguana]], [[Jellyfish]], [[Komodo Dragon]], [[Leopard]], [[Lionfish]], [[Macaw]], [[Malayan Tapir]], [[Manta Ray]], [[Monitor Lizard]], [[Moray Eels]], [[Pigs]], [[Pufferfish]], [[Python]], [[Red-Headed Vulture]], [[Reef Shark]], [[Saltwater Crocodile]], [[Sambar Deer]], [[Sea turtles]], [[Seagulls]], [[Sumatran Tiger]], [[Tree Frogs]], [[Water Buffalo]], [[White-Bellied Sea Eagle]], [[Wild Boar]].
+- **Far Cry 3** (Rook Islands): [[Eurasian Black Bear]], [[Bull Shark]], [[Cassowary]], [[Crow]], [[Dingo]], [[Galapagos Tortoise]], [[Goats]], [[Great White Shark]], [[Green Iguana]], [[Jellyfish]], [[Komodo Dragon]], [[Leopard]], [[Lionfish]], [[Macaw]], [[Malayan Tapir]], [[Manta Ray]], [[Monitor lizard]], [[Moray Eels]], [[Pigs]], [[Pufferfish]], [[Python]], [[Red-Headed Vulture]], [[Reef Shark]], [[Saltwater Crocodile]], [[Sambar Deer]], [[Sea turtles]], [[Seagulls]], [[Sumatran Tiger]], [[Tree Frogs]], [[Water Buffalo]], [[White-Bellied Sea Eagle]], [[Wild Boar]].
 
 - **Far Cry 4** (Kyrat): [[Asian Elephant]], [[Bengal Tiger]], [[Bharal]], [[Brahminy Kite]], [[Clouded Leopard]], [[Dhole]], [[Gharial]], [[Golden Eagle]], [[Himalayan Brown Bear]], [[Honey Badger]], [[Indian Peafowl]], [[Indian Rhinoceros]], [[King Cobra]], [[Lammergeier]], [[Malayan Tapir]], [[Monk Parakeet]], [[Mugger Crocodile]], [[Musk Deer]], [[Rhesus Macaque]], [[Sambar Deer]], [[Sloth Bear]], [[Snow Leopard]], [[Tibetan Wolf]], [[Wild Boar]], [[Yak]].
 

@@ -3,7 +3,7 @@ tags:
   - Bug_and_Seek
   - Zelda
 ---
-The Hercules Beetle (*Dynastes hercules*) is one of the largest flying insects in the world and a member of the rhinoceros beetle family (Scarabaeidae) ([[Web/content/Notes/Z/Insects|Insects]]).
+The Hercules Beetle (*Dynastes hercules*) is one of the largest flying insects in the world and a member of the rhinoceros beetle family (Scarabaeidae) ([[Web/content/Notes/Just One Humankind/Insects|Insects]]).
 
 It is native to the tropical rainforests of Central and South America, as well as parts of the Lesser Antilles.
 

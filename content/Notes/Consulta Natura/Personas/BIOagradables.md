@@ -2,8 +2,6 @@
 tags:
   - Terra
 ---
-
-
 [BIOagradables](https://bioagradables.org/) es una asociación ambiental sin ánimo de lucro nacida en València en 2012 dedicada a la concienciación ecológica, la educación ambiental, el voluntariado ciudadano y la lucha contra la contaminación por plásticos y basuras marinas en las playas y espacios costeros del litoral mediterráneo.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pX8SAe14EgQ?si=y_7nMlJLoCZR0-3z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

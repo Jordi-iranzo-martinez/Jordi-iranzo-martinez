@@ -4,7 +4,7 @@ tags:
   - Fallout
 ---
 
-The Jackson's chameleon (*Trioceros jacksonii*), also known as the three-horned chameleon, is an iconic East [[Africa]]n chameleon easily recognized by the three prominent, Triceratops-like horns on the heads of adult males. 
+The Jackson's chameleon (*Trioceros jacksonii*), also known as the three-horned chameleon, is an iconic East [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]n chameleon easily recognized by the three prominent, Triceratops-like horns on the heads of adult males. 
 
 Native to the cool, humid mountain forests of [[Kenya]] and [[Tanzania]], it is also famous for being one of the few chameleon species that gives live birth rather than laying eggs.
 

@@ -2,7 +2,6 @@
 tags:
   - Plant-based
 ---
-
 Las alcachofas con habas (en valenciano, *carxofes amb faves*) son un plato tradicional de la huerta mediterránea que se prepara guisado o salteado en cazuela con ajo tierno y aceite de oliva virgen extra.
 
 Ingredientes (para 4 personas)

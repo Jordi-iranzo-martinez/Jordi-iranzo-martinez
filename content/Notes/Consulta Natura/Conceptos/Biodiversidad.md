@@ -1,7 +1,3 @@
----
-tags:
-  - Consulta_Natura
----
 
 
 [Flora ibérica](http://www.floraiberica.es/), de plantas vasculares de la península ibérica y las Islas Baleares.

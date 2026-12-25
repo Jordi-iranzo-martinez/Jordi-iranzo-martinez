@@ -6,6 +6,6 @@ tags:
 
 The Japanese dwarf flying squirrel (*Pteromys momonga*)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals|Mammals]]
 
 

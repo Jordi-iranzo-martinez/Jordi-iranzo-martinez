@@ -28,7 +28,7 @@ Bright golden-yellow borders highlight the dorsal, anal, and pelvic fins as well
 
 #### Distribution and Reef Habitat
 
-According to FishBase, *C. meyeri* spans a wide Indo-Pacific distribution from [[East Africa]], [[Madagascar]], and the Mascarene Islands eastward through the Maldives, Indonesia, the Philippines, and Micronesia to the Line Islands, north to the Ryukyu Islands of southern Japan, and south to the Great Barrier Reef. Occasional vagrants have also been recorded in the eastern Pacific around the Galápagos and Revillagigedo Islands.
+According to FishBase, *C. meyeri* spans a wide Indo-Pacific distribution from [[East Africa]], [[Web/content/Notes/Just One Planet/Films/Madagascar]], and the Mascarene Islands eastward through the Maldives, Indonesia, the Philippines, and Micronesia to the Line Islands, north to the Ryukyu Islands of southern Japan, and south to the Great Barrier Reef. Occasional vagrants have also been recorded in the eastern Pacific around the Galápagos and Revillagigedo Islands.
 
 Non-migratory and strictly reef-associated, adults inhabit clear, surge-swept seaward coral slopes, outer reef crests, and coral-rich lagoons at depths between 2 and 25 meters. Juveniles shelter solitarily within dense thickets of branching corals (such as *Acropora* and *Pocillopora*).
 

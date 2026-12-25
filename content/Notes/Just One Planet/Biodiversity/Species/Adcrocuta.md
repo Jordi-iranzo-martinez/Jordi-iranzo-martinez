@@ -3,7 +3,7 @@ tags:
   - Paleo
   - Ancestors
 ---
-Adcrocuta (specifically its single recognized species, *Adcrocuta eximia*) is an extinct genus of large, bone-cracking hyena that roamed across Eurasia and parts of [[Africa]] during the Late [[Miocene]] epoch, roughly 9.6 to 4.9 million years ago.
+Adcrocuta (specifically its single recognized species, *Adcrocuta eximia*) is an extinct genus of large, bone-cracking hyena that roamed across Eurasia and parts of [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]] during the Late [[Miocene]] epoch, roughly 9.6 to 4.9 million years ago.
 
 The genus name Adcrocuta combines the Latin ad ("toward") with Crocuta (the genus of the spotted hyena), reflecting its early morphological convergence with modern spotted hyenas—though paleontologists classify it as a distinct evolutionary branch rather than a direct ancestor.
 

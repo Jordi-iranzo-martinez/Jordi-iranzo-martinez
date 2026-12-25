@@ -20,7 +20,7 @@ El urogallo cantábrico es ligeramente más pequeño y presenta tonalidades más
 
 A diferencia del resto de subespecies europeas y del urogallo pirenaico —que habitan casi exclusivamente en bosques de coníferas boreales o subalpinos (pinos negros, abetos y píceas)—, el urogallo cantábrico es el único representante de su especie en el mundo adaptado a vivir durante todo el año en bosques caducifolios templados sin coníferas autóctonas:
 
-- **Hábitat forestal maduro con sotobosque de arándano**. Selecciona bosques maduros y bien estructurados de [[haya]] (*Fagus sylvatica*), [[roble albar]] (*Quercus petraea*), [[rebollo]] (*Quercus pyrenaica*) y [[abedul]] (*Betula pubescens*), entre los 800 y los 1.800 metros de altitud. Es imprescindible que el bosque tenga claros naturales que permitan la entrada de luz para el desarrollo de un estrato arbustivo denso dominado por el [[arándano]] (*Vaccinium myrtillus*), acompañado de brezos y de [[acebo]] (*Ilex aquifolium*).
+- **Hábitat forestal maduro con sotobosque de arándano**. Selecciona bosques maduros y bien estructurados de [[haya]] (*Fagus sylvatica*), [[Roble albar]] (*Quercus petraea*), [[rebollo]] (*Quercus pyrenaica*) y [[abedul]] (*Betula pubescens*), entre los 800 y los 1.800 metros de altitud. Es imprescindible que el bosque tenga claros naturales que permitan la entrada de luz para el desarrollo de un estrato arbustivo denso dominado por el [[arándano]] (*Vaccinium myrtillus*), acompañado de brezos y de [[acebo]] (*Ilex aquifolium*).
 
 - **Alimentación estacional**. Su dieta cambia radicalmente según la estación: en primavera consume brotes tiernos de haya, abedul y hierbas; en verano y otoño se alimenta intensamente de bayas de arándano, hojas y flores; y durante el crudo invierno cantábrico sobrevive a base de yemas de árboles caducifolios y hojas y frutos de acebo (especie perennifolia clave en su supervivencia invernal). Los pollos durante sus primeras semanas dependen de una dieta rica en invertebrados (hormigas, orugas y escarabajos) presentes en los arandaneros.
 
@@ -46,7 +46,7 @@ El acusado declive poblacional registrado en las últimas décadas responde a un
 
 - **Cambio climático y baja productividad reproductora**. El aumento de las temperaturas primaverales, las primaveras lluviosas y frías durante la eclosión de los pollos (que mueren por hipotermia) y el desfase fenológico entre el nacimiento de los pollos y el pico de abundancia de insectos en los arandaneros reducen drásticamente el éxito reproductor anual.
 
-- **Depredación y cuello de botella genético**. En poblaciones tan pequeñas y aisladas, la presión de depredadores generalistas ([[marta]], [[zorro]], [[jabalí]], [[azor]]) sobre puestas y pollos, junto con la pérdida de variabilidad genética por consanguinidad, compromete la viabilidad demográfica a corto plazo.
+- **Depredación y cuello de botella genético**. En poblaciones tan pequeñas y aisladas, la presión de depredadores generalistas ([[marta]], [[Zorro rojo]], [[jabalí]], [[Azor común]]) sobre puestas y pollos, junto con la pérdida de variabilidad genética por consanguinidad, compromete la viabilidad demográfica a corto plazo.
 
 #### Conservación
 

@@ -10,7 +10,7 @@ Joaquín Araújo Ponciano (Madrid, 1947) es uno de los naturalistas, escritores,
 
 La vida profesional de Joaquín Araújo está estrechamente ligada al nacimiento y consolidación de la divulgación científica y el movimiento ecologista moderno en España:
 
-- **Discípulo y colaborador de [[Félix Rodríguez de la Fuente]]** (década de 1970). Inició su carrera como naturalista y redactor junto a Félix Rodríguez de la Fuente, participando activamente en la redacción de la mítica Enciclopedia Salvat de la Fauna y colaborando en los guiones y documentación de la serie El Hombre y la Tierra en Televisión Española.
+- **Discípulo y colaborador de [[Web/content/Notes/Just One Humankind/Félix Rodríguez de la Fuente]]** (década de 1970). Inició su carrera como naturalista y redactor junto a Félix Rodríguez de la Fuente, participando activamente en la redacción de la mítica Enciclopedia Salvat de la Fauna y colaborando en los guiones y documentación de la serie El Hombre y la Tierra en Televisión Española.
 
 - **Vida rural en Las Villuercas** (desde 1978). A finales de los años setenta decidió abandonar Madrid para instalarse en una pequeña finca de montaña en la comarca cacereña de Las Villuercas (actual Geoparque Mundial UNESCO Villuercas-Ibores-Jara), convirtiendo su propia experiencia como agricultor ecológico y plantador de árboles (ha plantado personalmente más de 25.000 árboles) en eje de su filosofía vital.
 

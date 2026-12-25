@@ -44,7 +44,7 @@ Acclaimed for Jen Zee's comic-inspired art direction and Darren Korb's "Mediterr
 
 - **First Game**: [[Achilles]], [[Patroclus]], [[Orpheus]], [[Eurydice]], [[Sisyphus]], and [[Theseus]].
 
-- **Added in Hades II**: [[Odysseus]], [[Heracles]], [[Icarus]], [[Circe]], [[Medea]], [[Arachne]], [[Narcissus]], and [[Echo]].
+- **Added in Hades II**: [[Odysseus]], [[Web/content/Notes/Just One Humankind/Heracles]], [[Icarus]], [[Circe]], [[Medea]], [[Arachne]], [[Narcissus]], and [[Echo]].
 
 ##### Mythological Monsters, Bosses & Companions
 

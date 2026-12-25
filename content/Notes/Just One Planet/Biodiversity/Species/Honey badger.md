@@ -1,5 +1,5 @@
 
-The honey badger (Mellivora capensis), also known as the ratel, is a fierce, stocky mammal in the mustelid (weasel) family native to [[Africa]], Southwest [[Asia]], and the Indian subcontinent ([[India]]).
+The honey badger (Mellivora capensis), also known as the ratel, is a fierce, stocky mammal in the mustelid (weasel) family native to [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], Southwest [[Asia]], and the Indian subcontinent ([[India]]).
 
 Famous worldwide for its near-fearless temperament, loose armor-like skin, and resistance to venomous snakebites, it holds a Guinness World Record as the "most fearless animal in the world."
 

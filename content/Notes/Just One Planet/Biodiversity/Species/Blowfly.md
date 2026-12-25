@@ -6,4 +6,4 @@ tags:
 
 Blowflie (*Lucilia sericata*)
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]

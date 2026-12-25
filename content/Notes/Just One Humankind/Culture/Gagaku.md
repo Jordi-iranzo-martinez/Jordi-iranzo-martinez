@@ -2,7 +2,7 @@
 tags:
   - UNESCO
 ---
-Gagaku (雅楽, literally "elegant music") is [[Japan]]'s oldest surviving classical performing art—an imperial court music and dance tradition that took near-modern shape during the Heian period (around the 10th century) and is still performed at Imperial Palace ceremonies, shrines, and concert halls.
+Gagaku (雅楽, literally "elegant music") is [[Web/content/Notes/Just One World/Japan]]'s oldest surviving classical performing art—an imperial court music and dance tradition that took near-modern shape during the Heian period (around the 10th century) and is still performed at Imperial Palace ceremonies, shrines, and concert halls.
 
 Early court music arrived from [[China]] (especially Tang-era Tōgaku), [[Korea]], and other parts of Asia from the 6th–7th centuries onward, with the imperial Gagakuryō academy recorded in 701. By the Heian period, these imports fused with native Shinto/court songs (*Kuniburi no utamai*) and vocal genres (*kayō*).
 

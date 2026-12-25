@@ -3,7 +3,7 @@ tags:
   - Plant-based
 ---
 
-El zorongollo es la ensalada veraniega más tradicional y emblemática de [[Extremadura]] (especialmente popular en la comarca de La Vera, el Valle del Jerte y Cáceres).
+El zorongollo es la ensalada veraniega más tradicional y emblemática de Extremadura (especialmente popular en la comarca de La Vera, el Valle del Jerte y Cáceres).
 
 Es una ensalada fría de pimientos rojos y tomates asados a la brasa o al horno, deshilachados en tiras finas y aliñados con su propio jugo de asado, ajo crudo muy picado (o laminado), cebolla dulce, aceite de oliva virgen extra, vinagre de vino, sal y huevo duro.
 

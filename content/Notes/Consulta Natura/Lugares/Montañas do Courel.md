@@ -28,7 +28,7 @@ A pesar de ocupar apenas el 1 % de la superficie de Galicia, las Montañas do Co
 
 - **Afloramientos calizos y Microrreservas de Flora**. Sobre los estrechos estratos de roca caliza crecen encinares mediterráneos relícticos de [[carrasca]] (*Quercus rotundifolia*), [[alcornoque]]s en los valles térmicos del Sil y cinco Microrreservas de Flora creadas específicamente para proteger orquídeas silvestres (más de 20 especies, destacando el endemismo *Dactylorhiza cantabrica*) y especies incluidas en el Catálogo Gallego de Especies Amenazadas.
 
-- **Fauna cantábrica y rupícola**. Constituye un corredor ecológico fundamental entre la Cordillera Cantábrica y el macizo galaico. Destaca la presencia estable y en expansión del [[Oso pardo cantábrico]] (*Ursus arctos*), junto a poblaciones de [[lobo ibérico]], [[corzo]], [[marta]], [[gato montés]] y [[nutria]] en los ríos cristalinos. En los cantiles rocosos crían aves rapaces como el [[águila real]], el [[halcón peregrino]] y el [[Búho real 1]], mientras que las cuevas calizas refugian importantes colonias de murciélagos cavernícolas.
+- **Fauna cantábrica y rupícola**. Constituye un corredor ecológico fundamental entre la Cordillera Cantábrica y el macizo galaico. Destaca la presencia estable y en expansión del [[Oso pardo ibérico]] (*Ursus arctos*), junto a poblaciones de [[lobo ibérico]], [[corzo]], [[marta]], [[gato montés]] y [[nutria]] en los ríos cristalinos. En los cantiles rocosos crían aves rapaces como el [[águila real]], el [[halcón peregrino]] y el [[Búho real]], mientras que las cuevas calizas refugian importantes colonias de murciélagos cavernícolas.
 
 #### Conservación y Gestión
 

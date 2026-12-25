@@ -30,7 +30,7 @@ A pesar de representar apenas el 0,1 % de la superficie de la Península Ibéric
 
 La cercanía al mar provoca una elevada humedad y abundantes precipitaciones en la vertiente norte (clima atlántico), mientras que las laderas sur tienen mayor influencia mediterránea continental.
 
-- **Bosques atlánticos** (hasta 1.500 – 1.600 m). En los fondos de valle y laderas bajas prosperan bosques caducifolios muy húmedos dominados por hayas, robles albares y carballos, acompañados de [[Tilos]], [[Fresnos]], [[Arces]], [[Abedul]], [[Tejos]] y [[Acebo]]. En las zonas bajas soleadas de Liébana aparecen [[Encinares]] y [[Alcornocales]] relictos.
+- **Bosques atlánticos** (hasta 1.500 – 1.600 m). En los fondos de valle y laderas bajas prosperan bosques caducifolios muy húmedos dominados por hayas, robles albares y carballos, acompañados de [[Tilos]], [[Fresnos]], [[Arces]], [[Abedul]], [[Tejos]] y [[Acebo]]. En las zonas bajas soleadas de Liébana aparecen [[Encinares]] y [[Alcornoque]] relictos.
 
 - **Matorral subalpino y pastizales** (1.600 – 2.200 m). Al desaparecer el bosque por el frío y el viento, surgen piornales, brezales y extensas praderas alpinas (vegas o majadas) modeladas durante siglos por el pastoreo tradicional.
 
@@ -41,7 +41,7 @@ La cercanía al mar provoca una elevada humedad y abundantes precipitaciones en 
 
 En el parque se han catalogado 212 especies de vertebrados (un tercio de los presentes en toda España) y el 60 % de las mariposas diurnas ibéricas (137 especies):
 
- - **Grandes mamíferos**. El símbolo faunístico de las cumbres es el rebeco cantábrico (*Rupicapra pyrenaica parva*), muy abundante en riscos y pedregales. En los bosques habitan el [[Corzo]], el [[Ciervo]], el [[Jabalí]], el [[Gato montés]], el [[lobo ibérico]] y, de forma puntual en los sectores occidentales y meridionales, el [[Oso pardo cantábrico]] (cantábrico).
+ - **Grandes mamíferos**. El símbolo faunístico de las cumbres es el rebeco cantábrico (*Rupicapra pyrenaica parva*), muy abundante en riscos y pedregales. En los bosques habitan el [[Corzo]], el [[Ciervo]], el [[Jabalí]], el [[Gato montés]], el [[lobo ibérico]] y, de forma puntual en los sectores occidentales y meridionales, el [[Oso pardo ibérico]] (cantábrico).
 -
 - **Aves de bosque y alta montaña**. En los hayedos sobrevive una población relicta y muy amenazada de [[urogallo cantábrico]], junto al [[Pito negro]] y el [[Pico mediano]]. En los roquedos nidifican grandes rapaces como el [[Águila real]], el [[Buitre leonado]], el [[Alimoche]] y el [[quebrantahuesos]] (reintroducido con éxito en los últimos años), además de aves alpinas como el [[Treparriscos]], la [[Chova piquigualda]] y el [[Gorrión alpino]].
 

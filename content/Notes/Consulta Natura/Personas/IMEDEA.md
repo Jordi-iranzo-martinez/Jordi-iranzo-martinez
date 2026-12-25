@@ -28,7 +28,7 @@ El centro organiza sus grupos de investigación en tres grandes departamentos ci
 
 El IMEDEA ha protagonizado descubrimientos y avances técnicos de gran impacto internacional para la conservación del Mediterráneo:
 
-- **Descubrimiento de clones milenarios y carbono azul en [[Posidonia]] oceanica**. Sus investigadores secuenciaron el genoma y estimaron la edad de clones gigantes de posidonia entre Ibiza y Formentera (superando los 100.000 años, considerados entre los organismos vivos más longevos de la Tierra) y demostraron su papel crítico como sumideros permanentes de CO₂ atmosférico.
+- **Descubrimiento de clones milenarios y carbono azul en [[Posidonia oceanica]] oceanica**. Sus investigadores secuenciaron el genoma y estimaron la edad de clones gigantes de posidonia entre Ibiza y Formentera (superando los 100.000 años, considerados entre los organismos vivos más longevos de la Tierra) y demostraron su papel crítico como sumideros permanentes de CO₂ atmosférico.
 
 - **Salvamento de la [[pardela balear]]** (*Puffinus mauretanicus*). Lidera desde hace décadas el seguimiento demográfico y por geolocalización de esta ave marina endémica en peligro crítico, identificando las capturas accidentales en artes de pesca (palangre) y la depredación por mamíferos introducidos como sus principales causas de declive.
 

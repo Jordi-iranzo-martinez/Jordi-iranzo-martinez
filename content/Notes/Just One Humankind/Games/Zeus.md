@@ -20,7 +20,7 @@ Poseidon: Master of Atlantis (2001) adds the sunken continent of Atlantis, ring-
 
 - **Gods**: [[Zeus]], [[Poseidon]], [[Just One Humankind/Games/Hades]], [[Athena]], [[Apollo]], [[Artemis]], [[Ares]], [[Aphrodite]], [[Hephaestus]], [[Hermes]], [[Dionysus]], [[Demeter]], [[Hera]] (Poseidon), [[Atlas]] (Poseidon)
 
-- **Heroes**: [[Web/content/Notes/Z/Heracles]], [[Perseus]], [[Achilles]], [[Jason]], [[Theseus]], [[Odysseus]], [[Bellerophon]] (Poseidon), [[Atalanta]] (Poseidon)
+- **Heroes**: [[Web/content/Notes/Just One Humankind/Heracles]], [[Perseus]], [[Achilles]], [[Jason]], [[Theseus]], [[Odysseus]], [[Bellerophon]] (Poseidon), [[Atalanta]] (Poseidon)
 
 - **Creatures**: [[Medusa]], [[Lernaean Hydra|Lernaean Hydra]], [[Minotaur]], [[Cyclops]], [[Cerberus]], [[Nemean Lion]], [[Calydonian Boar]], [[Maenads]], [[Talos]], [[Kraken]], [[Hector]], [[Dragons]], [[Chimera]] (Poseidon), [[Sphinx]] (Poseidon), [[Harpies]] (Poseidon), [[Just One Humankind/Mythology/Creatures/Echidna|Echidna]] (Poseidon).
 

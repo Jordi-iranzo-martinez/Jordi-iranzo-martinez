@@ -6,4 +6,4 @@ tags:
 
 Eastern gray squirrel (Sciurus carolinensis)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals|Mammals]]

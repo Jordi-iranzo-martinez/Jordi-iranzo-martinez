@@ -34,7 +34,7 @@ Aunque el paisaje parece homogéneo a primera vista, alberga comunidades vegetal
 
 Las estepas manchegas sostienen uno de los núcleos de avifauna esteparia más relevantes de la Unión Europea:
 
-- **Grandes aves terrestres**. La [[Avutarda]] (*Otis tarda*) —el ave voladora más pesada del mundo— concentra aquí una parte sustancial de su población ibérica y mundial, acompañada por el [[Sisón común]] (*Tetrax tetrax*), cuya población ha sufrido un fuerte declive en las últimas décadas.
+- **Grandes aves terrestres**. La [[Avutarda euroasiática]] (*Otis tarda*) —el ave voladora más pesada del mundo— concentra aquí una parte sustancial de su población ibérica y mundial, acompañada por el [[Sisón común]] (*Tetrax tetrax*), cuya población ha sufrido un fuerte declive en las últimas décadas.
 
 - **Pteróclidos y limícolas terrestres**. Destacan la [[Ganga ibérica]] (*Pterocles alchata*) y la [[Ganga ortega]] (*Pterocles orientalis*), perfectamente camufladas y capaces de transportar agua en el plumaje pectoral para sus pollos, junto al [[Alcaraván común]] (*Burhinus oedicnemus*), de hábitos crepusculares.
 

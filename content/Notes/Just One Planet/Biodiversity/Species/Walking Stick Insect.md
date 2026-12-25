@@ -7,5 +7,5 @@ tags:
 
 The Walking Stick Insect (order Phasmatodea)
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]
 

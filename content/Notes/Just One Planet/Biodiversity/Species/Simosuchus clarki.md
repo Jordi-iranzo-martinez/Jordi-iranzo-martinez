@@ -3,7 +3,7 @@ tags:
   - Paleo
   - Prehistoric_Kingdom
 ---
-Simosuchus clarki (meaning "Clark's pug-nosed crocodile") is an extinct, small, plant-eating crocodyliform that lived in [[Madagascar]] during the Late [[Cretaceous]] period, roughly 70 to 66 million years ago. 
+Simosuchus clarki (meaning "Clark's pug-nosed crocodile") is an extinct, small, plant-eating crocodyliform that lived in [[Web/content/Notes/Just One Planet/Films/Madagascar]] during the Late [[Cretaceous]] period, roughly 70 to 66 million years ago. 
 
 Unlike modern ambush-hunting crocodiles with long, toothy snouts, *Simosuchus* was a terrestrial, heavily armored animal with an unusually short, blunt snout and leaf-shaped teeth.
 

@@ -1,6 +1,6 @@
 
 
-[[Web/content/Notes/Z/Insects|Insects]]
+[[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 
 

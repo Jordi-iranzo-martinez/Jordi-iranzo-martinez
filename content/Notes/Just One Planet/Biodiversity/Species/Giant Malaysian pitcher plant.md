@@ -19,7 +19,7 @@ Named after a "White Rajah." Described by botanist Joseph Dalton Hooker in 1859,
 
 While its primary prey consists of arthropods—especially ants—its enormous pitchers have occasionally drowned and digested small vertebrates such as rats, frogs, lizards, and small birds.
 
-*[[Artropoda]], [[Ants]], [[Just One Planet/Audiovisual/Documentaries/Mammals]], [[Amphibians]], [[Reptiles]], [[Birds]]
+*[[Artropoda]], [[Ants]], [[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]], [[Amphibians]], [[Reptiles]], [[Birds]]
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/on36lgULdKU?si=mTdpDyiPQJ-sMyUl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -12,7 +12,7 @@ The cougar (*Puma concolor*), also widely known as the mountain lion, puma, or p
 
 *It holds the Guinness World Record for the animal with the greatest number of common names (over 40 in English alone) and has the widest geographic distribution of any wild terrestrial mammal in the Western Hemisphere, stretching from the Canadian Yukon to the southern Andes.*
 
-*[[Just One Planet/Audiovisual/Documentaries/Mammals]]*
+*[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]*
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Pu9Flvv_xv0?si=632AzKTYpK9Jj8Uo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

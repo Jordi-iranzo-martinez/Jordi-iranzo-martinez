@@ -7,7 +7,7 @@ Eared seals (family Otariidae, or otariids) are a family of semiaquatic marine m
 
 Comprising 15 living species across seven genera (plus the extinct Japanese sea lion), they are named for their small, visible external ear flaps—a trait that sets them apart from "true" earless seals (Phocidae) and walruses (Odobenidae).
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals|Mammals]]
 
 - **Visible external ear flaps** (*pinnae*). Eared seals have small, rolled outer ear flaps on the sides of their heads, whereas true seals have only tiny ear holes.
 

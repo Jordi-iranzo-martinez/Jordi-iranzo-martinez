@@ -42,7 +42,7 @@ SEO/BirdLife coordina los programas de monitorización biológica a largo plazo 
 
 La organización combina la intervención directa en hábitats degradados con modelos innovadores de gestión agraria y custodia del territorio:
 
-- **Red de Reservas Ornitológicas propias**. Gestiona directamente una decena de fincas y reservas ecológicas emblemáticas en puntos estratégicos de España, como [[Riet Vell]] (arrozal ecológico en el [[Delta del Ebro]], Tarragona), [[El Planerón]] (estepa salina en Belchite, Zaragoza), [[Marismas Blancas]] (Astillero, Cantabria), [[Cercado del Ciprés]] (Andújar, Jaén), [[O Grove]] (Pontevedra), [[Charca de Suárez]] (colaboración en Motril, Granada) y [[Tancat de la Pipa]] (reserva de humedal artificial en la Albufera de València, gestionada junto a [[Acció Ecologista-AGRÓ]]).
+- **Red de Reservas Ornitológicas propias**. Gestiona directamente una decena de fincas y reservas ecológicas emblemáticas en puntos estratégicos de España, como [[Riet Vell]] (arrozal ecológico en el [[Delta del Ebro]], Tarragona), [[El Planerón]] (estepa salina en Belchite, Zaragoza), [[Marismas Blancas]] (Astillero, Cantabria), [[Cercado del Ciprés]] (Andújar, Jaén), [[O Grove]] (Pontevedra), [[Charca de Suárez]] (colaboración en Motril, Granada) y [[Web/content/Notes/Consulta Natura/Lugares/Tancat de la Pipa]] (reserva de humedal artificial en la Albufera de València, gestionada junto a [[Acció Ecologista-AGRÓ]]).
 
 - **Inventario de Áreas Importantes para la Conservación de las Aves y la Biodiversidad** (IBA). Identifica y cartografía las IBA terrestres y marinas de España, criterio científico reconocido por la jurisprudencia europea para exigir la declaración de Zonas de Especial Protección para las Aves (ZEPA) dentro de la Red Natura 2000.
 

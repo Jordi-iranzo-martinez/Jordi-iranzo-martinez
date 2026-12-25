@@ -38,9 +38,9 @@ Aunque a primera vista parece un territorio desnudo, la flora de las Bardenas su
 
 La combinación de cortados rocosos, estepas abiertas y balsas de agua convierte a las Bardenas Reales en un enclave ornitológico de primer orden europeo (declarado Zona de Especial Protección para las Aves - ZEPA), con más de un centenar de especies de aves catalogadas:
 
-- Aves esteparias amenazadas. Sus llanuras abiertas son refugio vital para aves en declive en toda Europa como la [[Ganga ibérica]] (*Pterocles alchata*), la [[Ganga ortega]] (Pterocles orientalis), el [[Sisón común]], el [[Alcaraván]], la [[alondra ricotí]] y ejemplares ocasionales de [[Avutarda]] (*Otis tarda*).
+- Aves esteparias amenazadas. Sus llanuras abiertas son refugio vital para aves en declive en toda Europa como la [[Ganga ibérica]] (*Pterocles alchata*), la [[Ganga ortega]] (Pterocles orientalis), el [[Sisón común]], el [[Alcaraván común]], la [[alondra ricotí]] y ejemplares ocasionales de [[Avutarda euroasiática]] (*Otis tarda*).
 
-- **Aves rapaces de cortado**. Se han registrado 24 especies de rapaces. En los cantiles nidifican importantes poblaciones de [[Buitre leonado]], [[Alimoche]] (especie migratoria amenazada), [[Águila real]], [[halcón peregrino]] y [[Web/content/Notes/Consulta Natura/Vida/Búho real]].
+- **Aves rapaces de cortado**. Se han registrado 24 especies de rapaces. En los cantiles nidifican importantes poblaciones de [[Buitre leonado]], [[Alimoche]] (especie migratoria amenazada), [[Águila real]], [[halcón peregrino]] y [[Búho real]].
 
 - **Mamíferos, reptiles y anfibios**. Entre los mamíferos destacan el gato montés, el zorro, el tejón, la jineta y varias especies de murciélagos. En los ambientes secos habitan la víbora hocicuda, el lagarto ocelado y el eslizón ibérico, mientras que las balsas temporales sostienen poblaciones de sapo corredor, sapo de espuelas y galápago europeo.
 

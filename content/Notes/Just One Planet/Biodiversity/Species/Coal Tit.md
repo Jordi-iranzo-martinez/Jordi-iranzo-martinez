@@ -3,7 +3,7 @@ tags:
   - Wingspan
   - Alba
 ---
-The Coal Tit (*Periparus ater*) is a small, agile passerine bird in the tit family (Paridae) found across coniferous and mixed woodlands throughout [[Europe]], [[Asia]], and North [[Africa]].
+The Coal Tit (*Periparus ater*) is a small, agile passerine bird in the tit family (Paridae) found across coniferous and mixed woodlands throughout [[Europe]], [[Asia]], and North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]].
 
 It is one of the smallest European tits, measuring roughly 11.5 cm (4.5 in) in length and weighing only 8–10 grams.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jylyZrVqNJQ?si=0BafHYh6X6_ef69M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

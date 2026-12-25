@@ -1,7 +1,4 @@
----
-tags:
-  - Consulta_Natura
----
+
 La educación ambiental es un proceso de aprendizaje permanente que busca sensibilizar, formar y capacitar a las personas para que comprendan las relaciones entre los seres humanos y la naturaleza, promoviendo hábitos y decisiones responsables que protejan el entorno y aseguren un desarrollo sostenible.
 
 Objetivos principales

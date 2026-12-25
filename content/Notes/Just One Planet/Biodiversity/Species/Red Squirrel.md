@@ -3,7 +3,7 @@ tags:
   - Alba
   - Skyrim
 ---
-Red Squirrel (*Sciurus vulgaris*), also known as the Eurasian red squirrel, is an arboreal, omnivorous tree squirrel in the family Sciuridae distributed across the boreal, temperate, and Mediterranean woodlands of Eurasia—from [[Ireland]], [[Great Britain]], and the Iberian Peninsula eastward through [[Siberia]] to northern [[China]], [[Korea]], and Hokkaido, [[Japan]]. 
+Red Squirrel (*Sciurus vulgaris*), also known as the Eurasian red squirrel, is an arboreal, omnivorous tree squirrel in the family Sciuridae distributed across the boreal, temperate, and Mediterranean woodlands of Eurasia—from [[Ireland]], [[Great Britain]], and the Iberian Peninsula eastward through [[Siberia]] to northern [[China]], [[Korea]], and Hokkaido, [[Web/content/Notes/Just One World/Japan]]. 
 
 Easily recognized by its bushy tail and prominent winter ear tufts, it serves as an important seed disperser and forest regenerator across Palearctic ecosystems.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6oAAFLVeqKE?si=ZgAOJuI4AcMMKLab" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

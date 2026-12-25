@@ -2,7 +2,6 @@
 tags:
   - Geoparque
 ---
-
 El [Maestrazgo](https://www.google.es/maps/place/Parque+Cultural+del+Maestrazgo/@40.818577,-0.4794736,10101m/data=!3m1!1e3!4m6!3m5!1s0xd5f1a9e1ff57699:0xcd334b26dff0cc1f!8m2!3d40.8200879!4d-0.4502911!16s%2Fg%2F11c5xrwt_5?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D)  es una vasta región histórica, geográfica y cultural situada en el sector oriental del Sistema Ibérico, a caballo entre el sur de [[Aragón]] (provincia de Teruel) y el norte de la [[Comunitat Valenciana]] (provincia de Castellón). 
 
 Su nombre procede de su pasado medieval como territorio señorial gobernado por los Maestres de las órdenes militares (principalmente la Orden del Temple y, tras su disolución, la Orden de Montesa en [[Castellón]] y la Orden de San Juan en [[Teruel]]).

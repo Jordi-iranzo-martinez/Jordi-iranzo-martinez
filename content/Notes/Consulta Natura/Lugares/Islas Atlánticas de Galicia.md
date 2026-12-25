@@ -2,8 +2,7 @@
 tags:
   - Parque_Nacional
 ---
-
-El [Parque Nacional Marítimo-Terrestre Islas Atlanticas De Galicia](https://www.google.es/maps/place/Islas+Atl%C3%A1nticas,+Parque+Nacional+Mar%C3%ADtimo-Terrestre+(Galicia)/@42.3777345,-8.9469862,15z/data=!3m1!4b1!4m6!3m5!1s0xd2f5f6a7355118d:0x54114c4c90f6ec4e!8m2!3d42.3777191!4d-8.9366865!16s%2Fm%2F02x0ql9?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es el único Parque Nacional de la comunidad gallega y abarca 8.480 hectáreas (un 86 % marinas y un 14 % terrestres) repartidas en cuatro archipiélagos de las Rías Baixas: Cíes, Ons, Sálvora y Cortegada
+El [Parque Nacional Marítimo-Terrestre Islas Atlanticas De Galicia](https://www.google.es/maps/place/Islas+Atl%C3%A1nticas,+Parque+Nacional+Mar%C3%ADtimo-Terrestre+(Galicia)/@42.3777345,-8.9469862,15z/data=!3m1!4b1!4m6!3m5!1s0xd2f5f6a7355118d:0x54114c4c90f6ec4e!8m2!3d42.3777191!4d-8.9366865!16s%2Fm%2F02x0ql9?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es el único Parque Nacional de la comunidad gallega y abarca 8.480 hectáreas (un 86 % marinas y un 14 % terrestres) repartidas en cuatro archipiélagos de las Rías Baixas: [Cíes](https://www.google.es/maps/place/Illas+C%C3%ADes/@42.2146102,-8.9464213,9627m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2f5f5d378dd26b:0xe3c6ae7b0858ffb4!8m2!3d42.214554!4d-8.9052216!16zL20vMGJzN3oy?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Ons](https://www.google.es/maps/place/Ons/@42.3774378,-8.9754118,9603m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2f44afad207c8b:0x299878e0962187e5!8m2!3d42.3808519!4d-8.9383338!16s%2Fm%2F02x0h49?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Sálvora](https://www.google.es/maps/place/Illa+de+S%C3%A1lvora/@42.3774378,-8.9754118,9603m/data=!3m1!1e3!4m6!3m5!1s0xd2f47d433c0b2d5:0xceec45f336c2baa3!8m2!3d42.4725724!4d-9.0120625!16s%2Fm%2F02x0rnb?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) y [Cortegada](https://www.google.es/maps/place/Cortegada,+Ourense/@42.2061886,-8.1812628,2407m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2560e445a9f5f5:0x8db7fc7a4396e3b7!8m2!3d42.2073223!4d-8.17012!16zL20vMGgwODhi?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/gGRtMFyuZAU?si=Liqsl0U2ZLCqUP1G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -11,13 +10,13 @@ El [Parque Nacional Marítimo-Terrestre Islas Atlanticas De Galicia](https://www
 
 Cada conjunto insular cierra una de las Rías Baixas y presenta una identidad geográfica, ecológica y cultural propia:
 
-- **Islas Cíes**	(Ría de Vigo, 3.091 ha (433 ha terrestres)): Formado por Monteagudo, Faro y San Martiño. Famoso por la playa de Rodas, la laguna de dos Nenos y el mirador de Monte Faro.
+- **[Islas Cíes](https://www.google.es/maps/place/Illas+C%C3%ADes/@42.2146102,-8.9464213,9627m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2f5f5d378dd26b:0xe3c6ae7b0858ffb4!8m2!3d42.214554!4d-8.9052216!16zL20vMGJzN3oy?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)** (Ría de Vigo, 3.091 ha (433 ha terrestres)): Formado por Monteagudo, Faro y San Martiño. Famoso por la playa de Rodas, la laguna de dos Nenos y el mirador de Monte Faro.
 
-- **Archipiélago de Ons** (Ría de Pontevedra	2.641 ha (470 ha terrestres)): Integrado por Ons, Onza y varios islotes. Es la única isla con población estable (barrio de O Curro), cuevas marinas (furnas como el Buraco do Inferno) y gastronomía tradicional (pulpo).
+- **[Islas de Ons](https://www.google.es/maps/place/Ons/@42.3774378,-8.9754118,9603m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2f44afad207c8b:0x299878e0962187e5!8m2!3d42.3808519!4d-8.9383338!16s%2Fm%2F02x0h49?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)** (Ría de Pontevedra, 2.641 ha (470 ha terrestres)): Integrado por Ons, Onza y varios islotes. Es la única isla con población estable (barrio de O Curro), cuevas marinas (furnas como el Buraco do Inferno) y gastronomía tradicional (pulpo).
 
-- **Archipiélago de Sálvora** (Ría de Arousa, 2.557 ha (248 ha terrestres)): Situado en la bocana exterior de la ría. Destaca por sus bolos graníticos redondeados, su antigua aldea abandonada, el pazo-almacén, su faro y sus leyendas de sirenas.
+- **[Isla de Sálvora](https://www.google.es/maps/place/Illa+de+S%C3%A1lvora/@42.4743976,-9.0304672,4794m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2f47d433c0b2d5:0xceec45f336c2baa3!8m2!3d42.4725724!4d-9.0120625!16s%2Fm%2F02x0rnb?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)** (Ría de Arousa, 2.557 ha (248 ha terrestres)): Situado en la bocana exterior de la ría. Destaca por sus bolos graníticos redondeados, su antigua aldea abandonada, el pazo-almacén, su faro y sus leyendas de sirenas.
 
-- **Archipiélago de Cortegada** (Ría de Arousa, 43,8 ha terrestres (incluyendo las islas Malveiras y Briñas)): En el interior de la ría, frente a Carril. Alberga el mayor bosque de laurel de Europa, además de los restos de una antigua aldea y una ermita.
+- **[Isla de Cortegada](https://www.google.es/maps/place/Isla+de+Cortegada/@42.6182137,-8.7946784,2391m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd2f168e8cf6c50f:0xb9f4959f876065bb!8m2!3d42.6179921!4d-8.7852965!16s%2Fm%2F02x12b5?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)** (Ría de Arousa, 43,8 ha terrestres (incluyendo las islas Malveiras y Briñas)): En el interior de la ría, frente a Carril. Alberga el mayor bosque de laurel de Europa, además de los restos de una antigua aldea y una ermita.
 
 #### Geología y clima
 
@@ -35,7 +34,7 @@ Declarado Parque Nacional en julio de 2002, su mayor riqueza reside bajo el agua
 
 - **Flora singular**. La vegetación terrestre está adaptada al viento salino y a suelos pobres, predominando el matorral atlántico de [[Tojo]] y [[Brezo]]. Entre sus endemismos y rarezas botánicas sobresalen la [[xesta de Ons]] (*Cytisus insularis*), la [[Camariña]] (*Corema album*) y la *[[Linaria arenaria]]* en las dunas, además de la [[Laurisilva de Cortegada]].
 
-- **Fauna terrestre**. Debido al aislamiento insular, no hay grandes mamíferos depredadores, lo que ha permitido adaptaciones evolutivas únicas en reptiles y anfibios como el [[Lagarto ocelado]] y la [[salamandra común]] (que en estas islas presenta hábitos vivíparos).
+- **Fauna terrestre**. Debido al aislamiento insular, no hay grandes mamíferos depredadores, lo que ha permitido adaptaciones evolutivas únicas en reptiles y anfibios como el [[Lagarto ocelado]] y la [[Salamandra común]] (que en estas islas presenta hábitos vivíparos).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6-ravmdEQkI?si=2ghmc3m1yoMOCH04" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

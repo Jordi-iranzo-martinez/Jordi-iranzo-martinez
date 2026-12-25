@@ -33,7 +33,7 @@ La orientación este-oeste de las sierras provoca un marcado contraste microclim
 
 Monfragüe alberga más de 280 especies de vertebrados, destacando por concentrar algunas de las poblaciones de aves amenazadas más importantes del planeta:
 
-- **Aves rapaces y rupícolas**. Posee una de las mayores colonias de cría del mundo de buitre negro (con más de 300 parejas nidificando en los alcornoques de las umbrías), además de cientos de parejas de [[Buitre leonado]] en los roquedos. También crían aquí el escaso [[águila imperial ibérica]], el [[Águila real]], el [[Águila perdicera]], el [[Alimoche]], el [[Web/content/Notes/Consulta Natura/Vida/Búho real]], el [[halcón peregrino]] y la emblemática [[Cigüeña negra]] (que llega en primavera desde África para anidar en los cortados sobre el río).
+- **Aves rapaces y rupícolas**. Posee una de las mayores colonias de cría del mundo de buitre negro (con más de 300 parejas nidificando en los alcornoques de las umbrías), además de cientos de parejas de [[Buitre leonado]] en los roquedos. También crían aquí el escaso [[águila imperial ibérica]], el [[Águila real]], el [[Águila perdicera]], el [[Alimoche]], el [[Búho real]], el [[halcón peregrino]] y la emblemática [[Cigüeña negra]] (que llega en primavera desde África para anidar en los cortados sobre el río).
 
 - **Mamíferos y fauna acuática**. Entre sus espesuras habitan el lince ibérico (en expansión tras los programas de reintroducción en Extremadura), el ciervo (muy visible durante la berrea otoñal), el jabalí, el corzo, el zorro, el tejón, la jineta, el meloncillo y el gato montés. En los ríos viven la nutria, el galápago leproso y peces endémicos como el barbo comiza.
 

@@ -11,7 +11,7 @@ Once fermented, the clear amber liquid on top was strained off and bottled as ga
 
 Romans poured garum over almost everything—vegetables, meats, bread, porridge, and even mixed it with wine (_oenogarum_), vinegar (_oxygarum_), or honey for sweet-and-savory dishes.
 
-High-end garum was a luxury commodity shipped across the Empire in clay amphorae. The finest—and most expensive—variety was _garum sociorum_, produced in Carthago Nova (modern [[Cartagena]], Spain) using mackerel.
+High-end garum was a luxury commodity shipped across the Empire in clay amphorae. The finest—and most expensive—variety was _garum sociorum_, produced in Carthago Nova (modern [[Web/content/Notes/Just One World/Cities/Cartagena]], Spain) using mackerel.
 
 Because fermentation produced a powerful odor, Roman laws required garum factories to be built well outside city walls.
 

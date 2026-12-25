@@ -12,7 +12,7 @@ Their split, concave hooves have a soft inner pad that grips narrow rock ledges 
 
 Both males and females grow horns, though males (_bucks_) develop dramatic, backward-curving horns lined with ridges that can grow over 1 meter (3+ feet) long.
 
-They live in steep, rocky alpine regions above the tree line across [[Europe]], North [[Africa]], and [[Asia]].
+They live in steep, rocky alpine regions above the tree line across [[Europe]], North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], and [[Asia]].
 
 *[[High Mountains]]*
 

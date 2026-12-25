@@ -1,5 +1,5 @@
 
-The sand cat (Felis margarita), also known as the sand dune cat, is a small wild cat native to the arid sandy and stony deserts of North [[Africa]], the [[Arabian Peninsula]], and Central/Southwest [[Asia]]. 
+The sand cat (Felis margarita), also known as the sand dune cat, is a small wild cat native to the arid sandy and stony deserts of North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], the [[Arabian Peninsula]], and Central/Southwest [[Asia]]. 
 
 It is the only felid species living exclusively in true desert habitats, possessing specialized anatomical adaptations to survive extreme heat, freezing desert nights, and long periods without drinking water.
 

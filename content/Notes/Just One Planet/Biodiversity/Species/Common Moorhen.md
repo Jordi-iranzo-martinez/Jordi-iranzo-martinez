@@ -5,7 +5,7 @@ tags:
 ---
 The common moorhen (Gallinula chloropus) is a widespread, adaptable waterbird of the rail family (Rallidae).
 
-Easily recognized by its dark plumage, bright red bill with a yellow tip, and rhythmic head-bobbing while swimming, it inhabits freshwater wetlands across [[Europe]], [[Asia]], and [[Africa]].
+Easily recognized by its dark plumage, bright red bill with a yellow tip, and rhythmic head-bobbing while swimming, it inhabits freshwater wetlands across [[Europe]], [[Asia]], and [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FMp2P9GqGfk?si=b68eS66x5oP8bHyd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

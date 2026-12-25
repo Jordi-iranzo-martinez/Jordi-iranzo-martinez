@@ -6,7 +6,7 @@ tags:
 ---
 The Eurasian Black Bear (*Ursus thibetanus*)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals]]
 
 [[Carnivores]]
 

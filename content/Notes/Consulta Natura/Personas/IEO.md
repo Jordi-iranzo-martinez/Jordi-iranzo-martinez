@@ -23,9 +23,9 @@ El IEO-CSIC desarrolla su actividad científica y de asesoramiento técnico en t
 
 - **Área de Pesquerías**. Realiza el seguimiento continuo de los principales caladeros nacionales e internacionales (Atlántico, Mediterráneo, Cantábrico y aguas lejanas), evaluando el estado biológico de las poblaciones de peces, crustáceos y moluscos comerciales ([[merluza]], [[Anchoa]], [[Sardina]], [[Atún rojo del Atlántico]], [[Gamba roja]], [[cigala]]) para fijar las cuotas científicas de captura sostenible ante la Unión Europea y las organizaciones regionales de pesca.
 
-- **Área de Medio Marino y Protección Ambiental**. Estudia la oceanografía física y química, el cambio climático en los océanos (calentamiento del agua, acidificación y subida del nivel del mar), la contaminación marina (microplásticos, metales pesados, vertidos), los episodios de floraciones algales nocivas (mareas rojas) y la cartografía y conservación de hábitats y especies protegidas —como las praderas de *[[Posidonia]] oceanica*, los arrecifes de coral de profundidad, los cetáceos, las tortugas marinas y la [[nacra común]] (*Pinna nobilis*). Asesora directamente al MITECO en el diseño y seguimiento de la Red de Áreas Marinas Protegidas y las Estrategias Marinas de España.
+- **Área de Medio Marino y Protección Ambiental**. Estudia la oceanografía física y química, el cambio climático en los océanos (calentamiento del agua, acidificación y subida del nivel del mar), la contaminación marina (microplásticos, metales pesados, vertidos), los episodios de floraciones algales nocivas (mareas rojas) y la cartografía y conservación de hábitats y especies protegidas —como las praderas de *[[Posidonia oceanica]] oceanica*, los arrecifes de coral de profundidad, los cetáceos, las tortugas marinas y la [[nacra común]] (*Pinna nobilis*). Asesora directamente al MITECO en el diseño y seguimiento de la Red de Áreas Marinas Protegidas y las Estrategias Marinas de España.
 
-- **Área de Acuicultur**a. Investiga la reproducción, nutrición, patología y bienestar de especies marinas de interés comercial para diversificar la acuicultura sostenible y reducir la presión extractiva sobre las poblaciones silvestres, destacando sus avances pioneros en el cierre del ciclo biológico en cautividad del [[Atún rojo del Atlántico]] (*Thunnus thynnus*), el [[Pulpo común]], la [[Dorada]], la [[Lubina]] y el [[Lenguado]].
+- **Área de Acuicultur**a. Investiga la reproducción, nutrición, patología y bienestar de especies marinas de interés comercial para diversificar la acuicultura sostenible y reducir la presión extractiva sobre las poblaciones silvestres, destacando sus avances pioneros en el cierre del ciclo biológico en cautividad del [[Atún rojo del Atlántico]] (*Thunnus thynnus*), el [[Pulpo]], la [[Dorada]], la [[Lubina]] y el [[Lenguado común]].
 
 #### Red Territorial de Centros Oceanográficos
 
@@ -45,7 +45,7 @@ Para cubrir la enorme diversidad oceanográfica de España (Atlántico norte, go
 
 - **Centro Oceanográfico de Murcia** (San Pedro del Pinatar (Murcia)): Investigación y seguimiento integral del Mar Menor, conservación de la [[nacra común]] (Pinna nobilis) y planta de cultivos marinos de Mazarrón (pionera en atún rojo).
 
-- **Centro Oceanográfico de Baleares** (Palma (Mallorca)): Ecosistemas insulares mediterráneos, cartografía de praderas de *[[Posidonia]] oceanica*, áreas marinas protegidas y pesquerías baleares.
+- **Centro Oceanográfico de Baleares** (Palma (Mallorca)): Ecosistemas insulares mediterráneos, cartografía de praderas de *[[Posidonia oceanica]] oceanica*, áreas marinas protegidas y pesquerías baleares.
 
 - **Centro Oceanográfico de Canarias** (Santa Cruz de Tenerife): Oceanografía subtropical macaronésica, vulcanismo submarino (seguimiento del volcán Tagoro en El Hierro), pesquerías insulares y acuicultura.
 

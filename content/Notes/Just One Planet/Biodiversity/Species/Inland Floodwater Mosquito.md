@@ -6,4 +6,4 @@ tags:
 
 The Inland Floodwater Mosquito (*Aedes vexans*)
 
-[[Web/content/Notes/Z/Insects]]
+[[Web/content/Notes/Just One Humankind/Insects]]

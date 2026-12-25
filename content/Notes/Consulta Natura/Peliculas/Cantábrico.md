@@ -12,7 +12,7 @@ Cantábrico: Los dominios del oso pardo (2017) es un largometraje documental de 
 
 A lo largo de más de 400 kilómetros paralelos al mar Cantábrico, la película recorre cañones calizos, bosques atlánticos de hayas, robles y castaños y cumbres de alta montaña para mostrar cómo sobrevive la fauna salvaje frente a la dureza del invierno y la explosión primaveral.
 
-Aunque el hilo conductor es el [[oso pardo cantábrico]] (*Ursus arctos*), el documental captura escenas inéditas de otras especies icónicas y amenazadas como el [[lobo ibérico]], el [[urogallo cantábrico]], el [[Rebeco]], el [[gato montés]], el [[desmán ibérico]] y endemismos como la [[Víbora de Seoane]] o las plantas carnívoras de las turberas.
+Aunque el hilo conductor es el [[Oso pardo ibérico]] (*Ursus arctos*), el documental captura escenas inéditas de otras especies icónicas y amenazadas como el [[lobo ibérico]], el [[urogallo cantábrico]], el [[Rebeco]], el [[gato montés]], el [[desmán ibérico]] y endemismos como la [[Víbora de Seoane]] o las plantas carnívoras de las turberas.
 
 Fruto de más de dos años de rodaje en condiciones extremas con cámaras de alta velocidad y sonido directo en la naturaleza (con la participación del sonidista Carlos de Hita), el filme destaca la importancia de conservar los corredores ecológicos y los bosques maduros del norte peninsular.
 

@@ -5,7 +5,7 @@ tags:
   - Fallout
 ---
 
-The Scorpionflie are winged [[Web/content/Notes/Z/Insects|Insects]] (orden Mecoptera, family Panorpidae) is a completely harmless insect with an intimidating appearance, globally famous because the males possess a structures at the tip of their abdomen that closely mimics a scorpion's stinger.
+The Scorpionflie are winged [[Web/content/Notes/Just One Humankind/Insects|Insects]] (orden Mecoptera, family Panorpidae) is a completely harmless insect with an intimidating appearance, globally famous because the males possess a structures at the tip of their abdomen that closely mimics a scorpion's stinger.
 
 The most striking feature of the scorpionfly is found exclusively on the males:
 

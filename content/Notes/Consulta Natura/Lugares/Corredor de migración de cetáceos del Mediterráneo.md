@@ -1,7 +1,10 @@
 ---
 tags:
-  - Consulta_Natura
+  - AMP
 ---
+
+
+
 
 Corredor de migración de cetáceos del Mediterráneo
 
@@ -27,17 +30,17 @@ zona de paso migratorio de estas especies hacia sus áreas de cría y alimentaci
 Este corredor abarca una gigantesca superficie marina de más de 46.000 kilómetros cuadrados (un tamaño similar a toda la comunidad de Aragón). Se extiende de norte a sur por las aguas situadas entre la costa peninsular de Cataluña, la Comunidad Valenciana y el Archipiélago Balear.
 
 - Cetáceos con pautas de migración
-	- **Rorcual común** (*Balaenoptera physalus*)
+	- [[Rorcual común]] (*Balaenoptera physalus*)
 - Cetáceos sin pautas de migración
-	- Cachalote (*Physeter macrocephalus*)
-	- Delfín listado (*Stenella coeruleoalba*)
-	- Delfín mular (*Tursiops truncatus*)
-	- Calderón común (_Globicephala melas_)
-	- Calderón gris (_Grampus griseus_)
-	- Cachalote (_Physeter macrocephalus_)
-	- zifio de Cuvier (_Ziphius cavirostris_)
+	- [[Cachalote]] (*Physeter macrocephalus*)
+	- [[Delfín listado 1]] (*Stenella coeruleoalba*)
+	- [[Delfín mular]] (*Tursiops truncatus*)
+	- [[Calderón común]] (_Globicephala melas_)
+	- [[Calderón gris]] (_Grampus griseus_)
+	- [[Cachalote]] (_Physeter macrocephalus_)
+	- [[Zifio de Cuvier]] (_Ziphius cavirostris_)
 - Tortugas marinas
-	- Tortuga boba (_Caretta caretta_)
+	- [[Tortuga boba]] (_Caretta caretta_)
 - Tiburones
 - Aves marinas
 

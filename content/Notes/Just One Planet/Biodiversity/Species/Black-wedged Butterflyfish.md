@@ -14,7 +14,7 @@ Its signature feature is two large black triangular saddles along its back, pair
 
 Adults grow up to 20 cm (8 inches) long. It closely resembles its Pacific cousin, the Pacific double-saddle butterflyfish (Chaetodon ulietensis), though C. falcula is slightly larger and has shorter, sharper wedge-shaped saddles rather than broad vertical bars.
 
-Found across tropical Indian Ocean reefs—from East [[Africa]], [[Madagascar]], and the [[Maldives]] to [[India]], [[Sri Lanka]], and [[Indonesia]]—it inhabits reef edges, upper slopes, and seaward lagoons at depths of 1 to 15 meters (3 to 50 feet).
+Found across tropical Indian Ocean reefs—from East [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], [[Web/content/Notes/Just One Planet/Films/Madagascar]], and the [[Maldives]] to [[India]], [[Sri Lanka]], and [[Indonesia]]—it inhabits reef edges, upper slopes, and seaward lagoons at depths of 1 to 15 meters (3 to 50 feet).
 
 Adults typically swim in monogamous pairs or small aggregations of up to 20 individuals, while juveniles hide shyly among branching corals.
 

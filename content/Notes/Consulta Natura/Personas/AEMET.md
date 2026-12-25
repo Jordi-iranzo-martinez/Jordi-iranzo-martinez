@@ -1,5 +1,5 @@
 
-La [Agencia Estatal de Meteorología](https://www.aemet.es) (AEMET) es el organismo público español adscrito al [[Ministerio para la Transición Ecológica y el Reto Demográfico]] (MITECO) encargado de la observación meteorológica, la predicción del tiempo, la emisión de avisos ante fenómenos atmosféricos adversos, la vigilancia del clima y la investigación sobre el cambio climático en España.
+La [Agencia Estatal de Meteorología](https://www.aemet.es) (AEMET) es el organismo público español adscrito al Ministerio para la Transición Ecológica y el Reto Demográfico ([[MITECO]]) encargado de la observación meteorológica, la predicción del tiempo, la emisión de avisos ante fenómenos atmosféricos adversos, la vigilancia del clima y la investigación sobre el cambio climático en España.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/HjnIG2yb8HU?si=2-ZrbY5CLxHfjt-4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

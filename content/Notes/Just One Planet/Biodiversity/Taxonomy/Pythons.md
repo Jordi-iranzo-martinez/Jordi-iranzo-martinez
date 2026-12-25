@@ -2,7 +2,7 @@
 tags:
   - Harry_Potter
 ---
-Pythons (family Pythonidae) are a family of large, non-venomous constricting snakes native to the tropical and subtropical regions of [[Africa]], [[Asia]], and [[Australia]]. 
+Pythons (family Pythonidae) are a family of large, non-venomous constricting snakes native to the tropical and subtropical regions of [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]], [[Asia]], and [[Australia]]. 
 
 Renowned for their muscular bodies, intricate camouflage patterns, and ability to swallow prey whole, they include some of the longest snakes on Earth.
 

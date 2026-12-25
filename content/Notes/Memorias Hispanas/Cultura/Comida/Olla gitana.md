@@ -1,5 +1,5 @@
 
-La olla gitana (emblemática de la [[Región de Murcia]], el sur de Alicante ([[Comunidad Valenciana]]) y [[Andalucía]] oriental) es uno de los potajes de vigilia más sabrosos, aromáticos y singulares de la gastronomía española.
+La olla gitana (emblemática de la [[Web/content/Notes/Memorias Hispanas/Región de Murcia]], el sur de Alicante ([[Comunidad Valenciana]]) y [[Andalucía]] oriental) es uno de los potajes de vigilia más sabrosos, aromáticos y singulares de la gastronomía española.
 
 A diferencia de otros cocidos, es un guiso 100 % vegetal (sin carne ni pescado) cuya magia reside en la combinación dulce y salada de garbanzos, judías verdes, calabaza, patata y peras (variedad pera de agua o ercolini), perfumado con un majado tradicional de almendras fritas, pan tostado, ajo, pimentón, azafrán y hierbabuena fresca.
 

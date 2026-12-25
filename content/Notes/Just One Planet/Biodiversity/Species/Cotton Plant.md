@@ -24,7 +24,7 @@ Out of roughly 50 wild Gossypium species, four were independently domesticated i
 
 - **Tree cotton** (*Gossypium arboreum*): hardy, woody perennial with short, coarse fibers. [[India]] & [[Pakistan]]
 
-- **Levant cotton** (*Gossypium herbaceum*): drought-tolerant species traditionally spun regionally. Southern [[Africa]] & [[Arabia]]
+- **Levant cotton** (*Gossypium herbaceum*): drought-tolerant species traditionally spun regionally. Southern [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]] & [[Arabia]]
 
 After a cotton gin separates the long lint fibers from the seeds, the seeds are crushed into refined cooking oil or processed into high-protein livestock feed.
 

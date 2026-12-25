@@ -1,0 +1,2 @@
+
+El [PLAN DE IMPLEMENTACIÓN DE LA ESTRATEGIA NACIONAL DE LUCHA CONTRA LA DESERTIFICACIÓN](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/planes-y-estrategias/enld/anexo-ii-plan-implementacion-enld-2025-2027.pdf) 2025-2027

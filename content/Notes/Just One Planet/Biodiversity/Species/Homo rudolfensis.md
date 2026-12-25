@@ -3,7 +3,7 @@ tags:
   - Paleo
   - ACABAR
 ---
-*Homo rudolfensis* is an extinct species of early archaic human from the Early [[Pleistocene]] of East [[Africa]]—most firmly dated to roughly 1.9–1.8 million years ago (with some proposed finds extending to ~2.4–1.6 million years ago)—best known for combining a relatively large braincase with a broad, flat face and large cheek teeth.
+*Homo rudolfensis* is an extinct species of early archaic human from the Early [[Pleistocene]] of East [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]—most firmly dated to roughly 1.9–1.8 million years ago (with some proposed finds extending to ~2.4–1.6 million years ago)—best known for combining a relatively large braincase with a broad, flat face and large cheek teeth.
 
 Anatomy & Key Fossils
 

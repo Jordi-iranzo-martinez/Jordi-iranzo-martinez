@@ -5,7 +5,7 @@ tags:
   - Skyrim
 ---
 
-The brown trout (*Salmo trutta*) is a medium-sized, carnivorous ray-finned fish in the salmon family (Salmonidae) native to [[Europe]], western [[Asia]], and North [[Africa]]. Celebrated as one of the world's premier sportfish, it thrives in cold, clean, well-oxygenated rivers, streams, and lakes.
+The brown trout (*Salmo trutta*) is a medium-sized, carnivorous ray-finned fish in the salmon family (Salmonidae) native to [[Europe]], western [[Asia]], and North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]. Celebrated as one of the world's premier sportfish, it thrives in cold, clean, well-oxygenated rivers, streams, and lakes.
 
 Its appearance shifts dramatically depending on its environment. Stream-dwelling fish typically have olive-brown backs, golden-yellow sides, and creamy bellies patterned with dark black or brown spots alongside red or orange spots ringed by pale halos. Unlike rainbow trout, brown trout have few or no spots on their square-shaped tail fin.
 

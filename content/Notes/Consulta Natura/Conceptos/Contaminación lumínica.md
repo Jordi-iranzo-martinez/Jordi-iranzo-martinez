@@ -1,7 +1,3 @@
----
-tags:
-  - Consulta_Natura
----
 
 
 España es el país de la UE con más consumo de alumbrado público por habitante. 
@@ -12,6 +8,9 @@ La luz es un contaminante
 Ciclos circadianos
 
 https://www.lightpollutionmap.info
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/3V6KWt6flbA?si=kPaADUjvxvYRL8YT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 No hay una Ley estatal de mitigación de la energía en relación a la contaminación lumínica. Se me ocurren pocas formas de utilizar la energía tan mal. 

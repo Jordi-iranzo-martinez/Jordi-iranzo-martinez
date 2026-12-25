@@ -8,4 +8,4 @@ tags:
 
 The Donkey (Equus asinus) 
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals|Mammals]]

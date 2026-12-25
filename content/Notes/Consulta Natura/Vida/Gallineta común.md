@@ -4,6 +4,9 @@ tags:
 ---
 La gallineta común (*Gallinula chloropus*), también conocida como polla de agua, es un ave acuática muy común de la familia de los rállidos (Rallidae), fácilmente reconocible por su plumaje oscuro, su pico rojo con punta amarilla y su característico movimiento de cabeza al nadar.
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/p1CAA04nEBg?si=s-ZqQYErLTy_N7Ll" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Mide entre 30 y 38 cm de longitud, con una envergadura alar de unos 50–55 cm.
 
 Es de color negro pizarra en la cabeza y el cuello, con tonos pardos oscuros en el dorso. Presenta una línea blanca discontinua en los flancos y dos manchas blancas muy visibles debajo de la cola (infracobertoras caudales), que exhibe al levantarla nerviosamente.

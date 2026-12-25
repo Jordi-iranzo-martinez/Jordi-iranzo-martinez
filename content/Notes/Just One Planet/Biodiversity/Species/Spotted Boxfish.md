@@ -16,7 +16,7 @@ Because its rigid shell restricts its swimming speed to a slow, hovering scull u
 
 Their internal organs and skin (especially female ovaries) can also accumulate tetrodotoxin (TTX), making them dangerous to eat.]
 
-Found from East [[Africa]] across the Indo-Pacific to [[Hawaii]], southern [[Just One World/Places/Japan]], and the Pacific coast of [[Mexico]], they inhabit clear lagoons and seaward reefs at depths of 1 to 30 meters. Juveniles often shelter among the spines of long-spined sea urchins.
+Found from East [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]] across the Indo-Pacific to [[Hawaii]], southern [[Just One World/Places/Japan]], and the Pacific coast of [[Mexico]], they inhabit clear lagoons and seaward reefs at depths of 1 to 30 meters. Juveniles often shelter among the spines of long-spined sea urchins.
 
 Males are territorial and patrol small reefs with a harem of three to four females.
 

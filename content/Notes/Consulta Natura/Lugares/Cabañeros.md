@@ -22,7 +22,7 @@ Conocido popularmente como el «Serengueti español» por sus extensas llanuras 
 
 El parque alberga cerca de un millar de especies vegetales gracias a sus distintos microclimas y suelos silíceos:
 
-- **Bosques esclerófilos y caducifolios**. En las zonas más secas y soleadas dominan los [[Encinares]] y [[Alcornocales]]. En las umbrías y fondos de valle más frescos crecen magníficos [[Quejigares]] y [[Rebollares]] (roble melojo).
+- **Bosques esclerófilos y caducifolios**. En las zonas más secas y soleadas dominan los [[Encinares]] y [[Alcornoque]]. En las umbrías y fondos de valle más frescos crecen magníficos [[Quejigares]] y [[Rebollares]] (roble melojo).
 
 - **Matorral mediterráneo**. Gran parte de las laderas están tapizadas por un aromático sotobosque de [[Jara pringosa]] y [[Jara cervuna]], [[Brezo]], [[Madroño]], [[romero]], [[Cantueso]] y [[Cornicabra]].
 
@@ -36,7 +36,7 @@ Cabañeros es uno de los santuarios faunísticos más importantes de la penínsu
 
 - **Rapaces amenazadas**. Alberga una de las mayores colonias de cría del mundo de [[Buitre negro]] (con cientos de parejas) y varias parejas reproductoras de [[águila imperial ibérica]], además de [[Águila real]], [[Águila culebrera]], [[Águila calzada]], [[Elanio azul]] y [[Buitre leonado]].
 
-- **Carnívoros y fauna menor**. En sus zonas de acceso restringido habitan el [[lince ibérico]] (reintroducido y asentado en la comarca), la [[Nutria]], el [[Gato montés]], la [[Jineta]], el [[Meloncillo]] y el [[Tejón]]. En sus charcas y ríos destacan el [[Galápago europeo]], el [[Galápago leproso]] y diversos anfibios endémicos.
+- **Carnívoros y fauna menor**. En sus zonas de acceso restringido habitan el [[lince ibérico]] (reintroducido y asentado en la comarca), la [[Nutria]], el [[Gato montés]], la [[Gineta]], el [[Meloncillo]] y el [[Tejón]]. En sus charcas y ríos destacan el [[Galápago europeo]], el [[Galápago leproso]] y diversos anfibios endémicos.
 
 #### Historia: De Campo de Tiro a Parque Nacional
 

@@ -28,11 +28,11 @@ A pesar de su extensión relativamente compacta, Quintos de Mora alberga una ext
 
 Su excelente estado de conservación, unido a su proximidad al Parque Nacional de Cabañeros, convierte a esta finca en un refugio estratégico para la fauna amenazada del bosque mediterráneo:
 
-- **Grandes rapaces y aves protegidas**. Nidifican o campean especies catalogadas en peligro o vulnerables como el [[águila imperial ibérica]] (*Aquila adalberti*), el [[Buitre negro]] (*Aegypius monachus*) y la [[Cigüeña negra]] (*Ciconia nigra*). También habitan el [[Águila real]], el [[Águila calzada]], el [[Águila culebrera]], el [[Azor]], el [[Alimoche]], el [[Buitre leonado]] y el [[Web/content/Notes/Consulta Natura/Vida/Búho real]].
+- **Grandes rapaces y aves protegidas**. Nidifican o campean especies catalogadas en peligro o vulnerables como el [[águila imperial ibérica]] (*Aquila adalberti*), el [[Buitre negro]] (*Aegypius monachus*) y la [[Cigüeña negra]] (*Ciconia nigra*). También habitan el [[Águila real]], el [[Águila calzada]], el [[Águila culebrera]], el [[Azor común]], el [[Alimoche]], el [[Buitre leonado]] y el [[Búho real]].
 
 - **Ungulados silvestres**. Destaca por sus elevadas poblaciones de [[Ciervo]], [[Gamo]] y [[Corzo]], objeto de seguimiento científico continuo para estudiar el equilibrio entre la carga herbívora y la regeneración del bosque.
 
-- **Carnívoros y fauna fluvial**. En sus riberas habita la [[Nutria]] (*Lutra lutra*), acompañada en el monte por el [[Tejón]], la [[Jineta]], el [[Gato montés]] y el [[Zorro]].
+- **Carnívoros y fauna fluvial**. En sus riberas habita la [[Nutria]] (*Lutra lutra*), acompañada en el monte por el [[Tejón]], la [[Gineta]], el [[Gato montés]] y el [[Zorro rojo]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Ar2LP3qGTXY?si=N7h0LI7saCM0Kxae" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/k9p4zAyBI1o?si=MvKOYIFlzVM6Q-ld" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

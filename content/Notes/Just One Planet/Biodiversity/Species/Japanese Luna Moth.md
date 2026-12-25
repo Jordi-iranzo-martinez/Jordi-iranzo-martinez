@@ -5,7 +5,7 @@ tags:
 ---
 The Japanese luna moth (*Actias artemis*) is a large, striking silk moth native to East Asia. Closely related to the [[North America]] luna moth (*Actias luna*), it is prized by naturalists for its delicate pale-green wings, long sweeping tails, and nocturnal habits.
 
-[[Web/content/Notes/Z/Insects|Insects]]
+[[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 Adults feature translucent, pale celadon-green or bluish-green wings spanning 8 to 12 cm (3.1 to 4.7 inches). Each wing displays a prominent, crescent-shaped eyespot ringed in yellow, black, and reddish-brown, while the leading edge of the forewings is bordered by a velvety maroon-brown band.
 

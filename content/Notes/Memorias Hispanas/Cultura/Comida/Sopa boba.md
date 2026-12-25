@@ -8,7 +8,7 @@ La sopa boba es uno de los platos históricos más humildes y emblemáticos de l
 
 Es el antepasado directo de las actuales sopas de ajo o sopa castellana, pero en su versión más austera y pura, sin jamón ni chorizo (o enriquecida al final con un huevo escalfado en las versiones caseras posteriores).
 
-*[[Sopa de ajo]], [[Sopa castellana]]*
+*[[Web/content/Notes/Memorias Hispanas/Cultura/Comida/Sopa de ajo]], [[Sopa castellana]]*
 
 Ingredientes (4 raciones)
 

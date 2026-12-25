@@ -7,7 +7,7 @@ Mosquitoes (family Culicidae) are small, slender flies comprising over 3,600 spe
 
 The word "mosquito" originates from Spanish and Portuguese for "little fly." While both males and females feed on flower nectar and plant juices for energy, females of most species require protein from blood to develop their eggs—making mosquitoes the deadliest disease vectors to humans worldwide.
 
-[[Web/content/Notes/Z/Insects|Insects]]
+[[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 Four-Stage Life Cycle
 

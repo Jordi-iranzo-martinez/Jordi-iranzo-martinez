@@ -1,7 +1,7 @@
 
 The [Sahara](https://www.google.com/maps/place/Sahara+Desert/@23.7424409,10.0604238,5904271m/data=!3m2!1e3!4b1!4m6!3m5!1s0x13883b64fb267151:0xd6406bdc582d7390!8m2!3d23.4162027!4d25.66283!16zL20vMDF3MXZ0?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) (from the Arabic aṣ-ṣaḥrāʾ, meaning "the desert") is the largest hot desert in the world and the third-largest desert overall (after Antarctica and the Arctic).
 
-Spanning roughly 9.2 million square kilometers (3.6 million square miles) across North [[Africa]]—comparable in size to China or the United States—it covers about 31% of the African continent.
+Spanning roughly 9.2 million square kilometers (3.6 million square miles) across North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]—comparable in size to China or the United States—it covers about 31% of the African continent.
 
 [[Desert]]
 

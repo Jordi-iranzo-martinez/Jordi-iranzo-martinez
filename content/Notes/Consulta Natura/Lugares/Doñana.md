@@ -28,7 +28,7 @@ Su riqueza reside en la convivencia en pocos kilómetros de ecosistemas muy cont
 
 Doñana constituye el principal refugio de fauna amenazada de la Península Ibérica y una estación de descanso, invernada y cría imprescindible en el corredor migratorio del Atlántico oriental:
 
-- **Santuario de aves acuáticas**. Cada invierno acoge entre 200.000 y 500.000 aves acuáticas pertenecientes a más de 300 especies. Sobresalen el [[flamenco común]], la [[espátula común]], la [[malvasía cabeciblanca]], la [[cerceta pardilla]] (en peligro crítico), el [[Porrón pardo]], la [[garza imperial]], la [[Pagaza piconegra]] y miles de [[Ganso]]s (ánsar común) y limícolas.
+- **Santuario de aves acuáticas**. Cada invierno acoge entre 200.000 y 500.000 aves acuáticas pertenecientes a más de 300 especies. Sobresalen el [[flamenco común]], la [[espátula común]], la [[malvasía cabeciblanca]], la [[cerceta pardilla]] (en peligro crítico), el [[Porrón pardo]], la [[Garza imperial]], la [[Pagaza piconegra]] y miles de [[Ganso]]s (ánsar común) y limícolas.
 
 - **Grandes especies emblemáticas**. Fue el último bastión mundial que evitó la extinción del [[lince ibérico]] (*Lynx pardinus*) y del [[águila imperial ibérica]] (*Aquila adalberti*), cuyos programas de cría y conservación en Doñana permitieron salvar ambas especies y reintroducirlas en otros puntos de España y Portugal. También habitan el [[meloncillo]], el [[tejón]], la [[nutria]], el [[ciervo]], el [[Gamo]], el [[jabalí]] y reptiles como la [[Tortuga mora]] (*Testudo graeca*).
 

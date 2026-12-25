@@ -6,5 +6,5 @@ tags:
 
 The Ussuri brown bear (*Ursus arctos lasiotus*)
 
-[[Just One Planet/Audiovisual/Documentaries/Mammals|Mammals]]
+[[Web/content/Notes/Just One Planet/Films/Documentaries/Mammals|Mammals]]
 

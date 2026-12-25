@@ -1,7 +1,3 @@
----
-tags:
-  - Consulta_Natura
----
 
 Las Confederaciones Hidrográficas
 

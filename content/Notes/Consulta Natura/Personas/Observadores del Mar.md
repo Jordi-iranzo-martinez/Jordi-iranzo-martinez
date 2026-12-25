@@ -21,7 +21,7 @@ Observadores del Mar articula la recogida de datos en más de 15 proyectos espec
 
 - **¡Ojo con la nacra!** (*Pinna nobilis*): Localización y seguimiento de ejemplares vivos supervivientes a la mortalidad masiva iniciada en 2016 y detección de juveniles en praderas y lagunas.
 
-- **Praderas marinas** (*[[Posidonia]] oceanica*): Cartografía de límites, estado de conservación, detección de floraciones anómalas (indicadoras de calentamiento) e impactos por fondeo.
+- **Praderas marinas** (*[[Posidonia oceanica]] oceanica*): Cartografía de límites, estado de conservación, detección de floraciones anómalas (indicadoras de calentamiento) e impactos por fondeo.
 
 - **Peces invasores e indicadores climáticos**: Alerta temprana de especies exóticas (como el pez león o el pez globo) y seguimiento de peces termófilos que expanden su área hacia el norte por el calentamiento del mar.
 

@@ -30,7 +30,7 @@ El fuerte gradiente altitudinal (desde los 700 metros en el fondo de Añisclo ha
 
 - **Vegetación escalonada**. Alberga más de 1.500 especies de plantas (cerca de un centenar de ellas endémicas del Pirineo). En los fondos de valle dominan los bosques mixtos, los hayedos y los abetales; en la franja subalpina crece el pino negro junto al rododendro, y en las grietas rocosas de altura sobreviven joyas botánicas como el edelweiss (flor de nieve), la corona de rey y la oreja de oso.
 
-- **Fauna emblemática**. Es uno de los mejores refugios europeos para el [[quebrantahuesos]], una rapaz amenazada especializada en alimentarse de huesos, que comparte los cielos con el [[Águila real]], el [[Buitre leonado]] y el [[Treparriscos]]. En las praderas y pedregales habitan el [[Sarrio]] (rebeco pirenaico), la [[Marmota alpina]] y la [[Perdiz nival]], mientras que en los torrentes cristalinos viven especies endémicas como el [[Tritón pirenaico]], la [[Rana pirenaica]] y el [[Desmán de los Pirineos]].
+- **Fauna emblemática**. Es uno de los mejores refugios europeos para el [[quebrantahuesos]], una rapaz amenazada especializada en alimentarse de huesos, que comparte los cielos con el [[Águila real]], el [[Buitre leonado]] y el [[Treparriscos]]. En las praderas y pedregales habitan el [[Sarrio]] (rebeco pirenaico), la [[Marmota alpina]] y la [[Lagópodo alpino]], mientras que en los torrentes cristalinos viven especies endémicas como el [[Tritón pirenaico]], la [[Rana pirenaica]] y el [[Desmán de los Pirineos]].
 
 - **La extinción del bucardo**. El valle de Ordesa fue el último refugio del bucardo (*Capra pyrenaica pyrenaica*), una subespecie endémica de cabra montés cuya extinción oficial se produjo en el año 2000 tras la muerte del último ejemplar en el parque.
 

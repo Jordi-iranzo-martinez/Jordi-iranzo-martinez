@@ -6,7 +6,7 @@ tags:
 
 The Codling Moth Larvae (_Cydia pomonella_)
 
-[[Web/content/Notes/Z/Insects|Insects]]
+[[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 
 

@@ -5,7 +5,7 @@ tags:
   - Cossaks
 ---
 
-The Ottoman Empire (c. 1299–1922) was one of the longest-lasting and most powerful empires in world history, spanning three continents—Southeastern [[Europe]], Western [[Asia]], and North [[Africa]]—for more than six centuries. 
+The Ottoman Empire (c. 1299–1922) was one of the longest-lasting and most powerful empires in world history, spanning three continents—Southeastern [[Europe]], Western [[Asia]], and North [[Web/content/Notes/Just One Planet/Films/Documentaries/Africa]]—for more than six centuries. 
 
 Founded in northwestern Anatolia by the Turkic tribal leader Osman I, it bridged the Eastern and Western worlds and stood as a premier military, economic, and cultural superpower.
 

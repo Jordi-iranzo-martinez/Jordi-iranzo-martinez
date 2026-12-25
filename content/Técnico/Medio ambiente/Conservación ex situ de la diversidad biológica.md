@@ -13,7 +13,7 @@ En el [[Convenio Diversidad Biologica]] (1992) (se define la conservación *ex s
 
 Las instalaciones incluyen parques zoológicos (animales), y los jardines botánicos (plantas, hongos), así como medidas de control de células germinales.
 
-En España se han regulado de manera general a través del [capítulo II del título III de la Ley 42/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490&p=20201231&tn=1#cii-6)), como complemento de las acciones de conservación in situ, para las especies del [[CEEA]].
+En España se han regulado de manera general a través del [capítulo II del título III de la Ley 42/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490&p=20201231&tn=1#cii-6)), como complemento de las acciones de conservación in situ, para las especies del [[Web/content/Técnico/Medio ambiente/Medio natural/CEEA]].
 
 - **Programas de cría o propagación**: por la [[Comisión Estatal del Patrimonio Natural]] (en especial cuando hayan sido previstos en las estrategias de conservación, o planes de recuperación o conservación) para la constitución de reservas genéticas y/o a la obtención de ejemplares aptos para su reintroducción al medio natural. 
 
@@ -21,7 +21,7 @@ En España se han regulado de manera general a través del [capítulo II del tí
 
 - **Centros de referencia nacionales**: designados por las [[Administración]] implicada (con las condiciones), en el marco de la Comisión.
 
-- **Bancos de material genético y biológico**: promovidos por las Administraciones públicas, coordinadas por directrices sobre los mecanismos para el impulso del trabajo en red de los bancos, los procedimientos de intercambio de información sobre las colecciones, los taxones prioritarios para ser conservados ex situ y los mecanismos de coordinación entre los implicados, priorizando los taxones del [[LESRPE]] (endémicos, catalogados...).
+- **Bancos de material genético y biológico**: promovidos por las Administraciones públicas, coordinadas por directrices sobre los mecanismos para el impulso del trabajo en red de los bancos, los procedimientos de intercambio de información sobre las colecciones, los taxones prioritarios para ser conservados ex situ y los mecanismos de coordinación entre los implicados, priorizando los taxones del [[Web/content/Técnico/Medio ambiente/LESRPE]] (endémicos, catalogados...).
 
 	*Las directrices serán aprobadas por la Comisión Estatal, previo informe del [[Consejo Estatal del Patrimonio Natural y de la Biodiversidad]], por la Conferencia Sectorial de Medio Ambiente), y publicadas en el Boletín Oficial del Estado (o al menos una reseña, con remisión a la sede electrónica donde aparezca el contenido completo).*
 

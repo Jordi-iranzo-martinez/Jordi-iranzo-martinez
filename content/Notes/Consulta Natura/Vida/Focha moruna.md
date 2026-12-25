@@ -5,6 +5,8 @@ tags:
 
 La focha moruna (*Fulica cristata*) es un ave acuática de la familia de los rállidos catalogada En Peligro de Extinción y declarada oficialmente En Situación Crítica en España, considerada una de las aves palustres más amenazadas del Paleártico occidental al contar en la península ibérica con su único núcleo reproductor en todo el continente europeo.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H9w_ULXIvQc?si=2WlCGeDzfXBFDojR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H0c4-GcdDLA?si=Z5HROFoVx_cUZFNa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Morfología y Diferencias con la Focha Común
@@ -41,7 +43,7 @@ A pesar de los esfuerzos de reintroducción realizados durante las últimas déc
 
 - **Desecación de humedales y sequías prolongadas**. La sobreexplotación de acuíferos para regadío y el déficit hídrico agravado por el cambio climático secan lagunas clave (como [[Doñana]] y las lagunas endorreicas andaluzas) durante la primavera y el verano, anulando la reproducción de años enteros.
 
-- **Introducción de peces exóticos invasores**. La proliferación de especies como la [[carpa común]] (*Cyprinus carpio*) remueve los sedimentos del fondo, enturbia el agua y arranca las praderas subacuáticas, destruyendo directamente su fuente de alimento.
+- **Introducción de peces exóticos invasores**. La proliferación de especies como la [[Carpa común]] (*Cyprinus carpio*) remueve los sedimentos del fondo, enturbia el agua y arranca las praderas subacuáticas, destruyendo directamente su fuente de alimento.
 - **Caza accidental y competencia interespecífica**. Debido a su enorme parecido morfológico con la focha común (especie cinegética en diversas comunidades autónomas), sufre mortalidad por disparos accidentales durante la temporada de caza, además de verse desplazada en humedales degradados por la propia focha común, más generalista y tolerante a aguas turbias.
 
 #### Conservación

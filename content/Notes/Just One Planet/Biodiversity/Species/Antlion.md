@@ -4,7 +4,7 @@ tags:
   - Pokémon
 ---
 
-The Antlion (family Myrmeleontidae) are [[Web/content/Notes/Z/Insects|Insects]]
+The Antlion (family Myrmeleontidae) are [[Web/content/Notes/Just One Humankind/Insects|Insects]]
 
 
 [[Desert]]

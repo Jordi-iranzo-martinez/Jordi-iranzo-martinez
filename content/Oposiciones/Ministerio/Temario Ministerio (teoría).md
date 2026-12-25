@@ -96,7 +96,7 @@
 	- [[Consejo Nacional del Agua]]
 	- [[Consejo del Agua de Demarcación]]
 
-- [[Estrategia Nacional de Restauración de Ríos]]
+- [[Web/content/Técnico/Medio ambiente/Estrategia Nacional de Restauración de Ríos]]
 ### Dominio público marítimo-terrestre
 
 - [[Ley Costas]]
@@ -111,7 +111,7 @@
 	- [[Técnicas de recolección y preparación de muestras biológicas para estudios de biodiversidad]]
 
 - [[Medio físico]]
-- [[Especies exóticas invasoras]]
+- [[Web/content/Técnico/Medio ambiente/Especies exóticas invasoras]]
 - [[Web/content/Técnico/Medio ambiente/Paisaje|Paisaje]]
 
 #### Internacional
@@ -153,8 +153,8 @@
 	- [[Ley 30-2014]]
 	- [[Plan Estratégico Estatal para el Patrimonio Natural y la Biodiversidad]]
 	- [[Especies protegidas]]
-		- [[LESRPE]]
-		- [[CEEA]]
+		- [[Web/content/Técnico/Medio ambiente/LESRPE]]
+		- [[Web/content/Técnico/Medio ambiente/Medio natural/CEEA]]
 	- [[RD Nagoya]]
 	- [[Inventario Español del Patrimonio Natural y la Biodiversidad]]
 	- [[Consejo Estatal del Patrimonio Natural y de la Biodiversidad]]
@@ -162,7 +162,7 @@
 
 - [[PEPAC]]
 - [[Plan Estratégico de Humedales 2030]]
-- [[Plan TIFIES]]
+- [[Web/content/Técnico/Medio ambiente/Plan TIFIES]]
 
 - [[Paisajes españoles]]
 
@@ -353,7 +353,7 @@
 - [[Ley 7-2021]]
 - [[PNACC I]]
 - [[PNACC II]]
-- [[PNIEC]]
+- [[Web/content/Técnico/Medio ambiente/PNIEC]]
 - [[Estrategia de Descarbonización a Largo Plazo de España]]
 
 - [[Comisión Interministerial para el Cambio Climático]]

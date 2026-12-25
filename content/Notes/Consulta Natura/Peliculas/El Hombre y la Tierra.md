@@ -2,7 +2,7 @@
 tags:
   - Consulta_Natura
 ---
-El Hombre y la Tierra (emitida entre 1974 y 1981 en Televisión Española) es la serie documental de naturaleza más influyente de la historia de España, dirigida y presentada por el naturalista [[Félix Rodríguez de la Fuente]], que transformó la conciencia ecológica del país y impulsó la protección legal de su fauna y espacios naturales.
+El Hombre y la Tierra (emitida entre 1974 y 1981 en Televisión Española) es la serie documental de naturaleza más influyente de la historia de España, dirigida y presentada por el naturalista [[Web/content/Notes/Just One Humankind/Félix Rodríguez de la Fuente]], que transformó la conciencia ecológica del país y impulsó la protección legal de su fauna y espacios naturales.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GiaQu0eOjKU?si=bJUvw_-zpiaflos5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
