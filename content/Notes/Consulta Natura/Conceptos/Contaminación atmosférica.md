@@ -35,18 +35,18 @@ Algunos contaminantes se emiten directamente (primarios) y otros se forman por r
 
 Los principales son los siguientes: 
 
-- **Dióxido de azufre (SO₂)**: combustión de combustibles fósiles con azufre
-- **Óxidos de nitrógeno (NOₓ)**: combustión a alta temperatura, vehículos
-- **Monóxido de carbono (CO)**: combustión incompleta
-- **Dióxido de carbono (CO₂)**: combustión de combustibles fósiles
-- **Metano (CH₄)**: ganadería, descomposición orgánica, fugas de gas
-- **Compuestos orgánicos volátiles (COV)**: disolventes, gasolina, industria química
-- **PM10 y PM2.5**: hollín, polvo, aerosoles de diversas fuentes
-- **Ozono troposférico (O₃)**: reacción entre NOₓ y COV con luz solar
-- **Ácido sulfúrico y nítrico**: oxidación de SO₂ y NOₓ
-- **Amoníaco (NH₃)**: agricultura, ganadería
-- **Sulfuro de hidrógeno (H₂S)**: procesos industriales, descomposición
-- **Metales pesados**: plomo, mercurio, cadmio (industria, combustión)
+- **[[Dióxido de azufre (SO₂)]]**: combustión de combustibles fósiles con azufre
+- **[[Óxidos de nitrógeno (NOₓ)]]**: combustión a alta temperatura, vehículos
+- **[[Monóxido de carbono (CO)]]**: combustión incompleta
+- **[[Dióxido de carbono (CO₂)]]**: combustión de combustibles fósiles
+- **[[Metano (CH₄)]]**: ganadería, descomposición orgánica, fugas de gas
+- **[[Compuestos orgánicos volátiles]] (COV)**: disolventes, gasolina, industria química
+- **[[Partículas]] y PM2.5**: hollín, polvo, aerosoles de diversas fuentes
+- **[[Ozono troposférico (O₃)]]**: reacción entre NOₓ y COV con luz solar
+- **[[Ácido sulfúrico]] y [[Ácido nítrico]]**: oxidación de SO₂ y NOₓ
+- **[[Amoníaco (NH₃)]]**: agricultura, ganadería
+- **[[Sulfuro de hidrógeno (H₂S)]]**: procesos industriales, descomposición
+- **Metales pesados**: [[plomo]], [[mercurio]], [[cadmio]](industria, combustión)
 
 Los más problemáticos para la salud suelen ser las partículas finas (PM2.5), el ozono troposférico y los óxidos de nitrógeno. Además, se puede considerar la contaminación biológica, causada por esporas, polen, bacterias, y virus en el aire.
 
@@ -85,15 +85,15 @@ El Gobierno establece los [objetivos de calidad del aire](https://www.boe.es/bus
 
 - **Partículas muy finas** (PM2,5): partículas con diámetro ≤2,5 micras. Se forman principalmente en la combustión (tráfico, calefacción, industria...). Son más peligrosas que las PM10 porque penetran hasta los alvéolos pulmonares y pasan al torrente sanguíneo. Están relacionadas con cáncer, infartos, ictus.
 
-- **Plomo** (Pb): Metal pesado neurotóxico. Antes abundante por la gasolina con plomo (ya prohibida), y ahora incluido en la industria, baterías, y fundiciones. Se acumula en huesos y tejidos, y causa daños neurológicos irreversibles, especialmente en niños.
+- [[Plomo (Pb)]]: Metal pesado neurotóxico. Antes abundante por la gasolina con plomo (ya prohibida), y ahora incluido en la industria, baterías, y fundiciones. Se acumula en huesos y tejidos, y causa daños neurológicos irreversibles, especialmente en niños.
 
-- **Benceno** (C6H6): Hidrocarburo aromático líquido e incoloro. Proviene del tráfico, las refinerías, y la industria petroquímica, así como del humo del tabaco. Es cancerígeno (leucemia). Se absorbe por inhalación y piel.
+- [[Benceno (C6H6)]]: Hidrocarburo aromático líquido e incoloro. Proviene del tráfico, las refinerías, y la industria petroquímica, así como del humo del tabaco. Es cancerígeno (leucemia). Se absorbe por inhalación y piel.
 
-- **Monóxido de carbono** (CO): gas incoloro, inodoro. Proviene de la combustiones incompletas (tráfico, calefacciones defectuosas). Es extremadamente tóxico: se une a hemoglobina impidiendo transporte de oxígeno. Letal en espacios cerrados.
+- [[Monóxido de carbono (CO)]]: gas incoloro, inodoro. Proviene de la combustiones incompletas (tráfico, calefacciones defectuosas). Es extremadamente tóxico: se une a hemoglobina impidiendo transporte de oxígeno. Letal en espacios cerrados.
 
 - **Ozono troposférico** (O3): gas azulado, de olor característico. Es un contaminante secundario, formado por reacción fotoquímica entre los NOₓ y los COV con la luz solar. Es también un fuerte oxidante, que irrita el sistema respiratorio y daña la vegetación. 
 
-- **Arsénico** (As), **cadmio** (Cd), **níquel** (Ni) y **benzo(a)pireno**: 
+- [[Arsénico (As)]], [[Cadmio (Cd)]], [[Níquel (Ni)]] y [[Benzo(a)pireno]]: 
 	- **Arsénico**: metaloide cancerígeno, de fundiciones y combustión de carbón
 	- **Cadmio**: metal pesado, de industria y baterías, daña riñones
 	- **Níquel**: metal cancerígeno por inhalación, de combustión y metalurgia

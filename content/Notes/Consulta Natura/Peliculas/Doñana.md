@@ -4,8 +4,20 @@ direction: Carmen Rodríguez
 year: "2025"
 ---
 
-Retrato de una tierra salvaje, la mayor reserva ecológica de Europa, un lugar donde se cruzan las rutas migratorias de más de 300 especies de aves que van y vienen al compás de las estaciones. Es la historia de un bosque que crece alrededor de una marisma que se formó entre el mar Atlántico y las orillas del río Guadalquivir. Donde viven algunas de las especies silvestres más amenazadas del planeta. Un lugar en el que a la abundancia le siguen largos periodos de escasez...
-
-[[Web/content/Notes/Consulta Natura/Lugares/Parques Nacionales/Doñana|Doñana]]
+Doñana: Donde la luz se queda a dormir (2023) es un documental de naturaleza español dirigido por Carmen Rodríguez y Joaquín Gutiérrez Acha (producido por Wanda Films con la participación de RTVE) que retrata el pulso vital, los paisajes y la extraordinaria biodiversidad del Parque Nacional de [[Doñana]] a lo largo de su ciclo anual.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ylnlvsA89TM?si=D3CsGRUzzvYO04lB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Sinopsis y trasfondo ambiental
+
+El documental recorre las cuatro grandes unidades ecológicas del espacio protegido —las marismas estacionales, las dunas móviles atlánticas, los cotos de monte mediterráneo y las riberas— mostrando cómo el agua marca el ritmo de supervivencia de todas las especies.
+
+Captura el ciclo reproductor y las interacciones de sus especies más icónicas y amenazadas, encabezadas por el [[lince ibérico]] (Lynx pardinus) y el [águila imperial ibérica] (Aquila adalberti), junto a bandadas de [[flamenco]]s, [[espátula común]], [[ciervo]]s en berrea y aves acuáticas en peligro como la [[cerceta pardilla]] y la [[malvasía cabeciblanca]].
+
+Con fotografía de alta definición y sonido natural registrado sobre el terreno, la obra invita a reflexionar sobre el valor insustituible de este humedal como estación de paso entre Europa y África frente a la amenaza de la sequía y la presión humana.
+
+#### Producción y disponibilidad
+
+Codirigido por Carmen Rodríguez y el veterano documentalista Joaquín Gutiérrez Acha (autor de la trilogía Guadalquivir, Cantábrico y Dehesa), tiene una duración de 86 minutos y cuenta con música original de Victoria de la Vega.
+
+El documental puede verse de forma gratuita en el catálogo abierto de RTVE Play (Somos Documentales) y en plataformas bajo demanda como Movistar Plus+.

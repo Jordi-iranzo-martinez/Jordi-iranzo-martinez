@@ -3,78 +3,55 @@ tags:
   - Consulta_Natura
 title: Sociedad Española de Ornitología
 ---
-
-- [LIFE Guardianes de la Naturaleza](https://guardianes.seo.org)
-- [LIFE Followers](https://followers.seo.org/)
-- [Ecosistemas lecheros](https://ecosistemaslecheros.seo.org/)
-
+La [Sociedad Española de Ornitología](https://seo.org/) (SEO/BirdLife) es la organización no gubernamental (ONG) ambiental decana de España, fundada en 1954, dedicada al estudio científico, la conservación de las aves y la biodiversidad, la defensa jurídica del patrimonio natural y la educación ambiental, actuando como representante oficial en España de [BirdLife International](https://www.birdlife.org/).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/b7YJzBY22IQ?si=5ItESwgn6b7QO3kR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-https://www.youtube.com/watch?v=b7YJzBY22IQ
 
 
+#### Historia y Trayectoria (Más de siete décadas de conservación)
 
-La [Sociedad Española de Ornitología](https://seo.org/) (SEO/Birdlife), es una organización sin ánimo de lucro miembro de [[Birdlife International]] cuyo fin es la conservación y el estudio de las aves en España. Fundada en 1954, es la asociación de protección de la naturaleza más antigua de España.
+La historia de SEO/BirdLife corre paralela al nacimiento de la biología de la conservación y la legislación ambiental moderna en España:
 
+- **Orígenes científicos en el Museo Nacional de Ciencias Naturales** (1954). Fundada en 1954 por un grupo de naturalistas y científicos liderados por Francisco Bernis y José Antonio Valverde, nació con el objetivo de impulsar el estudio científico de la avifauna ibérica y crear el primer sistema nacional de anillamiento científico de aves.
 
-[Identificador de aves](https://seo.org/identificador-aves/)
+- **El salvamento de Doñana** (décadas de 1950 y 1960). Durante sus primeros años protagonizó uno de los hitos históricos del conservacionismo europeo: las expediciones científicas y campañas internacionales lideradas por Valverde y Bernis que frenaron la desecación y forestación con eucaliptos de las Marismas del Guadalquivir, culminando en la creación de la Reserva Biológica (1964) y del Parque Nacional de Doñana (1969).
 
+- **Del estudio ornitológico a la acción ambiental integral** (1980–actualidad). A partir de la década de 1980 amplió su labor desde la ornitología hacia la protección de hábitats, la agroecología, el cambio climático, la justicia ambiental y la educación, integrándose plenamente en BirdLife International y ejecutando decenas de proyectos europeos LIFE.
 
-SEO/BirdLife (Sociedad Española de Ornitología) es la ONG de conservación de la naturaleza más antigua de España, fundada en 1954 con el objetivo de conservar las aves silvestres y su hábitat. Es el representante en España de BirdLife International, la federación que agrupa las asociaciones dedicadas a la conservación de las aves de todo el mundo, la mayor organización global de conservación de las aves y la naturaleza, con representantes en 121 países.
+#### Ciencia Ciudadana y Seguimiento de Aves
 
-- **Tamaño**: cuenta con más de 24.000 personas asociadas, una sede en Madrid desde la que se coordinan nueve delegaciones regionales, tres oficinas técnicas y 43 grupos locales en más de 30 provincias (en la Comunidad Valenciana existe delegación desde 1983, según Wikipedia).
+SEO/BirdLife coordina los programas de monitorización biológica a largo plazo más extensos de España, generando los datos científicos oficiales que fundamentan las listas rojas, los atlas de distribución y las políticas de conservación del Estado:
 
-- **Qué hace**: conservación de especies y hábitats, ciencia ciudadana (censos de aves como el SACRE en primavera y SACIN en invierno), educación ambiental, denuncia ambiental, y gestión de reservas ornitológicas propias. Cuenta con 11 reservas ornitológicas propias y cogestiona alrededor de 54.879 hectáreas de espacios naturales a través de 61 convenios de custodia del territorio.
+- **[SACRE](https://seo.org/sacre/) y [SACIN](https://seo.org/sacin/)**: Seguimiento de Aves Comunes Reproductoras (primavera) e Invernantes (invierno) mediante recorridos estandarizados realizados anualmente por miles de voluntarios; permite calcular los indicadores oficiales de salud de los ecosistemas agrarios y forestales en España.
 
-- **Publicación científica**: edita la revista _[Ardeola, International Journal of Ornithology](https://www.ardeola.org/es/)_.
-
-En 1969 se declaró Doñana parque nacional, considerado el primer gran éxito de SEO/BirdLife.
-
-Acreditada por la Fundación Lealtad por el cumplimiento de los principios de transparencia y buenas prácticas, y desde 2009 es la única ONG conservacionista española con Sistema de Gestión Ambiental certificado ISO 14001.
-
-Como estás en la Comunidad Valenciana, tienen delegación territorial ahí, con grupos locales activos en la zona.
-
-- [Guardianes de la Naturaleza](https://guardianes.seo.org/): una iniciativa de SEO/Birdlife
-
-
-puedes ver sus vídeos [a través de este enlace](https://www.videos.seo.org/).
-
-
-- **[NOCTUA](https://seo.org/noctua-4/)**: estado de conservación de las aves nocturnas, tres días al anochecer en invierno y primavera.
-
-- **[SACIN](https://seo.org/sacin/)**: estado de conservación de las aves en invierno durante dos días.
-
-- [**SACRE**](https://seo.org/sacre/): tendencia de las aves en primavera a mediados de abril y de mitad a mayo a mitad de junio.
-
-*(el vídeo cubre los tres programas sucesivamente)*
+- **[NOCTUA](https://seo.org/noctua-4/)**: Programa específico de seguimiento de aves nocturnas (lechuzas, búhos, autillos, chotacabras) mediante estaciones de escucha crepusculares y nocturnas.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=bVcLCkFVrbKutXOO&amp;list=PLp7uYJI4V_U69fZcoxAr4ObDr0wSL4HI-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+*(Lista de reproducción)*
 
-- [Olivares Vivos](https://www.olivaresvivos.com/)
-- [LIFE COOP Cortaderia](https://www.seo.org/lifecoopcortaderia/)
-- Life cerceta pardilla??
+- **MIGRA**: Marcaje de aves con emisores GPS/satélite y geolocalizadores para cartografiar con precisión sus rutas migratorias, áreas de invernada en África y puntos negros de mortalidad.
 
-- [Resultados de los programas de seguimiento de avifauna - SEO/BirdLife](https://seo.org/resultados-de-los-programas-de-seguimiento-de-avifauna/)
-- [Áreas importantes para las aves](https://seo.org/iba/) (IBAs)
-- [RESERVAS ORNITOLÓGICAS](https://seo.org/reservas-ornitologicas/)
-- [Monografía de aves](https://seo.org/monografias-de-aves/)
-- [Viajes y excursiones](https://seo.org/en-el-campo/viajes/)
-- 
+- **Censos Nacionales y Atlas**: Coordinación de censos invernales de aves acuáticas en humedales, censos periódicos de especies amenazadas (como el águila imperial, el milano real, la cerceta pardilla o las aves esteparias) y publicación del Atlas de las Aves Reproductoras e Invernantes de España y el Libro Rojo de las Aves.
 
-
-
-- Lista de aves de España
-- [Migración de aves](https://migraciondeaves.org/) (MIGRA)
-- [Guardianes de la naturaleza](https://guardianes.seo.org/)
-- [Seguimiento de Aves SEO/BirdLife](http://www.seguimientodeaves.org/index.php)
-- [SEO Actúa](https://seoactua.org/)
-- [Red Natura 2000 y SEO Birdlife](https://natura2000.seo.org/)
-- [Focus Natura](https://escuchalanaturaleza.seo.org/)
-- [ARDEOLA](https://www.ardeola.org/): 'La revista científica oficial de SEO/Birdlife'
-
-
-
-### Migra
+- **Centro de Migración de Aves** (CMA): Oficina histórica de anillamiento científico que coordina grupos de anilladores, gestiona registros de recuperación y estudia la fenología y demografía aviar.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/yzXWPGFFE10?si=fN2ITeHhkxXcc7Hk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Conservación sobre el Terreno, Reservas Ornitológicas y Agroecología
+
+La organización combina la intervención directa en hábitats degradados con modelos innovadores de gestión agraria y custodia del territorio:
+
+- **Red de Reservas Ornitológicas propias**. Gestiona directamente una decena de fincas y reservas ecológicas emblemáticas en puntos estratégicos de España, como [[Riet Vell]] (arrozal ecológico en el [[Delta del Ebro]], Tarragona), [[El Planerón]] (estepa salina en Belchite, Zaragoza), [[Marismas Blancas]] (Astillero, Cantabria), [[Cercado del Ciprés]] (Andújar, Jaén), [[O Grove]] (Pontevedra), [[Charca de Suárez]] (colaboración en Motril, Granada) y [[Tancat de la Pipa]] (reserva de humedal artificial en la Albufera de València, gestionada junto a [[Acció Ecologista-AGRÓ]]).
+
+- **Inventario de Áreas Importantes para la Conservación de las Aves y la Biodiversidad** (IBA). Identifica y cartografía las IBA terrestres y marinas de España, criterio científico reconocido por la jurisprudencia europea para exigir la declaración de Zonas de Especial Protección para las Aves (ZEPA) dentro de la Red Natura 2000.
+
+- **Agroecología y proyectos LIFE de referencia**. Lidera iniciativas transformadoras en el mundo rural como [[LIFE Olivares Vivos]] (recuperación de biodiversidad y rentabilidad en olivares mediante cubiertas vegetales), [[LIFE Cerceta Pardilla]] (socio clave en la restauración de humedales y seguimiento del ave en situación crítica), [[LIFE Guardianes de la Naturaleza]] (lucha contra el delito ambiental y el uso ilegal de venenos) y programas de conservación de aves esteparias (sisón, avutarda, alcaudón chico) y marinas (pardela balear).
+
+#### Defensa Jurídica, Política Ambiental y Educación
+
+Participa en los principales órganos consultivos del Estado (como el Consejo Asesor de Medio Ambiente y el Consejo de la Red de Parques Nacionales) y ejerce la acción legal ante tribunales nacionales y europeos frente a agresiones graves a espacios protegidos (como [[Doñana]], el [[Mar Menor]], las [[Tablas de Daimiel]] o la [[Albufera de València]]), electrocuciones en tendidos eléctricos, caza ilegal y uso de cebos envenenados.
+
+Edita desde 1954 la revista científica internacional [Ardeola](https://www.ardeola.org/es/) y desde 1986 la revista divulgativa Aves y Naturaleza; impulsa la campaña anual del Ave del Año para sensibilizar sobre especies amenazadas; coordina las Aulas Libres y programas escolares en toda España; y gestiona una red activa de cámaras web en directo en nidos de especies silvestres
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bLB3Q9JWeDk?si=ArgcfMjM6Kog5fFP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -1,4 +1,3 @@
 ---
 tags:
-  - Consulta_Natura
 ---

@@ -26,7 +26,7 @@ El proyecto centró sus esfuerzos de conservación y seguimiento científico en 
 
 - **[[Sisón común]]** (*Tetrax tetrax*) (En peligro de extinción): Uno de los declives más rápidos de la avifauna ibérica; depende estrechamente de barbechos con cubierta herbácea y pastizales.
 
-- **[[Ganga ibérica]] y [[ganga ortega]]** (Vulnerables): Nidifican directamente sobre el suelo desnudo o pedregoso de barbechos y eriales; muy sensibles a las labores agrícolas primaverales.
+- **[[Ganga ibérica]] y [[Ganga ortega]]** (Vulnerables): Nidifican directamente sobre el suelo desnudo o pedregoso de barbechos y eriales; muy sensibles a las labores agrícolas primaverales.
 
 - **[[Cernícalo primilla]]** (*Falco naumanni*) (Protección especial / Colonial): Cría en oquedades de construcciones rurales (chozos, palomares, ermitas) y caza insectos y topillos sobre los campos de secano.
 

@@ -4,50 +4,24 @@ tags:
 year: "2022"
 ---
 
-Antoine y Olga son una pareja francesa que se instaló hace tiempo en una aldea del interior de Galicia. Allí llevan una vida tranquila, aunque su convivencia con los lugareños no es tan idílica como desearían. Un conflicto con sus vecinos, los hermanos Anta, hará que la tensión crezca en la aldea hasta alcanzar un punto de no retorno.
+As bestas (2022) es un thriller psicológico rural dirigido por Rodrigo Sorogoyen y escrito junto a Isabel Peña, protagonizado por Denis Ménochet, Marina Foïs, Luis Zahera y Diego Anido, que retrata el choque entre una pareja extranjera instalada en una aldea gallega para practicar agricultura ecológica y sus vecinos a raíz de la instalación de un parque eólico.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/weQeV4ARY9M?si=YCBVsUavd2ctz3Oi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-La historia ocurrió en Santoalla do Monte, una pequeña aldea de Petín (Ourense), en Galicia.
 
-Martin Verfondern, neerlandés, y su mujer Margo Pool se instalaron en 1997 para vivir de forma sencilla y en contacto con la naturaleza. Cultivaban la tierra, tenían animales y realizaban trabajos relacionados con la vida rural. No tenían descendencia. 
+#### Sinopsis y trasfondo ambiental
 
-Compraron unas ruinas en Santoalla do Monte (Galicia, España) y empezaron a reconstruir su casa. Cuando llegaron, el pueblo prácticamente estaba abandonado: solo quedaba abierta una casa, la de la familia Rodríguez.
+Antoine (Denis Ménochet) y Olga (Marina Foïs) son una pareja francesa asentada en una pequeña aldea del interior de Galicia para cultivar hortalizas ecológicas y rehabilitar casas abandonadas, cuya convivencia con los hermanos Anta (Luis Zahera y Diego Anido) se vuelve irrespirable tras negarse a vender sus tierras para instalar un parque eólico.
 
-Durante aproximadamente el primer año y medio hubo buena vecindad. Margo contó en el juicio que al principio eran incluso amables con ellos.
+El guion toma como referencia libre un crimen real ocurrido en la aldea orensana de Santoalla entre 2010 y 2014, rodando en localizaciones de El Bierzo (León) y distintas zonas rurales de Galicia como Sabucedo, cuya tradicional rapa das bestas abre el filme.
 
-Tenían cabras, cultivaban y participaban en un proyecto de agricultura ecológica. Margo terminó especialmente vinculada a las cabras y, años después, seguía produciendo queso con la leche sobrante.
+La trama contrapone dos visiones opuestas sobre el futuro del campo despoblado: la apuesta por la agroecología y la conservación del paisaje frente a la necesidad económica urgente de los vecinos locales que ven en las energías renovables su única vía de supervivencia.
 
-Santoalla tenía unas 355 hectáreas de monte comunal. Los Verfondern consideraban que tenían derecho a participar en los beneficios del monte exactamente igual que la familia que llevaba allí generaciones. Y eso podía significar bastante dinero.
+#### Reconocimientos y disponibilidad
 
-Había aprovechamiento de pastos, madera y posibles proyectos eólicos. Llegó a circular la posibilidad de instalar 18 aerogeneradores, con importantes pagos para los comuneros.
+Arrasó en la 37.ª edición de lo Premios Goya (2023) al obtener 9 galardones, entre ellos Mejor película, Mejor dirección (Rodrigo Sorogoyen), Mejor guion original (Isabel Peña y Rodrigo Sorogoyen), Mejor actor protagonista (Denis Ménochet), Mejor actor de reparto (Luis Zahera) y Mejor música original (Olivier Arson).
 
-Martin empezó a luchar judicialmente para que se reconocieran sus derechos. Los tribunales acabaron dándole la razón en aspectos fundamentales. Cuando se confirmó judicialmente su derecho a participar en los beneficios del monte, la situación con los Rodríguez se volvió todavía más tensa.
+Estrenada en el Festival de Cannes, ganó el Premio César a la Mejor película extranjera, el Premio del Público en el Festival de San Sebastián y tres Premios Feroz.
 
-Según Margo, Martin empezó a denunciar robos, sabotajes y agresiones, y estaba convencido de que sus vecinos querían echarlos de allí.
-
-Llegó a instalar cámaras alrededor de su casa y prácticamente nunca salía sin llevar una cámara o el teléfono para grabar cualquier incidente. Él mismo denominaba lo que estaba sufriendo “terrorismo rural”.
-
-Margo, en cambio, le decía que dejara de enfrentarse a los vecinos y que intentaran vivir en paz. Pero Martin estaba cada vez más convencido de que estaba en peligro. Tenía un archivo de fotografías y grabaciones sobre los conflictos con los Rodríguez. Escribió un guion de humor negro, _Escuela para sobrevivir en Santa Eulalia_, en el que convertía a él mismo, Margo y sus vecinos en personajes. Y había dejado por escrito ante el juzgado que, si le ocurría algo, sospechaba de la familia rival.
-
-En sus últimos meses estaba realmente asustado. Llegó a hablar con una amiga de contratar un seguro de vida porque creía que podían matarlo. Incluso le dijo que, si moría, quería ser enterrado allí, con un cartel que dijera:
-
-“Aquí crece Martin, el holandés de Petín”.
-
-Mandó a Margo temporalmente a Alemania para cuidar a familiares enfermos. De esa manera, ella no estaría allí cuando la situación fuera complicada. Margo se encontraba en Alemania cuando Martin desapareció.
-
-Martin decía públicamente que tenía miedo de que lo mataran…
-
-
-
-
-
-Durante años tuvieron problemas con sus únicos vecinos, la familia Rodríguez. 
-
-El conflicto se agravó por cuestiones relacionadas con terrenos comunales y un proyecto de parque eólico. Martin se negó a aceptar un acuerdo que sí interesaba a sus vecinos.
-
-Martin llegó a denunciar amenazas y agresiones y estaba convencido de que podía acabar siendo asesinado. Incluso había advertido a distintas personas de que temía por su vida.
-
-El 19 de enero de 2010, Martin desapareció cuando salió en su coche. Su cuerpo no apareció hasta 2014, cuando un helicóptero de la Guardia Civil localizó el vehículo en una zona boscosa.
-
-Según la sentencia, Juan Carlos Rodríguez le disparó con una escopeta a través de la ventanilla del coche. Su hermano participó posteriormente en ocultar el cadáver y el vehículo.
+La película está disponible de forma gratuita en el catálogo de RTVE Play y en plataformas bajo demanda como Movistar Plus+ o Prime Video.

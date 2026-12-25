@@ -39,7 +39,7 @@ En la actualidad existen 16 Parques Nacionales en España, en la mayoría de Com
 - [[Caldera de Taburiente]]
 - [[Teide]]
 - [[Aigüestortes i Estany de Sant Maurici]]
-- [[Web/content/Notes/Consulta Natura/Lugares/Parques Nacionales/Doñana|Doñana]]
+- [[Web/content/Notes/Consulta Natura/Lugares/Doñana|Doñana]]
 - [[Tablas de Daimiel]]
 - [[Timanfaya]]
 - [[Garajonay|Garajonay]]

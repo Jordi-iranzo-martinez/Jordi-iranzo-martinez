@@ -35,7 +35,7 @@ Measuring roughly 30 cm long, its heavily furred tail provides balance during hi
 
 #### Diet, Foraging Ecology, and Caching
 
-Across continental tundra in [[Canada]], [[Alaska]], and [[Siberia]], Arctic fox populations are tightly coupled to the 3-to-5-year population cycles of [[lemmings]] (*Lemmus* and *Dicrostonyx*) and voles. Using directional hearing capable of detecting rodents moving beneath deep snow, the fox leaps high into the air and plunges headfirst through the snow crust to pin prey.
+Across continental tundra in [[Canada]], [[Alaska]], and [[Siberia]], Arctic fox populations are tightly coupled to the 3-to-5-year population cycles of [[Lemmings]] (*Lemmus* and *Dicrostonyx*) and voles. Using directional hearing capable of detecting rodents moving beneath deep snow, the fox leaps high into the air and plunges headfirst through the snow crust to pin prey.
 
 In island ecosystems without lemmings—such as Svalbard and Iceland—foxes act as coastal generalists, preying on seabirds (guillemots, puffins, dovekies), ptarmigan, geese, and marine invertebrates, raiding cliff-side nesting colonies for eggs, and scavenging marine mammal carcasses.
 

@@ -28,7 +28,7 @@ A pesar de su extensión relativamente compacta, Quintos de Mora alberga una ext
 
 Su excelente estado de conservación, unido a su proximidad al Parque Nacional de Cabañeros, convierte a esta finca en un refugio estratégico para la fauna amenazada del bosque mediterráneo:
 
-- **Grandes rapaces y aves protegidas**. Nidifican o campean especies catalogadas en peligro o vulnerables como el [[águila imperial ibérica]] (*Aquila adalberti*), el [[Buitre negro]] (*Aegypius monachus*) y la [[Cigüeña negra]] (*Ciconia nigra*). También habitan el [[Águila real]], el [[Águila calzada]], el [[Águila culebrera]], el [[Azor]], el [[Alimoche]], el [[Buitre leonado]] y el [[búho real]].
+- **Grandes rapaces y aves protegidas**. Nidifican o campean especies catalogadas en peligro o vulnerables como el [[águila imperial ibérica]] (*Aquila adalberti*), el [[Buitre negro]] (*Aegypius monachus*) y la [[Cigüeña negra]] (*Ciconia nigra*). También habitan el [[Águila real]], el [[Águila calzada]], el [[Águila culebrera]], el [[Azor]], el [[Alimoche]], el [[Buitre leonado]] y el [[Web/content/Notes/Consulta Natura/Vida/Búho real]].
 
 - **Ungulados silvestres**. Destaca por sus elevadas poblaciones de [[Ciervo]], [[Gamo]] y [[Corzo]], objeto de seguimiento científico continuo para estudiar el equilibrio entre la carga herbívora y la regeneración del bosque.
 

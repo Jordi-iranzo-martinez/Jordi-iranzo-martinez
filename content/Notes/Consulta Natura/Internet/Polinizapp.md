@@ -2,9 +2,9 @@
 tags:
   - Consulta_Natura
 ---
- PolinizAPP es una aplicación móvil gratuita y un videojuego educativo de simulación desarrollado por el [[Consejo Superior de Investigaciones Científicas]] (CSIC) que permite al usuario ponerse en la piel de un insecto polinizador para comprender cómo funciona la polinización, su importancia ecológica y las amenazas que ponen en riesgo a estos animales.
+ PolinizAPP es una aplicación móvil gratuita y un videojuego educativo de simulación desarrollado por el [[CSIC]] (CSIC) que permite al usuario ponerse en la piel de un insecto polinizador para comprender cómo funciona la polinización, su importancia ecológica y las amenazas que ponen en riesgo a estos animales.
 
-Fue creada conjuntamente por el [[Real Jardín Botánico]] (RJB-CSIC) de Madrid y el [[Instituto Mediterráneo de Estudios Avanzados]] (IMEDEA) de Baleares, con financiación de la FECYT.
+Fue creada conjuntamente por el [[Real Jardín Botánico]] (RJB-CSIC) de Madrid y el [[IMEDEA]] (IMEDEA) de Baleares, con financiación de la FECYT.
 
 Su diseño contó con investigadores especialistas en ecología y redes de interacción entre plantas y animales.
 

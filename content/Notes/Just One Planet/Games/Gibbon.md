@@ -4,7 +4,7 @@ subtitle: Beyond the Trees
 ---
 Gibbon: Beyond the Trees is a 2022 2D ecological adventure and momentum-based platformer developed and published by Viennese independent studio Broken Rules. 
 
-Featuring hand-painted storybook visuals and fluid brachiation physics, the game follows a small family of [[Gibbons]] fighting to survive as [[deforestation]], [[wildfires]], [[poaching]], and [[urban sprawl]] encroach upon their Southeast [[Asia]]n rainforest home.
+Featuring hand-painted storybook visuals and fluid brachiation physics, the game follows a small family of [[Gibbons]] fighting to survive as [[Deforestation]], [[Wildfires]], [[Poaching]], and [[Urban sprawl]] encroach upon their Southeast [[Asia]]n rainforest home.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/qP7wnvyGxZs?si=-Uu7IZUOHx9JQ6j4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Narrative and Ecological Themes
 

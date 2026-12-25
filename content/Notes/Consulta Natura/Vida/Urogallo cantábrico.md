@@ -3,47 +3,60 @@ tags:
   - Situación_crítica
 ---
 
-El **[Urogallo cantábrico](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/tetraourogalluscantabricus_tcm30-483585.pdf)** (*Tetrao urogallus cantabricus*)
-
-El urogallo cantábrico (*Tetrao urogallus cantabricus*)
-
-bosques 
-
-un gran gallo que habita los bosques boreales, fundamentalmente de coníferas, en todo el paleártico occidental. En España tiene dos poblaciones en lugares muy concretos, la cantábrica, con unos 200 individuos en un área de distribución muy reducida, y la pirenaica, con unos 800 o 1000, pero también en declive poblacional. 
-
-Declive poblacional por cambio climático, pérdida de hábitats, disponibilidad de alimentos, 
-
-caza abusiva hasta hace unos 40 años. 
+El [urogallo cantábrico](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/tetraourogalluscantabricus_tcm30-483585.pdf) (*Tetrao urogallus cantabricus*) es una subespecie endémica de la Cordillera Cantábrica catalogada En Peligro de Extinción y declarada oficialmente En Situación Crítica en España, considerada una de las joyas de la fauna forestal europea y un bioindicador excepcional del estado de conservación de los bosques maduros atlánticos.
 
 
-El [[Urogallo cantábrico]] (_Tetrao urogallus cantabricus_) es una subespecie de ave mítica vinculada a los bosques caducifolios de la cordillera Cantábrica. La fragmentación de sus cantaderos, el exceso de depredación sobre sus nidos, el cambio climático y las bajas tasas de reproducción han provocado que su censo sea **críticamente bajo**, con una pérdida casi total de ejemplares en amplias comarcas de su área histórica.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BpLavZwltk0?si=kBTvrTArOnkHp34_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-El **urogallo cantábrico (_Tetrao urogallus cantabricus_)** es un ave galliforme, una de las subespecies más míticas, esquivas y amenazadas de la avifauna española. A diferencia de sus parientes del norte de Europa, que habitan en densos e infinitos bosques de coníferas (taiga), esta población singular **se ha adaptado exclusivamente a vivir en los bosques caducifolios** (hayedos, robledales y abedulares) de la cordillera Cantábrica.
+#### Morfología y Dimorfismo Sexual
 
-Los datos oficiales más recientes publicados por el Grupo de Trabajo del Ministerio para la Transición Ecológica (MITECO) estiman la población total en 209 ejemplares vivos. Aunque la cifra sigue siendo alarmantemente baja, supone un esperanzador incremento del 8% frente al censo previo, logrando frenar por primera vez un declive histórico continuo.
+El urogallo cantábrico es ligeramente más pequeño y presenta tonalidades más oscuras y grisáceas que el urogallo pirenaico (Tetrao urogallus aquitanicus) y las subespecies centroeuropeas, adaptadas a los bosques caducifolios oceánicos:
 
-La subespecie ha desaparecido por completo del 70% de su territorio histórico, estando ya extinguida en Galicia y Cantabria. Su supervivencia actual se divide de forma muy localizada: el 67% habita en la provincia de León (comarcas del Alto Sil, Laciana y Omaña) y el 33% restante en el Principado de Asturias (principalmente en los concejos de Degaña, Cangas del Narcea e Ibias).
+- **Macho adulto**. Posee un plumaje espectacular dominado por tonos gris pizarra oscuro, pardo negruzco y reflejos verde metálico azulado en el pecho. Destaca su pico robusto y curvo de color marfil claro, una carúncula o ceja carnosa de color rojo intenso sobre cada ojo, una mancha blanca en el hombro y una larga cola redondeada negra con motas blancas que despliega en forma de abanico durante el celo. Sus patas están emplumadas hasta los dedos (con flecos córneos laterales en invierno que actúan como raquetas para caminar sobre la nieve).
 
-En primavera, los machos acuden al amanecer a parajes tranquilos del bosque maduro conocidos como "cantaderos" o _leks_. Allí despliegan sus colas en forma de abanico y emiten unos característicos sonidos rítmicos para atraer a las hembras. Durante las milésimas de segundo que dura el clímax de su canto, el macho se queda temporalmente sordo debido a una inflamación anatómica en su oído, un momento de máxima vulnerabilidad que históricamente aprovechaban los cazadores.
+- **Hembra y pollos**. La hembra presenta un plumaje extraordinariamente críptico pardo rojizo barrado de negro y crema, con una mancha anaranjada en el pecho y cola redondeada castaña listada de negro, diseñado para camuflarse completamente entre la hojarasca y el sotobosque mientras incuba.
 
-Su declive no responde a una única causa, sino a una acumulación de factores biológicos y humanos:
+#### Ecología, Hábitat Singular y Comportamiento
 
-1. **Pérdida de las arandaneras:** Los arbustos de arándano en el sotobosque son vitales para su alimentación invernal y para que los polluelos encuentren insectos durante el verano. La degradación de estos entornos los deja sin refugio ni sustento.
+A diferencia del resto de subespecies europeas y del urogallo pirenaico —que habitan casi exclusivamente en bosques de coníferas boreales o subalpinos (pinos negros, abetos y píceas)—, el urogallo cantábrico es el único representante de su especie en el mundo adaptado a vivir durante todo el año en bosques caducifolios templados sin coníferas autóctonas:
 
-2. **Efectos del cambio climático:** Al ser una especie de origen boreal, el aumento progresivo de las temperaturas en la península reduce los veranos frescos y húmedos que necesitan sus pollos para salir adelante en sus primeras semanas de vida.
+- **Hábitat forestal maduro con sotobosque de arándano**. Selecciona bosques maduros y bien estructurados de [[haya]] (*Fagus sylvatica*), [[roble albar]] (*Quercus petraea*), [[rebollo]] (*Quercus pyrenaica*) y [[abedul]] (*Betula pubescens*), entre los 800 y los 1.800 metros de altitud. Es imprescindible que el bosque tenga claros naturales que permitan la entrada de luz para el desarrollo de un estrato arbustivo denso dominado por el [[arándano]] (*Vaccinium myrtillus*), acompañado de brezos y de [[acebo]] (*Ilex aquifolium*).
 
-3. **Presión demográfica y molestias:** Es un ave extremadamente sensible a la presencia humana. La apertura de pistas forestales y el turismo no regulado en época de reproducción provocan que abandonen los nidos. Además, la fragmentación de los bosques facilita que depredadores generalistas (como zorros, jabalíes o urracas) localicen y destruyan sus puestas en el suelo.
+- **Alimentación estacional**. Su dieta cambia radicalmente según la estación: en primavera consume brotes tiernos de haya, abedul y hierbas; en verano y otoño se alimenta intensamente de bayas de arándano, hojas y flores; y durante el crudo invierno cantábrico sobrevive a base de yemas de árboles caducifolios y hojas y frutos de acebo (especie perennifolia clave en su supervivencia invernal). Los pollos durante sus primeras semanas dependen de una dieta rica en invertebrados (hormigas, orugas y escarabajos) presentes en los arandaneros.
 
-Hayedos y robledales de la cordillera Cantábrica
+- **El celo y los «cantaderos»** (*Lek*). Entre marzo y mayo tiene lugar la exhibición nupcial en áreas tradicionales del bosque conocidas como cantaderos (leks), donde los machos emiten su complejo canto (compuesto por chasquidos, redobles, taponazos y sonidos de esmerilado durante los cuales pierden momentáneamente la audición) con la cola desplegada en abanico y el cuello erguido para atraer a las hembras.
 
-**209 ejemplares** (Ligero repunte reciente)
+- **Reproducción**. Es una especie polígama en la que solo unos pocos machos dominantes copulan con las hembras. Tras la cópula, la hembra se aleja para construir un nido somero en el suelo al pie de un árbol o mata de brezo, donde pone de 5 a 8 huevos que incuba en solitario durante unos 26–28 días. Los pollos son nidífugos y capaces de realizar pequeños vuelos a las dos semanas de nacer.
 
-[[Birds]]
+#### Evolución Histórica y Distribución Actual
 
+Aislado geográficamente del núcleo pirenaico desde hace miles de años tras el retroceso de las glaciaciones, el urogallo cantábrico ocupaba todavía a mediados del siglo XX una franja continua de más de 5.000 km² desde los Ancares (Lugo y León) hasta el oeste de Cantabria y el norte de Palencia.
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/83m2MOXx3W0?si=QACWwFI-UY_-mksD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Desde finales de la década de 1970 sufrió una regresión drástica y continua, perdiendo más del 70 % de su área de ocupación y quedando extinguido en Galicia y Palencia.
 
+Hoy sobrevive dividido en dos sectores principales cada vez más aislados entre sí: el sector occidental (que concentra la inmensa mayoría de la población, repartida entre el Parque Natural de Fuentes del Narcea, Degaña e Ibias y Somiedo en Asturias, y los valles leoneses de Laciana, Alto Sil y Omaña) y un sector oriental extremadamente reducido y crítico en el entorno de Redes, Ponga, Riaño y Liébana (Cantabria).
 
+#### Amenazas
+
+El acusado declive poblacional registrado en las últimas décadas responde a una combinación de alteraciones estructurales del hábitat forestal, presiones antrópicas y factores climáticos:
+
+- **Degradación y fragmentación del bosque maduro**. La simplificación de los bosques (pérdida de claros naturales con arandaneros por abandono de aprovechamientos tradicionales o talas inadecuadas), el sobrepastoreo de ganado doméstico y ungulados silvestres ([[ciervo]]s y [[corzo]]s) que ramonean el arándano y el acebo, y la apertura de pistas forestales han deteriorado la calidad de sus áreas de cría y alimentación.
+
+- **Colisiones con infraestructuras y molestias humanas**. El choque contra vallados cinegéticos o ganaderos y tendidos eléctricos en zonas de niebla o vuelos crepusculares constituye una causa directa de mortalidad adulta. Asimismo, el senderismo fuera de pista, los deportes de montaña y la recolección intensiva de setas o frutos en zonas sensibles provocan molestias graves durante la época de celo y cría.
+
+- **Cambio climático y baja productividad reproductora**. El aumento de las temperaturas primaverales, las primaveras lluviosas y frías durante la eclosión de los pollos (que mueren por hipotermia) y el desfase fenológico entre el nacimiento de los pollos y el pico de abundancia de insectos en los arandaneros reducen drásticamente el éxito reproductor anual.
+
+- **Depredación y cuello de botella genético**. En poblaciones tan pequeñas y aisladas, la presión de depredadores generalistas ([[marta]], [[zorro]], [[jabalí]], [[azor]]) sobre puestas y pollos, junto con la pérdida de variabilidad genética por consanguinidad, compromete la viabilidad demográfica a corto plazo.
+
+#### Conservación
+
+Declarado especie En Situación Crítica en España en 2018 (Orden TEC/1078/2018) e incluido En Peligro de Extinción, cuenta con la Estrategia para la Conservación del Urogallo Cantábrico aprobada por el MITECO y planes específicos de recuperación en Asturias, Castilla y León y Cantabria.
+
+España desarrolla un complejo programa de conservación ex situ liderado por el MITECO y las comunidades autónomas en el Centro de Cría de Valsemana (La Ercina, León) y el centro de Sobrescobio (Asturias), trabajando en el mantenimiento de un reservorio genético, la cría de pollos con mínimo contacto humano y su liberación controlada en hábitats óptimos mediante técnicas de aclimatación campestre y seguimiento por radioemisor.
+
+Las actuaciones sobre el terreno incluyen tratamientos silvícolas para abrir claros en hayedos y robledales y favorecer el crecimiento del arándano, plantaciones de acebo, señalización y retirada de vallados peligrosos, regulación estricta del acceso público a zonas críticas durante el celo y la cría, y acuerdos de custodia forestal con juntas vecinales y propietarios locales.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/zLswYchdOGg?si=zW-JOFvX4aXvugbE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0eiYyXr0Xr4?si=bFmXuRQfHgfQFPMN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

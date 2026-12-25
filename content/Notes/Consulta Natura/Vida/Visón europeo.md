@@ -3,73 +3,58 @@ tags:
   - Situación_crítica
 ---
 
-El [**Visón europeo](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/mustelalutreola_tcm30-483583.pdf)** (*Mustela lutreola*)
-
-El visón europeo (*Mustela lutreola*) 
-
-
-[Fundación para la Investigación en Etología y Biodiversidad](https://fiebfoundation.org/) 
-
-
-
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vPhhlVLCjlw?si=jcXBOAiNUnuITQAu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
+El visón europeo (*Mustela lutreola*) es un pequeño mamífero carnívoro semiacuático de la familia de los mustélidos que está catalogado En Peligro de Extinción y declarado oficialmente "En Situación Crítica" en España, considerado el mamífero más amenazado del continente europeo.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YesgB92kr1o?si=voqQrQQ2k6pez4lV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+#### Morfología y Diferencias con el Visón Americano
 
+El visón europeo posee un cuerpo fusiforme, patas cortas con membranas interdigitales incompletas y un pelaje denso e impermeable de color pardo chocolate uniforme. 
 
-es el mamífero más amenazado de Europa
-es el carnívoro más amenazado de Europa
+A menudo se confunde con el [[Visón americano]] (*Neogale vison*), especie invasora mucho más grande y agresiva.
 
-Ha perdido casi un 90% de área de distribución desde el s. XIX, estando antes en toda Europa. 
+| Rasgo distintivo     | Visón europeo                                          | Visón americano                                                    |
+| -------------------- | ------------------------------------------------------ | ------------------------------------------------------------------ |
+| Mancha blanca facial | En ambos labios (superior e inferior) de forma nítida. | **Solo en el labio inferior** (barbilla), salvo raras excepciones. |
+| Tamaño y peso        | Más pequeño y estilizado (0,45 – 1,1 kg).              | Más grande y corpulento (hasta 1,5 – 2 kg en machos).              |
+| Coloración           | Pardo chocolate homogéneo en todo el cuerpo.           | Pardo muy oscuro                                                   |
 
-Se estiman unos 140 ejemplares
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8bdccVonFMU?si=zeGibqtOheitF070" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Centros de cría en cautividad en Ribavellosa
+#### Ecología, Hábitat y Comportamiento
 
-exclusión competitiva con el visor americano, más grande y territorial, que además depreda a sus crías. 
+Vive estrechamente ligado a cursos fluviales de corriente lenta o media, arroyos, canales, marismas y lagunas con abundante vegetación densa en las orillas (zarzales, carrizales, saucedas y bosques de galería) que le proporcionen refugio y zonas de cría.
 
-Aun existen granjas peleteras de visón americano en Galicia. 
+Es un depredador oportunista y versátil que caza tanto en el agua como en tierra firme: consume pequeños mamíferos (ratones, topillos, ratas de agua), peces (ciprínidos, truchas), anfibios (ranas), cangrejos de río, aves acuáticas e insectos.
 
+Es un animal solitario y principalmente crepuscular y nocturno. Cada ejemplar ocupa un territorio lineal a lo largo del río que varía entre 2 y 15 kilómetros (siendo los dominios de los machos bastante más extensos que los de las hembras).
 
+El celo tiene lugar entre febrero y marzo. Tras una gestación de unos 40 a 43 días (con implantación diferida breve), la hembra pare entre abril y mayo una única camada anual de 2 a 7 crías en una madriguera oculta entre raíces o vegetación espesa de la orilla.
 
-Un pequeño mamífero carnívoro semiacuático considerado uno de los mamíferos más amenazados del planeta. Su principal verdugo es el **visón americano** (una especie exótica invasora que escapó de granjas peleteras), el cual compite de forma agresiva por el territorio y le contagia enfermedades letales.
+#### Distribución Mundial y en España
 
-El visón europeo (_Mustela lutreola_) es el mamífero más amenazado de toda Europa y uno de los más vulnerables del planeta. A nivel mundial ha perdido el 95% de su población, y en España —que representa uno de sus últimos bastiones de resistencia— la especie sufre un **colapso poblacional histórico**.
+Históricamente habitaba desde el norte de España hasta los montes Urales, pero hoy ha desaparecido de más del 90 % de su área original y sobrevive únicamente en tres núcleos aislados en el mundo (Rusia, el delta del Danubio en Rumanía y la población occidental entre el suroeste de Francia y el norte de España).
 
-Catalogado en el máximo nivel de amenaza nacional ("En Peligro de Extinción") y oficialmente declarado en Situación Crítica, estos son los datos clave de su estado actual:
+En España su distribución se concentra casi exclusivamente en la cuenca alta y media del río Ebro y algunos ríos cantábricos orientales:
 
-Los censos oficiales más recientes coordinados por el Ministerio para la Transición Ecológica (MITECO) revelan que quedan menos de 142 ejemplares en libertad en toda España. Su reducida área de distribución actual se limita a puntos muy concretos del norte peninsular, principalmente en La Rioja, Navarra y el País Vasco.
+- **Núcleos principales**. Navarra (ríos Ebro, Aragón, Arga y Ega), La Rioja (Ebro, Najerilla, Iregua, Leza y Cidacos) y País Vasco (especialmente en Álava y enclaves puntuales de Gipuzkoa y Bizkaia).
 
-La principal causa de su inminente desaparición no es la caza, sino la introducción del **visón americano (_Neovison vison_)**, una especie exótica invasora que escapó masivamente de granjas peleteras comerciales. Al ser más grande, prolífico y agresivo, ejerce una exclusión competitiva directa sobre el europeo: le arrebata el territorio, compite por el alimento y le contagia enfermedades letales.
+- **Presencia marginal**. Sectores limítrofes del norte de Burgos (Miranda de Ebro / cuenca alta del Ebro) y extremo occidental de Aragón (Zaragoza).
 
-El visón europeo es un carnívoro semiacuático, caracterizado físicamente por su pelaje marrón chocolate y una mancha blanca inconfundible en el hocico (tanto en el labio superior como en el inferior). Al habitar exclusivamente en riberas fluviales de aguas limpias y densa cobertura vegetal, su desaparición alerta también sobre la grave degradación que sufren los ríos españoles.
+#### Amenazas y Conservación
 
-La supervivencia a corto plazo del visón europeo depende de un esfuerzo logístico masivo en dos frentes:
+El colapso poblacional del visón europeo en España responde a una combinación de presiones biológicas y ambientales:
 
-1. **Control de la especie invasora:** Campañas intensivas de trampeo y retirada del visón americano en los ríos del norte de España para generar "zonas libres" seguras donde el visón autóctono pueda expandirse sin competencia.
+- **Expansión del [[Visón americano]]** (*Neogale vison*). Es su amenaza principal e inmediata. Escapado de granjas peleteras desde mediados del siglo XX, el visón americano es más grande, desplaza por competencia directa al visón europeo de los mejores tramos fluviales y transmite enfermedades víricas mortales como la enfermedad aleutiana del visón (parvovirus).
 
-2. **Cría en cautividad y sueltas controladas:** Centros de cría especializados de referencia nacional, como la fundación FIEB o el centro de Lleida, logran cada primavera nacimientos viables de nuevas camadas. Estos ejemplares criados bajo supervisión científica son preparados genéticamente para ser **liberados en la naturaleza cada otoño**, reforzando así los últimos núcleos silvestres supervivientes.
+- **Destrucción y fragmentación del hábitat**. La canalización de ríos, la eliminación de bosques de ribera por agricultura intensiva, la construcción de infraestructuras y la contaminación de las aguas reducen los refugios naturales y aislan a los escasos ejemplares supervivientes.
 
-Si quieres observar el aspecto real de esta pequeña y esquiva especie, ver cómo interactúan las crías y entender el funcionamiento de los centros que luchan contra el reloj para evitar su extinción, puedes ver este vídeo sobre su programa de cría:
+- **Mortalidad no natural**. Los atropellos en carreteras cercanas a cauces fluviales representan una causa significativa de muerte para una población tan reducida.
 
-El **visón europeo** (_Mustela lutreola_) es un pequeño mustélido semiacuático considerado el mamífero más amenazado de Europa.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/qTvUuzduOQs?si=5s36U6m2KYDtYLIG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-**Descripción**: tiene un cuerpo ágil de color marrón chocolate uniforme, con una característica marca blanca en el labio superior (que lo distingue del visón americano, que no la tiene y es algo más grande y oscuro). Vive ligado a ambientes acuáticos —ríos, arroyos, lagunas, marismas, canales— desde el nivel del mar hasta los 1.500 m de altitud.
+#### Conservación
 
-**Alimentación**: es un carnívoro oportunista; en España se alimenta principalmente de peces (madrillas, barbos, truchas, foxinos), pequeños mamíferos (ratas, ratones de campo, topillos, musgaños), aves acuáticas, anfibios, reptiles y, en los meses de mayor actividad, cangrejo de río americano.
+España desarrolla una Estrategia Nacional de Conservación coordinada por el Ministerio para la Transición Ecológica (MITECO) junto a proyectos europeos ([[LIFE Lutreola]] Spain y LIFE Kantauribai), centrados en el trampeo intensivo para erradicar al visón americano, la restauración de riberas, el paso de fauna en carreteras y el Programa de Conservación Ex Situ del Visón Europeo (cría en cautividad para mantener una reserva genética y realizar refuerzos poblacionales).
 
-**Distribución histórica y actual**: hasta el siglo XIX ocupaba casi toda Europa. Hoy su área se ha reducido a menos del 10% de la original. Solo quedan tres poblaciones mundiales: una en Rusia (norte y centro de la Rusia europea), otra en el delta del Danubio (Rumanía) y una pequeña población occidental restringida al suroeste de Francia y el norte de España. **Todas** las poblaciones del mundo están en declive.
-
-**Situación en España**: se concentra sobre todo en la vertiente mediterránea del valle del Ebro, con pequeños núcleos en las cuencas cantábricas orientales (País Vasco, La Rioja, Navarra, Aragón). Las estimaciones más recientes apuntan a que no superan los 500 individuos en todo el país.
-
-**Catalogación**: en el Catálogo Español de Especies Amenazadas figura como "en peligro de extinción"; a nivel mundial la UICN lo considera **en peligro crítico**. Es además especie prioritaria en la Directiva Hábitats de la UE.
-
-**Amenaza principal**: la expansión del **visón americano** (_Neovison vison_), una especie exótica invasora escapada de granjas peleteras, que compite directamente con el visón europeo, lo desplaza de su hábitat e incluso —según estudios recientes— puede llegar a matarlo.
-
-**Conservación**: existe una Estrategia Nacional específica y un programa de cría en cautividad (conservación ex situ) coordinado entre el Ministerio y las comunidades autónomas donde vive la especie, junto con el control y erradicación de las poblaciones asilvestradas de visón americano.
-
-Es, junto con la cerceta pardilla y el alcaudón chico, uno de los casos más preocupantes: a diferencia de la jara de Cartagena, aquí no hay signos claros de recuperación, sino una tendencia de declive sostenido tanto en España como en el resto de Europa.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vPhhlVLCjlw?si=jcXBOAiNUnuITQAu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

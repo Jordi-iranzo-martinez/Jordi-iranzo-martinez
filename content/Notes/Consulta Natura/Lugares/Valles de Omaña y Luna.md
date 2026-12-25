@@ -16,7 +16,7 @@ Su situación entre las regiones biogeográficas atlántica (eurosiberiana) y me
 
 Es un corredor ecológico vital y límite meridional para especies cantábricas amenazadas como el oso pardo, el urogallo cantábrico, el lobo ibérico, la nutria y el desmán ibérico (_Galemys pyrenaicus_).
 
-*[[Oso pardo ibérico]], [[Urogallo cantábrico]], [[Lobo ibérico]], [[Nutria]], [[Desmán ibérico]]*
+*[[Oso pardo cantábrico]], [[Urogallo cantábrico]], [[Lobo ibérico]], [[Nutria]], [[Desmán ibérico]]*
 
 El valle del río Luna alberga yacimientos paleontológicos de relevancia internacional, como los trilobites del Paleozoico en Los Barrios de Luna y la discordancia angular entre el Precámbrico y el Cámbrico en Irede y Portilla de Luna.
 
