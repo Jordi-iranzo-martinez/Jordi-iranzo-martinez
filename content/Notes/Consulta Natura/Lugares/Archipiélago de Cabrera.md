@@ -18,9 +18,9 @@ Declarado Parque Nacional el 29 de abril de 1991 con algo más de 10.000 hectár
 
 El medio marino representa más del 98 % de la superficie total del parque y alberga uno de los fondos mejor conservados del litoral mediterráneo gracias a la oligotrofia (baja concentración de nutrientes) y extraordinaria transparencia de sus aguas.
 
-- **[[Praderas de Posidonia oceanica]]** (0 – 45 m): Planta marina endémica del Mediterráneo que forma bosques sumergidos hasta su límite máximo de profundidad conocida (45 m). Oxigena el agua, fija carbono azul, frena la erosión costera y sirve de guardería para alevines y moluscos como la [[Nacra común]] (*Pinna nobilis*).
+- **[[Praderas de Posidonia oceanica]]** (0 – 45 m): Planta marina endémica del Mediterráneo que forma bosques sumergidos hasta su límite máximo de profundidad conocida (45 m). Oxigena el agua, fija carbono azul, frena la erosión costera y sirve de guardería para alevines y moluscos como la [[Nacra]] (*Pinna nobilis*).
 
-- **[[Fondos de maërl]] y [[Coralígeno]]**	(40 – 100 m): Comunidades estructuradas por algas rojas calcáreas de crecimiento muy lento que generan refugios tridimensionales de altísima biodiversidad para esponjas, gorgonias, briozoos y crustáceos.
+- **[[Web/content/Notes/Consulta Natura/Vida/Fondos de maërl]] y [[Coralígeno]]**	(40 – 100 m): Comunidades estructuradas por algas rojas calcáreas de crecimiento muy lento que generan refugios tridimensionales de altísima biodiversidad para esponjas, gorgonias, briozoos y crustáceos.
 
 - **Fosas, cañones y escarpes profundos** (Más de 100 m): Incorporados tras la ampliación de 2019; incluyen zonas de afloramiento de nutrientes frente al talud continental que atraen especies pelágicas y oceánicas.
 

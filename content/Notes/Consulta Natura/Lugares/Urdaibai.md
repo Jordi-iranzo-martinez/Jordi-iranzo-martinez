@@ -31,7 +31,7 @@ La legislación protectora organiza el espacio en cuatro grandes sistemas ecoló
 
 Urdaibai integra 86 tipos de hábitats y alberga más de 800 especies de flora y 700 de fauna, destacando por su papel estratégico en el corredor migratorio del Atlántico oriental:
 
-- Santuario ornitológico. Sus marismas funcionan como estación de descanso, invernada y cría para cerca de 250–300 especies de aves a lo largo del año. Sobresalen la [[Espátula común]] (*Platalea leucorodia*), el [[Águila pescadora]] (*Pandion haliaetus*, objeto de un exitoso proyecto de reintroducción), la [[garza real]], el [[avetoro]], el [[Carricerín cejudo]] y numerosas limícolas ([[Correlimos]], [[zarapitos]], [[Archibebes]]). En los acantilados costeros e islas crían el [[cormorán moñudo]] y el [[Paíño europeo]].
+- Santuario ornitológico. Sus marismas funcionan como estación de descanso, invernada y cría para cerca de 250–300 especies de aves a lo largo del año. Sobresalen la [[Espátula]] (*Platalea leucorodia*), el [[Águila pescadora]] (*Pandion haliaetus*, objeto de un exitoso proyecto de reintroducción), la [[garza real]], el [[avetoro]], el [[Carricerín cejudo]] y numerosas limícolas ([[Correlimos]], [[zarapitos]], [[Archibebes]]). En los acantilados costeros e islas crían el [[cormorán moñudo]] y el [[Paíño europeo]].
 
 - **Fauna forestal y fluvial**. En los bosques y ríos habita el amenazado [[visón europeo]] (*Mustela lutreola*), junto la [[Nutria]], el [[Gato montés]], el [[Corzo]], el [[Jabalí]] y murciélagos cavernícolas en las cavidades kársticas. Entre los anfibios y reptiles destacan la [[Rana patilarga]] y la [[Culebra de Esculapio]].
 

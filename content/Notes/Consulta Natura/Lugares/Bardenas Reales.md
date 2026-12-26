@@ -38,7 +38,7 @@ Aunque a primera vista parece un territorio desnudo, la flora de las Bardenas su
 
 La combinación de cortados rocosos, estepas abiertas y balsas de agua convierte a las Bardenas Reales en un enclave ornitológico de primer orden europeo (declarado Zona de Especial Protección para las Aves - ZEPA), con más de un centenar de especies de aves catalogadas:
 
-- Aves esteparias amenazadas. Sus llanuras abiertas son refugio vital para aves en declive en toda Europa como la [[Ganga ibérica]] (*Pterocles alchata*), la [[Ganga ortega]] (Pterocles orientalis), el [[Sisón común]], el [[Alcaraván común]], la [[alondra ricotí]] y ejemplares ocasionales de [[Avutarda euroasiática]] (*Otis tarda*).
+- Aves esteparias amenazadas. Sus llanuras abiertas son refugio vital para aves en declive en toda Europa como la [[Ganga ibérica]] (*Pterocles alchata*), la [[Ganga ortega]] (Pterocles orientalis), el [[Sisón común]], el [[Alcaraván común]], la [[alondra ricotí]] y ejemplares ocasionales de [[Avutarda]] (*Otis tarda*).
 
 - **Aves rapaces de cortado**. Se han registrado 24 especies de rapaces. En los cantiles nidifican importantes poblaciones de [[Buitre leonado]], [[Alimoche]] (especie migratoria amenazada), [[Águila real]], [[halcón peregrino]] y [[Búho real]].
 

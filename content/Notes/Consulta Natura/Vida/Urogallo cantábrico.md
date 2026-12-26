@@ -46,7 +46,7 @@ El acusado declive poblacional registrado en las últimas décadas responde a un
 
 - **Cambio climático y baja productividad reproductora**. El aumento de las temperaturas primaverales, las primaveras lluviosas y frías durante la eclosión de los pollos (que mueren por hipotermia) y el desfase fenológico entre el nacimiento de los pollos y el pico de abundancia de insectos en los arandaneros reducen drásticamente el éxito reproductor anual.
 
-- **Depredación y cuello de botella genético**. En poblaciones tan pequeñas y aisladas, la presión de depredadores generalistas ([[marta]], [[Zorro rojo]], [[jabalí]], [[Azor común]]) sobre puestas y pollos, junto con la pérdida de variabilidad genética por consanguinidad, compromete la viabilidad demográfica a corto plazo.
+- **Depredación y cuello de botella genético**. En poblaciones tan pequeñas y aisladas, la presión de depredadores generalistas ([[marta]], [[Zorro]], [[jabalí]], [[Azor]]) sobre puestas y pollos, junto con la pérdida de variabilidad genética por consanguinidad, compromete la viabilidad demográfica a corto plazo.
 
 #### Conservación
 

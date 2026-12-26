@@ -5,7 +5,7 @@ Hope! Estamos a tiempo (2025) es una serie documental de seis episodios creada y
 
 #### En qué consiste
 
-Inspirada en el plan global Project Drawdown, la serie se aleja del catastrofismo para mostrar más de 40 iniciativas regenerativas que ya funcionan hoy en día.
+Inspirada en el plan global [Project Drawdown](https://drawdown.org/), la serie se aleja del catastrofismo para mostrar más de 40 iniciativas regenerativas que ya funcionan hoy en día.
 
 Cuenta con la intervención de 11 referentes internacionales, entre ellos el actor Gael García Bernal, la etóloga Jane Goodall, el escritor ambiental Paul Hawken y el científico español Fernando Valladares.
 

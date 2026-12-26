@@ -13,7 +13,7 @@ Nacida a finales de la década de 1990 en paralelo a la consolidación del prime
 
 La actividad de la Fundación Biodiversidad se organiza en cinco grandes áreas operativas que conectan la conservación ecológica con el empleo y la innovación:
 
-- **Proyectos Europeos LIFE y Especies en Situación Crítica**: Coordina y ejecuta directamente grandes consorcios europeos para salvar fauna y flora al borde de la extinción, destacando [[LIFE Cerceta Pardilla]] (*Marmaronetta angustirostris*), [[LIFE Intemares]] (gestión integrada e innovadora de la Red Natura 2000 marina en España) y programas de rescate de la [[nacra común]], el [[visón europeo]], el [[urogallo cantábrico]] y el [[alcaudón chico]].
+- **Proyectos Europeos LIFE y Especies en Situación Crítica**: Coordina y ejecuta directamente grandes consorcios europeos para salvar fauna y flora al borde de la extinción, destacando [[LIFE Cerceta Pardilla]] (*Marmaronetta angustirostris*), [[LIFE Intemares]] (gestión integrada e innovadora de la Red Natura 2000 marina en España) y programas de rescate de la [[Nacra]], el [[visón europeo]], el [[urogallo cantábrico]] y el [[alcaudón chico]].
 
 - **Programa Empleaverde+**: Iniciativa cofinanciada por el [Fondo Social Europeo](https://european-social-fund-plus.ec.europa.eu/es/que-es-el-fse) Plus (FSE+) destinada a impulsar la transición ecológica justa mediante formación gratuita, capacitación profesional, asesoramiento y apoyo al emprendimiento verde y azul para personas desempleadas y trabajadores.
 

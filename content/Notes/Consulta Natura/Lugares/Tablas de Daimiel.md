@@ -28,7 +28,7 @@ La alternancia de aguas dulces y salobres, junto a las fluctuaciones estacionale
 
 - Paraíso ornitológico. Alberga más de 250 especies de aves a lo largo del año. Destacan las anátidas como el [[pato colorado]] (símbolo del parque), el [[Ánade real]], el [[porrón europeo]], el [[Pato cuchara]] y el [[Ánsar común]] en invierno. Entre las ardeidas sobresalen la [[Garza imperial]], la [[garza real]], el [[Martinete común]], la [[Garceta común]] y el esquivo [[avetoro]], además de rapaces ligadas al carrizal como el [[aguilucho lagunero]].
 
-- **Fauna acuática y terrestre**. En sus aguas y riberas habitan la [[Nutria]], el [[Galápago europeo]], el [[Galápago leproso]], la [[Rata de agua]] y anfibios como el [[gallipato]] y la [[Ranita de San Antonio]], junto a mamíferos terrestres en los bordes como el [[Zorro rojo]], el [[Tejón]] o el [[Jabalí]].
+- **Fauna acuática y terrestre**. En sus aguas y riberas habitan la [[Nutria]], el [[Galápago europeo]], el [[Galápago leproso]], la [[Rata de agua]] y anfibios como el [[gallipato]] y la [[Ranita de San Antonio]], junto a mamíferos terrestres en los bordes como el [[Zorro]], el [[Tejón]] o el [[Jabalí]].
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bWW1QXyVdAA?si=sHmMcomYf5l3ceiA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -1,5 +1,11 @@
+---
+tags:
+  - ACABAR
+---
 
 Tesoro del sur (2007) es una miniserie documental de naturaleza española dirigida, escrita y presentada por el naturalista Luis Miguel Domínguez (240 minutos de duración total), que retrata los principales ecosistemas, espacios naturales protegidos y especies emblemáticas del sur de la península ibérica.
+
+
 
 #### Sinopsis y trasfondo ambiental
 
@@ -14,3 +20,35 @@ Pone en valor el papel de los aprovechamientos tradicionales sostenibles y la re
 Creada en 2007 por el naturalista, cineasta y divulgador ambiental Luis Miguel Domínguez, destaca por combinar rigor etológico con un mensaje directo de sensibilización ecológica dirigido a todos los públicos.
 
 Su ficha técnica completa puede consultarse en portales cinematográficos como FilmAffinity y sus capítulos se emiten periódicamente en canales temáticos de naturaleza y plataformas bajo demanda.
+
+### Referencias
+
+##### Especies destacadas
+
+- **Mamíferos terrestres.** [[Lince ibérico]] (_Lynx pardinus_, con especial protagonismo en [[Sierra de Andújar]]), [[ciervo]] común, [[gamo]], [[jabalí]], [[zorro]] rojo, [[gato montés]], [[conejo]] de monte, [[liebre ibérica]] y [[meloncillo]].
+
+- **Aves rapaces y carroñeras.** [[Águila imperial ibérica]], [[águila real]], [[buitre leonado]], [[buitre negro]], [[búho real]], [[cárabo]] y [[cernícalo vulgar]].
+
+- **Aves acuáticas, forestales y esteparias.** [[Cigüeña negra]], [[garza imperial]], [[chorlitejo patinegro]], [[paloma torcaz]], [[tórtola europea]], [[abubilla]], [[abejaruco]], [[perdiz roja]], [[arrendajo]] y [[rabilargo]].
+
+- **Reptiles y anfibios.** [[Galápago leproso]] y [[galápago europeo]] (en los remansos fluviales), [[lagarto ocelado]], [[culebra bastarda]], [[culebra de escalera]], [[sapo partero bético]], [[sapo corredor]] y [[salamandra común]].
+
+- **Peces e invertebrados de río.** Bogardilla (_Squalius palaciosi_), cachuelo, calandino y náyades (almejas de agua dulce autóctonas, bioindicadoras de la pureza de los ríos de Sierra Morena).
+
+- **Insectos y arácnidos.** [[Mantis religiosa]], [[escarabajo ciervo volante]], mariposas mediterráneas (como la cuatro colas o _Charaxes jasius_), libélulas, abejas y arañas lobo.
+
+- **Flora del monte mediterráneo.** [[Encina]], [[alcornoque]], [[quejigo]], [[acebuche]], [[madroño]], [[lentisco]], [[jara pringosa]], [[romero]], [[tomillo]], [[coscoja]] y vegetación de ribera como [[adelfa|adelfas]], [[fresno|fresnos]] y sauces.
+
+##### Lugares
+
+- **[[Sierra Morena]]** (el corazón del monte mediterráneo). Parque Natural de la [[Sierra de Andújar]] (Jaén), [[Sierra de Cardeña y Montoro]] (Córdoba), [[Sierra Norte de Sevilla]] y [[Sierra de Aracena]] y [[Picos de Aroche]] (Huelva), escenarios clave para el [[lince ibérico]], las [[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Dehesa|dehesas]] y los bosques de encinas y alcornoques.
+
+- **Sierras Béticas** y alta montaña. Parque Natural de las [[Sierra de Cazorla]], Segura y Las Villas (Jaén), [[Sierra de Grazalema]] (Cádiz y Málaga) y las estribaciones de [[Sierra Nevada]] (Granada y Almería), donde destacan los pinares, pinsapares y las cumbres nevadas en invierno.
+
+- Grandes bosques atlánticos y alcornocales. Parque Natural de [[Los Alcornocales]] (Cádiz y Málaga), uno de los mayores bosques de alcornoques del mundo, caracterizado por sus húmedos valles o «canutos» llenos de helechos y vegetación relíctica.
+
+- **Humedales y marismas**. Parque Nacional y Natural de [[Doñana]] (Huelva, Sevilla y Cádiz) y las [[Marismas del Odiel]] (Huelva), fundamentales para las aves acuáticas y migratorias.
+
+- **Zonas áridas y subdesérticas**. Parque Natural de [[Cabo de Gata-Níjar]] y el [[Desierto de Tabernas]] (Almería), que ilustran cómo la vida y la flora mediterránea sobreviven al límite bajo el calor extremo del verano.
+
+- **Cursos fluviales y riberas**. Los valles y riberas de los ríos [[Guadalquivir]], Jándula, Yeguas y Guadiaro, hábitat de nutrias, galápagos, cigüeñas negras y peces autóctonos.

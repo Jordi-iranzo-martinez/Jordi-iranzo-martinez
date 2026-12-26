@@ -1,6 +1,7 @@
 
 Iberia, naturaleza infinita (2023) es un largometraje documental de naturaleza español dirigido, escrito y producido por el biólogo y cineasta Arturo Menor (Acajú Comunicación Ambiental), que retrata los ecosistemas y la fauna emblemática de la península ibérica a través del viaje épico de supervivencia de un [[águila real]] (*Aquila chrysaetos*).
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/N6JGyVjuYzE?si=5vCx1_CgWQX92IGn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Sinopsis y trasfondo ambiental
 
@@ -15,3 +16,26 @@ Además de exhibir la riqueza natural del país, la película refleja los peligr
 Estrenada en cines con notable respaldo educativo y divulgativo, fue nominada al Premio Goya (2024) a la Mejor Película Documental y galardonada con el Premio Carmen del cine andaluz al Mejor Largometraje Documental, además de múltiples premios internacionales de cine científico y ambiental.
 
 El documental (100 minutos, apto para todos los públicos) está disponible en plataformas bajo demanda como Movistar Plus+ y Filmin, y se emite periódicamente en RTVE Play.
+
+#### Referencias
+##### Especies
+
+- **Aves**: [[Águila real]], [[Quebrantahuesos]], [[Urogallo cantábrico]], [[Sisón común]], [[Avutarda]], [[Buitre leonado]], [[Buitre negro]], [[Alimoche]], [[Águila imperial ibérica]], [[Flamenco común]], [[Cigüeña blanca]]
+
+- **Mamíferos**: [[Oso pardo]], [[Visón europeo]], [[Lince ibérico]], [[Lobo ibérico]], [[Ciervo]], [[Cabra montés]], [[Rebeco]], [[Jabalí]], [[Zorro]], [[Nutria]], [[Conejo]]
+
+- **Reptiles y anfibios**: [[Lagarto ocelado]], [[Culebra de escalera]], [[Galápago europeo]], [[Tritón jaspeado]], [[Rana común]]
+
+- **Invertebrados**: [[Mariposa isabelina]], [[Escarabajo ciervo volante]], [[Libélula]]
+
+- **Flora y ecosistemas**: [[Haya]], [[Roble]], [[Encina]], [[Alcornoque]], [[Pino negro]], [[Pino piñonero]], [[Sabina]], [[Brezo]]
+
+##### Lugares
+
+- **Cordillera Cantábrica y Norte**: [[Picos de Europa]], [[Ruta del Cares]], [[Valles Pasiegos]], [[Montaña Palentina]], [[Somiedo]], [[Fuentes del Narcea]], [[Izki]]
+
+- **Pirineos y Valle del Ebro**: Parque Nacional de [[Ordesa y Monte Perdido]], [[Ibón de Piedrafita]], [[Pirineo leridano]], [[Aguarales de Valpalmas]], [[Bardenas Reales]]
+
+- **Meseta Central y Montes de Toledo**: Parque Nacional de [[Cabañeros]], [[Tablas de Daimiel]], [[Lagunas de Ruidera]], [[Sierra de Guadarrama]], [[Sierra de Gredos]], [[Monfragüe]]
+
+- **Andalucía y Sierras Béticas**: Parque Natural [[Sierra de Cardeña y Montoro]], Parque Natural de las [[Sierras Subbéticas]], [[Los Pedroches]], [[Sierra Morena]], [[Doñana]], [[Laguna de Fuente de Piedra]], Parque de [[Porzuna]]

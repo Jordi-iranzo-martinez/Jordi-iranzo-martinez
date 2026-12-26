@@ -33,9 +33,17 @@ Ecosia monetizes search traffic through advertising—similar to mainstream engi
 
 #### Reforestation and Ecosystem Projects
 
-Ecosia’s reported scale has passed 260 million trees planted and over €107 million directed to climate projects across 70+ active initiatives in 35+ countries.
+Ecosia’s reported scale has passed 260 million trees planted and over €107 million directed to [climate projects](https://blog.ecosia.org/climate-projects/) across 70+ active [initiatives](https://blog.ecosia.org/tag/where-does-ecosia-plant-trees/) in 35+ countries.
 
-Projects emphasize native species (900+ species cited), agroforestry, wildlife corridors (such as primate habitats), firebreaks, and community livelihoods rather than pure timber monocultures.
+- **Africa**: [[Burkina Faso]], [[Cameroon]], [[Côte d'Ivoire]], [[Ethiopia]], [[Ghana]], [[Kenya]], [[Madagascar]], [[Malawi]], [[Mali]], [[Morocco]], [[Nigeria]], [[Rwanda]], [[Senegal]], [[Sudan]], [[Tanzania]], [[Togo]], and [[Uganda]].
+
+- **Americas**: [[Argentina]], [[Bolivia]], [[Brazil]], [[Canada]], [[Colombia]], [[Haiti]], [[Mexico]], [[Nicaragua]], [[Peru]], and [[United States of America]].
+
+- **Asia** & **Oceania**: [[Australia]], [[India]], [[Indonesia]], [[Philippines]], and [[Vietnam]].
+
+- **Europe**: [[France]], [[Germany]], [[Italy]], [[Netherlands]], [[Portugal]], [[Romania]], [[Spain]], and [[United Kingdom]].
+
+[Projects](https://blog.ecosia.org/tag/where-does-ecosia-plant-trees/) emphasize native species (900+ species cited), agroforestry, wildlife corridors (such as primate habitats), firebreaks, and community livelihoods rather than pure timber monocultures.
 
 Works with local implementing groups and monitors survival using field visits, satellite imagery, and reporting tools.
 

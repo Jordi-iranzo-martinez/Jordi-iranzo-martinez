@@ -1,7 +1,6 @@
 ---
 tags:
-  - Just_One_Planet
-  - Consulta_Natura
+  - ACABAR
 direction: José Antonio Vallejo
 year: "2017"
 ---

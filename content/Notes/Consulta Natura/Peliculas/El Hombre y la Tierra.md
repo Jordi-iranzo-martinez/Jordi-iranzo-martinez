@@ -2,7 +2,7 @@
 tags:
   - Consulta_Natura
 ---
-El Hombre y la Tierra (emitida entre 1974 y 1981 en Televisión Española) es la serie documental de naturaleza más influyente de la historia de España, dirigida y presentada por el naturalista [[Web/content/Notes/Just One Humankind/Félix Rodríguez de la Fuente]], que transformó la conciencia ecológica del país y impulsó la protección legal de su fauna y espacios naturales.
+El Hombre y la Tierra (emitida entre 1974 y 1981 en Televisión Española) es la serie documental de naturaleza más influyente de la historia de España, dirigida y presentada por el naturalista [[Félix Rodríguez de la Fuente]], que transformó la conciencia ecológica del país y impulsó la protección legal de su fauna y espacios naturales.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GiaQu0eOjKU?si=bJUvw_-zpiaflos5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -21,6 +21,17 @@ Emitida en decenas de países y vista por cientos de millones de espectadores, o
 
 Todos los episodios restaurados de la serie están disponibles de forma gratuita y permanente en el archivo histórico de RTVE Play (El Hombre y la Tierra).
 
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=_f3xi-VfC0MCISMm&amp;list=PLNBgLeqw6lxcM6pTrD9NXUTxwPElhzaRC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-(lita de reproducción)
+(lista de reproducción)
+
+### Epecies representada
+
+- **Carnívoros emblemáticos**. El [[lobo ibérico]] fue el gran protagonista absoluto de la serie (con episodios míticos como El lobo o El hombre y el lobo, filmados en gran parte con ejemplares troquelados como Sibila o Rúkar), seguido del [[lince ibérico]], el [[Oso pardo]], el [[zorro]] (Operación zorro), el [[tejón]], la [[gineta]], el [[gato montés]], el [[Turón]], el [[armiño]] y la [[nutria]].
+
+- **Grandes rapaces y carroñeras**. El [[águila real]] (cuya caza sobre cabras monteses y zorros dio la vuelta al mundo), el [[águila imperial ibérica]], el [[águila perdicera]], el [[águila culebrera]], el [[azor]] (El proyectil viviente), el [[halcón peregrino]], el [[búho real]], el [[buitre leonado]], el [[buitre negro]], el [[quebrantahuesos]] y el [[alimoche]].
+
+- **Herbívoros y ungulados**. La [[cabra montés]], el [[ciervo]], el [[gamo]], el [[corzo]], el [[rebeco]] (sarrio) y el [[jabalí]].
+
+- **Aves forestales, acuáticas y esteparias**. El [[urogallo cantábrico]], la [[avutarda]], la [[cigüeña blanca]] y [[cigüeña negra]], el [[flamenco]], la [[espátula]], el [[martín pescador]], el [[mirlo acuático]], el [[Abejaruco]], la [[Web/content/Notes/Consulta Natura/abubilla]] y los pájaros carpinteros.
+
+- **Pequeños mamíferos y reptiles**. El [[desmán de los Pirineos]], el [[lirón careto]], la [[ardilla roja]], el [[conejo]], el [[lagarto ocelado]] y la [[víbora hocicuda]].

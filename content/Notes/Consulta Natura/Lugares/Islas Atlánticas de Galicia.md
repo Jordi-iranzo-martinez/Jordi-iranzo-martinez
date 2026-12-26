@@ -28,7 +28,7 @@ Aunque pertenecen a la región eurosiberiana, las islas reciben menos precipitac
 
 Declarado Parque Nacional en julio de 2002, su mayor riqueza reside bajo el agua, ya que el 86 % de su territorio es marino.
 
-- **Fondos marinos y algas**. Los fondos rocosos albergan densos bosques de algas pardas (laminarias), mientras que en las zonas arenosas destacan los [[Fondos de maërl]] (algas calcáreas). En estas aguas habitan el [[pulpo]], el [[Centollo]], la [[Nécora]], el [[Caballito de mar]], anémonas, corales y cetáceos como el [[Delfín mular]].
+- **Fondos marinos y algas**. Los fondos rocosos albergan densos bosques de algas pardas (laminarias), mientras que en las zonas arenosas destacan los [[Web/content/Notes/Consulta Natura/Vida/Fondos de maërl]] (algas calcáreas). En estas aguas habitan el [[pulpo]], el [[Centollo]], la [[Nécora]], el [[Caballito de mar]], anémonas, corales y cetáceos como el [[Delfín mular]].
 
 - **Aves marinas**. Los acantilados acogen algunas de las colonias de cría más importantes de Europa, destacando la [[gaviota patiamarilla]] (con más de 16.500 parejas reproductoras) y el [[cormorán moñudo]]. También es zona de paso para [[Alcas]], [[Araos]] y [[Pardelas]].
 

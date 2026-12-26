@@ -19,7 +19,7 @@ El centro organiza sus grupos de investigación en tres grandes departamentos ci
 
 - **Biodiversidad y Conservación** (Ecología Terrestre, Ecología Evolutiva y Demografía Animal, Biología de la Conservación): Evolución y conservación de vertebrados e invertebrados insulares endémicos (pardela balear, lagartija balear, ferret), impacto de especies exóticas invasoras, redes de polinización planta-animal y ecología de poblaciones.
 
-- **Cambio Global y Ecosistemas Costeros** (Oceanografía Biológica, Ecología de Macrófitos Marinos, Ecología de Peces y Pesquerías, Ecología Microbiana): Praderas de fanerógamas marinas (*Posidonia oceanica*) y carbono azul, mortalidad masiva de la [[nacra común]] (*Pinna nobilis*), evaluación de reservas marinas, pesca sostenible y efectos de las olas de calor marinas.
+- **Cambio Global y Ecosistemas Costeros** (Oceanografía Biológica, Ecología de Macrófitos Marinos, Ecología de Peces y Pesquerías, Ecología Microbiana): Praderas de fanerógamas marinas (*Posidonia oceanica*) y carbono azul, mortalidad masiva de la [[Nacra]] (*Pinna nobilis*), evaluación de reservas marinas, pesca sostenible y efectos de las olas de calor marinas.
 
 - **Oceanografía Física e Interdisciplinar** (Oceanografía Física, Dinámica Litoral y Costera, Física Interdisciplinar y Sistemas Complejos).: Circulación oceánica en el Mediterráneo occidental, subida del nivel del mar, erosión y morfodinámica de playas, fenómenos extremos (rissagas o meteotsunamis) y modelización matemática de ecosistemas.
 
@@ -32,7 +32,7 @@ El IMEDEA ha protagonizado descubrimientos y avances técnicos de gran impacto i
 
 - **Salvamento de la [[pardela balear]]** (*Puffinus mauretanicus*). Lidera desde hace décadas el seguimiento demográfico y por geolocalización de esta ave marina endémica en peligro crítico, identificando las capturas accidentales en artes de pesca (palangre) y la depredación por mamíferos introducidos como sus principales causas de declive.
 
-- **Crisis de la [[nacra común]]** (*Pinna nobilis*) y sanidad marina. Participó desde 2016 en el diagnóstico y seguimiento del episodio de mortalidad masiva provocado por el parásito Haplosporidium pinnae, desarrollando protocolos de detección temprana y conservación en lagunas y bahías refugio.
+- **Crisis de la [[Nacra]]** (*Pinna nobilis*) y sanidad marina. Participó desde 2016 en el diagnóstico y seguimiento del episodio de mortalidad masiva provocado por el parásito Haplosporidium pinnae, desarrollando protocolos de detección temprana y conservación en lagunas y bahías refugio.
 
 - **Efectividad de las Áreas Marinas Protegidas**. Sus estudios de seguimiento submarino en el Parque Nacional del Archipiélago de Cabrera y en las reservas marinas de Baleares han demostrado científicamente el "efecto reserva" (aumento de biomasa y talla de depredadores clave como meros y dentones y exportación de larvas a caladeros adyacentes).
 
