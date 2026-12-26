@@ -1,8 +1,4 @@
----
-tags:
-  - Just_One_Planet
----
-Sylvia Alice Earle (born August 30, 1935, in Gibbstown, New Jersey) is an American marine biologist, oceanographer, explorer, author, and lecturer widely known as "Her Deepness". 
+Sylvia Alice Earle (born August 30, 1935, in [Gibbstown](https://www.google.com/maps/place/Gibbstown,+Municipio+de+Greenwich,+Nueva+Jersey+08027,+EE.+UU./@39.8241231,-75.3197515,13z/data=!3m1!4b1!4m6!3m5!1s0x89c6dcee337db961:0xbe7046977104868a!8m2!3d39.8251131!4d-75.2835191!16zL20vMHhtd2o?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), New Jersey) is an American marine biologist, oceanographer, explorer, author, and lecturer widely known as "Her Deepness". 
 
 A National Geographic Explorer at Large and founder of [[Mission Blue]], she has led more than 100 marine expeditions, logged over 7,000 hours underwater, and become one of the world’s foremost advocates for global ocean protection.
 

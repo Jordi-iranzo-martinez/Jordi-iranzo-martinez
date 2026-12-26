@@ -2,7 +2,7 @@
 year: "1922"
 ---
 
-[BirdLife International](https://www.birdlife.org/) is the world’s largest global partnership of conservation organizations, headquartered in Cambridge, United Kingdom, dedicated to conserving birds, their habitats, and global biodiversity. Operating through more than 120 national partner organizations across all continents, it serves as the official scientific authority on birds for the IUCN Red
+[BirdLife International](https://www.birdlife.org/) is the world’s largest global partnership of conservation organizations, headquartered in [Cambridge](https://www.google.com/maps/place/Cambridge,+Reino+Unido/@52.1989186,0.0375874,12z/data=!3m1!4b1!4m6!3m5!1s0x47d85d89f32a012d:0x63a320e1a35e3d21!8m2!3d52.1950788!4d0.1312729!16zL20vMDk3OHI?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), United Kingdom, dedicated to conserving birds, their habitats, and global biodiversity. Operating through more than 120 national partner organizations across all continents, it serves as the official scientific authority on birds for the IUCN Red
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/OzvashiOwzY?si=R25AODabhpxkE--U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### History and Evolution
 

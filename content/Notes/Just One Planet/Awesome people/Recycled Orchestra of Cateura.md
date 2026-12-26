@@ -2,7 +2,7 @@
 title: Favio Chávez & The Recycled Orchestra of Cateura
 subtitle: From waste to music
 ---
-The [Recycled Orchestra of Cateura](https://www.recycledorchestracateura.com/) (*Orquesta de Instrumentos Reciclados de Cateura*) is a Paraguayan youth orchestra composed of children and adolescents from Bañado Sur, a low-income community built around the Cateura landfill in Asunción. 
+The [Recycled Orchestra of Cateura](https://www.recycledorchestracateura.com/) (*Orquesta de Instrumentos Reciclados de Cateura*) is a Paraguayan youth orchestra composed of children and adolescents from Bañado Sur, a low-income community built around the [Cateura landfill](https://www.google.com/maps/place/Vertedero+Cateura/@-25.3310781,-57.6490955,17z/data=!3m1!4b1!4m6!3m5!1s0x945d07f61db7ded7:0x6af504527cc782c!8m2!3d-25.331083!4d-57.6465206!16s%2Fg%2F11pzyf7tdz?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) in Asunción. 
 
 Directed by environmental technician and musician Favio Chávez, the ensemble performs classical, folk, pop, and rock music on instruments handcrafted from salvaged garbage—embodying their famous motto: "The world sends us their garbage, we give them back music".
 
@@ -10,7 +10,7 @@ Directed by environmental technician and musician Favio Chávez, the ensemble pe
 
 #### Origins and Founding Story
 
-Favio Chávez, an environmental engineer and trained music teacher, arrived at the Cateura landfill to lead a solid-waste recycling project alongside local waste pickers (*gancheros*) in 2006, who sort through roughly 1,500 tons of Asunción's daily refuse to survive.
+Favio Chávez, an environmental engineer and trained music teacher, arrived at the [Cateura landfill](https://www.google.com/maps/place/Vertedero+Cateura/@-25.3310781,-57.6490955,17z/data=!3m1!4b1!4m6!3m5!1s0x945d07f61db7ded7:0x6af504527cc782c!8m2!3d-25.331083!4d-57.6465206!16s%2Fg%2F11pzyf7tdz?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) to lead a solid-waste recycling project alongside local waste pickers (*gancheros*) in 2006, who sort through roughly 1,500 tons of Asunción's daily refuse to survive.
 
 Seeing children at risk of child labor, school dropout, and gang involvement, Chávez began offering free music lessons using a few borrowed instruments. As demand quickly outstripped supply—and with a standard violin costing far more than a local family's home—buying conventional instruments was impossible.
 
@@ -20,7 +20,7 @@ Chávez teamed up with Nicolás "Colá" Gómez, a local trash picker and carpent
 
 #### How the Instruments Are Built
 
-Every instrument in the Recycled Orchestra of Cateura replicates standard acoustic engineering using discarded materials salvaged directly from the landfill:
+Every instrument in the [Recycled Orchestra of Cateura](https://www.recycledorchestracateura.com/) replicates standard acoustic engineering using discarded materials salvaged directly from the landfill:
 
 - **Strings** (Violins, Violas, Cellos, Double Basses): Paint cans, metal baking pans, large oil drums, pallet wood, and bent forks or spoons. Cans and oil drums serve as hollow resonating bodies, paired with carved wooden necks and repurposed cutlery as tailpieces.
 

@@ -3,11 +3,11 @@ tags:
   - Just_One_Planet
 ---
 
-Allan Savory (born September 15, 1935, in Bulawayo, Zimbabwe) is a Zimbabwean ecologist, livestock farmer, and co-founder of the Savory Institute, best known as the creator of Holistic Management, a land management framework designed to reverse desertification and restore degraded grasslands through planned livestock grazing.
+Allan Savory (born September 15, 1935, in [Bulawayo](https://www.google.com/maps/place/Bulawayo,+Zimbabue/@-20.1312463,28.430316,11z/data=!3m1!4b1!4m6!3m5!1s0x1eb553f3a8738f73:0x1d2d555c3f07ed7e!8m2!3d-20.1457125!4d28.5873388!16zL20vMDF6c2Z4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Zimbabwe) is a Zimbabwean ecologist, livestock farmer, and co-founder of the [Savory Institute](https://savory.global/), best known as the creator of Holistic Management, a land management framework designed to reverse desertification and restore degraded grasslands through planned livestock grazing.
 
 #### Biography and Origin of His Theory
 
-Educated in zoology and botany at the University of Natal in South Africa, Savory began his career in the 1950s as a wildlife biologist and game ranger in Northern Rhodesia (now Zambia) and Southern Rhodesia (now Zimbabwe).
+Educated in zoology and botany at the [University of Natal](https://ukzn.ac.za/) in South Africa, Savory began his career in the 1950s as a wildlife biologist and game ranger in Northern Rhodesia (now [[Zambia]]) and Southern Rhodesia (now [[Zimbabwe]]).
 
 While working to protect national parks, Savory observed severe land degradation and mistakenly concluded that an overpopulation of elephants was destroying the habitat. He recommended culling roughly 40,000 elephants. Following the cull, the land deteriorated even faster—an event Savory has publicly called the "saddest and greatest blunder" of his life.
 
@@ -31,13 +31,13 @@ Savory divides environments along a brittleness scale (from non-brittle humid ju
 
 #### Global Impact and Recognition
 
-Savory’s 2013 TED Talk, "How to fight desertification and reverse climate change," garnered millions of views and became a foundational text for the modern regenerative agriculture movement.
+Savory’s 2013 TED Talk, "[How to fight desertification and reverse climate change](https://www.ted.com/talks/allan_savory_how_to_fight_desertification_and_reverse_climate_change?language=es)," garnered millions of views and became a foundational text for the modern regenerative agriculture movement.
 
 <div style="max-width:1024px"><div style="position:relative;height:0;padding-bottom:56.25%"><iframe src="https://embed.ted.com/talks/allan_savory_how_to_fight_desertification_and_reverse_climate_change" width="1024px" height="576px" title="How to fight desertification and reverse climate change" style="position:absolute;left:0;top:0;width:100%;height:100%"  frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen webkitallowfullscreen mozallowfullscreen onload="window.parent.postMessage('iframeLoaded', 'https://embed.ted.com')"></iframe></div></div>
 
 He received the Banksia International Award in 2003 and won the $100,000 Buckminster Fuller Challenge in 2010 for his work combating global desertification.
 
-Through the Savory Institute's global network of regional Hubs—including active regenerative projects across Africa, the Americas, Australia, and Europe (such as Mediterranean silvo-pastoral projects in Spain and Portugal)—his grazing methods are practiced on millions of hectares worldwide.
+Through the [Savory Institute](https://savory.global/)'s global network of regional Hubs—including active regenerative projects across Africa, the Americas, Australia, and Europe (such as Mediterranean silvo-pastoral projects in Spain and Portugal)—his grazing methods are practiced on millions of hectares worldwide.
 
 #### Scientific Controversy and Criticism
 

@@ -4,7 +4,7 @@ subtitle: The leader on preventing food waste
 tags:
   - Just_One_Planet
 ---
-Selina Juul (born March 7, 1980, in Moscow, Soviet Union) is a Russian-Danish environmental activist, graphic designer, and author best known as the founder and Chair of the Board of Denmark’s [Stop Wasting Food movement](https://stopwastingfoodmovement.org/) (*Stop Spild Af Mad*). 
+Selina Juul (born March 7, 1980, in [Moscow](https://www.google.com/maps/place/Mosc%C3%BA,+Rusia/@55.5807298,36.7259376,9z/data=!3m1!4b1!4m6!3m5!1s0x46b54afc73d4b0c9:0x3d44d6cc5757cf4c!8m2!3d55.7568721!4d37.6150527!16zL20vMDRzd2Q?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Soviet Union) is a Russian-Danish environmental activist, graphic designer, and author best known as the founder and Chair of the Board of Denmark’s [Stop Wasting Food movement](https://stopwastingfoodmovement.org/) (*Stop Spild Af Mad*). 
 
 Widely credited with helping Denmark cut its national food waste by 25% between 2010 and 2015, she has become one of Europe’s leading voices on consumer-driven food waste prevention and circular food systems.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/KlFNp88T2cA?si=SaV--V0G-3PKbC5o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

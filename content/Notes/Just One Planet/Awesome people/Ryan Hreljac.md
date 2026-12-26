@@ -2,7 +2,7 @@
 title: Ryan Hreljac
 subtitle: Working to bring other clean water since childhood
 ---
-Ryan Hreljac (born May 31, 1991, in Kemptville, Ontario, Canada) is a Canadian clean-water activist, humanitarian, and Executive Director of Ryan's Well Foundation, a non-profit organization he inspired at age six after learning that millions of children in sub-Saharan Africa lacked access to safe drinking water.
+Ryan Hreljac (born May 31, 1991, in [Kemptville](https://www.google.com/maps/place/Kemptville,+Ontario+K0G+1J0,+Canad%C3%A1/@45.0178953,-75.6643023,14z/data=!3m1!4b1!4m6!3m5!1s0x4ccdc0240b1765bf:0xdf21281a3764a026!8m2!3d45.0213835!4d-75.6526932!16zL20vMDRfNXZx?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Ontario, Canada) is a Canadian clean-water activist, humanitarian, and Executive Director of Ryan's Well Foundation, a non-profit organization he inspired at age six after learning that millions of children in sub-Saharan Africa lacked access to safe drinking water.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ssMZyhnqrbI?si=W5oH-KKZemSOEnwh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

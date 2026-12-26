@@ -1,5 +1,5 @@
 
-Lynn Margulis (born Lynn Petra Alexander on March 5, 1938, in Chicago, Illinois; died November 22, 2011, in Amherst, Massachusetts) was an American evolutionary biologist, microbiologist, and author who transformed modern biology by demonstrating that symbiosis—rather than random mutation and competition alone—is a primary driving force in evolution. 
+Lynn Margulis (born Lynn Petra Alexander on March 5, 1938, in [Chicago](https://www.google.com/maps/place/Chicago,+Illinois,+EE.+UU./@41.833751,-88.0615112,10z/data=!3m1!4b1!4m6!3m5!1s0x880e2c3cd0f4cbed:0xafe0a6ad09c0c000!8m2!3d41.88325!4d-87.6323879!16zL20vMDFfZDQ?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Illinois; died November 22, 2011, in Amherst, Massachusetts) was an American evolutionary biologist, microbiologist, and author who transformed modern biology by demonstrating that symbiosis—rather than random mutation and competition alone—is a primary driving force in evolution. 
 
 She is best known for establishing the Serial Endosymbiotic Theory (SET) and co-developing the Gaia hypothesis alongside atmospheric chemist James Lovelock.
 

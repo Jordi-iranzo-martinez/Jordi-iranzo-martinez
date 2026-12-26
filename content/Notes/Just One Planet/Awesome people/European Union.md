@@ -1,5 +1,5 @@
 
-The European Union (EU) is a supranational political and economic union of 27 member states located primarily in Europe, representing roughly 450 million citizens and operating one of the world’s largest single markets. 
+The European Union (EU) is a supranational political and economic union of 27 member states located primarily in [[Europe]], representing roughly 450 million citizens and operating one of the world’s largest single markets. 
 
 Built after [[World War II]] to prevent future European conflicts through economic interdependence, it combines shared institutions, binding supranational law, and intergovernmental cooperation.
 

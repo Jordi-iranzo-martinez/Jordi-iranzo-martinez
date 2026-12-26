@@ -1,5 +1,5 @@
 
-Dame Jane Goodall (born April 3, 1934, in London, England; died October 1, 2025, in Los Angeles, California) was a British ethologist, primatologist, anthropologist, and conservationist whose groundbreaking study of wild chimpanzees in Tanzania transformed humanity’s understanding of animal intelligence and made her one of the world’s most influential environmental advocates.
+Dame Jane Goodall (born April 3, 1934, in [London](https://www.google.com/maps/place/Londres,+Reino+Unido/@51.528607,-0.4312238,10z/data=!3m1!4b1!4m6!3m5!1s0x47d8a00baf21de75:0x52963a5addd52a99!8m2!3d51.5072178!4d-0.1275862!16zL20vMDRqcGw?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), England; died October 1, 2025, in Los Angeles, California) was a British ethologist, primatologist, anthropologist, and conservationist whose groundbreaking study of wild chimpanzees in Tanzania transformed humanity’s understanding of animal intelligence and made her one of the world’s most influential environmental advocates.
 
 #### Early Life and the Gombe Expedition
 

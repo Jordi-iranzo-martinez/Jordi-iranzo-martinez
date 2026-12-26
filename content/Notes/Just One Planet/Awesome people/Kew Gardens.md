@@ -1,7 +1,11 @@
+---
+tags:
+  - World_Heritage
+---
 
-The [Royal Botanic Gardens, Kew](https://www.kew.org/)—widely known as Kew Gardens—is a UNESCO World Heritage Site in southwest London and one of the world’s premier botanical research and conservation institutions. 
+The [Royal Botanic Gardens, Kew](https://www.kew.org/)—widely known as Kew Gardens—is a [[UNESCO]] World Heritage Site in southwest London and one of the world’s premier botanical research and conservation institutions. 
 
-Spanning 326 acres at its main Richmond site (alongside its wild botanic garden at Wakehurst in West Sussex), Kew houses the largest and most diverse botanical and mycological collections on Earth, safeguarding over 8.5 million preserved specimens and tens of thousands of living plant species.
+Spanning 326 acres at its main Richmond site (alongside its wild botanic garden at [Wakehurst](https://www.google.com/maps/place/Real+Jard%C3%ADn+Bot%C3%A1nico+de+Kew/@51.4787471,-0.2981479,17z/data=!3m1!4b1!4m6!3m5!1s0x48760dc5605b3443:0xd16f914f6291fb7e!8m2!3d51.4787438!4d-0.295573!16zL20vMDZrOXI?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) in West Sussex), Kew houses the largest and most diverse botanical and mycological collections on Earth, safeguarding over 8.5 million preserved specimens and tens of thousands of living plant species.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/OvWur69eVbE?si=FUlkLq3bjdTrGkcx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### History and Evolution
 
@@ -41,6 +45,6 @@ Behind its public gardens, Kew operates as a non-departmental public body sponso
 
 #### Modern Debates and Strategic Shifts
 
-Kew has publicly acknowledged how its 18th- and 19th-century collections were intertwined with British colonial expansion and resource extraction. Its current science strategy prioritizes equitable benefit-sharing, repatriating digital data, and co-authoring research with partner institutions in the Global South.
+[Kew](https://www.kew.org/) has publicly acknowledged how its 18th- and 19th-century collections were intertwined with British colonial expansion and resource extraction. Its current science strategy prioritizes equitable benefit-sharing, repatriating digital data, and co-authoring research with partner institutions in the Global South.
 
-With extreme heatwaves and shifting rainfall patterns threatening its historic arboretum, Kew is actively replacing vulnerable tree species with drought- and heat-tolerant provenance varieties to future-proof its living collections.
+With extreme heatwaves and shifting rainfall patterns threatening its historic arboretum, [Kew](https://www.kew.org/) is actively replacing vulnerable tree species with drought- and heat-tolerant provenance varieties to future-proof its living collections.

@@ -1,6 +1,4 @@
 ---
-tags:
-  - Just_One_Planet
 title: Michael E. Reynolds
 subtitle: The designar of 'Earthships'
 ---

@@ -2,7 +2,7 @@
 title: Bea Johnson
 subtitle: The 'mother' of the Zero Waste Movement
 ---
-Bea Johnson (born 1974 in Besançon, France) is a French-American author, speaker, and environmental activist widely recognized as the pioneer of the modern Zero Waste lifestyle movement. 
+Bea Johnson (born 1974 in [Besançon](https://www.google.com/maps/place/25000+Besanz%C3%B3n,+Francia/@47.2602914,5.9298601,12z/data=!3m1!4b1!4m6!3m5!1s0x478d62faf0ee130b:0x409ce34b313ed30!8m2!3d47.237829!4d6.0240539!16zL20vMGx5NG4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), France) is a French-American author, speaker, and environmental activist widely recognized as the pioneer of the modern Zero Waste lifestyle movement. 
 
 ![[Web/content/Visual/Pasted image 20260718203634.png]]
 

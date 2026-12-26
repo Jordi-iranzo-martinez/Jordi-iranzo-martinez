@@ -1,12 +1,10 @@
 ---
-tags:
-  - Just_One_Planet
 title: Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services
 year: "2012"
 ---
 The [Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services](https://www.ipbes.net/) (IPBES) is an independent intergovernmental body established in 2012 to strengthen the science-policy interface for biodiversity and ecosystem services. 
 
-Often described as the "IPCC for biodiversity," it is headquartered in Bonn, Germany, brings together over 145 member states, and synthesizes scientific, Indigenous, and local knowledge to help governments make evidence-based decisions on nature conservation and sustainable use.
+Often described as the "IPCC for biodiversity," it is headquartered in [Bonn](https://www.google.com/maps/place/Bonn,+Alemania/@50.7036737,6.951803,11z/data=!3m1!4b1!4m6!3m5!1s0x47bee19f7ccbda49:0x86dbf8c6685c9617!8m2!3d50.73743!4d7.0982068!16zL20vMDE1MG4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Germany, brings together over 145 member states, and synthesizes scientific, Indigenous, and local knowledge to help governments make evidence-based decisions on nature conservation and sustainable use.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oOiGio7YU-M?si=iuAng3GU6h8nOaaf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Origins, Mandate, and Four Core Functions

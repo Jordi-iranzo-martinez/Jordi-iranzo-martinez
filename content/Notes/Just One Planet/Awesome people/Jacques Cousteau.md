@@ -1,5 +1,5 @@
 
-Jacques-Yves Cousteau (born June 11, 1910, in Saint-André-de-Cubzac, France; died June 25, 1997, in Paris) was a French naval officer, oceanographer, inventor, filmmaker, and conservationist who co-invented modern scuba diving and introduced hundreds of millions of people to the underwater world.
+Jacques-Yves Cousteau (born June 11, 1910, in [Saint-André-de-Cubzac](https://www.google.com/maps/place/33240+Saint-Andr%C3%A9-de-Cubzac,+Francia/@44.9945658,-0.4790472,13z/data=!3m1!4b1!4m6!3m5!1s0xd5532b162b5662f:0x40665174816da80!8m2!3d44.9955828!4d-0.4459428!16zL20vMDF6ZnBn?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), France; died June 25, 1997, in Paris) was a French naval officer, oceanographer, inventor, filmmaker, and conservationist who co-invented modern scuba diving and introduced hundreds of millions of people to the underwater world.
 
 #### Early Life and Naval Career
 

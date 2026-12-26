@@ -1,7 +1,7 @@
 
 [The Great Green Wall](https://thegreatgreenwall.org) (officially the Great Green Wall for the Sahara and the Sahel Initiative) is an African-led flagship ecological and rural development movement launched by the [African Union](https://au.int/en) in 2007.
 
-Spanning an envisioned 8,000-kilometer mosaic of restored landscapes across the southern edge of the Sahara—from Senegal in the west to Djibouti in the east—its primary goal is to restore 100 million hectares of degraded land, sequester 250 million tons of carbon, and create 10 million green jobs by 2030.
+Spanning an envisioned 8,000-kilometer mosaic of restored landscapes across the southern edge of the Sahara—from [Senegal](https://www.google.com/maps/place/Senegal/@14.4304296,-19.8102106,6z/data=!3m1!4b1!4m6!3m5!1s0xec172f5b3c5bb71:0x5a46a55099615940!8m2!3d14.497401!4d-14.452362!16zL20vMDZzcms?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) in the west to [Djibouti](https://www.google.com/maps/place/Yibuti/@11.8129715,41.3080496,8z/data=!3m1!4b1!4m6!3m5!1s0x1622d46734f9f601:0x1472bba7ef0f5b88!8m2!3d11.825138!4d42.590275!16zL20vMDI3ams?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) in the east—its primary goal is to restore 100 million hectares of degraded land, sequester 250 million tons of carbon, and create 10 million green jobs by 2030.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kB1qK_yBVxU?si=qZ4rrQXPS9ZOyH10" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Evolution of the Concept
 

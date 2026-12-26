@@ -4,7 +4,7 @@ subtitle: The search engine that plants trees worldwide
 description: How Ecosia has planted 230 million trees through web searches, their unique business model, and why 20 million people are reforesting the world one search at a time.
 ---
 
-[Ecosia](https://www.ecosia.org/) (operating company Ecosia GmbH, headquartered in Berlin) is a steward-owned search engine and web browser that channels its profits into climate action—primarily reforestation, biodiversity restoration, and renewable energy—serving over 20 million users.
+[Ecosia](https://www.ecosia.org/) (operating company Ecosia GmbH, headquartered in [Berlin](https://www.google.com/maps/place/Berl%C3%ADn,+Alemania/@52.5068367,13.0951291,10z/data=!3m1!4b1!4m6!3m5!1s0x47a84e373f035901:0x42120465b5e3b70!8m2!3d52.5200066!4d13.404954!16zL20vMDE1NnE?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)) is a steward-owned search engine and web browser that channels its profits into climate action—primarily reforestation, biodiversity restoration, and renewable energy—serving over 20 million users.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oNWJv0LR07M?si=kjRwEmMFH0qOjbN7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Origins, Founder, and Steward Ownership
 

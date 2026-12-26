@@ -1,6 +1,4 @@
 ---
-tags:
-  - Just_One_Planet
 title: International Union for the Conservation of Nature
 ---
 The [International union for the Conservation of Nature](https://iucn.org/) (IUCN) is the world’s oldest and largest global environmental network, headquartered in Gland, Switzerland. Founded in 1948, it is uniquely composed of both government and civil society organizations—bringing together over 1,400 
@@ -10,7 +8,7 @@ Member organizations (including states, government agencies, NGOs, subnational g
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0uf5e9vsXWo?si=AK4t_Mz2AIdcxnfs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### History and Origins
 
-Established in October 1948 in Fontainebleau, France, under the auspices of [[UNESCO]] (with Sir Julian Huxley serving as UNESCO's first Director-General), originally named the International Union for the Protection of Nature (IUPN) before becoming the IUCN in 1956.
+Established in October 1948 in [Fontainebleau](https://www.google.com/maps/place/77300+Fontainebleau,+Francia/@48.4236882,2.5169396,11z/data=!3m1!4b1!4m6!3m5!1s0x47e5f38bf6baad81:0x40b82c3688c5a90!8m2!3d48.4038822!4d2.6999352!16zL20vMDJ5aHc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), France, under the auspices of [[UNESCO]] (with Sir Julian Huxley serving as UNESCO's first Director-General), originally named the International Union for the Protection of Nature (IUPN) before becoming the IUCN in 1956.
 
 Over seven decades, IUCN drafted the scientific and legal blueprints for foundational international treaties, including the [[Ramsar Convention]] (1971), the [[UNESCO World Heritage Convention]] (1972—where IUCN still serves as the official advisory body on natural sites), [[CITES Convention]] (1973), and the [[Convention on Biological Diversity]] (1992).
 

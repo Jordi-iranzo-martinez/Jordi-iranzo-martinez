@@ -1,5 +1,5 @@
 
-Nemonte Nenquimo (born May 8, 1985, in Nemonpare, Ecuador) is an Indigenous Waorani activist, author, and environmental leader best known for leading a landmark legal victory that protected 500,000 acres of Amazonian rainforest from oil extraction. 
+Nemonte Nenquimo (born May 8, 1985, in [Nemonpare](https://www.google.com/maps/place/Nemonpare/@-1.2322114,-77.2604533,17z/data=!3m1!4b1!4m6!3m5!1s0x91d12b00577f8a11:0x9699ca095bce840!8m2!3d-1.2322168!4d-77.2578784!16s%2Fg%2F11xw3_ldd7?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Ecuador) is an Indigenous Waorani activist, author, and environmental leader best known for leading a landmark legal victory that protected 500,000 acres of Amazonian rainforest from oil extraction. 
 
 As the first female president of the [Waorani organization of Pastaza province](https://www.owapwaorani.org/) (CONCONAWEP) and co-founder of the Indigenous-led nonprofits [Ceibo Alliance](https://www.alianzaceibo.org/) and [Amazon Frontlines](https://amazonfrontlines.org/), she has become a prominent global voice for Indigenous sovereignty and rainforest defense.
 

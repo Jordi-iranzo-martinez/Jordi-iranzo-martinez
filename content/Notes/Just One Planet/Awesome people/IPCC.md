@@ -3,7 +3,7 @@ title: Intergovernmental Panel on Climate Change
 ---
 The [Intergovernmental Panel on Climate Change](https://www.ipcc.ch/) (IPCC)  is the United Nations body responsible for assessing the science related to climate change. 
 
-Established in 1988 by the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP), and headquartered in Geneva, Switzerland, it brings together 195 member governments and thousands of volunteer scientists worldwide to provide policymakers with regular scientific assessments, future climate projections, and response options—without conducting original research or prescribing specific policies.
+Established in 1988 by the World Meteorological Organization ([[WMO]]) and the United Nations Environment Programme ([[UNEP]]), and headquartered in [Geneva](https://www.google.com/maps/place/Ginebra,+Suiza/@46.2048821,6.1018396,13z/data=!3m1!4b1!4m6!3m5!1s0x478c650693d0e2eb:0xa0b695357b0bbc39!8m2!3d46.2043907!4d6.1431577!16zL20vMDM5MDI?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), Switzerland, it brings together 195 member governments and thousands of volunteer scientists worldwide to provide policymakers with regular scientific assessments, future climate projections, and response options—without conducting original research or prescribing specific policies.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/XP6rhcQUmOs?si=-kM0ESrhwUMWnw90" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Mandate and Organizational Structure
