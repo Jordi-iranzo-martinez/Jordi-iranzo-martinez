@@ -1,6 +1,5 @@
 ---
 tags:
-  - Terra
 ---
 
 El samaruc (*Valencia hispanica*) es un peix petit, de fins a 8 cm de longitud, molt sensible als canvis ambientals, 

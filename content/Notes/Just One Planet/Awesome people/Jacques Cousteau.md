@@ -1,22 +1,46 @@
 
-Jacques-Yves Cousteau (1910–1997) was a renowned French naval officer, oceanographer, inventor, filmmaker, and conservationist who revolutionized humanity's understanding of the underwater world.
+Jacques-Yves Cousteau (born June 11, 1910, in Saint-André-de-Cubzac, France; died June 25, 1997, in Paris) was a French naval officer, oceanographer, inventor, filmmaker, and conservationist who co-invented modern scuba diving and introduced hundreds of millions of people to the underwater world.
 
-Instantly recognizable in his signature red knit beanie, he co-invented modern scuba diving gear and brought marine life into millions of living rooms through his landmark documentaries.
+#### Early Life and Naval Career
 
-Alongside French engineer Émile Gagnan, Cousteau co-developed the first successful open-circuit, self-contained underwater breathing apparatus (SCUBA), the Aqua-Lung (1943). By automatically supplying compressed air on demand at ambient water pressure, it freed divers from heavy surface-tethered suits and hoses.
+Born into a family that traveled extensively across Europe and the United States, Cousteau learned to swim at age four and developed a lifelong fascination with water and mechanics.
 
-To film his dives, Cousteau designed specialized waterproof camera housings and lighting systems. He also pioneered deep-sea exploration vehicles, notably the agile, two-person SP-350 Denise diving saucer (1959), and led the Conshelf experiments (1962–1965), proving humans could live and work in underwater habitats for weeks.
+He entered the French Naval Academy (École Navale) in 1930 and trained as a gunnery officer. A near-fatal 1936 car crash shattered both of his arms, ending his dream of becoming a naval aviator. Swimming daily in the Mediterranean to rehabilitate his arms, he discovered underwater goggles and began freediving with companions Philippe Tailliez and Frédéric Dumas (known together as the Mousquemers, or "Three Musketeers of the Sea").
 
-Later in life, he co-invented the _Turbosail_, an aerodynamic wind-propulsion cylinder designed to reduce ship fuel consumption (tested aboard his experimental vessel _Alcyone_).
+During [[World War II]], Cousteau served in the French Navy and joined the French Resistance, spying on Italian and German naval operations and documenting troop movements—work for which he was later awarded the Legion of Honour.
+
+#### Technological Innovations
+
+To film and explore beneath the surface without being tethered to heavy surface air hoses or rigid diving bells, Cousteau spearheaded major advances in marine engineering:
+
+- **The Aqua-Lung** (SCUBA) (1943): Co-invented with Air Liquide engineer Émile Gagnan; used a demand-valve regulator to supply compressed air automatically at ambient water pressure, liberating divers to swim freely.
+
+- **Research Vessel Calypso** (1950): Converted a former British Royal Navy minesweeper into a floating oceanographic laboratory outfitted with an underwater observation nose chamber, diving decks, and deep-sea cameras.
+
+- **Diving Saucer** (SP-350 Denise) (1959): Developed a compact, jet-propelled two-person mini-submarine capable of maneuvering down to 350 meters for seafloor exploration.
+
+- **Conshelf I, II, and III** (1962–1965): Built pressurized underwater habitats on the seabed where "oceanauts" lived and worked for up to three weeks at depths reaching 100 meters (300 feet), proving the viability of saturation diving.
+
+- **Turbosail & Alcyone** (1980–1985): Designed a wind-assisted rotor-cylinder propulsion system that used aerodynamic suction to generate four times the thrust of a conventional sail, deployed aboard his experimental ship Alcyone.
+
+#### Documentary Filmmaking and Global Fame
+
+Partnering with engineers to build watertight camera housings and underwater lighting, Cousteau brought vivid color imagery of coral reefs and deep-sea life into living rooms for the first time:
+
+- **Academy Awards and Cannes**. His 1953 bestselling book The Silent World was adapted into the 1956 feature documentary Le Monde du Silence (co-directed with Louis Malle), which won both the Palme d'Or at the Cannes Film Festival and an Academy Award. He won two additional Oscars for The Golden Fish (1959) and World Without Sun (1964).
+
+- **The Undersea World of Jacques Cousteau** (1968–1976). Wearing his signature red wool beanie, Cousteau hosted this landmark television series across global networks, inspiring generations of marine biologists, conservationists, and recreational divers.
+
+- **Cultural recognition**. He received the U.S. Presidential Medal of Freedom in 1985 and was elected to the prestigious Académie française in 1988.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=tDYAu_SxzZg1tdN-&amp;list=PLqik2JEkKL7VrqI4quw32uz5Fnx54r38J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Aboard the Calypso. In 1950, Cousteau converted a former British Royal Navy minesweeper—the RV Calypso—into a floating oceanographic laboratory and film studio equipped with an underwater observation chamber at its bow, diving platforms, and a helicopter pad. For over four decades, he sailed the globe conducting marine research and underwater archaeology.
+#### Shift from Explorer to Environmental Advocate
 
-His 1953 bestselling book The Silent World was adapted into a 1956 documentary film (co-directed with Louis Malle) that won both the Palme d'Or at Cannes and an Academy Award—one of three Oscars Cousteau won over his career. From 1968 to 1976, his television series The Undersea World of Jacques Cousteau introduced global audiences to sharks, whales, coral reefs, and deep-sea ecosystems.
+Although early Cousteau expeditions occasionally used dynamite to sample marine life or captured animals for aquariums, witnessing decades of reef degradation, overfishing, and industrial pollution transformed him into a fierce environmental campaigner:
 
-Witnessing first-hand the rapid degradation of reefs and marine wildlife during his expeditions, Cousteau became one of the 20th century's most influential environmental advocates.
+- **The Cousteau Society**. Founded in 1973 (alongside its French counterpart Équipe Cousteau), the organization grew to hundreds of thousands of members and funded global ocean health surveys—including a landmark 1977 pollution study across 13 Mediterranean nations.
 
-He served as director of the Oceanographic Museum of Monaco (1957–1988), founded The Cousteau Society in 1973 to protect ocean ecosystems, successfully campaigned against nuclear waste dumping in the Mediterranean, and helped advocate for the 1991 Madrid Protocol protecting Antarctica from mineral exploitation. 
+- **Landmark policy victories**. Cousteau successfully campaigned against France's plan to dump radioactive waste in the Mediterranean Sea (1960), lobbied heads of state to help secure the 1986 International Whaling Commission moratorium on commercial whaling, and rallied global opposition against mineral mining in Antarctica—leading to the 1991 Madrid Protocol protecting the continent.
 
-His honors include the U.S. Presidential Medal of Freedom (1985) and election to the Académie Française (1989).
+- **Bill of Rights for Future Generations**. In 1991, he launched a worldwide petition gathering millions of signatures urging the United Nations to enshrine the right of future generations to inherit an uncontaminated, unharmed planet. His conservation legacy continues today through The Cousteau Society and the ocean advocacy work of his children and grandchildren.

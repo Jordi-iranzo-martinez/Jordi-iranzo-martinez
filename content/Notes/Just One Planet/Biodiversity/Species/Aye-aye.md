@@ -37,6 +37,6 @@ Native exclusively to the eastern rainforests and northwestern deciduous forests
 
 In traditional Malagasy folklore, the aye-aye is widely feared as a symbol of bad luck and a harbinger of death—local superstition holds that if an aye-aye points its long middle finger at someone, that person is doomed. As a result, villagers have historically killed aye-ayes on sight whenever they entered farmland or villages.
 
-Listed as Endangered on the [[IUCN]] Red List, wild aye-aye populations are declining rapidly due to widespread deforestation across Madagascar and retaliatory killings rooted in cultural superstition.
+Listed as Endangered on the [[Web/content/Técnico/Medio ambiente/IUCN]] Red List, wild aye-aye populations are declining rapidly due to widespread deforestation across Madagascar and retaliatory killings rooted in cultural superstition.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/AXHXJjxPX0Q?si=wARHuubZoLftWmf8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

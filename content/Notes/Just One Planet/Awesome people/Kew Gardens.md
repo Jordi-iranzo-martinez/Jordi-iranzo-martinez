@@ -1,29 +1,46 @@
 
-The Royal Botanic Gardens, Kew—commonly known as [Kew Gardens]([Kew Gardens](https://www.kew.org))—is a world-renowned botanical garden and scientific research institution located in Richmond upon Thames, southwest London.
+The [Royal Botanic Gardens, Kew](https://www.kew.org/)—widely known as Kew Gardens—is a UNESCO World Heritage Site in southwest London and one of the world’s premier botanical research and conservation institutions. 
 
-[Location](https://www.google.com/maps/place/Royal+Botanic+Gardens,+Kew/@51.2019421,-3.1134344,490811m/data=!3m1!1e3!4m10!1m2!2m1!1sRoyal+Botanic+Gardens!3m6!1s0x48760dc5605b3443:0xd16f914f6291fb7e!8m2!3d51.4787438!4d-0.295573!15sChVSb3lhbCBCb3RhbmljIEdhcmRlbnNaFyIVcm95YWwgYm90YW5pYyBnYXJkZW5zkgEQYm90YW5pY2FsX2dhcmRlbpoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VST0xUUjJkMnBuUlJBQuABAPoBBQjRAhBM!16zL20vMDZrOXI?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D)
+Spanning 326 acres at its main Richmond site (alongside its wild botanic garden at Wakehurst in West Sussex), Kew houses the largest and most diverse botanical and mycological collections on Earth, safeguarding over 8.5 million preserved specimens and tens of thousands of living plant species.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/OvWur69eVbE?si=FUlkLq3bjdTrGkcx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-Founded in 1759, it spans 132 hectares (326 acres) and houses the world's largest and most diverse living botanical and mycological collections.
+#### History and Evolution
 
-Kew is famous for blending historic royal architecture with groundbreaking Victorian glass-and-iron engineering:
+Founded in 1759 by Princess Augusta, mother of King George III, as a nine-acre exotic botanic garden within the royal estates at Kew, assisted by Lord Bute and head gardener William Aiton.
 
-- **Palm House**. Built between 1844 and 1848 using wrought-iron techniques borrowed from shipbuilding, this iconic conservatory recreates a humid tropical rainforest filled with palms, cycads, and endangered tropical flora.
+Under the unofficial direction of Sir Joseph Banks in the late 18th century, Kew dispatched plant hunters globally to collect specimens and relocate economically valuable crops (such as breadfruit, rubber, and cinchona). In 1840, Kew became a national public botanic garden, rapidly expanding under directors Sir William Hooker and Sir Joseph Dalton Hooker.
 
-- **Temperate House**. Opened in 1863, it is the world's largest surviving Victorian glasshouse, housing rare and threatened temperate plants from Africa, Australia, New Zealand, the Americas, and Asia.
+It was inscribed as a World Heritage Site in 2003 for its uninterrupted contribution to botanical science, plant diversity, and landscape architecture across three centuries.
 
-- **Princess of Wales Conservatory**. A modern glasshouse divided into ten distinct computer-controlled climatic zones ranging from arid desert cacti to cloud forest orchids and giant water lilies.
-
-- **Great Pagoda & Kew Palace**. The 50-meter-tall, ten-story Great Pagoda (built in 1762) offers panoramic views over London, while [Kew Palace](https://www.google.com/goto?url=CAEScQHEIkXXSIAwFdb-0KSholElpNVcCnNBRsXUq0I720HFrKR2n5tA_0qFO6gJIouWE30FZdU_ifzjb2zA65rl-NeE6xqFLueDlV4upJJGPGIztIjTaa708oAJbH1yRutAlB_rxZHLALayxoWmD9JDs-AS) is the smallest of the British royal palaces and former summer residence of King George III.
-
-- **Treetop Walkway & The Hive**. Visitors can walk 18 meters above ground through the forest canopy on the Treetop Walkway or step inside _The Hive_, a 17-meter-tall aluminum installation that lights up and hums in response to the real-time activity of a living bee colony.
-
-Beyond being a major London attraction, Kew is a powerhouse for international botanical research staffed by over 350 scientists:]
-
-- **Herbarium and Library**. Its herbarium holds more than 8.5 million preserved plant and fungal specimens—including type specimens collected by Charles Darwin and Captain James Cook—supported by a botanical library of over 750,000 volumes.
-
-- **[Millennium Seed Bank](https://www.kew.org/science/collections-and-resources/research-facilities/millennium-seed-bank)**. Managed by Kew at its sister site, Wakehurst (in West Sussex), it is the largest wild plant seed conservation project on Earth, banking over 2.4 billion seeds from tens of thousands of species to safeguard globl biodiversity against extinction and climate change.
-
- Across the grounds and arboretum, visitors can explore over 50,000 living plants and 14,000 trees.
-
-It was designated a [[Web/content/Notes/Just One Humankind/People/UNESCO]] World Heritage Site in 2003
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/h1P52BxzyFo?si=3D67fEDULjbut2q_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Iconic Landmarks and Living Collections
+
+Kew’s landscape blends historic Victorian glasshouses, royal follies, and specialized ecological gardens:
+
+- **The Palm House** (1844–1848): Designed by Richard Turner and Decimus Burton using wrought-iron shipbuilding techniques. Houses a humid tropical rainforest collection, including endangered palms, cycads, and medicinal plants.
+
+- **The Temperate House** (1859–1899): The world’s largest surviving Victorian glasshouse. Safeguards over 1,500 temperate-zone plant species from Africa, Australia, the Americas, Asia, and Pacific islands—many extinct in the wild.
+
+- **Princess of Wales Conservatory**: Multi-zone glasshouse housing 10 computer-controlled climate zones. Ranges from arid cacti and succulents to cloud-forest orchids, carnivorous plants, and giant waterlilies.
+
+- **The Great Pagoda & The Hive**: 18th-century 10-story Chinese pagoda by Sir William Chambers paired with Wolfgang Buttress’s modern lattice installation. Connects Kew’s historic royal landscape design with contemporary sensory exhibits on pollinator ecology.
+
+- **The Carbon Garden**: Landscape display highlighting carbon cycling in plants, soils, and fungi. Demonstrates how nature-based solutions capture carbon and build climate resilience.
+
+#### Global Scientific Collections and Research
+
+Behind its public gardens, Kew operates as a non-departmental public body sponsored by the UK government, employing hundreds of scientists working across over 100 countries:
+
+- **The Herbarium & Fungarium**. Holds over 7 million dried plant specimens and more than 1.25 million dried fungal specimens, serving as the global reference library for naming and classifying new species. In 2026, Kew completed a landmark mass-digitization scan of its entire 7-million-specimen herbarium, pairing high-resolution imagery with AI tools to accelerate biodiversity research worldwide.
+
+- **[The Millennium Seed Bank](https://www.kew.org/science/collections-and-resources/research-facilities/millennium-seed-bank)** (Wakehurst). Located at Kew’s Sussex estate, the Millennium Seed Bank is the world’s largest wild-plant seed vault. Having celebrated its 25th anniversary in late 2025, it stores nearly 2.5 billion seeds from over 40,000 wild plant species at −20°C in partnership with 279 institutions across more than 100 countries.
+
+- **Specialized Archives & Economic Botany**. Maintains over 100,000 plant-derived cultural and medicinal artefacts in its Economic Botany Collection, alongside 78,000 fluid-preserved spirit specimens, 58,000 DNA and tissue samples, and seven million archival sheets—including personal papers from Charles Darwin and Joseph Hooker.
+
+- **Flagship Scientific Reports**. Publishes State of the World’s Plants and Fungi, tracking newly described species (roughly 2,500 plants and fungi named annually by Kew and partners) and assessing global extinction risks.
+
+#### Modern Debates and Strategic Shifts
+
+Kew has publicly acknowledged how its 18th- and 19th-century collections were intertwined with British colonial expansion and resource extraction. Its current science strategy prioritizes equitable benefit-sharing, repatriating digital data, and co-authoring research with partner institutions in the Global South.
+
+With extreme heatwaves and shifting rainfall patterns threatening its historic arboretum, Kew is actively replacing vulnerable tree species with drought- and heat-tolerant provenance varieties to future-proof its living collections.

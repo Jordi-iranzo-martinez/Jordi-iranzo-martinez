@@ -3,56 +3,47 @@ tags:
   - Just_One_Planet
 ---
 
-The Covenant of Mayors for Climate and Energy is the world's largest movement of local and regional governments voluntarily committing to combat climate change and accelerate the sustainable energy transition.
-
-Launched by the European Commission in 2008 to support the European Union's climate targets, it merged in 2016 with the Compact of Mayors to form the Global Covenant of Mayors for Climate and Energy (GCoM), bringing together over 14,000 cities across roughly 150 countries.
-
-Core Pillars and Commitments
-
-Under the [EU Covenant of Mayors](https://www.google.com/goto?url=CAESYwHEIkXX5vjqt82GIIXqiwRgfaGPkxYHTqLxVMQNyMgbxHkkazKIUY2WK2DUm7ky7s0xQ50tdo-OP_YhoTJz01bU2_JgBeX6GLdpJNDZKoK8Z5NpSFcURkz62o_TY4eSKulX1g) framework, signatory municipalities commit to three core areas of action:
-
-- **Climate change mitigation**. Cutting greenhouse gas emissions by at least 55% by 2030 (in line with EU targets) and achieving climate neutrality by 2050.
-
-- **Climate adaptation**. Increasing urban resilience against the unavoidable impacts of climate change, such as heatwaves, droughts, and flooding.
-
-- **Energy poverty**. Ensuring universal access to secure, sustainable, and affordable energy for all residents.
-
-To translate political pledges into concrete action, each participating municipality follows a standardized roadmap:
-
-- **Baseline assessment**. The city compiles a Baseline Emission Inventory (BEI) alongside a Climate Risk and Vulnerability Assessment.
-- **Action Plan** (SECAP). Within two years of signing on, the municipality must submit a Sustainable Energy and Climate Action Plan (SECAP) outlining specific policies and projects across key sectors such as buildings, transport, public lighting, and renewable energy.
-
-- **Biennial monitoring**. Signatories submit progress reports every two years to track implementation and measure actual emissions reductions.
-
-Local authorities receive technical assistance and access to EU funding through Covenant Coordinators (such as regional governments and provincial councils) and Supporters.
-
-According to the [Global Covenant of Mayors](https://www.google.com/goto?url=CAESZAHEIkXXBer9D8SpePOqGqM2wleSLMJ_zIhoDc6iy5UTf68za9q1_OjvhUQOTwmjTzdKhIsalDbMTz9znXszAFXf-BwHMEF03aJuo_dykO40e2IKNEJyysDOsfGFjgcu1j-vOi0), the collective targets of participating cities have the potential to cut global emissions by up to 4.8 gigatons of CO₂ equivalent annually by 2050.
+The Covenant of Mayors for Climate and Energy is the world’s largest voluntary alliance of local and regional governments acting on climate change and clean energy—spanning the flagship EU Covenant of Mayors (over 10,800 signatories across Europe) and the broader Global Covenant of Mayors for Climate & Energy (GCoM) (representing more than 14,000 cities and local governments worldwide).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/7vfA1tB9-bs?si=6nhYhSi9itaq5irF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#### History and Evolution
 
+Launched by the European Commission in February 2008 to turn local authorities into frontline implementers of EU energy and emissions goals.
 
-Launched in 2008 by the European Commission ([[European Union]]), the initiative empowers towns, cities, and regions to meet and exceed official European Union and global climate targets through localized strategies.
+Originally focused on CO2 mitigation and energy efficiency, it broadened over time to integrate climate adaptation and energy poverty into a single planning framework.
 
-Signatory cities align their local policies under a shared vision of achieving climate neutrality by 2050. They focus on three main areas:
+In 2016, the European Commission and Bloomberg Philanthropies launched GCoM to scale the model internationally. By 2026, GCoM marked its 10th anniversary—launching its Further, Faster, Forward impact report at COP31 in Antalya, Türkiye—while EU Covenant offices streamlined reporting via MyCovenant.
 
-- **Mitigation:** Accelerating the reduction of greenhouse gas emissions, aiming for at least a 55% reduction by 2030.
+#### Core Pillars and Commitments
 
-- **Adaptation:** Increasing urban resilience to prepare for and withstand the unavoidable impacts of climate change (such as floods, droughts, and heatwaves).
+Signatories make voluntary political commitments aligned with the Paris Agreement (and, in Europe, EU climate neutrality by 2050 and intermediate emissions targets):
 
-- **Energy Poverty:** Alleviating financial vulnerability by ensuring secure, clean, and affordable energy access for all citizens.
+- **Mitigation**: Build greenhouse gas emission inventories and deploy renewables, efficiency, and low-carbon transport. (Cut territory-wide emissions).
 
+- **Adaptation**: Assess climate risks and vulnerabilities (heat, floods, droughts) and invest in resilience. (Protect infrastructure, ecosystems, and residents).
 
-What started as a European initiative has expanded into a massive, worldwide coalition:
+- **Energy Poverty & Just Transition**: Target affordable, secure, clean energy and inclusive housing/mobility measures. (Prevent transition costs from falling hardest on low-income households).
 
-The **[EU Covenant of Mayors](https://eu-mayors.ec.europa.eu/en/home)** manages the European branch, connecting thousands of local authorities representing hundreds of millions of citizens.
+- **SECAP & Monitoring**: Submit a Sustainable Energy and Climate Action Plan (SECAP) (typically within two years) and report progress.	Keep pledges measurable and publicly trackable.
 
-The **[Global Covenant of Mayors](https://www.globalcovenantofmayors.org/) ** (GCoM) was formed by merging the European movement with the international _Compact of Mayors_. It now units **over 14,000 cities across 150 countries**.
+#### Governance and Support Architecture
 
-Technical and scientific assistance is provided by the European Commission’s Joint Research Centre. The movement continues to shape local climate policy through major international gatherings:
+Rather than acting as a single top-down agency, the movement relies on multi-level governance:
 
+- **Signatories**: Local authorities that formally commit to drafting, implementing, and monitoring climate and energy action plans.
 
+- **Coordinators**: Regional, provincial, and metropolitan administrations providing technical guidance and financial support, especially to smaller municipalities.
 
-The European [Covenant of Mayors](https://eu-mayors.ec.europa.eu/en/home)
+- **Supporters**: Energy agencies and municipal associations that host peer-learning workshops and localized training.
 
-<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/182701389?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Covenant of Mayors"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+- **Secretariats & Networks**: Managed by alliances of city networks—such as Energy Cities, Climate Alliance, and ICLEI—alongside international partners to coordinate global alignment.
 
+- **Technical & Finance Bridges**: Scientific institutions like the Joint Research Centre (JRC) validate methodologies and reporting platforms, while facilities like the City Climate Finance Gap Fund help turn plans into bankable projects.
+
+#### Impact and Practical Limitations
+
+GCoM’s 2026 reporting highlighted that many municipal targets outpace national pledges—noting 58% of signatories had more ambitious emissions-reduction targets than their national governments, and 95% of newly set city targets over the prior decade exceeded prevailing national ambition at the time.
+
+Voluntary pledges do not carry hard legal sanctions, and GCoM’s own 2026 finance reporting emphasizes that cities frequently hit bottlenecks in staff capacity, bankable project preparation, grid limits, and multi-level funding.
+
+Across regional chapters, plan submission and biennial monitoring vary sharply between well-resourced capitals and smaller municipalities, making verified follow-through the main test of credibility.

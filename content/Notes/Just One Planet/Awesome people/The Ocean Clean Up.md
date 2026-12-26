@@ -1,38 +1,47 @@
----
-tags:
-  - Just_One_Planet
----
 
-Boyan Slat (27 July 1994) is a Dutch inventor and entrepreneur who founded the NGO [The Ocean CleanUp](https://theoceancleanup.com/) to clean plastic waste in the ocean.
+The [Ocean Cleanup](https://theoceancleanup.com/) is a [Rotterdam](https://www.google.com/maps/place/R%C3%B3terdam,+Pa%C3%ADses+Bajos/@51.9280543,4.3258563,11z/data=!3m1!4b1!4m6!3m5!1s0x47c5b7605f54c47d:0x5229bbac955e4b85!8m2!3d51.9244201!4d4.4777326!16zL20vMDZoZGs?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)-based non-profit engineering organization founded in 2013 by Dutch inventor Boyan Slat at age 18, dedicated to developing and scaling advanced technologies to rid the world’s oceans of plastic. 
 
+![[The Ocean Clean Up-1798299511572.webp|288x215]]
 
-![[Web/content/Visual/boyan-slat.png|328x244]]
+Operating on a dual strategy of intercepting plastic in polluted rivers before it reaches the sea and extracting legacy plastic already circulating in ocean gyres, the organization aims to remove 90% of floating ocean plastic by 2040.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Pv1Otdg4fok?si=L0bCVYwEqtpAZ9A4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+#### Origins and Dual-Front Strategy
+
+While diving in Greece at age 16, Boyan Slat noticed more plastic bags than fish, inspiring a high-school research project on ocean currents. His October [2012 TEDxDelft talk](https://www.youtube.com/watch?v=t10HYZdH17M)—proposing passive floating barriers that let ocean currents gather plastic naturally—went viral in early 2013, raising over $2 million through crowdfunding to launch [The Ocean Cleanup](https://theoceancleanup.com/).
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ROW9F-c0kIQ?si=cz7ZfdWlzaXxWhPM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Through extensive ocean sampling expeditions and hydrodynamic modeling, the organization's research team found that roughly 80% of riverine plastic pollution flows from just 1,000 rivers (about 1% of the world's rivers). Because ultraviolet radiation and wave action gradually break floating ocean debris down into harmful microplastics, [The Ocean Cleanup](https://theoceancleanup.com) expanded beyond open-ocean extraction to stop plastic upstream in urban waterways.
+
+#### Core Cleanup Technologies
+
+After years of offshore prototype trials (Systems 001, 001/B, and 002) and river engineering iterations, operations center on two flagship hardware families:
+
+- **[System 03](https://theoceancleanup.com/updates/system-03-a-beginners-guide/)** (Ocean Gyres): A 2.2-kilometer-long U-shaped floating barrier towed slowly (under 2.5 knots) by two vessels through the Great Pacific Garbage Patch (GPGP), funneling surface debris into a central retention zone. Features a 4-meter-deep skirt (sweeping an area the size of a football field every five seconds at peak efficiency), acoustic deterrents, cameras, and a Marine Animal Safety Hatch (MASH) so marine life can escape safely.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FJvVpP3yt9M?si=zSQebjEDr8iQ4_qt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+- **[Interceptor™ Family](https://theoceancleanup.com/rivers/interceptor-original/)** (Rivers): Autonomous, 100% solar-powered floating catamarans, barriers, and trash fences anchored in polluted rivers to guide floating waste onto a conveyor belt into onboard dumpsters. Includes Interceptor Original, Interceptor Barrier, Interceptor Tender, and Interceptor Barricade—tailored for varying river widths, tides, and heavy debris loads across Asia and the Americas.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bm1rH70wfJo?si=no83FAhRaCNRrdlb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Global Operations, Milestones, and the 30 Cities Program
+
+By 2026, The Ocean Cleanup surpassed 60 to 70 million kilograms of trash removed globally across rivers and the Great Pacific Garbage Patch—following a record-breaking 2025 haul of over 25 million kilograms.
+
+Launched in mid-2025 after multi-Interceptor success in Kingston Harbour (Jamaica), the 30 Cities Program shifts from targeting single rivers to entire urban watersheds. Using aerial drones, AI image recognition, and GPS-tagged "dummy" bottles to map waste pathways, the program aims to cut global riverine plastic emissions by up to one-third by 2030—with active deployments across major hubs including [Jakarta](https://www.google.com/maps/place/Yakarta,+Indonesia/@-6.2293796,106.6647095,11z/data=!3m1!4b1!4m6!3m5!1s0x2e69f3e945e34b9d:0x5371bf0fdad786a2!8m2!3d-6.1944491!4d106.8229198!16zL20vMDQ0cnY?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Kuala Lumpur](https://www.google.com/maps/place/Kuala+Lumpur,+Territorio+Federal+de+Kuala+Lumpur,+Malasia/@3.1386741,101.6045886,12z/data=!3m1!4b1!4m6!3m5!1s0x31cc362abd08e7d3:0x232e1ff540d86c99!8m2!3d3.1319197!4d101.6840589!16zL20vMDQ5ZDE?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Bangkok](https://www.google.com/maps/place/Bangkok,+Tailandia/@13.7250481,100.3034659,10z/data=!3m1!4b1!4m6!3m5!1s0x311d6032280d61f3:0x10100b25de24820!8m2!3d13.7563309!4d100.5017651!16zL20vMGZuMmc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Manila](https://www.google.com/maps/place/Manila,+Gran+Manila,+Filipinas/@14.5994451,120.8970827,12z/data=!3m1!4b1!4m6!3m5!1s0x3397ca03571ec38b:0x69d1d5751069c11f!8m2!3d14.5995133!4d120.984234!16zL20vMDE5NXBk?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Mumbai](https://www.google.com/maps/place/Mumbai,+Maharastra,+India/@19.0817587,72.7135445,11z/data=!3m1!4b1!4m6!3m5!1s0x3be7c6306644edc1:0x5da4ed8f8d648c69!8m2!3d18.9582347!4d72.8319514!16zL20vMDR2bXA?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Panama City](https://www.google.com/maps/place/Panam%C3%A1,+Provincia+de+Panam%C3%A1,+Panam%C3%A1/@9.0817173,-79.6179459,11z/data=!3m1!4b1!4m6!3m5!1s0x8faca8f1dbe80363:0xaba25df1f042c10e!8m2!3d8.9823792!4d-79.5198696!16zL20vMGZyX2I?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Santo Domingo](https://www.google.com/maps/place/Santo+Domingo,+Rep%C3%BAblica+Dominicana/@18.4801874,-70.0292807,12z/data=!3m1!4b1!4m6!3m5!1s0x8eaf89f1107ea5ab:0xd6c587b82715c164!8m2!3d18.4626178!4d-69.9360924!16zL20vMGZ0aGw?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Los Angeles](https://www.google.com/maps/place/Los+%C3%81ngeles,+California,+EE.+UU./@34.0206084,-118.7413697,10z/data=!3m1!4b1!4m6!3m5!1s0x80c2c75ddc27da13:0xe22fdf6f254608f4!8m2!3d34.0549076!4d-118.242643!16s%2Fm%2F030qb3t?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), and coastal [Colombia](https://www.google.com/maps/place/Colombia/@34.0206084,-118.7413697,10z/data=!4m6!3m5!1s0x8e15a43aae1594a3:0x9a0d9a04eff2a340!8m2!3d4.570868!4d-74.297333!16zL20vMDFsczI?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D).
+
+To demonstrate value in recovered marine plastic and help fund operations, the organization verifies its catch under DNV chain-of-custody standards and partners with global brands—producing items such as limited-edition trunk liners for the Kia EV3 and vinyl records (The Notebook Edition LP) pressed with Coldplay using plastic intercepted in Guatemala’s Río Las Vacas.
+
+#### Scientific Contributions and Criticisms
+
+Beyond extraction, [The Ocean Cleanup](https://theoceancleanup.com/) publishes peer-reviewed studies in journals such as Nature and Scientific Reports on plastic accumulation hotspots, ghost fishing gear, and neuston (surface-dwelling marine organisms).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QpDxE8BhPSM?si=BI4iNjnsgDOgVMMk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-The Ocean Cleanup is a world-renowned non-profit engineering organization founded in 2013 by Dutch inventor Boyan Slat when he was just 18 years old. The foundation designs advanced, large-scale technologies to rid the world's aquatic ecosystems of plastic pollution.
+Marine biologists and zero-waste advocates have raised several critiques over the years:
 
-By August 2026, the initiative achieved a monumental historical milestone, officially capturing over 50 million kilograms (110 million pounds) of plastic trash from global oceans and rivers. Driven by an audacious long-term target, Slat intends to remove 90% of all floating ocean plastic by the year 2040.
+- **Bycatch and surface ecosystems**. Scientists have expressed concern that fine-mesh offshore barriers can inadvertently capture floating surface organisms (neuston) such as blue button jellies and violet snails, prompting the organization to conduct ongoing environmental impact assessments and refine turtle/fish escape hatches.
 
-Rather than relying on manual coastal sweeps, Slat's strategy operates through a highly engineered two-pronged system that targets both the open seas and the primary choke points on land:
-
-- **Cleaning the Oceans (System 03):** To tackle the infamous **Great Pacific Garbage Patch** (located between California and Hawaii), the organization deploys **System 03**. This is a massive, artificial floating barrier spanning roughly **2.2 kilometers (1.4 miles) in length**. It acts like an artificial coastline, using computational modeling to actively "hunt" plastic hotspots and concentrate trash into a central retention zone without trapping marine wildlife.
-
-- **Blocking the Rivers (The Interceptors):** The organization's research revealed that roughly **1% of the world's rivers are responsible for 80% of all ocean plastic influx**. To block trash at the source, they deployed the **Interceptor**—solar-powered, autonomous barges that continuously scoop up floating waste before it can ever escape into open waters.
-
-The project has scaled rapidly into a massive international operation backed by [The Ocean Cleanup's 30 Cities Program](https://www.google.com/goto?url=CAESVAHrOzAVmQbe8mmPNLllka03D3I9vth_v4SddmIyOYjehcZUrqBpFjS7148eZn8-4MaYxQSmuBLdxtCv7DIsoJB-T4K_LnPs56O3opQitc19usfwVw), a $121 million initiative funded by _The Audacious Project_ to clear 30 of the most heavily polluted urban waterways on Earth: 
-
-- **The Expansion into India & the Philippines:** Operations have targeted critical hyper-polluted urban channels, deploying barrier networks in **Mumbai, India** (targeting the Trombay and Malad waterways), and forging structural alliances to clear the heavily choked **Pasig River system** in the Philippines.
-
-- **The Central American Front:** The latest automated **Interceptor 025** was deployed directly in the Río Matías Hernández in Panama City, aiming to intercept tonnes of urban trash from entering Panama Bay. 
-
-- **The 2026 Pacific Data Expedition:** Throughout July and August, specialized research vessels departed from Vancouver Island to test smart AI cameras and map natural marine life impact models right inside the heart of the Great Pacific Garbage Patch.
-
-
-
-
-
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ROW9F-c0kIQ?si=cz7ZfdWlzaXxWhPM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+- **Cost, fuel, and upstream prevention**. Critics note that towing massive barriers in the middle of the Pacific requires diesel-powered vessels and billions of dollars (estimated around $7.5 billion to achieve its 2040 goal), arguing that regulating virgin plastic production, improving municipal waste collection, and enforcing Extended Producer Responsibility (EPR) are far more cost-effective than ocean skimming.

@@ -1,16 +1,38 @@
 
-Didier Dinamou is a energy engineer from [Camaeroon](https://www.google.com/maps/place/Cameroon/@7.3696175,12.2940041,1599225m/data=!3m2!1e3!4b1!4m6!3m5!1s0x10613753703e0f21:0x2b03c44599829b53!8m2!3d7.369722!4d12.354722!16zL20vMDFubG4?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D) and founder of the startup Diwa Innovation, internationally recognized for inventing DinaBreeze, a low-cost, eco-friendly air-cooling system made from terracotta clay and powered by solar energy.
+Didier Dinamou is a Cameroonian energy engineer, innovative materials researcher, and founder of Diwa Innovation, best known for developing solar-powered terracotta evaporative cooling systems—such as DinaBreeze—designed to cool rooms and preserve goods in hot, off-grid regions like the Sahel without compressors or chemical refrigerants.
 
-He earned a degree in renewable energy engineering (specializing in solar energy) from the National Advanced School of Engineering at the University of Maroua in Cameroon's Far North region, followed by a master's degree in innovative materials.
+#### Education and Career Path
 
-He originally developed the prototype as his graduation project to provide thermal comfort in the Sahel region, where extreme heat coincides with limited access to the electrical grid.
+Dinamou built his work at the intersection of thermodynamics, renewable energy, and low-cost local materials:
 
-He creted DinaBreeze, a device that combines locally sourced traditional materials with basic photovoltaic technology to cool homes without relying on grid electricity or polluting refrigerant gases:
+- **Engineering training in Cameroon**. He trained at the École Nationale Supérieure Polytechnique de Maroua, completing an engineering degree in renewable energy and environment (2021–2024) after earlier studies in renewable energy engineering (2018–2021). His final-year terracotta solar air-cooler project reportedly earned an 18.5/20 grade.
 
-It uses moistened porous clay tubes through which air is circulated by a fan. As water evaporates from the terracotta surface, it absorbs ambient heat and releases cool air into the room (adiabatic cooling).
+- **Advanced materials study**. He pursued a Master’s in thermal energy and innovative materials (2025–2026) at the University of Picardie Jules Verne (UPJV) in France.
 
-In tests conducted in hot, dry climates, the unit has lowered indoor temperatures by over 10 °C—dropping room temperatures from 36 °C to 25 °C, and even keeping 30 m² rooms at 25 °C when outdoor temperatures approach 48 °C.
+- **Diwa Innovation & R&D**. He founded Diwa Innovation (2022–2025) to commercialize clay-based solar cooling for sub-Saharan Africa, and has also worked in R&D project engineering on industrial air-treatment systems (including adiabatic coolers and filtration) at oberA.
 
-For the social and environmental impact of his innovation, Dinamou has received several African entrepreneurship and technology awards, notably winning first prize in the Central African stage of the EDF Pulse Africa Tour (2023), alongside recognition from TotalEnergies Startupper and Orange POESAM.
+#### Core Innovations and How They Work
+
+Dinamou’s flagship concepts adapt ancient evaporative cooling—the same physics behind porous clay water vessels—with small-scale photovoltaics:
+
+- **DinaBreeze / Solar Clay Cooler**: Porous terracotta reservoir and tubes, small water pump, fan, and solar panel (no compressor or refrigerant gas).	Inventor-reported tests cite cooling ~30 m² spaces to ~25 °C amid extreme heat (up to 48 °C outdoors).
+
+- **Solar Clay Refrigeration**: Earlier terracotta cooling work aimed at preserving perishable food and medicines off-grid.	Targets cold-chain gaps in rural and clinic settings.
+
+- **Co-benefits & Cost Target**: Integrated USB charging and LED lighting; estimated build cost around 90,000 CFA francs (~€137). Designed for affordability, local repairability, and lower grid/emissions loads.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/OX_vMjtJx-M?si=RzIrFTjEjjBWcsbs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#### Awards and Recognition
+
+First international prize (March 2024) and Central Africa regional recognition for Diwa Innovation’s solar-terracotta cooling work.
+
+Recognized by TotalEnergies’ pan-African Startupper Challenge, Orange’s POESAM social entrepreneur award in Africa and the Middle East, and Cameroon’s SME prototyping support distinctions.
+
+His prototypes drew renewed international press coverage in late 2026 (including Science & Vie citations and European tech outlets).
+
+#### Technical Limits and Open Questions
+
+Evaporative coolers work best in hot, dry climates; high humidity sharply reduces evaporation and cooling power, and continuous operation requires a reliable water supply.
+
+Reported temperature drops come largely from creator/prototype trials rather than widely published independent lab benchmarks, and scaling faces hurdles around clay-quality testing, component sourcing, and manufacturing consistency.
+

@@ -1,25 +1,46 @@
 
-[The Great Green Wall](https://thegreatgreenwall.org) for the Sahara and the Sahel Initiative) is an African-led ecological and economic restoration project launched by the African Union in 2007.
+[The Great Green Wall](https://thegreatgreenwall.org) (officially the Great Green Wall for the Sahara and the Sahel Initiative) is an African-led flagship ecological and rural development movement launched by the [African Union](https://au.int/en) in 2007.
+
+Spanning an envisioned 8,000-kilometer mosaic of restored landscapes across the southern edge of the Sahara—from Senegal in the west to Djibouti in the east—its primary goal is to restore 100 million hectares of degraded land, sequester 250 million tons of carbon, and create 10 million green jobs by 2030.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kB1qK_yBVxU?si=qZ4rrQXPS9ZOyH10" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-Spanning roughly 8,000 kilometers (5,000 miles) across the width of [[Africa]]—from Senegal in the west to Djibouti in the east—it aims to combat desertification, climate change, drought, and poverty across the Sahel region.
+#### Evolution of the Concept
 
-Originally envisioned as a continuous 15-kilometer-wide belt of trees to stop the Sahara Desert from expanding southward, the project quickly evolved into a mosaic of sustainable land-management practices tailored to local ecosystems.
+Early visions in the 1970s and 1980s (championed by leaders like Thomas Sankara) imagined planting a continuous, 15-kilometer-wide belt of trees to halt the southward advance of the [[Sahara Desert]]. Scientists quickly realized a uniform tree wall would fail in arid climates due to water scarcity and lack of local ownership.
 
-Rather than simply planting tree seedlings—many of which struggled to survive in arid conditions—communities rely heavily on [Farmer-Managed Natural Regeneration](https://fmnrhub.com.au/) (FMNR) (protecting native tree roots already in the soil), zai pits (small planting holes that trap water and compost), and half-moon earthen bunds (_demi-lunes_) that harvest scarce rainwater and recharge groundwater
+Adopted by the African Union in 2007 and coordinated by the Pan-African Agency of the Great Green Wall (PAAGGW), the initiative evolved into a patchworked mosaic of agroforestry, sustainable farming, grazing management, and water harvesting tailored to local ecosystems.
 
-Backed by over 20 participating African countries and international partners coordinated through the [UN Convention to Combat Desertification (UNCCD)](https://www.google.com/goto?url=CAESYAHEIkXXpWeRN-4304pGcGG9hAqzNW7mktob72wxNfXrKIBsSvtsjdzPhv-imm8TDdLt4TmjhKtZAEe4u9JZKqRZO12xzeSTLtStJV86TfV1WqjMNefQDDbnhXDa51SGJA), the initiative sets three primary goals for 2030:
+Originally centered on 11 core Sahel-Sahara nations ([[Burkina Faso]], [[Chad]], [[Djibouti]], [[Eritrea]], [[Ethiopia]], [[Mali]], [[Mauritania]], [[Niger]], [[Nigeria]], [[Senegal]], and [[Sudan]]), participation has expanded to more than 20 African countries, alongside sister regional initiatives such as the Southern Africa Great Green Wall Accelerator launched in 2026.
 
-- **Land restoration**. Restore 100 million hectares (247 million acres) of degraded land.
-- **Carbon sequestration**. Capture 250 million tons of carbon dioxide.
-- **Green jobs**. Create 10 million green jobs in rural communities to boost food security and reduce forced migration.
+#### Core Restoration Techniques on the Ground
 
-While named a [UN World Restoration Flagship](https://www.decadeonrestoration.org/world-restoration-flagships) and supported by over $19 billion in international pledges (via the Great Green Wall Accelerator), implementation remains uneven: 
+Rather than relying solely on nursery tree planting, communities deploy low-cost, traditional soil and water conservation methods:
 
-- **On-the-ground achievements**. Countries like Ethiopia, Niger, Nigeria, and Senegal have restored millions of hectares of land, revived local water tables, and supported women-led agroforestry cooperatives (producing shea, moringa, and baobab).
+- **Half-Moons** (Demi-lunes): Semicircular earthen bunds dug into crusted, barren soil facing upslope to trap scarce rainwater runoff. Concentrates moisture and organic compost so native grasses, crops, and drought-hardy trees can take root.
 
-- **Ongoing hurdles**. Regional security conflicts in the Sahel, funding delays, extreme drought, and gaps in standardized monitoring mean that overall progress remains well short of the 2030 targets, prompting the African Union to adopt an expanded Ten-Year Implementation Framework (2024–2034) alongside a sister initiative across Southern Africa (SADC).
+- **Farmer-Managed Natural Regeneration** (FMNR): Farmers protect and prune existing underground root networks and native tree stumps rather than clearing fields completely. Achieves 80%+ survival rates at a fraction of the cost of planting seedlings, boosting crop yields and firewood supply.
 
-*[[Desertification]]*
+- **Zai Pits & Stone Bunds**: Small planting pits filled with manure and lines of stones placed along land contours. Slows water runoff, stops topsoil erosion, and recharges shallow groundwater tables.
+
+- **Multi-Purpose Agroforestry**: Integrates nitrogen-fixing trees (such as Faidherbia albida and Acacia senegal) with millet, sorghum, and livestock fodder. Produces gum arabic, shea, moringa, and animal feed while fertilizing soil naturally.
+
+#### Funding, the Accelerator, and Recent Milestones (2021–2026)
+
+Following a 2020 UN assessment showing the initiative was far behind its 2030 target, international donors launched the Great Green Wall Accelerator at the One Planet Summit in January 2021, mobilizing over $19 billion in pledges (including major commitments from the EU, World Bank, African Development Bank, and Green Climate Fund) and establishing standardized monitoring frameworks.
+
+Entering its final sprint toward 2030, the initiative rolled out major regional financing packages—including the $222 million FAO/Green Climate Fund SURAGGWA program (December 2025) across eight Sahelian nations and a $78 million GEF/UNEP restoration program (October 2026) targeting 270,000 hectares and five million residents across nine countries.
+
+Depending on national reporting boundaries, roughly 20 million to 30 million hectares have undergone restoration interventions across member states, generating hundreds of thousands of rural jobs—though substantial territory remains to hit the 100-million-hectare mark.
+
+#### Key Challenges and Scientific Criticisms
+
+Academic studies—including a late-2025 Wageningen University assessment of reforestation plots in northern Senegal—have found that fenced, top-down tree plantations often suffer high mortality and minimal long-term greening compared to farmer-managed regeneration.
+
+Armed conflict, coups, and insurgency across parts of the central Sahel (particularly Mali, Burkina Faso, Niger, and Sudan) have disrupted field monitoring, displaced communities, and complicated cross-border coordination.
+
+As highlighted in the UNCCD's August 2026 five-year Accelerator review, translating multi-billion-dollar international pledges into direct funding for local community organizations remains slow, and inconsistent national data validation makes tracking net ecological gains difficult.
+
+Dryland ecologists emphasize that natural Sahelian savannas and grasslands are open ecosystems, warning against over-planting trees in areas where native grasses and pastoral grazing systems are ecologically healthier.
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/PZLYvIDR1nI?si=AV25mbX1MwngaJsF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 

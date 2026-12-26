@@ -21,7 +21,7 @@ Because alpine environments offer scarce food, kea evolved an insatiable curiosi
 
 Their diet includes leaves, roots, berries, nectar, seeds, insects, and carrion. Historically, they occasionally attacked live sheep to feed on fat around their backs, which led to a government bounty that killed over 150,000 kea before they gained full legal protection in 1986.
 
-Today, the wild population is estimated at only 3,000 to 7,000 individuals, classified as Endangered on the [[International Union for the Conservation of Nature]] Red List due to introduced mammalian predators (such as stoats and possums), lead poisoning from old building roofs, and road accidents.
+Today, the wild population is estimated at only 3,000 to 7,000 individuals, classified as Endangered on the [[Web/content/Notes/Just One Planet/Awesome people/IUCN]] Red List due to introduced mammalian predators (such as stoats and possums), lead poisoning from old building roofs, and road accidents.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/rIjxyqVaRGE?si=7XoPBe4eVhjhNeAP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

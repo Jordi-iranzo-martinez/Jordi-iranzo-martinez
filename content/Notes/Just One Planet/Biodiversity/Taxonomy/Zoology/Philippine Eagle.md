@@ -16,7 +16,7 @@ Depending on the island, their main food sources are Philippine flying lemurs (c
 
 They have evolved a clever cooperative hunting technique: one member of a breeding pair flies conspicuously near the treetops to distract and terrify a troop of monkeys, while the other launches a surprise ambush from behind to secure the prey.
 
-The Philippine Eagle is classified as Critically Endangered by the [[IUCN]]. It is estimated that fewer than 400 breeding pairs remain in the wild, highly fragmented across just four Philippine islands: Luzon, Samar, Leyte, and Mindanao (which holds the largest population).
+The Philippine Eagle is classified as Critically Endangered by the [[Web/content/Técnico/Medio ambiente/IUCN]]. It is estimated that fewer than 400 breeding pairs remain in the wild, highly fragmented across just four Philippine islands: Luzon, Samar, Leyte, and Mindanao (which holds the largest population).
 
 Its two greatest threats are:
 

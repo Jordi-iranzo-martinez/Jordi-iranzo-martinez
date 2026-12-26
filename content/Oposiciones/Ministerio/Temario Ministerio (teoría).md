@@ -119,8 +119,8 @@
 - [[Convenio Diversidad Biologica]]
 	- [[Protocolo Nagoya]]
 	- [[Marco Kunming-Montreal]]
-- [[IUCN]]
-- [[IPBES|IPBES]]
+- [[Web/content/Técnico/Medio ambiente/IUCN]]
+- [[Web/content/Técnico/Medio ambiente/IPBES|IPBES]]
 - [[Web/content/Técnico/Medio ambiente/UNESCO|UNESCO]]
 	- [[Programa Hombre y Biosfera]]
 
@@ -314,7 +314,7 @@
 
 #### Internacional
 
-- [[IPCC]]
+- [[Web/content/Técnico/Medio ambiente/IPCC]]
 - [[Convenio Cambio Climatico]]
 	- [[Protocolo de Kioto]]
 		- [[Enmienda Doha]]

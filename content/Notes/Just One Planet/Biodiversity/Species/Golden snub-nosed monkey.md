@@ -20,6 +20,6 @@ Golden snub-nosed monkeys live in modular social bands that can merge into massi
 
 Unlike almost all other Old World monkeys, females regularly nurse and care for one another's infants during the first few months of life, boosting infant survival in harsh mountain climates.
 
-They are listed as Endangered on the [[International Union for the Conservation of Nature]] under CITES Appendix I on the [[CITES Convention]].
+They are listed as Endangered on the [[Web/content/Notes/Just One Planet/Awesome people/IUCN]] under CITES Appendix I on the [[CITES Convention]].
 
 The wild population is estimated at roughly 15,000 to 20,000 individuals. Historically hunted for their dense pelts (which were prized for winter coats) and threatened by deforestation and habitat fragmentation, they now receive strict first-class legal protection in China alongside giant pandas in reserves such as Wolong, Foping, and Shennongjia.

@@ -11,7 +11,7 @@ Existen evidencias arqueológicas de su consumo ritual en Norteamérica desde ha
 
 Debido a la recolección ilegal, el saqueo para el mercado coleccionista y la destrucción de su hábitat desértico, la UICN la cataloga como especie **Vulnerable** y está incluida en el Apéndice II de CITES, lo que regula estrictamente su comercio internacional.
 
-[[IUCN]]
+[[Web/content/Técnico/Medio ambiente/IUCN]]
 
 [[CITES Convention]]
 

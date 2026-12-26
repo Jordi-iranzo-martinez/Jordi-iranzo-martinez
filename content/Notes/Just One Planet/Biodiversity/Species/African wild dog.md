@@ -35,6 +35,6 @@ Rather than relying on stealth or ambush, they hunt in broad daylight (typically
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/82kQTkWnKwg?si=Kf4nl5KWq4zD8jqq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Listed as Endangered on the [[International Union for the Conservation of Nature]] Red List, fewer than 6,600 adults remain in the wild today, restricted mostly to fragmented populations in southern and eastern [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa]] (such as Botswana, Zimbabwe, [[Namib Desert]], Zambia, Tanzania, and [[South Africa)]].
+Listed as Endangered on the [[Web/content/Notes/Just One Planet/Awesome people/IUCN]] Red List, fewer than 6,600 adults remain in the wild today, restricted mostly to fragmented populations in southern and eastern [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Africa]] (such as Botswana, Zimbabwe, [[Namib Desert]], Zambia, Tanzania, and [[South Africa)]].
 
 Because packs require massive, uninterrupted territories to roam, they are heavily threatened by habitat fragmentation, human-wildlife conflict with livestock farmers, road accidents, and infectious diseases like rabies and canine distemper spread by domestic dogs.

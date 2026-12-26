@@ -1,7 +1,7 @@
 
 The pygmy three-toed sloth (*Bradypus pygmaeus*), also known as the monk sloth or dwarf sloth, is the smallest and rarest of all living sloth species.
 
-Endemic to a single tiny island off the [[Caribbean]] coast of Panama, it is an example of insular dwarfism and is listed as Critically Endangered by the [[IUCN]] and protected under Appendix II on the [[CITES Convention]].
+Endemic to a single tiny island off the [[Caribbean]] coast of Panama, it is an example of insular dwarfism and is listed as Critically Endangered by the [[Web/content/Técnico/Medio ambiente/IUCN]] and protected under Appendix II on the [[CITES Convention]].
 
 [[Island Ecosystems]]
 

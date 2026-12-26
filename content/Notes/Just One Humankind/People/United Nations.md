@@ -89,7 +89,7 @@ The [United Nations Environmental Programme](https://www.unep.org/) (UNEP) is
 - [[Bonn Convention]]
 - [[Bern Convention]]
 - [[United Nations Convention to Combat Desertification]]
-- [[Biodiversity Convention]]
+- [[Convention on Biological Diversity]]
 - [[Viena Convention]]
 - [[Stockholm Convention]]
 - [[Rotterdam Convention]]

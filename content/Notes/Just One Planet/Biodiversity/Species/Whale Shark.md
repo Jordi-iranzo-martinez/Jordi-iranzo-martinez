@@ -23,7 +23,7 @@ Inhabits open tropical and subtropical waters worldwide (typically between 30°N
 
 Whale sharks are ovoviviparous—embryos hatch from eggs inside the mother's uterus and are born live at roughly 55–64 cm (22–25 in) long (a single pregnant female studied in 1995 carried over 300 pups). They mature slowly (around 25–30 years) and are estimated to live 80 to 130 years.
 
-Listed as Endangered on the [[IUCN]] Red List and included in CITES Appendix II and the Convention on Migratory Species (CMS). Major threats include vessel strikes in busy shipping lanes, accidental bycatch in fishing nets, marine plastic pollution, and unregulated tourism pressure.
+Listed as Endangered on the [[Web/content/Técnico/Medio ambiente/IUCN]] Red List and included in CITES Appendix II and the Convention on Migratory Species (CMS). Major threats include vessel strikes in busy shipping lanes, accidental bycatch in fishing nets, marine plastic pollution, and unregulated tourism pressure.
 
 [[Bonn Convention]]
 

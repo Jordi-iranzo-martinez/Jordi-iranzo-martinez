@@ -32,7 +32,7 @@ Coelacanths live at depths of 150–700 meters (500–2,300 feet), grow up to 2 
 
 With an estimated global population of fewer than 500–1,000 individuals, the West Indian Ocean coelacanth is listed as Critically Endangered on the IUCN Red List and protected under CITES Appendix I, primarily threatened by accidental bycatch in deep-set gillnets. L. menadoensis is listed as Vulnerable.
 
-[[IUCN]]
+[[Web/content/Técnico/Medio ambiente/IUCN]]
 
 [[CITES Convention]]
 
