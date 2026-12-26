@@ -26,7 +26,7 @@ El proyecto une a la Administración ambiental, la investigación pública y el 
 
 El diseño del muestreo permite colaborar de forma flexible pero con rigor estadístico:
 
-1. **Inscripción en [[Observation]]**: 
+1. **Inscripción en [[Observation]]**: Crea una cuenta gratuita en la plataforma web Observation.org (validando tu registro mediante el correo de confirmación) y descarga en tu móvil la aplicación oficial ObsMapp (Android) o iObs (iOS) con los listados de especies de España para vincular tus datos al proyecto Plan SAFE.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/I4x7BzlBNwQ?si=_-cxEPVja32bZ3sA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

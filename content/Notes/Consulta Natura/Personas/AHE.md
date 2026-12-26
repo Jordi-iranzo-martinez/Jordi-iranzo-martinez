@@ -17,9 +17,9 @@ Uno de los mayores aportes de la [AHE](https://herpetologica.es) es la creación
 
 - **[SIARE](https://siare.herpetologica.es/)** (Servidor de Información de Anfibios y Reptiles de España). Es la base de datos oficial y plataforma digital de la asociación. Recopila cientos de miles de citas históricas y actuales que permiten elaborar los atlas de distribución nacional y detectar regresiones poblacionales.
 
-- **[[Programa SARE]]** (Seguimiento de Anfibios y Reptiles de España). Iniciativa de monitorización a largo plazo basada en transectos y puntos de muestreo repetidos anualmente por voluntarios para calcular tendencias poblacionales reales (por ejemplo, seguimiento de galápagos autóctonos o anfibios de montaña).
+- **[[SARE]]** (Seguimiento de Anfibios y Reptiles de España). Iniciativa de monitorización a largo plazo basada en transectos y puntos de muestreo repetidos anualmente por voluntarios para calcular tendencias poblacionales reales (por ejemplo, seguimiento de galápagos autóctonos o anfibios de montaña).
 
-- **[[Proyecto SAFE]]**. La AHE es una de las tres sociedades científicas responsables (junto a SEO/BirdLife y SECEM) del programa estatal Stop Atropellos de Fauna en España, encargándose de validar los registros de anfibios y reptiles muertos en carreteras.
+- **[[SAFE]]**. La AHE es una de las tres sociedades científicas responsables (junto a SEO/BirdLife y SECEM) del programa estatal Stop Atropellos de Fauna en España, encargándose de validar los registros de anfibios y reptiles muertos en carreteras.
 
 - **SOS Anfibios y Tortugas Marinas**. Grupos y campañas específicas orientadas a combatir enfermedades emergentes (como la quitridiomicosis en anfibios), recuperar charcas y puntos de cría, y coordinar el marcado y conservación de tortugas marinas en aguas españolas.
 

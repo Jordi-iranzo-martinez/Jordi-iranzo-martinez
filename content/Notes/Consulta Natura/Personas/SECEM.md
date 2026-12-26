@@ -19,11 +19,11 @@ Uno de los mayores aportes de la sociedad es la coordinación de programas de se
 
 - **Zonas Importantes para los Mamíferos** (ZIM). Proyecto desarrollado con más de 160 expertos que ha identificado 170 áreas estratégicas (cerca del 40 % del territorio estatal) esenciales para conservar especies amenazadas o endémicas.
 
-- **[[Proyecto SEMICE]]**. Red de seguimiento de micromamíferos comunes a gran escala basada en estaciones de trampeo en vivo y en el análisis no invasivo de egagrópilas de rapaces nocturnas (como la [[lechuza común]]).
+- **[[SEMICE]]**. Red de seguimiento de micromamíferos comunes a gran escala basada en estaciones de trampeo en vivo y en el análisis no invasivo de egagrópilas de rapaces nocturnas (como la [[lechuza común]]).
 
-- **[[Proyecto MOMAT]]**. Iniciativa de monitorización de mamíferos terrestres mediante fototrampeo, análisis de egagrópilas e itinerarios de rastros para cubrir especies que carecían de censos específicos.
+- **[[MOMAT]]**. Iniciativa de monitorización de mamíferos terrestres mediante fototrampeo, análisis de egagrópilas e itinerarios de rastros para cubrir especies que carecían de censos específicos.
 
-- **Sondeos nacionales y [[Proyecto SAFE]]**. Coordina los sondeos periódicos de especies indicadoras como la [[nutria]] y la [[rata de agua]], y participa junto a SEO/BirdLife y la AHE en el [[proyecto SAFE]] (Stop Atropellos de Fauna en España).
+- **Sondeos nacionales y [[SAFE]]**. Coordina los sondeos periódicos de especies indicadoras como la [[nutria]] y la [[rata de agua]], y participa junto a SEO/BirdLife y la AHE en el [[SAFE]] (Stop Atropellos de Fauna en España).
 
 - Herramientas abiertas. Pone a disposición pública una Guía virtual de indicios (huellas, excrementos y rastros) y manuales de identificación de cráneos de roedores.
 

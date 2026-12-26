@@ -1,3 +1,4 @@
+
 El [Programa NOCTUA](https://seo.org/noctua-4/) es la iniciativa estatal de seguimiento a largo plazo de las aves nocturnas reproductoras en España, coordinada por [[SEO-BirdLife|SEO/BirdLife]] desde 1997 mediante ciencia ciudadana.
 
 Su razón de ser es cubrir un vacío histórico en la ornitología: las aves de hábitos nocturnos o crepusculares pasan inadvertidas en los censos diurnos convencionales, a pesar de ser bioindicadores clave de la salud de los ecosistemas agrarios y forestales.
