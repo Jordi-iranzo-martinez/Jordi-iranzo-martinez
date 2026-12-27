@@ -39,8 +39,9 @@ def extraer_videos(texto):
     return encontrados, texto_sin_videos
 
 for ruta in archivos:
-    if procesados >= LIMITE_POR_EJECUCION:
-        break
+if procesados > 0 and procesados % 15 != 0:
+    guardar_progreso_git(procesados)
+
 
     with open(ruta, "r", encoding="utf-8") as f:
         contenido = f.read()
