@@ -1,63 +1,84 @@
 import os
 import glob
+import time
 from google import genai
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-os.makedirs("borradores", exist_ok=True)
-os.makedirs("content", exist_ok=True)
 
-# Solo lee las notas que subas a la carpeta 'borradores'
-archivos = glob.glob("borradores/**/*.md", recursive=True)
+archivos = glob.glob("content/Notes/**/*.md", recursive=True)
+
+procesados = 0
+LIMITE_POR_EJECUCION = 12  # Procesa 12 notas por tanda para no superar el límite gratuito
 
 for ruta in archivos:
-    nombre_archivo = os.path.basename(ruta)
-    ruta_salida = os.path.join("content", nombre_archivo)
-
-    # Si el artículo ya está publicado en 'content/', no lo repite
-    if os.path.exists(ruta_salida):
-        continue
+    if procesados >= LIMITE_POR_EJECUCION:
+        break
 
     with open(ruta, "r", encoding="utf-8") as f:
-        notas = f.read()
+        contenido = f.read()
 
-    if not notas.strip():
+    # Si ya fue redactado por Gemini antes, lo salta
+    if "optimizado: true" in contenido:
         continue
 
+    nombre_archivo = os.path.basename(ruta)
     titulo_limpio = nombre_archivo.replace(".md", "").replace("-", " ")
+    ruta_normalizada = ruta.replace("\\", "/")
+
+    # Detectar idioma según la carpeta del proyecto
+    if "/Just One " in ruta_normalizada:
+        idioma_instruccion = "Write in clear, natural, encyclopedic English (UK/International standard)."
+        nota_base = f"Encyclopedic article about: {titulo_limpio}"
+    elif "/Consulta Natura/" in ruta_normalizada or "/Memorias Hispanas/" in ruta_normalizada:
+        idioma_instruccion = "Escribe en español de España, con un estilo claro, divulgativo y riguroso."
+        nota_base = f"Artículo enciclopédico sobre: {titulo_limpio}"
+    else:
+        idioma_instruccion = "Detect the language of the title and original notes (English or Spanish) and write the ENTIRE article in that exact same language (Spanish from Spain if Spanish)."
+        nota_base = f"Encyclopedic entry / Ficha enciclopédica: {titulo_limpio}"
+
+    notas_entrada = contenido.strip() if contenido.strip() else nota_base
 
     prompt = f"""
-    Actúa como un redactor SEO experto. Transforma estas notas de Obsidian en un artículo completo, bien estructurado y listo para publicar en mi web.
+    Act as an expert writer and researcher. 
+    Take these Obsidian notes and develop the topic as thoroughly and extensively as you possibly can, writing a rich, complete, and well-structured article with all relevant information, context, and details.
 
-    NOTAS ORIGINALES:
-    {notas}
+    TITLE: {titulo_limpio}
+    NOTES:
+    {notas_entrada}
 
-    INSTRUCCIONES:
-    - Escribe en español de España, con tono claro, cercano y riguroso.
-    - Empieza OBLIGATORIAMENTE con este encabezado YAML exacto para Quartz (sin bloques de código ```yaml alrededor):
+    RULES:
+    - {idioma_instruccion}
+    - Start OBLIGATORILY with this exact YAML header for Quartz (without ```yaml code blocks):
 ---
 title: "{titulo_limpio}"
-description: "Escribe aquí una meta descripción atractiva de máximo 150 caracteres"
+description: "Short meta description (max 150 characters) in the article's language"
+optimizado: true
 ---
-    - Responde directamente al tema principal en los dos primeros párrafos.
-    - Estructura el texto con subtítulos H2 y H3 claros, listas y párrafos cortos.
-    - Desarrolla y amplía mis apuntes con explicaciones útiles, sin inventar datos falsos ni meter relleno.
+    - Use ONLY `####` for all section headings throughout the text (do not use `#`, `##`, or `###`).
+    - Develop every idea in depth with clear paragraphs and helpful lists, without adding empty filler.
     """
 
-    respuesta = client.models.generate_content(
-        model="gemini-2.5-flash",
-        contents=prompt,
-    )
+    try:
+        respuesta = client.models.generate_content(
+            model="gemini-2.5-flash",
+            contents=prompt,
+        )
 
-    # Limpia posibles marcas de bloque markdown si Gemini las añade al principio
-    texto_final = respuesta.text.strip()
-    if texto_final.startswith("```markdown"):
-        texto_final = texto_final[11:]
-    if texto_final.startswith("```"):
-        texto_final = texto_final[3:]
-    if texto_final.endswith("```"):
-        texto_final = texto_final[:-3]
+        texto_final = respuesta.text.strip()
+        if texto_final.startswith("```markdown"):
+            texto_final = texto_final[11:]
+        if texto_final.startswith("```"):
+            texto_final = texto_final[3:]
+        if texto_final.endswith("```"):
+            texto_final = texto_final[:-3]
 
-    with open(ruta_salida, "w", encoding="utf-8") as f:
-        f.write(texto_final.strip() + "\n")
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(texto_final.strip() + "\n")
 
-    print(f"Publicado en Quartz: {ruta_salida}")
+        print(f"[{procesados + 1}/{LIMITE_POR_EJECUCION}] Redactado: {ruta}")
+        procesados += 1
+        time.sleep(6)
+
+    except Exception as e:
+        print(f"Error en {ruta}: {e}")
+        time.sleep(15)
