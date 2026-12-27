@@ -96,7 +96,8 @@ optimizado: true
 ---
     - Do NOT use double quotes (") inside the title or description values in the YAML header (use single quotes ' if needed).
     - Use ONLY `####` for all section headings throughout the text (do not use `#`, `##`, or `###`).
-    - Develop every idea in depth with clear paragraphs and helpful lists, without adding empty filler.
+    - Write strictly in PLAIN TEXT paragraphs: do NOT use bold (**), italics (* or _), bullet points, numbered lists, blockquotes (>), tables, or any other Markdown formatting.
+    - Develop every idea in depth with clear, flowing paragraphs, without adding empty filler.
     """
 
     for intento in range(3):
@@ -114,7 +115,8 @@ optimizado: true
             if texto_final.endswith("```"):
                 texto_final = texto_final[:-3]
 
-            texto_final = texto_final.strip()
+            # Limpieza extra por si se escapa algún asterisco de negrita/cursiva
+            texto_final = texto_final.replace("**", "").strip()
 
             # Si había vídeos en el archivo original, los vuelve a colocar arriba intactos
             if videos:
@@ -147,6 +149,3 @@ optimizado: true
 # Guarda las notas restantes al terminar si no fueron múltiplo de 15
 if procesados > 0 and procesados % 15 != 0:
     guardar_progreso_git(procesados)
-
-            print(f"Límite o error en {ruta} (intento {intento + 1}/3): {e}")
-            time.sleep(30)
