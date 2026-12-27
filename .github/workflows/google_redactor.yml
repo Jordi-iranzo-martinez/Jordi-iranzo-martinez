@@ -1,12 +1,14 @@
-name: Google Gemini Redactor Quartz
+name: Google Gemini Redactor Notes
 
 on:
   push:
     branches:
       - v4
     paths:
-      - 'borradores/**'
+      - 'content/Notes/**'
   workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *' # Se ejecuta solo cada 6 horas hasta terminar toda la carpeta
 
 permissions:
   contents: write
@@ -26,6 +28,7 @@ jobs:
       - run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add content/
-          git commit -m "Nuevo artículo redactado por Google Gemini" || exit 0
+          git add content/Notes/
+          git commit -m "Notas redactadas por Google Gemini" || exit 0
           git push
+
