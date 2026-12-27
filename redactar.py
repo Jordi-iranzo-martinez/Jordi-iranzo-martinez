@@ -1,6 +1,8 @@
 import os
+import re
 import glob
 import time
+import subprocess
 from google import genai
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -8,7 +10,33 @@ client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 archivos = glob.glob("content/Notes/**/*.md", recursive=True)
 
 procesados = 0
-LIMITE_POR_EJECUCION = 12  # Procesa 12 notas por tanda para no superar el límite gratuito
+LIMITE_POR_EJECUCION = 65  # Tope máximo gratuito (65/hora)
+
+def guardar_progreso_git(contador):
+    try:
+        subprocess.run(["git", "config", "--local", "user.email", "action@github.com"], check=True)
+        subprocess.run(["git", "config", "--local", "user.name", "GitHub Action"], check=True)
+        subprocess.run(["git", "add", "content/Notes/"], check=True)
+        subprocess.run(["git", "commit", "-m", f"Auto-guardado lote ({contador} notas redactadas)"], check=False)
+        subprocess.run(["git", "push"], check=False)
+    except Exception as e:
+        print(f"Aviso al guardar progreso: {e}")
+
+def extraer_videos(texto):
+    patrones = [
+        r'<iframe.*?</iframe>',
+        r'<video.*?</video>',
+        r'!\[\[.*?\.(?:mp4|webm|mov|mkv)\]\]',
+        r'!\[.*?\]\(https?://(?:www\.)?(?:youtube\.com|youtu\.be|vimeo\.com)[^\)]+\)',
+        r'https?://(?:www\.)?(?:youtube\.com/watch\?v=|youtu\.be/|vimeo\.com/)[^\s\)]+'
+    ]
+    encontrados = []
+    texto_sin_videos = texto
+    for p in patrones:
+        coincidencias = re.findall(p, texto_sin_videos, flags=re.IGNORECASE | re.DOTALL)
+        encontrados.extend(coincidencias)
+        texto_sin_videos = re.sub(p, '', texto_sin_videos, flags=re.IGNORECASE | re.DOTALL)
+    return encontrados, texto_sin_videos
 
 for ruta in archivos:
     if procesados >= LIMITE_POR_EJECUCION:
@@ -21,11 +49,23 @@ for ruta in archivos:
     if "optimizado: true" in contenido:
         continue
 
+    videos, texto_limpio = extraer_videos(contenido)
+    
+    # Quita el bloque YAML inicial (si existe) para analizar solo el cuerpo del texto
+    texto_sin_yaml = re.sub(r'^---.*?---', '', texto_limpio, flags=re.DOTALL).strip()
+
+    esta_vacio = len(texto_sin_yaml) < 60
+    tiene_solo_videos = len(videos) > 0 and len(texto_sin_yaml) < 250
+    no_tiene_titulos = not bool(re.search(r'^\s*#{1,6}\s+', texto_sin_yaml, flags=re.MULTILINE))
+
+    # PROTECCIÓN: Solo actúa si está vacío, tiene solo vídeos o NO tiene ningún título (#)
+    if not (esta_vacio or tiene_solo_videos or no_tiene_titulos):
+        continue
+
     nombre_archivo = os.path.basename(ruta)
     titulo_limpio = nombre_archivo.replace(".md", "").replace("-", " ")
     ruta_normalizada = ruta.replace("\\", "/")
 
-    # Detectar idioma según la carpeta del proyecto
     if "/Just One " in ruta_normalizada:
         idioma_instruccion = "Write in clear, natural, encyclopedic English (UK/International standard)."
         nota_base = f"Encyclopedic article about: {titulo_limpio}"
@@ -36,7 +76,7 @@ for ruta in archivos:
         idioma_instruccion = "Detect the language of the title and original notes (English or Spanish) and write the ENTIRE article in that exact same language (Spanish from Spain if Spanish)."
         nota_base = f"Encyclopedic entry / Ficha enciclopédica: {titulo_limpio}"
 
-    notas_entrada = contenido.strip() if contenido.strip() else nota_base
+    notas_entrada = texto_sin_yaml if texto_sin_yaml else nota_base
 
     prompt = f"""
     Act as an expert writer and researcher. 
@@ -58,27 +98,47 @@ optimizado: true
     - Develop every idea in depth with clear paragraphs and helpful lists, without adding empty filler.
     """
 
-    try:
-        respuesta = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=prompt,
-        )
+    for intento in range(3):
+        try:
+            respuesta = client.models.generate_content(
+                model="gemini-2.5-flash",
+                contents=prompt,
+            )
 
-        texto_final = respuesta.text.strip()
-        if texto_final.startswith("```markdown"):
-            texto_final = texto_final[11:]
-        if texto_final.startswith("```"):
-            texto_final = texto_final[3:]
-        if texto_final.endswith("```"):
-            texto_final = texto_final[:-3]
+            texto_final = respuesta.text.strip()
+            if texto_final.startswith("```markdown"):
+                texto_final = texto_final[11:]
+            if texto_final.startswith("```"):
+                texto_final = texto_final[3:]
+            if texto_final.endswith("```"):
+                texto_final = texto_final[:-3]
 
-        with open(ruta, "w", encoding="utf-8") as f:
-            f.write(texto_final.strip() + "\n")
+            texto_final = texto_final.strip()
 
-        print(f"[{procesados + 1}/{LIMITE_POR_EJECUCION}] Redactado: {ruta}")
-        procesados += 1
-        time.sleep(6)
+            # Si había vídeos en el archivo original, los vuelve a colocar arriba intactos
+            if videos:
+                bloque_videos = "\n\n" + "\n\n".join(videos) + "\n\n"
+                if texto_final.startswith("---"):
+                    partes = texto_final.split("---", 2)
+                    if len(partes) == 3:
+                        texto_final = f"---{partes[1]}---{bloque_videos}{partes[2].lstrip()}"
+                    else:
+                        texto_final = bloque_videos + texto_final
+                else:
+                    texto_final = bloque_videos + texto_final
 
-    except Exception as e:
-        print(f"Error en {ruta}: {e}")
-        time.sleep(15)
+            with open(ruta, "w", encoding="utf-8") as f:
+                f.write(texto_final + "\n")
+
+            procesados += 1
+            print(f"[{procesados}/{LIMITE_POR_EJECUCION}] Redactado (vídeos conservados: {len(videos)}): {ruta}")
+
+            if procesados % 15 == 0:
+                guardar_progreso_git(procesados)
+
+            time.sleep(4.2)
+            break
+
+        except Exception as e:
+            print(f"Límite o error en {ruta} (intento {intento + 1}/3): {e}")
+            time.sleep(30)
