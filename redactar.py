@@ -103,7 +103,7 @@ optimizado: true
     for intento in range(3):
         try:
             respuesta = client.models.generate_content(
-                model="gemini-4-hydrogen",
+                model="gemini-helium",
                 contents=prompt,
             )
 
