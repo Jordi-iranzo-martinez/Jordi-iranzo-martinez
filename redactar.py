@@ -17,7 +17,7 @@ def guardar_progreso_git(contador):
         subprocess.run(["git", "config", "--local", "user.email", "action@github.com"], check=True)
         subprocess.run(["git", "config", "--local", "user.name", "GitHub Action"], check=True)
         subprocess.run(["git", "add", "content/Notes/"], check=True)
-        subprocess.run(["git", "commit", "-m", f"Auto-guardado lote ({contador} notas redactadas)"], check=False)
+        subprocess.run(["git", "commit", "-m", f"Auto-guardado lote ({contador} notas redactadas) [skip ci]"], check=False)
         subprocess.run(["git", "push"], check=False)
     except Exception as e:
         print(f"Aviso al guardar progreso: {e}")
@@ -39,9 +39,8 @@ def extraer_videos(texto):
     return encontrados, texto_sin_videos
 
 for ruta in archivos:
-if procesados > 0 and procesados % 15 != 0:
-    guardar_progreso_git(procesados)
-
+    if procesados >= LIMITE_POR_EJECUCION:
+        break
 
     with open(ruta, "r", encoding="utf-8") as f:
         contenido = f.read()
@@ -64,7 +63,7 @@ if procesados > 0 and procesados % 15 != 0:
         continue
 
     nombre_archivo = os.path.basename(ruta)
-    titulo_limpio = nombre_archivo.replace(".md", "").replace("-", " ")
+    titulo_limpio = nombre_archivo.replace(".md", "").replace("-", " ").replace('"', "'")
     ruta_normalizada = ruta.replace("\\", "/")
 
     if "/Just One " in ruta_normalizada:
@@ -95,6 +94,7 @@ title: "{titulo_limpio}"
 description: "Short meta description (max 150 characters) in the article's language"
 optimizado: true
 ---
+    - Do NOT use double quotes (") inside the title or description values in the YAML header (use single quotes ' if needed).
     - Use ONLY `####` for all section headings throughout the text (do not use `#`, `##`, or `###`).
     - Develop every idea in depth with clear paragraphs and helpful lists, without adding empty filler.
     """
@@ -141,5 +141,12 @@ optimizado: true
             break
 
         except Exception as e:
+            print(f"Límite o error en {ruta} (intento {intento + 1}/3): {e}")
+            time.sleep(30)
+
+# Guarda las notas restantes al terminar si no fueron múltiplo de 15
+if procesados > 0 and procesados % 15 != 0:
+    guardar_progreso_git(procesados)
+
             print(f"Límite o error en {ruta} (intento {intento + 1}/3): {e}")
             time.sleep(30)
