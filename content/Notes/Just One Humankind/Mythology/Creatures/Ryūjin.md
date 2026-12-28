@@ -5,7 +5,7 @@ tags:
 ---
 Ryūjin (龍神, literally "Dragon God") is the tutelary dragon deity of the sea in Japanese mythology and Shinto belief, revered as the master of tides, storms, rainfall, and all ocean creatures.
 
-*[[Web/content/Notes/Just One World/Places/Japan|Japan]], [[Shintoism]]*
+*[[Web/content/Notes/Just One World/Countries/Japan|Japan]], [[Shintoism]]*
 
 Ryūjin rules from the *Ryūgū-jō*, a magnificent submarine palace, built of red and white coral (often located at the bottom of the sea or beneath Lake Biwa), where time flows differently than on land and sea turtles, fish, snakes, and jellyfish serve as his messengers. 
 

@@ -12,7 +12,7 @@ El CEACV nació con el objetivo de dotar a la Comunitat Valenciana de un equipam
 
 - **Rehabilitación de la Alquería dels Frares**. El centro se asienta sobre una antigua alquería tradicional valenciana rehabilitada con criterios de bioconstrucción, eficiencia energética y arquitectura bioclimática, rodeada de más de cinco hectáreas de terrenos agrícolas y zonas húmedas recuperadas.
 
-- **Conexión con la Marjal dels Moros**. Su emplazamiento estratégico junto a este humedal costero protegido permite trabajar sobre el terreno la ecología de las marjales mediterráneas, la gestión sostenible del agua en l'[[Horta de València]] y la conservación de aves acuáticas y peces endémicos como el [[fartet]] (*Aphanius iberus*) o el [[samaruc]] (*Valencia hispanica*).
+- **Conexión con la Marjal dels Moros**. Su emplazamiento estratégico junto a este humedal costero protegido permite trabajar sobre el terreno la ecología de las marjales mediterráneas, la gestión sostenible del agua en l'[[Horta de València]] y la conservación de aves acuáticas y peces endémicos como el [[fartet]] (*Aphanius iberus*) o el [[Samaruc]] (*Valencia hispanica*).
 
 - **Referente de la [Estrategia Valenciana de Educación Ambiental](https://mediambient.gva.es/documents/20550103/91057950/Estrategia+valenciana+de+educaci%C3%B3n+ambiental+para+el+desarrollo+sostenible/52c5392c-fbf9-4cc2-95a3-dfbf7016eb63;version=1.1)**. Desde su apertura ha funcionado como motor técnico para articular redes educativas (como la Red de Centros Educativos Sostenibles) y apoyar las políticas autonómicas de transición ecológica, cambio climático y economía circular.
 

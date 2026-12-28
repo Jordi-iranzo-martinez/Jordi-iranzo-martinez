@@ -6,7 +6,7 @@ tags:
 
 El sistema de comercio de derechos de emisión en España forma parte del Régimen de Comercio de Derechos de Emisión de la Unión Europea (EU ETS por sus siglas en inglés).
 
-[[EU ETS]]
+[[Web/content/Técnico/Medio ambiente/EU ETS]]
 
 El sistema español cubre más de 700 instalaciones industriales y eléctricas, representando aproximadamente el 40% de las emisiones totales de gases de efecto invernadero del país. Su implementación requiere una coordinación compleja entre diferentes niveles administrativos, desde las instituciones europeas hasta las comunidades autónomas, pasando por la administración central del Estado.
 

@@ -31,7 +31,7 @@ Se observó una distribución desigual según especie, profundidad, temperatura,
 
 Entre las artes menores analizadas, el trasmallo destaca por su relevancia para la conservación (seguido del enmalle en ciertos casos y con valores generalmente más bajos en el palangre, aunque con excepciones que requieren seguimiento). 
 
-Entre los enclaves recurrentes figuran Murcia Eastern Coast ISRA, la Reserva Marina de [[Cabo de Palos e Islas Hormigas]], la Franja Litoral Sumergida de la [[Región de Murcia]] y el Espacio Marino de [[Cabo Roig]].
+Entre los enclaves recurrentes figuran Murcia Eastern Coast ISRA, la Reserva Marina de [[Cabo de Palos e Islas Hormigas 1]], la Franja Litoral Sumergida de la [[Región de Murcia]] y el Espacio Marino de [[Cabo Roig]].
 
 Los mapas de riesgo y datos cuantitativos sirven para respaldar planes locales y medidas adaptadas —como redistribuir esfuerzo en zonas sensibles, reforzar observadores o sistemas GPS y aplicar buenas prácticas de liberación— recogidas en el portal del proyecto TIRRAQUI y en la ficha de la Fundación Biodiversidad.
 

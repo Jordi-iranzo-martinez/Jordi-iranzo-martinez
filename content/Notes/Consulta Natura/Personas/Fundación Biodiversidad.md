@@ -1,5 +1,5 @@
 
-La [Fundación Biodiversidad ](https://fundacion-biodiversidad.es/)es una fundación del sector público estatal español adscrita al Ministerio para la Transición Ecológica y el Reto Demográfico ([[MITECO]]), constituida en 1998, cuya misión es impulsar la conservación del patrimonio natural y la biodiversidad, canalizar fondos europeos y estatales hacia proyectos ambientales, fomentar la economía verde y azul y reforzar la adaptación al cambio climático en toda España.
+La [Fundación Biodiversidad ](https://fundacion-biodiversidad.es/)es una fundación del sector público estatal español adscrita al Ministerio para la Transición Ecológica y el Reto Demográfico ([[Web/content/Notes/Consulta Natura/Técnico/MITECO]]), constituida en 1998, cuya misión es impulsar la conservación del patrimonio natural y la biodiversidad, canalizar fondos europeos y estatales hacia proyectos ambientales, fomentar la economía verde y azul y reforzar la adaptación al cambio climático en toda España.
 
 #### Historia y Papel en la Gobernanza Ambiental
 

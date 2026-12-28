@@ -27,7 +27,7 @@ Che Guevara ([[Guerillero Heroico]])
 
 Barricadas
 
-[[Al Vent]]
+[[Al vent]]
 
 Saint Denis
 

@@ -27,7 +27,7 @@ Her solution was simple yet transformative: organize rural women to collect nati
 
 - **Civic & Environmental Education**: Uses tree-planting workshops to teach citizens how deforestation connects to poor governance, corruption, and human rights. Trained over 30,000 women in forestry, beekeeping, food processing, and civic leadership.
 
-- **Pan-African Expansion**: Launched the Pan-African Green Belt Network in 1986 with UNEP support to train conservation leaders across the continent. Replicated community reforestation models in [[Tanzania]], [[Ethiopia]], [[Uganda]], [[Malawi]], [[Lesotho]], and [[Zimbabwe]].
+- **Pan-African Expansion**: Launched the Pan-African Green Belt Network in 1986 with UNEP support to train conservation leaders across the continent. Replicated community reforestation models in [[Tanzania]], [[Web/content/Notes/Just One World/Places/Ethiopia]], [[Uganda]], [[Malawi]], [[Lesotho 1]], and [[Zimbabwe]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vo2bBzw2m84?si=BZeXghJzm786TKET" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

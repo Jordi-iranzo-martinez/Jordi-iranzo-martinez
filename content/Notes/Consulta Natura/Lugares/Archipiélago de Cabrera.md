@@ -4,6 +4,8 @@ tags:
 ---
 El [Parque Nacional Marítimo-Terrestre de Cabrera](https://www.google.es/maps/place/Isla+de+Cabrera/@39.1454942,2.8629131,12z/data=!3m1!4b1!4m6!3m5!1s0x12970565adda699d:0x57999fbdc4fd7b3e!8m2!3d39.1406965!4d2.945068!16zL20vMGh3M3E?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es el mayor parque nacional marino del Mediterráneo occidental y el espacio protegido más extenso de España, con una superficie total de 90.800,52 hectáreas (89.482,52 marinas y 1.318 terrestres) situadas al sur de la isla de Mallorca.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ko8vtpaRLCI?si=Kl9qDSCA9iOljt6c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Geografía, geología y la gran ampliación de 2019
 
 Ubicado a unas 10 millas náuticas al sur del cabo de Ses Salines (Mallorca), el archipiélago constituye la prolongación geológica sumergida de las sierras de Levante mallorquinas.
@@ -20,11 +22,11 @@ El medio marino representa más del 98 % de la superficie total del parque y alb
 
 - **[[Praderas de Posidonia oceanica]]** (0 – 45 m): Planta marina endémica del Mediterráneo que forma bosques sumergidos hasta su límite máximo de profundidad conocida (45 m). Oxigena el agua, fija carbono azul, frena la erosión costera y sirve de guardería para alevines y moluscos como la [[Nacra]] (*Pinna nobilis*).
 
-- **[[Web/content/Notes/Consulta Natura/Vida/Fondos de maërl]] y [[Coralígeno]]**	(40 – 100 m): Comunidades estructuradas por algas rojas calcáreas de crecimiento muy lento que generan refugios tridimensionales de altísima biodiversidad para esponjas, gorgonias, briozoos y crustáceos.
+- **[[Fondos de maërl]] y [[Coralígeno]]** (40 – 100 m): Comunidades estructuradas por algas rojas calcáreas de crecimiento muy lento que generan refugios tridimensionales de altísima biodiversidad para esponjas, gorgonias, briozoos y crustáceos.
 
 - **Fosas, cañones y escarpes profundos** (Más de 100 m): Incorporados tras la ampliación de 2019; incluyen zonas de afloramiento de nutrientes frente al talud continental que atraen especies pelágicas y oceánicas.
 
-Se han catalogado más de 950 especies de fauna marina y 162 de algas. En sus fondos rocosos abunda el [[Mero]] (*Epinephelus marginatus*), la [[Morena]], el [[pulpo]], langostas y cigarras de mar. En aguas abiertas son frecuentes el [[Delfín mular]] (*Tursiops truncatus*), el [[Calderón común]], el [[Cachalote]] (*Physeter macrocephalus*), la [[Tortuga boba]] (*Caretta caretta*), el [[Pez espada]] y la [[Tintorera]].
+Se han catalogado más de 950 especies de fauna marina y 162 de algas. En sus fondos rocosos abunda el [[mero]] (*Epinephelus marginatus*), la [[morena]], el [[pulpo]], langostas y cigarras de mar. En aguas abiertas son frecuentes el [[delfín mular]] (*Tursiops truncatus*), el [[calderón común]], el [[cachalote]] (*Physeter macrocephalus*), la [[tortuga boba]] (*Caretta caretta*), el [[pez espada]] y la [[yintorera]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jnwPoeK1NJc?si=JhPdaK2ZilNBPeqE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -32,15 +34,14 @@ Se han catalogado más de 950 especies de fauna marina y 162 de algas. En sus fo
 
 El archipiélago presenta un clima mediterráneo semiárido, con precipitaciones escasas e irregulares (entre 150 y 400 mm anuales), veranos muy secos y un fuerte estrés ambiental causado por el viento y la salinidad.
 
-Predomina la garriga de arbustos esclerófilos ([[Acebuche]], [[Lentisco]], [[romero]], [[Sabina negral]] y [[Pino carrasco]]), adaptada a la sequía y a suelos pobres. El parque alberga 516 especies de plantas vasculares, de las cuales una veintena son endemismos baleares como el [[Astrágalo de las Baleares]] (*Astragalus balearicus*), el [[Hipericón balear]] (*Hypericum balearicum*), la [[Peonía balear]] (*Paeonia cambessedesii*), el [[Tragamoscas]] (*Dracunculus muscivorum*) y una subespecie exclusiva de la isla: *Rubia angustifolia subsp. cespitosa*.
+Predomina la garriga de arbustos esclerófilos ([[acebuche]], [[lentisco]], [[romero]], [[sabina negral]] y [[pino carrasco]]), adaptada a la sequía y a suelos pobres. El parque alberga 516 especies de plantas vasculares, de las cuales una veintena son endemismos baleares como el [[astrágalo de las Baleares]] (*Astragalus balearicus*), el [[Hipericón balear]] (*Hypericum balearicum*), la [[Peonía balear]] (*Paeonia cambessedesii*), el [[tragamoscas]] (*Dracunculus muscivorum*) y una subespecie exclusiva de la isla: *Rubia angustifolia subsp. cespitosa*.
 
-La [[Lagartija balear]] (*Podarcis lilfordi*) es el vertebrado terrestre más emblemático del parque. Este endemismo gimnesio (extinto en Mallorca y Menorca por la introducción de depredadores) sobrevive en los islotes de Cabrera con más del 80 % de sus efectivos mundiales, habiendo desarrollado subespecies propias en cada islote y un curioso mutualismo con plantas como el [[Tragamoscas]], a las que poliniza.
+La [[lagartija balear]] (*Podarcis lilfordi*) es el vertebrado terrestre más emblemático del parque. Este endemismo gimnesio (extinto en Mallorca y Menorca por la introducción de depredadores) sobrevive en los islotes de Cabrera con más del 80 % de sus efectivos mundiales, habiendo desarrollado subespecies propias en cada islote y un curioso mutualismo con plantas como el [[tragamoscas]], a las que poliniza.
 
 Situado en plena ruta migratoria entre África y Europa, sirve de escala para más de 150 especies de aves. En sus acantilados crían colonias de enorme valor global de [[pardela balear]] (*Puffinus mauretanicus*, especie en peligro crítico de extinción), [[Pardela cenicienta]], [[Paíño europeo]], [[gaviota de Audouin]] (*Larus audouinii*), [[cormorán moñudo]] y rapaces como el [[Halcón de Eleonora]] (*Falco eleonorae*) y el [[Águila pescadora]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/CD02nHzzwtw?si=ESp54QSr6sRkJB4u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/nOawhOlJxhY?si=NnimFnFZXFvfeK0l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 
 #### Historia y paradoja de su conservación
 

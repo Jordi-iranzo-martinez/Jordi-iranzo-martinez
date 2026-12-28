@@ -5,7 +5,7 @@ tags:
 ---
 Mono no aware (物の哀れ), literally translated as "the pathos of things" or "an empathy toward things," is a foundational Japanese aesthetic concept describing a gentle, bittersweet sensitivity to the impermanence of life. 
 
-[[Web/content/Notes/Just One World/Places/Japan|Japan]]
+[[Web/content/Notes/Just One World/Countries/Japan|Japan]]
 
 Rather than feeling despair that beautiful moments fade, mono no aware embraces the idea that things are deeply moving precisely because they do not last.
 

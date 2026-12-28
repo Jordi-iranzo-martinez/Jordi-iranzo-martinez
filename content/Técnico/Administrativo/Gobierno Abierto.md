@@ -3,7 +3,7 @@ tags:
   - Opo_Ministerio
 ---
 
-[[Gobierno]]
+[[Web/content/Técnico/Administrativo/Gobierno]]
 
 El Gobierno Abierto (parte de la [[Gobernanza Pública]]) es una forma de gobernanza de las Administraciones más transparente, colaborativa, ética y con una rendición de cuentas más clara, que implica mayor participación de la ciudadanía en los asuntos públicos que le interesan.
 

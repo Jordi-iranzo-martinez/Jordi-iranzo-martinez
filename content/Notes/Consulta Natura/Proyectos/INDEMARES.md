@@ -1,7 +1,7 @@
 
 El [Proyecto LIFE+ INDEMARES](https://www.indemares.es/) (Inventario y designación de la Red Natura 2000 en áreas marinas del Estado español) fue la mayor iniciativa de investigación y conservación marina desarrollada en España entre 2009 y 2014, coordinada por la [[Fundación Biodiversidad]] del [Ministerio para la Transición Ecológica](https://www.miteco.gob.es/es.html) (MITECO) para identificar, cartografiar y proteger los enclaves submarinos de mayor valor ecológico del país.
 
-Gracias a sus campañas oceanográficas y estudios socioeconómicos, España multiplicó por ocho su superficie marina protegida, pasando de menos del 1 % a superar el 8 % de sus aguas jurisdiccionales con la aportación de más de 7 millones de hectáreas a la [[Red Natura 2000]] europea.
+Gracias a sus campañas oceanográficas y estudios socioeconómicos, España multiplicó por ocho su superficie marina protegida, pasando de menos del 1 % a superar el 8 % de sus aguas jurisdiccionales con la aportación de más de 7 millones de hectáreas a la [[Web/content/Técnico/Medio ambiente/Red Natura 2000]] europea.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WABeud-4RSA?si=NGExGg_nU5bt5X50" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Consorcio y financiación
@@ -26,9 +26,9 @@ El proyecto contó con un presupuesto total de 15,4 millones de euros (cofinanci
 
 Además de validar 39 ZEPA marinas basadas en los trabajos previos sobre [Áreas Importantes para las Aves](https://seo.org/iba/) (IBA) de [[SEO-Birdlife|SEO/Birdlife]], INDEMARES investigó en profundidad 10 grandes áreas representativas de todos los mares españoles:
 
-- **Atlántico y Cantábrico** ([[Banco de Galicia]], [[Cañón de Avilés]], [[Volcanes de fango del Golfo de Cádiz]] y [[Banco de la Concepción]] (Canarias)): [[Montes submarinos]] profundos, [[Corales blancos de aguas frías]], [[Esponjas silíceas]], [[Chimeneas de metano]] y zonas de paso de grandes cetáceos.
+- **Atlántico y Cantábrico** ([[Banco de Galicia]], [[Cañón de Avilés]], [[Volcanes de fango del Golfo de Cádiz]] y [[Banco de la Concepción]] (Canarias)): [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Montes submarinos]] profundos, [[Corales blancos de aguas frías]], [[Esponjas silíceas]], [[Chimeneas de metano]] y zonas de paso de grandes cetáceos.
 
-- **Mediterráneo** ([[Canal de Menorca]], [[Cañones de Creus]], [[Seco de los Olivos]] (Almería), Sur de Almería - Seco de los Olivos, Espacio marino de [[Islas Columbretes]] / [[Delta del Ebro]] y [[Chimeneas de Cádiz]] / [[Alborán]]).: [[Praderas de Posidonia oceanica]], fondos de [[coralígeno]] y [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Fondos de maërl]], [[Cañones submarinos]], [[tortuga boba]] (*Caretta caretta*) y [[delfín mular]].
+- **Mediterráneo** ([[Canal de Menorca]], [[Cañones de Creus]], [[Web/content/Notes/Consulta Natura/Lugares/Seco de los Olivos]] (Almería), Sur de Almería - Seco de los Olivos, Espacio marino de [[Islas Columbretes]] / [[Delta del Ebro]] y [[Chimeneas de Cádiz]] / [[Alborán]]).: [[Praderas de Posidonia oceanica]], fondos de [[coralígeno]] y [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Fondos de maërl]], [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Cañones submarinos]], [[tortuga boba]] (*Caretta caretta*) y [[delfín mular]].
 
 #### Resultados y legado: el salto a LIFE INTEMARES
 

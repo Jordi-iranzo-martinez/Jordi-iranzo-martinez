@@ -13,7 +13,7 @@ Su razón de ser es cubrir un vacío histórico en la ornitología: las aves de 
 
 - **Evaluar la disponibilidad de alimento**. Desde la temporada 2014/2015, el programa registra también la presencia acústica de grillos y grillotopos, insectos que forman parte esencial de la dieta de muchas rapaces nocturnas y chotacabras.
 
-- **Aportar datos oficiales**. La información generada nutre los inventarios nacionales del Ministerio para la Transición Ecológica ([[MITECO]]) y los informes europeos sobre el estado de conservación de las aves.
+- **Aportar datos oficiales**. La información generada nutre los inventarios nacionales del Ministerio para la Transición Ecológica ([[Web/content/Notes/Consulta Natura/Técnico/MITECO]]) y los informes europeos sobre el estado de conservación de las aves.
 
 #### Metodología de campo paso a paso
 

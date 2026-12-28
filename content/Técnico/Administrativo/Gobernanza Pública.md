@@ -13,4 +13,4 @@ La Gobernanza Pública se articula en torno a las siguientes funciones e iniciat
 - Calidad de las Administraciones Públicas
 - Transparencia
 
-[[Gobierno]]
+[[Web/content/Técnico/Administrativo/Gobierno]]

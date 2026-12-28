@@ -11,4 +11,4 @@ tags:
 
 
 
-[[Web/content/Notes/Just One World/Places/Japan|Japan]]
+[[Web/content/Notes/Just One World/Countries/Japan|Japan]]

@@ -1,5 +1,5 @@
 
-El [proyecto SAFE](https://www.miteco.gob.es/es/biodiversidad/temas/ecosistemas-y-conectividad/fragmentacion/fragm-safe.html). Stop Atropellos de Fauna en España es una iniciativa estatal de ciencia ciudadana impulsada por el Ministerio para la Transición Ecológica y el Reto Demográfico ([[MITECO]]) para cuantificar la mortalidad de animales vertebrados en las carreteras españolas e identificar los puntos negros de atropello.
+El [proyecto SAFE](https://www.miteco.gob.es/es/biodiversidad/temas/ecosistemas-y-conectividad/fragmentacion/fragm-safe.html). Stop Atropellos de Fauna en España es una iniciativa estatal de ciencia ciudadana impulsada por el Ministerio para la Transición Ecológica y el Reto Demográfico ([[Web/content/Notes/Consulta Natura/Técnico/MITECO]]) para cuantificar la mortalidad de animales vertebrados en las carreteras españolas e identificar los puntos negros de atropello.
 
 Puesto en marcha en 2021 con la dirección científica de la [Estación Biológica de Doñana](https://www.ebd.csic.es/) (EBD-CSIC), este programa busca obtener por primera vez un diagnóstico riguroso y homogéneo a escala nacional sobre el impacto de las infraestructuras viarias en la biodiversidad.
 

@@ -3,7 +3,7 @@ tags:
   - Opo_Ministerio
 ---
 
-Las disposiciones del Ejecutivo ([[Gobierno]]) con fuerza de Ley ([[Ley]]) comprenden materias no reservadas a Ley Orgánica. 
+Las disposiciones del Ejecutivo ([[Web/content/Técnico/Administrativo/Gobierno]]) con fuerza de Ley ([[Web/content/Técnico/Administrativo/Ley]]) comprenden materias no reservadas a Ley Orgánica. 
 
 Pueden ser aprobados por el Gobierno de la Nación o los órganos de gobierno de las Comunidades Autónomas (en su ámbito territorial).
 

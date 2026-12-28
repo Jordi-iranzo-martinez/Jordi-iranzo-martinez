@@ -3,6 +3,6 @@
 
 [[Island Ecosystems]]
 
-[[Web/content/Notes/Just One World/Places/Japan|Japan]]
+[[Web/content/Notes/Just One World/Countries/Japan|Japan]]
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Y0LRuOWFow8?si=7vsLnqIxQZ5ij-u4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

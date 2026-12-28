@@ -10,7 +10,7 @@ Member organizations (including states, government agencies, NGOs, subnational g
 
 Established in October 1948 in [Fontainebleau](https://www.google.com/maps/place/77300+Fontainebleau,+Francia/@48.4236882,2.5169396,11z/data=!3m1!4b1!4m6!3m5!1s0x47e5f38bf6baad81:0x40b82c3688c5a90!8m2!3d48.4038822!4d2.6999352!16zL20vMDJ5aHc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), France, under the auspices of [[UNESCO]] (with Sir Julian Huxley serving as UNESCO's first Director-General), originally named the International Union for the Protection of Nature (IUPN) before becoming the IUCN in 1956.
 
-Over seven decades, IUCN drafted the scientific and legal blueprints for foundational international treaties, including the [[Ramsar Convention]] (1971), the [[UNESCO World Heritage Convention]] (1972—where IUCN still serves as the official advisory body on natural sites), [[CITES Convention]] (1973), and the [[Convention on Biological Diversity]] (1992).
+Over seven decades, IUCN drafted the scientific and legal blueprints for foundational international treaties, including the [[Ramsar Convention]] (1971), the [[UNESCO World Heritage Convention 1]] (1972—where IUCN still serves as the official advisory body on natural sites), [[CITES Convention]] (1973), and the [[Convention on Biological Diversity]] (1992).
 
 While keeping its headquarters in Gland, Switzerland, IUCN modernized its governance by creating dedicated membership categories for Indigenous Peoples’ Organizations in 2016 and Subnational Governments (cities and regions) in 2021.
 

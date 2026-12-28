@@ -7,9 +7,9 @@ La reforma constitucional (título X) supone su modificación.
 
 Están autorizados para iniciarla los siguientes órganos:
 
-- **[[Congreso de los Diputados]]**
-- **[[Senado]]**
-- **[[Gobierno]]**
+- **[[Web/content/Técnico/Administrativo/Congreso de los Diputados]]**
+- **[[Web/content/Técnico/Administrativo/Senado]]**
+- **[[Web/content/Técnico/Administrativo/Gobierno]]**
 - **Asambleas legislativas de las [[Comunidades Autónomas]]**
 
 Para ello, existen dos procedimientos, según las partes que se pretenden revisar: 

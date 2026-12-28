@@ -2,7 +2,7 @@
 tags:
   - Opo_Ministerio
 ---
-Las fuentes del derecho administrativo son el conjunto de normas para el funcionamiento de la [[Administración]].
+Las fuentes del derecho administrativo son el conjunto de normas para el funcionamiento de la [[Web/content/Técnico/Administrativo/Administración]].
 
 De acuerdo al Código Civil, las fuentes del ordenamiento jurídico español corresponden a (artículo 1.1):
 

@@ -19,7 +19,7 @@ En España se han regulado de manera general a través del [capítulo II del tí
 
 	Con la posible participación de organizaciones sin ánimo de lucro, parques zoológicos, acuarios, jardines botánicos y centros de investigación o conservación (públicos y privados).
 
-- **Centros de referencia nacionales**: designados por las [[Administración]] implicada (con las condiciones), en el marco de la Comisión.
+- **Centros de referencia nacionales**: designados por las [[Web/content/Técnico/Administrativo/Administración]] implicada (con las condiciones), en el marco de la Comisión.
 
 - **Bancos de material genético y biológico**: promovidos por las Administraciones públicas, coordinadas por directrices sobre los mecanismos para el impulso del trabajo en red de los bancos, los procedimientos de intercambio de información sobre las colecciones, los taxones prioritarios para ser conservados ex situ y los mecanismos de coordinación entre los implicados, priorizando los taxones del [[Web/content/Técnico/Medio ambiente/LESRPE]] (endémicos, catalogados...).
 

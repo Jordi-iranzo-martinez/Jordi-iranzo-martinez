@@ -7,7 +7,7 @@ La aviación mundial genera entre el 2 y 3 % de las emisiones mundiales de CO2
 
 Es la segunda fuente más importante de impacto climático en el transporte después del transporte por carretera.
 
-[[Transporte y cambio climático]]
+[[Web/content/Técnico/Medio ambiente/Transporte y cambio climático]]
 
 El transporte aéreo internacional representa aproximadamente el 2-3% de las emisiones globales de CO2, con una tendencia creciente debido al aumento del tráfico aéreo global. Las emisiones de aviación presentan características específicas:
 

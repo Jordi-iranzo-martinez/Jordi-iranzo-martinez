@@ -14,26 +14,26 @@
 ##### Derecho constitucional
 
 - [[Constitucion]]
-	- [[Derechos fundamentales]]
-	- [[Corona]]
+	- [[Web/content/Técnico/Administrativo/Derechos fundamentales]]
+	- [[Web/content/Técnico/Administrativo/Corona]]
 	- [[Tribunal Constitucional]]
-	- [[Reforma constitucional]]
-	- [[Gobierno]]
-	- [[Administración]]
-	- [[Organización territorial del Estado]]
+	- [[Web/content/Técnico/Administrativo/Reforma constitucional]]
+	- [[Web/content/Técnico/Administrativo/Gobierno]]
+	- [[Web/content/Técnico/Administrativo/Administración]]
+	- [[Web/content/Técnico/Administrativo/Organización territorial del Estado]]
 
 ##### Derecho administrativo
 
 - [[Fuentes de derecho administrativo]]
-	- [[Ley]]
-	- [[Reglamento]]
+	- [[Web/content/Técnico/Administrativo/Ley]]
+	- [[Web/content/Técnico/Administrativo/Reglamento]]
 	- [[Otras fuentes del derecho administrativo]]
-- [[Acto administrativo]]
-- [[Procedimiento administrativo]]
+- [[Web/content/Técnico/Administrativo/Acto administrativo]]
+- [[Web/content/Técnico/Administrativo/Procedimiento administrativo]]
 
 - [[Presupuestos Generales del Estado]]
-- [[Contratos del Sector Público]]
-- [[Subvenciones]]
+- [[Web/content/Técnico/Administrativo/Contratos del Sector Público]]
+- [[Web/content/Técnico/Administrativo/Subvenciones]]
 
 - [[Régimen jurídico del empleado público]]
 	- [[Incompatibilidades de Empleados Públicos]]
@@ -127,7 +127,7 @@
 - [[Convenio Bonn]]
 - [[Convenio Berna]]
 - [[Convenio Barcelona]]
-- [[Convenio OSPAR]]
+- [[Web/content/Normativa/Medio natural/Internacional/Convenio OSPAR]]
 - [[Convenio CITES]]
 - [[Convenio Ramsar]]
 - [[Convenio Desertificación]]
@@ -142,7 +142,7 @@
 
 - [[Web/content/Técnico/Medio ambiente/Red Natura 2000|Red Natura 2000]]
 	- [[Directiva Habitats]]
-	- [[Directiva Aves]]
+	- [[Web/content/Normativa/Medio natural/Patrimonio natural/UE/Directiva Aves]]
 	- [[Marco de Acción Prioritaria (Red Natura 2000)]]
 
 
@@ -150,7 +150,7 @@
 #### España
 
 - [[Web/content/Oposiciones/Normativa/Medio natural/Patrimonio/Ley Patrimonio natural]]
-	- [[Ley 30-2014]]
+	- [[Web/content/Oposiciones/Normativa/Medio natural/Patrimonio/Ley 30-2014]]
 	- [[Plan Estratégico Estatal para el Patrimonio Natural y la Biodiversidad]]
 	- [[Especies protegidas]]
 		- [[Web/content/Técnico/Medio ambiente/LESRPE]]
@@ -176,7 +176,7 @@
 - [[Matorrales (España)]]
 - [[pradera Epaña]]
 - [[Humedales (España)]]
-- [[Aguas subterráneas]]
+- [[Web/content/Técnico/Medio ambiente/DPH/Aguas subterráneas]]
 
 ##### Regiones biogeo
 
@@ -191,11 +191,11 @@
 
 #### Internacional
 
-- [[Forest Europe]]
+- [[Web/content/Técnico/Medio ambiente/Forest Europe]]
 #### Unión Europea
 
 - [[Estrategia de la UE en favor de los bosques para 2030]]
-- [[Reglamento EUDR]]
+- [[Web/content/Notes/Just One Humankind/Reglamento EUDR]]
 - [[Reglamento FLEGT]]
 
 #### España
@@ -226,7 +226,7 @@
 
 - [[Ley 7-2022]]
 
-- [[Subproductos]]
+- [[Web/content/Técnico/Medio ambiente/Subproductos]]
 - [[Fin de condición de residuo]]
 
 - [[Ley 7-2022 - RAP]]
@@ -264,7 +264,7 @@
 - [[Marco Global Químicos]]
 
 - [[Convenio Viena]]
-	- [[Protocolo de Montreal]]
+	- [[Web/content/Normativa/Calidad ambiental/Internacional/Protocolo de Montreal]]
 		- [[Enmienda Kigali]]
 
 - [[Convenio Rotterdam]]
@@ -274,18 +274,18 @@
 
 #### Unión europea
 
-- [[Reglamento Mercurio]]
+- [[Web/content/Normativa/Calidad ambiental/UE/Reglamento Mercurio]]
 - [[RD Transporte residuos]]
 - [[Reglamento Transporte Residuos]]
 
 #### España
 
-- [[Plan Nacional de Aplicación del Convenio de Estocolmo]]
+- [[Web/content/Técnico/Medio ambiente/Plan Nacional de Aplicación del Convenio de Estocolmo]]
 
 ### Contaminación atmosférica
 
 - [[Convenio de Ginebra (contaminación transfronteriza)]]
-	- [[Protocolo de Gotemburgo]]
+	- [[Web/content/Técnico/Medio ambiente/Protocolo de Gotemburgo]]
 
 - [[reglamento 649]]
 
@@ -304,30 +304,30 @@
 
 #### Sectores
 
-- [[Energía y cambio climático]]
-	- [[Transporte y cambio climático]]
+- [[Web/content/Técnico/Medio ambiente/Energía y cambio climático]]
+	- [[Web/content/Técnico/Medio ambiente/Transporte y cambio climático]]
 	- [[Residencial y cambio climático]]
-- [[Industria y cambio climático]]
+- [[Web/content/Técnico/Medio ambiente/Industria y cambio climático]]
 - [[Agricultura, ganadería, selvicultura, otros usos del suelo (AFOLU) y cambio climático]]
 	- [[LULUCF y cambio climático]]
-- [[Residuos y cambio climático]]
+- [[Web/content/Técnico/Medio ambiente/Residuos y cambio climático]]
 
 #### Internacional
 
 - [[Web/content/Técnico/Medio ambiente/IPCC]]
 - [[Convenio Cambio Climatico]]
-	- [[Protocolo de Kioto]]
+	- [[Web/content/Técnico/Medio ambiente/Protocolo de Kioto]]
 		- [[Enmienda Doha]]
 	- [[Acuerdo Paris]]
 		- [[Marco de Transparencia Mejorado del Acuerdo de París]]
 
-	- [[Marco de Adaptación de Cancún]]
-	- [[Programa de trabajo de Nairobi]]
-	- [[Mecanismo internacional de Varsovia]]
-		- [[Red de Santiago]]
-	- [[REDD+]]
+	- [[Web/content/Técnico/Medio ambiente/Marco de Adaptación de Cancún]]
+	- [[Web/content/Técnico/Medio ambiente/Programa de trabajo de Nairobi]]
+	- [[Web/content/Técnico/Medio ambiente/Mecanismo internacional de Varsovia]]
+		- [[Web/content/Técnico/Medio ambiente/Red de Santiago]]
+	- [[Web/content/Técnico/Medio ambiente/REDD+]]
 
-- [[Adaptación al cambio climático]]
+- [[Web/content/Técnico/Medio ambiente/Cambio climatico/Adaptación al cambio climático]]
 - [[pérdida y daño]]
 
 - [[Participación de agentes no gubernamentales en el proceso internacional]]
@@ -339,7 +339,7 @@
 
 - [[Marco 2030 de Energía y Clima]]
 - [[Ley Europea Clima]]
-- [[EU ETS]]
+- [[Web/content/Técnico/Medio ambiente/EU ETS]]
 	- [[Directiva EU ETS]]
 - [[Reglamento Gobernanza]]
 - [[Estrategia cambio climatico Union Europea]]
@@ -350,9 +350,9 @@
 
 #### España
 
-- [[Ley 7-2021]]
-- [[PNACC I]]
-- [[PNACC II]]
+- [[Web/content/Normativa/Cambio climatico/Espana/Ley 7-2021]]
+- [[Web/content/Técnico/Medio ambiente/PNACC I]]
+- [[Web/content/Técnico/Medio ambiente/PNACC II]]
 - [[Web/content/Técnico/Medio ambiente/PNIEC]]
 - [[Estrategia de Descarbonización a Largo Plazo de España]]
 

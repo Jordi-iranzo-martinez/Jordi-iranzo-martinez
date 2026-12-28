@@ -14,7 +14,7 @@ While the 1988 theatrical original is celebrated for its poignant, mature treatm
 
 - **Main Five & Antagonist**: [[Apatosaurus]] (Longneck), [[Triceratops]] (Threehorn), [[Saurolophus]] / [[Anatosaurus]] (Swimmer), [[Pteranodon]] (Flyer), [[Stegosaurus]] (Spiketail), and [[Tyrannosaurus]] (Sharptooth).
 
-- **Background & Cameo Creatures**: [[Diplodocus]], [[Parasaurolophus]], [[Pachycephalosaurus]], [[Euoplocephalus]] (Clubtail), [[Struthiomimus]] / [[Ornithomimus]]] (Egg Stealer), [[Compsognathus]], [[Dimorphodon]], [[Dimetrodon]] (synapsid, not a dinosaur), [[Emarginachelys]] (snapping turtle), and [[Docodon]] (early mammal).
+- **Background & Cameo Creatures**: [[Diplodocus]], [[Parasaurolophus]], [[Pachycephalosaurus]], [[Euoplocephalus]] (Clubtail), [[Struthiomimus 1]] / [[Ornithomimus]]] (Egg Stealer), [[Compsognathus]], [[Dimorphodon]], [[Dimetrodon]] (synapsid, not a dinosaur), [[Emarginachelys]] (snapping turtle), and [[Docodon]] (early mammal).
 
 **Notable Sequel Additions**
 

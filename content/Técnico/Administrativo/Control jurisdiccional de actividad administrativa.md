@@ -3,7 +3,7 @@ tags:
   - Opo_Ministerio
 ---
 
-El control jurisdiccional de la actividad administrativa ([[Acto administrativo]]) es el mecanismo mediante el cual los órganos judiciales revisan la legalidad de los actos, disposiciones y omisiones de la Administración Pública. Se realiza por la persona interesada mediante recurso contencioso-administrativo, una vez agotada la vía administrativa.
+El control jurisdiccional de la actividad administrativa ([[Web/content/Técnico/Administrativo/Acto administrativo]]) es el mecanismo mediante el cual los órganos judiciales revisan la legalidad de los actos, disposiciones y omisiones de la Administración Pública. Se realiza por la persona interesada mediante recurso contencioso-administrativo, una vez agotada la vía administrativa.
 
 [[Web/content/Oposición/Ministerio/Temario/Administración/Constitución/Poder Judicial (Constitución)|Poder Judicial (Constitución)]]
 

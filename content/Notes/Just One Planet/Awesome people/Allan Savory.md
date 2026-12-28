@@ -7,7 +7,7 @@ Allan Savory (born September 15, 1935, in [Bulawayo](https://www.google.com/maps
 
 #### Biography and Origin of His Theory
 
-Educated in zoology and botany at the [University of Natal](https://ukzn.ac.za/) in South Africa, Savory began his career in the 1950s as a wildlife biologist and game ranger in Northern Rhodesia (now [[Zambia]]) and Southern Rhodesia (now [[Zimbabwe]]).
+Educated in zoology and botany at the [University of Natal](https://ukzn.ac.za/) in South Africa, Savory began his career in the 1950s as a wildlife biologist and game ranger in Northern Rhodesia (now [[Zambia 1]]) and Southern Rhodesia (now [[Zimbabwe]]).
 
 While working to protect national parks, Savory observed severe land degradation and mistakenly concluded that an overpopulation of elephants was destroying the habitat. He recommended culling roughly 40,000 elephants. Following the cull, the land deteriorated even faster—an event Savory has publicly called the "saddest and greatest blunder" of his life.
 

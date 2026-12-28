@@ -35,7 +35,7 @@ Ecosia monetizes search traffic through advertising—similar to mainstream engi
 
 Ecosia’s reported scale has passed 260 million trees planted and over €107 million directed to [climate projects](https://blog.ecosia.org/climate-projects/) across 70+ active [initiatives](https://blog.ecosia.org/tag/where-does-ecosia-plant-trees/) in 35+ countries.
 
-- **Africa**: [[Burkina Faso]], [[Cameroon]], [[Côte d'Ivoire]], [[Ethiopia]], [[Ghana]], [[Kenya]], [[Madagascar]], [[Malawi]], [[Mali]], [[Morocco]], [[Nigeria]], [[Rwanda]], [[Senegal]], [[Sudan]], [[Tanzania]], [[Togo]], and [[Uganda]].
+- **Africa**: [[Burkina Faso]], [[Cameroon]], [[Côte d'Ivoire]], [[Web/content/Notes/Just One World/Places/Ethiopia]], [[Ghana 1]], [[Kenya]], [[Web/content/Notes/Just One Planet/Films/Madagascar]], [[Malawi]], [[Mali]], [[Morocco 1]], [[Nigeria 1]], [[Rwanda]], [[Senegal]], [[Sudan]], [[Tanzania]], [[Web/content/Notes/Just One Humankind/Films/Togo]], and [[Uganda]].
 
 - **Americas**: [[Argentina]], [[Bolivia]], [[Brazil]], [[Canada]], [[Colombia]], [[Haiti]], [[Mexico]], [[Nicaragua]], [[Peru]], and [[United States of America]].
 

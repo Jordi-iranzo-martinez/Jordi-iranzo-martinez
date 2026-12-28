@@ -3,7 +3,7 @@ tags:
   - Opo_Ministerio
 ---
 
-El sector del transporte (1A3) es una subcategoría de la energía (1) ([[Energía y cambio climático]]).
+El sector del transporte (1A3) es una subcategoría de la energía (1) ([[Web/content/Técnico/Medio ambiente/Energía y cambio climático]]).
 
 ### Contexto global
 

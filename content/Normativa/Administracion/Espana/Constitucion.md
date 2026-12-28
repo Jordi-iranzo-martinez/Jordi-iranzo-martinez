@@ -40,15 +40,15 @@ COMPLETAR
 | Disposiciones                       | - (4) Adicionales<br>- (9) Transitorias<br>- (1) Derogatoria<br>- (1) Final                                                                                                                                                                                                     |
 
 
-[[Corona]]
+[[Web/content/Técnico/Administrativo/Corona]]
 
-[[Cortes Generales]]
+[[Web/content/Técnico/Administrativo/Cortes Generales]]
 
-[[Gobierno]] y [[Administración]]
+[[Web/content/Técnico/Administrativo/Gobierno]] y [[Web/content/Técnico/Administrativo/Administración]]
 
 [[Tribunal Constitucional]]
 
-[[Reforma constitucional]]
+[[Web/content/Técnico/Administrativo/Reforma constitucional]]
 
 [[Poder Judicial (Constitución)]]
 

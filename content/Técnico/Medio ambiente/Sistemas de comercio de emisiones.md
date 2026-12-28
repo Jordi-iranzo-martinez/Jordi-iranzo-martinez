@@ -23,7 +23,7 @@ En el mundo existen varios, a nivel supranacional, nacional, subnacional, e incl
 
 *Además, existe un creciente número de países con sistemas en desarrollo o en consideración, incluyendo en Argentina, Brasil, India, Turquía y Vietnam; de los que destaca un sistema piloto en México, Colombia, e incluso de la [Asociación de Naciones de Asia Sudoriental](http://www.asean.org/) (ASEAN).*
 
-[[Protocolo de Kioto]]
+[[Web/content/Técnico/Medio ambiente/Protocolo de Kioto]]
 
 #### Fundamento
 

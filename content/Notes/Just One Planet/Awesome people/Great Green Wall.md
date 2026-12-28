@@ -5,11 +5,11 @@ Spanning an envisioned 8,000-kilometer mosaic of restored landscapes across the 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kB1qK_yBVxU?si=qZ4rrQXPS9ZOyH10" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Evolution of the Concept
 
-Early visions in the 1970s and 1980s (championed by leaders like Thomas Sankara) imagined planting a continuous, 15-kilometer-wide belt of trees to halt the southward advance of the [[Sahara Desert]]. Scientists quickly realized a uniform tree wall would fail in arid climates due to water scarcity and lack of local ownership.
+Early visions in the 1970s and 1980s (championed by leaders like Thomas Sankara) imagined planting a continuous, 15-kilometer-wide belt of trees to halt the southward advance of the [[Web/content/Notes/Just One Planet/Biodiversity/Wonderful places/Sahara Desert]]. Scientists quickly realized a uniform tree wall would fail in arid climates due to water scarcity and lack of local ownership.
 
 Adopted by the African Union in 2007 and coordinated by the Pan-African Agency of the Great Green Wall (PAAGGW), the initiative evolved into a patchworked mosaic of agroforestry, sustainable farming, grazing management, and water harvesting tailored to local ecosystems.
 
-Originally centered on 11 core Sahel-Sahara nations ([[Burkina Faso]], [[Chad]], [[Djibouti]], [[Eritrea]], [[Ethiopia]], [[Mali]], [[Mauritania]], [[Niger]], [[Nigeria]], [[Senegal]], and [[Sudan]]), participation has expanded to more than 20 African countries, alongside sister regional initiatives such as the Southern Africa Great Green Wall Accelerator launched in 2026.
+Originally centered on 11 core Sahel-Sahara nations ([[Burkina Faso]], [[Chad]], [[Djibouti 1]], [[Eritrea]], [[Web/content/Notes/Just One World/Places/Ethiopia]], [[Mali]], [[Mauritania]], [[Niger]], [[Nigeria 1]], [[Senegal]], and [[Sudan]]), participation has expanded to more than 20 African countries, alongside sister regional initiatives such as the Southern Africa Great Green Wall Accelerator launched in 2026.
 
 #### Core Restoration Techniques on the Ground
 

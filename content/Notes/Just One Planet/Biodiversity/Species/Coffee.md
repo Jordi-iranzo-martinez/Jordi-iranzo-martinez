@@ -12,7 +12,7 @@ Native to tropical [[Web/content/Notes/Just One Planet/Films/Documentaries/Afric
 
 Coffee shrubs are evergreen angiosperms with glossy opposite leaves, fragrant white blossoms, and fleshy fruits ("cherries") that typically contain two seeds pressed flat against one another (or a single round seed, known as a peaberry).
 
-- ***Coffea arabica*** (Arabica): An allotetraploid species originating in East Africa (notably [[Ethiopia]]) with lower genetic diversity than many relatives. It generally prefers higher elevations, cooler temperatures, and more delicate care, producing sweeter, more aromatic cups with lower caffeine content than *Robusta*.
+- ***Coffea arabica*** (Arabica): An allotetraploid species originating in East Africa (notably [[Web/content/Notes/Just One World/Places/Ethiopia]]) with lower genetic diversity than many relatives. It generally prefers higher elevations, cooler temperatures, and more delicate care, producing sweeter, more aromatic cups with lower caffeine content than *Robusta*.
 
 - ***Coffea canephora*** (Robusta): A hardy, cross-pollinating species native to central and western sub-Saharan Africa. It tolerates lower elevations and warmer climates, resists pests and diseases better, yields higher volumes, and carries higher caffeine and bitterness—making it common in instant coffee and espresso blends.
 

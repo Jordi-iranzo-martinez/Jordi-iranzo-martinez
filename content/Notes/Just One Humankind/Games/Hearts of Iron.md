@@ -24,7 +24,7 @@ These superpowers drive World War II and feature the largest starting industries
 - **Axis**. [[Germany]] and [[Italy]].
 - **Allies**. [[United Kingdom]], [[France]], and [[United States of America]].
 - **Comintern**. [[Soviet Union]].
-- **Greater East Asia Co-Prosperity Sphere**. [[Just One World/Places/Japan]].
+- **Greater East Asia Co-Prosperity Sphere**. [[Web/content/Notes/Just One World/Countries/Japan]].
 
 **Key Minor Nations with Custom Focus Trees**
 
@@ -36,7 +36,7 @@ While smaller countries without bespoke content use a shared Generic Focus Tree,
 
 - **Asia & Middle East**: [[China]], [[Communist China]], [[Manchukuo]], Chinese Warlords, [[British Raj]] (India), [[Turkey]], [[Afghanistan]].
 
-- **Americas, Africa & Oceania**: [[Canada]], [[Mexico]], [[Brazil]], [[República Argentina]], [[Chile]], [[South Africa]], [[Ethiopia]], [[Australia]], [[New Zealand]].
+- **Americas, Africa & Oceania**: [[Canada]], [[Mexico]], [[Brazil]], [[República Argentina]], [[Chile]], [[South Africa]], [[Web/content/Notes/Just One World/Places/Ethiopia]], [[Australia]], [[New Zealand]].
 
 Over 200 additional tags—such as [[Ukraine 1]], [[Scotland]], [[Texas]], or [[Bavaria]]—can be liberated from existing empires or played via custom game rules.
 

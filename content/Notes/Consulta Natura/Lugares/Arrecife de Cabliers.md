@@ -31,7 +31,7 @@ A diferencia de los arrecifes tropicales someros, los corales de Cabliers carece
 
 	Edifican el esqueleto calcáreo tridimensional del arrecife, creando refugios y sustrato duro sobre fondos fangosos.
 
-- **Otros cnidarios y esponjas**: [[Corales negros]] (Antipatharia), gorgonias de profundidad y esponjas de cristal (Hexactinellida)
+- **Otros cnidarios y esponjas**: [[Coral negro]] (Antipatharia), gorgonias de profundidad y esponjas de cristal (Hexactinellida)
 
 	Aumentan la complejidad estructural del hábitat y filtran grandes volúmenes de agua.
 

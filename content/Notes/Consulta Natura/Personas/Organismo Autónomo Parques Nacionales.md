@@ -24,7 +24,7 @@ El OAPN articula su labor técnica, financiera y patrimonial en torno a cinco gr
 
 - **Gestión directa del Patrimonio Natural del Estado**. Administra directamente fincas forestales, montes públicos y enclaves insulares de titularidad estatal que no han sido transferidos a las comunidades autónomas, aplicándoles modelos ejemplares de gestión forestal sostenible, restauración ecológica y conservación de fauna amenazada.
 
-- **Educación, Formación y Documentación Ambiental** (CENEAM). Dirige el Centro Nacional de Educación Ambiental ([[CENEAM]]) en Valsaín (Segovia), impulsando seminarios permanentes, formación técnica, publicaciones y recursos educativos en todo el país.
+- **Educación, Formación y Documentación Ambiental** (CENEAM). Dirige el Centro Nacional de Educación Ambiental ([[Web/content/Notes/Consulta Natura/Personas/CENEAM]]) en Valsaín (Segovia), impulsando seminarios permanentes, formación técnica, publicaciones y recursos educativos en todo el país.
 
 - **Cooperación Internacional**. Representa a España en redes internacionales de áreas protegidas (como EUROPARC, la UICN y la Red Iberoamericana de Parques Nacionales) y desarrolla proyectos de cooperación técnica en conservación de biodiversidad y gestión de áreas protegidas en América Latina y el norte de África.
 

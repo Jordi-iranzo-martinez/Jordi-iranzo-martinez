@@ -7,23 +7,23 @@ A. CONSTITUCIÓN
 
 	[[Título Preliminar (Constitución)]]
 	
-	[[Derechos fundamentales]]
+	[[Web/content/Técnico/Administrativo/Derechos fundamentales]]
 
 2. La Constitución Española de 1978: Título II, De la Corona; Título III, De las Cortes Generales: Capítulo I, De las Cámaras; Capítulo II, De la elaboración de las leyes; Título X, De la reforma constitucional. 
 	
-	[[Congreso de los Diputados]]
+	[[Web/content/Técnico/Administrativo/Congreso de los Diputados]]
 	
-	[[Senado]]
+	[[Web/content/Técnico/Administrativo/Senado]]
 
 	[[Elaboración de las leyes (Constitución)]]
 
-	[[Reforma constitucional]]
+	[[Web/content/Técnico/Administrativo/Reforma constitucional]]
 
 3. La Constitución Española de 1978: Título IV, Del Gobierno y de la Administración; Título V, De las relaciones entre el Gobierno y las Cortes Generales. 
 
-	[[Gobierno]]
+	[[Web/content/Técnico/Administrativo/Gobierno]]
 	
-	[[Administración]]
+	[[Web/content/Técnico/Administrativo/Administración]]
 
 	[[Relaciones Gobierno y Cortes]]
 
@@ -37,7 +37,7 @@ A. CONSTITUCIÓN
 
 5. La Constitución Española de 1978: Título VIII, De la organización territorial del Estado: Capítulo I, Principios generales; Capítulo III, De las Comunidades Autónomas.
 
-	[[Organización territorial del Estado]]
+	[[Web/content/Técnico/Administrativo/Organización territorial del Estado]]
 	
 	[[Comunidades Autónomas]]
 

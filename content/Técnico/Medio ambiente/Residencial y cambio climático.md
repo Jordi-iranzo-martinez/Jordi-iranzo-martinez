@@ -5,7 +5,7 @@ tags:
 
 ### Contexto global
 
-El sector residencial es un subsector del [[Energía y cambio climático]] (1A4b), subsector quema de combustibles (1A), y en la subcategoría "otros sectores" (1A4)
+El sector residencial es un subsector del [[Web/content/Técnico/Medio ambiente/Energía y cambio climático]] (1A4b), subsector quema de combustibles (1A), y en la subcategoría "otros sectores" (1A4)
 
 #### Fuentes de emisión de gases de efecto invernadero de estos sectores
 
