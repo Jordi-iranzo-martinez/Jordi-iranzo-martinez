@@ -30,7 +30,7 @@ Aunque a primera vista parece un territorio desnudo, la flora de las Bardenas su
 
 - **Vegetación halófila** (suelos salinos). En las depresiones endorreicas y fondos de barranco donde se acumulan sales prosperan comunidades de *[[Salicornia]] patula* (hierba salada), *[[Suaeda vera]]* y bosquetes de [[Taray]] tamarices (*Tamarix*).
 
-- **Matorrales gipsícolas y esteparios**. Sobre los suelos ricos en yeso crecen tomillares especializados muy raros en Europa, acompañados de [[Ontina]] (*Artemisia herba-alba*), [[sisallo]] (*Salsola vermiculata*), [[romero]], [[Lastón]] y extensos albardinales de [[Esparto]] (*Lygeum spartum*).
+- **Matorrales gipsícolas y esteparios**. Sobre los suelos ricos en yeso crecen tomillares especializados muy raros en Europa, acompañados de [[Ontina]] (*Artemisia herba-alba*), [[Sisallo]] (*Salsola vermiculata*), [[romero]], [[Lastón]] y extensos albardinales de [[Esparto]] (*Lygeum spartum*).
 
 - **Bosques mediterráneos en el sur**. En la Reserva Natural de las Caídas de la Negra se desarrollan pinares naturales de pino carrasco (Pinus halepensis) con sotobosque de coscoja, sabina negral, lentisco y enebro.
 

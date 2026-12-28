@@ -21,7 +21,7 @@ Según las líneas estratégicas recogidas en la web oficial de WWF España, su 
 
 - **Bosques e incendios**: Restauración ecológica de masas forestales degradadas (como en el Parque Natural del Alto Tajo o la sierra de San Vicente), prevención de grandes incendios forestales y promoción de la gestión forestal sostenible certificada (FSC).
 
-- **Agua y agricultura**: Defensa de los humedales (especialmente [[Doñana]], [[Tablas de Daimiel]] y el [[Mar Menor]]), lucha contra el robo ilegal de agua y promoción de cultivos sostenibles que ahorren recursos hídricos.
+- **Agua y agricultura**: Defensa de los humedales (especialmente [[Web/content/Notes/Consulta Natura/Lugares/Doñana]], [[Tablas de Daimiel]] y el [[Mar Menor]]), lucha contra el robo ilegal de agua y promoción de cultivos sostenibles que ahorren recursos hídricos.
 
 - **Océanos y pesca**: Protección de cetáceos, tortugas marinas y fondos vulnerables (como en el proyecto INDEMARES), lucha contra la contaminación por plásticos y apoyo a la pesca artesanal sostenible (MSC).
 

@@ -29,15 +29,15 @@ Su ficha técnica completa puede consultarse en portales cinematográficos como 
 
 - **Aves rapaces y carroñeras.** [[Águila imperial ibérica]], [[águila real]], [[buitre leonado]], [[buitre negro]], [[búho real]], [[cárabo]] y [[cernícalo vulgar]].
 
-- **Aves acuáticas, forestales y esteparias.** [[Cigüeña negra]], [[garza imperial]], [[chorlitejo patinegro]], [[paloma torcaz]], [[tórtola europea]], [[abubilla]], [[abejaruco]], [[perdiz roja]], [[arrendajo]] y [[rabilargo]].
+- **Aves acuáticas, forestales y esteparias.** [[Cigüeña negra]], [[garza imperial]], [[chorlitejo patinegro]], [[paloma torcaz]], [[tórtola europea]], [[Abubilla]], [[Abejaruco]], [[perdiz roja]], [[Arrendajo]] y [[rabilargo]].
 
 - **Reptiles y anfibios.** [[Galápago leproso]] y [[galápago europeo]] (en los remansos fluviales), [[lagarto ocelado]], [[culebra bastarda]], [[culebra de escalera]], [[sapo partero bético]], [[sapo corredor]] y [[salamandra común]].
 
 - **Peces e invertebrados de río.** Bogardilla (_Squalius palaciosi_), cachuelo, calandino y náyades (almejas de agua dulce autóctonas, bioindicadoras de la pureza de los ríos de Sierra Morena).
 
-- **Insectos y arácnidos.** [[Mantis religiosa]], [[escarabajo ciervo volante]], mariposas mediterráneas (como la cuatro colas o _Charaxes jasius_), libélulas, abejas y arañas lobo.
+- **Insectos y arácnidos.** [[Mantis religiosa]], [[Escarabajo ciervo volante]], mariposas mediterráneas (como la cuatro colas o _Charaxes jasius_), libélulas, abejas y arañas lobo.
 
-- **Flora del monte mediterráneo.** [[Encina]], [[alcornoque]], [[quejigo]], [[acebuche]], [[madroño]], [[lentisco]], [[jara pringosa]], [[romero]], [[tomillo]], [[coscoja]] y vegetación de ribera como [[adelfa|adelfas]], [[fresno|fresnos]] y sauces.
+- **Flora del monte mediterráneo.** [[Encina]], [[alcornoque]], [[quejigo]], [[acebuche]], [[madroño]], [[lentisco]], [[jara pringosa]], [[romero]], [[tomillo]], [[Coscoja]] y vegetación de ribera como [[adelfa|adelfas]], [[fresno|fresnos]] y sauces.
 
 ##### Lugares
 
@@ -47,7 +47,7 @@ Su ficha técnica completa puede consultarse en portales cinematográficos como 
 
 - Grandes bosques atlánticos y alcornocales. Parque Natural de [[Los Alcornocales]] (Cádiz y Málaga), uno de los mayores bosques de alcornoques del mundo, caracterizado por sus húmedos valles o «canutos» llenos de helechos y vegetación relíctica.
 
-- **Humedales y marismas**. Parque Nacional y Natural de [[Doñana]] (Huelva, Sevilla y Cádiz) y las [[Marismas del Odiel]] (Huelva), fundamentales para las aves acuáticas y migratorias.
+- **Humedales y marismas**. Parque Nacional y Natural de [[Web/content/Notes/Consulta Natura/Peliculas/Doñana]] (Huelva, Sevilla y Cádiz) y las [[Marismas del Odiel]] (Huelva), fundamentales para las aves acuáticas y migratorias.
 
 - **Zonas áridas y subdesérticas**. Parque Natural de [[Cabo de Gata-Níjar]] y el [[Desierto de Tabernas]] (Almería), que ilustran cómo la vida y la flora mediterránea sobreviven al límite bajo el calor extremo del verano.
 

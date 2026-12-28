@@ -13,5 +13,5 @@ The emotional sensibility emerged during Japan's Heian period (794–1185), espe
 
 In the 18th century, the Edo-period scholar [Motoori Norinaga](https://www.google.com/goto?url=CAESYwHEIkXXXLPNRPCFUA-qzELYmxT4qxxVsDuOELRDgs9zCSGLpFD-pCryFdmPQyHn5OgXbjSgiXJy1M7lqa4oU0o6xS4G0nGQiG61DQynPamy1C7evA25g7v3dNgdYBsEN6sRuw) coined and popularized the term. He argued that true literature should not exist to teach rigid moral lessons, but to awaken the human heart (_kokoro_) to feel deeply for the fleeting world. 
 
-While [[侘寂 (Wabi-sabi)]] finds beauty in imperfection, aging, and rustic simplicity, _mono no aware_ focuses specifically on the emotional ache and quiet appreciation felt as time passes and moments slip away.
+While [[Wabi-sabi]] finds beauty in imperfection, aging, and rustic simplicity, _mono no aware_ focuses specifically on the emotional ache and quiet appreciation felt as time passes and moments slip away.
 

@@ -1,9 +1,3 @@
----
-tags:
-  - Just_One_Humankind
-  - Just_One_Planet
-  - Just_One_Life
----
 The Mediterranean diet is an eating pattern inspired by the traditional cuisines of countries bordering the [[Mediterranean Sea]], such as [[Spain]], Italy, and Greece.
 
 Widely recognized by nutritionists and medical organizations like the American Heart Association as one of the healthiest ways to eat, it emphasizes whole, minimally processed plant foods and healthy fats rather than strict calorie counting.

@@ -34,7 +34,7 @@ Tras sufrir un grave declive que la llevó a tocar fondo en la década de 2010 �
 
 Núcleos principales en España:
 
-- **Andalucía**: Las Marismas del Guadalquivir (Espacio Natural de [[Doñana]] y Brazo del Este en Sevilla) y humedales de Cádiz y Almería concentran una parte mayoritaria de la población.
+- **Andalucía**: Las Marismas del Guadalquivir (Espacio Natural de [[Web/content/Notes/Consulta Natura/Lugares/Doñana]] y Brazo del Este en Sevilla) y humedales de Cádiz y Almería concentran una parte mayoritaria de la población.
 
 - **Comunitat Valenciana**: Constituye el otro gran bastión peninsular, destacando el Parque Natural de [[El Hondo]] y las [[Salinas de Santa Pola]] (Alicante), el [[Clot de Galvany]] (Elche), el [[Marjal del Moro]] (Sagunto) y la [[Albufera de València]].
 
@@ -56,7 +56,7 @@ A pesar de la notable recuperación reproductora registrada desde 2021, la super
 
 Incluida como especie En Situación Crítica desde 2018 (Orden TEC/1078/2018), cuenta con un Grupo de Trabajo estatal coordinado por el Ministerio para la Transición Ecológica (MITECO) que declara prioritarias las inversiones de restauración hídrica y compra de terrenos en humedales clave.
 
-El Proyecto [[LIFE Cerceta Pardilla]], coordinado por la Fundación Biodiversidad junto a administraciones autonómicas y ONG (como SEO/BirdLife y ANSE), ha restaurado más de 3.000 hectáreas de humedales, adquirido fincas estratégicas en [[El Hondo]] y [[Doñana]] para garantizar su inundación ecológica e instalado rejillas excluidoras en nasas cangrejeras.
+El Proyecto [[LIFE Cerceta Pardilla]], coordinado por la Fundación Biodiversidad junto a administraciones autonómicas y ONG (como SEO/BirdLife y ANSE), ha restaurado más de 3.000 hectáreas de humedales, adquirido fincas estratégicas en [[El Hondo]] y [[Web/content/Notes/Consulta Natura/Lugares/Doñana]] para garantizar su inundación ecológica e instalado rejillas excluidoras en nasas cangrejeras.
 
 Programas de cría ex situ desarrollados en centros especializados (como la Cañada de los Pájaros en Sevilla y el Centro de Recuperación de Fauna de El Saler en València) permiten liberar anualmente centenares de ejemplares marcados con emisores GPS para reforzar los núcleos silvestres y estudiar sus rutas de dispersión.
 

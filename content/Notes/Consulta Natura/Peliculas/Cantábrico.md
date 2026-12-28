@@ -27,14 +27,14 @@ La película documental (101 minutos, apta para todos los públicos) puede verse
 
 - **Pequeños y medianos mamíferos:** [[Gato montés]] (destaca una célebre escena cazando topillos bajo la nieve), [[zorro|zorro rojo]], [[marta]], [[gineta]], [[tejón]], [[nutria]] (en los ríos salmónidos) y [[ardilla roja]].
 
-- **Aves forestales y de montaña:** [[Urogallo cantábrico]] (_Tetrao urogallus cantabricus_, en grave peligro), [[pito negro]], [[treparriscos]] (en los cortados calizos), [[mirlo acuático]] (buceando en los torrentes) y [[arrendajo]].
+- **Aves forestales y de montaña:** [[Urogallo cantábrico]] (_Tetrao urogallus cantabricus_, en grave peligro), [[pito negro]], [[treparriscos]] (en los cortados calizos), [[mirlo acuático]] (buceando en los torrentes) y [[Arrendajo]].
 
 - **Aves rapaces y carroñeras:** [[Águila real]], [[buitre leonado]], [[quebrantahuesos]], [[alimoche]] y [[cárabo]].
 
-- **Aves marinas y de humedal:** [[Cormorán moñudo]], [[gaviota patiamarilla]], [[alcatraz atlántico]], [[espátula|espátula común]] y [[zarapito real]] (en las marismas y acantilados costeros).
+- **Aves marinas y de humedal:** [[Cormorán moñudo]], [[gaviota patiamarilla]], [[Alcatraz atlántico]], [[espátula|espátula común]] y [[Zarapito real]] (en las marismas y acantilados costeros).
 
 - **Peces, anfibios y reptiles:** [[Salmón]] (protagonista en su remontada fluvial y desove), [[trucha común]], [[tritón alpino]], [[salamandra común]], [[rana bermeja]] y [[víbora de Seoane]].
 
-- **Insectos y arácnidos:** [[Escarabajo ciervo volante]], hormiga roja de la madera (sus hormigueros sirven de alimento al oso y al pito negro), [[mariposa apolo]] y arañas de pradera.
+- **Insectos y arácnidos:** [[Escarabajo ciervo volante]], hormiga roja de la madera (sus hormigueros sirven de alimento al oso y al pito negro), [[Mariposa apolo]] y arañas de pradera.
 
-- **Flora cantábrica:** [[Haya]], [[roble albar]], [[roble carballo]], [[abedul]], [[tejo]], [[acebo]], [[castaño]], [[avellano]], [[arándano]] silvestre (clave en la dieta del oso y el urogallo) y [[brezo]].
+- **Flora cantábrica:** [[Haya]], [[roble albar]], [[Roble carballo]], [[abedul]], [[tejo]], [[acebo]], [[castaño]], [[avellano]], [[arándano]] silvestre (clave en la dieta del oso y el urogallo) y [[brezo]].

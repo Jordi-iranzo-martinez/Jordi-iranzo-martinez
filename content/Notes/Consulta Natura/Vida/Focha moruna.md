@@ -41,7 +41,7 @@ A pesar de los esfuerzos de reintroducción realizados durante las últimas déc
 
 - **Eutrofización y pérdida de praderas subacuáticas**. Es su factor limitante principal. La contaminación por nitratos y fosfatos de origen agrícola y los vertidos urbanos enturbian el agua y provocan la desaparición de las plantas acuáticas sumergidas (macrófitos) de las que se alimenta exclusivamente.
 
-- **Desecación de humedales y sequías prolongadas**. La sobreexplotación de acuíferos para regadío y el déficit hídrico agravado por el cambio climático secan lagunas clave (como [[Doñana]] y las lagunas endorreicas andaluzas) durante la primavera y el verano, anulando la reproducción de años enteros.
+- **Desecación de humedales y sequías prolongadas**. La sobreexplotación de acuíferos para regadío y el déficit hídrico agravado por el cambio climático secan lagunas clave (como [[Web/content/Notes/Consulta Natura/Lugares/Doñana]] y las lagunas endorreicas andaluzas) durante la primavera y el verano, anulando la reproducción de años enteros.
 
 - **Introducción de peces exóticos invasores**. La proliferación de especies como la [[Carpa común]] (*Cyprinus carpio*) remueve los sedimentos del fondo, enturbia el agua y arranca las praderas subacuáticas, destruyendo directamente su fuente de alimento.
 - **Caza accidental y competencia interespecífica**. Debido a su enorme parecido morfológico con la focha común (especie cinegética en diversas comunidades autónomas), sufre mortalidad por disparos accidentales durante la temporada de caza, además de verse desplazada en humedales degradados por la propia focha común, más generalista y tolerante a aguas turbias.

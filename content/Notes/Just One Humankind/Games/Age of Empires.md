@@ -47,7 +47,7 @@ Age of Empires is a landmark historical real-time strategy (RTS) video game seri
 
 **Paid Expansions** (Additional DLCs for _Definitive Edition_)
 
-- **Return of Rome** (1): [[Just One Humankind/Civilizations/Romans]].
+- **Return of Rome** (1): [[Romans]].
 
 - **The Mountain Royals** (2): [[Armenians]], [[Georgians]].
 

@@ -36,7 +36,7 @@ Tipos de bosque según la orientación y humedad:
 
 - **Laurisilva de fondo de barranco** (Tilos) (Zonas más húmedas, sombrías y con suelos profundos): [[Til]] (*Ocotea foetens*), [[Viñátigo]] (*Persea indica*), [[Barbusano]] (*Apollonias barbujana*) y helechos gigantes.
 
-- **Laurisilva de ladera**	Zonas intermedias con buena incidencia del mar de nubes. [[Laurel canario]] o loro (Laurus novocanariensis), [[Acebiño]] (Ilex canariensis), [[Palo blanco]] y [[sanguino]].
+- **Laurisilva de ladera**	Zonas intermedias con buena incidencia del mar de nubes. [[Laurel canario]] o loro (Laurus novocanariensis), [[Acebiño]] (Ilex canariensis), [[Palo blanco]] y [[Sanguino]].
 
 - **Fayal-brezal** (Cumbres más expuestas al viento, suelos más pobres o zonas en regeneración): [[Faya]] (*Morella faya*) y [[Brezo]] (*Erica arborea*), cubiertos de líquenes colgantes (*Usnea* o «barbas de viejo»).
 

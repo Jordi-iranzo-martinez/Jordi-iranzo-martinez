@@ -8,4 +8,8 @@ tags:
 
 
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/d6r4aaIPYj4?si=_il5yqwLKCwxey98" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/EIvXEhKhCp0?si=ZO7SOLPFB-jDgOw9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

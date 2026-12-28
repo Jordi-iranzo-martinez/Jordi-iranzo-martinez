@@ -33,7 +33,7 @@ La red española se divide geográficamente en 11 parques en la península, 4 en
 
 - ***[[Aigüestortes i Estany de Sant Maurici]]*** (Cataluña (Lleida),1955): Alta montaña pirenaica y lagos glaciares
 
-- **[[[Web/content/Notes/Consulta Natura/Lugares/Parques Nacionales/Doñana|Doñana]]** (Andalucía (Huelva, Sevilla, Cádiz), 1969): Marismas, dunas móviles y cotos mediterráneos
+- **[[Web/content/Notes/Consulta Natura/Lugares/Doñana|Doñana]]** (Andalucía (Huelva, Sevilla, Cádiz), 1969): Marismas, dunas móviles y cotos mediterráneos
 
 - **[[Tablas de Daimiel]]** (Castilla-La Mancha (Ciudad Real), 1973): Humedal continental (tablas fluviales)
 

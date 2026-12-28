@@ -1,6 +1,6 @@
 ---
 tags:
-  - Consulta_Natura
+  - Situación_crítica
 ---
 
 La pardela balear (*Puffinus mauretanicus*) es un ave extraordinaria, endémica de las islas Baleares, pero que se alimenta por todo el Mar Mediterráneo Occidental, desde ___ hasta ____. 

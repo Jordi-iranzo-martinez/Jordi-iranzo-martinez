@@ -1,7 +1,3 @@
----
-tags:
-  - Just_One_Humankind
----
 El Kumbh Mela (o Festividad de la Jarra Sagrada) es el peregrinaje religioso más grande del mundo y la mayor reunión humana de todo el planeta. Celebrado en la India, este festival milenario congrega de forma espontánea a cientos de millones de fieles hindúes, sadhus (monjes ascetas) y buscadores espirituales con el objetivo principal de bañarse en las aguas de sus ríos sagrados.
 
 Según el hinduismo, sumergirse en estos ríos durante las fechas auspiciosas purifica los pecados del alma y ayuda a romper el samsara, liberando a la persona del ciclo continuo de reencarnaciones.

@@ -43,6 +43,8 @@ El SEPRONA opera bajo una doble función: como policía administrativa (levantan
 
 6. **Sanidad y Bienestar Animal**. Control del transporte ganadero, trazabilidad alimentaria, uso de medicamentos veterinarios prohibidos y persecución del maltrato y abandono de animales domésticos y silvestres.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/a9jRbfqMF9U?si=9GsT0JfTCy3aAGoh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Medios Técnicos y Cooperación Internacional
 
 Dispone de vehículos todoterreno 4x4, motocicletas de enduro para acceso a sendas forestales, embarcaciones semirrígidas (en coordinación con el Servicio Marítimo), aeronaves no tripuladas (drones) para vigilancia aérea y maletines de toma de muestras forenses ambientales.

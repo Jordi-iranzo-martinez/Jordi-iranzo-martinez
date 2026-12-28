@@ -10,7 +10,7 @@ According to legend, the Pixiu—often described as the youngest son of the Drag
 
 Long before becoming popular in modern jewelry, stone and bronze Pixiu statues were placed at the entrances of palaces, tombs, and rooftops to protect royal souls and block negative energy (*yin qi*).
 
-In modern [[Feng Shui]] practice, Pixiu figures and bracelets (commonly carved from jade, gold, or black obsidian) are used with specific placement customs:
+In modern [[Web/content/Notes/Just One Humankind/Feng Shui]] practice, Pixiu figures and bracelets (commonly carved from jade, gold, or black obsidian) are used with specific placement customs:
 
 Tradition holds that it should be worn on the left wrist (considered the receiving side for energy) with the Pixiu's head facing outward toward the little finger to draw wealth in.
 

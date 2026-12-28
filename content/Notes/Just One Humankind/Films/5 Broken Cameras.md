@@ -1,6 +1,4 @@
 ---
-tags:
-  - Just_One_Humankind
 year: "2011"
 ---
 5 Broken Cameras (2011) is an acclaimed Palestinian–Israeli–French documentary film co-directed by Palestinian farmer Emad Burnat and Israeli filmmaker Guy Davidi, chronicling five years of nonviolent grassroots protests in the West Bank village of Bil'in against the Israeli West Bank barrier and nearby settlements. 

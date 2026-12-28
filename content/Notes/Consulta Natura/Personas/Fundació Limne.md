@@ -18,7 +18,7 @@ La Fundació Limne nació con el objetivo de cubrir un vacío específico en el 
 
 La actividad de la Fundació Limne se articula en cuatro grandes áreas operativas sobre las cuencas mediterráneas:
 
-- **Restauración Ecológica de Riberas y Eliminación de Invasoras**. Ejecuta proyectos de recuperación del bosque de galería mediterráneo mediante la eliminación de especies exóticas invasoras agresivas —especialmente la [[caña común]] (*Arundo donax*), el [[Ailanto]] o la [[Acacia]]— y la revegetación con especies autóctonas de ribera ([[sauce]], [[Chopo]], [[álamo blanco]], [[fresno]], [[Adelfa]] y [[taray]] que estabilizan los taludes y mejoran el estado ecológico de las masas de agua.
+- **Restauración Ecológica de Riberas y Eliminación de Invasoras**. Ejecuta proyectos de recuperación del bosque de galería mediterráneo mediante la eliminación de especies exóticas invasoras agresivas —especialmente la [[caña común]] (*Arundo donax*), el [[Ailanto]] o la [[Acacia]]— y la revegetación con especies autóctonas de ribera ([[Sauce]], [[Chopo]], [[álamo blanco]], [[fresno]], [[Adelfa]] y [[taray]] que estabilizan los taludes y mejoran el estado ecológico de las masas de agua.
 
 - **Ciencia Ciudadana Fluvial y Seguimiento Biológico**. Coordina programas periódicos de muestreo participativo en los que grupos de voluntarios, familias y centros educativos evalúan la calidad ecológica de los ríos mediante indicadores biológicos y fisicoquímicos:
 

@@ -7,6 +7,11 @@ tags:
 
 [[Córdoba]]
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FmmFcY8R27s?si=K-Id8GxrZgnvdTfd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FQvrONIgQjY?si=qRUou2sTGstxWQ1O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 

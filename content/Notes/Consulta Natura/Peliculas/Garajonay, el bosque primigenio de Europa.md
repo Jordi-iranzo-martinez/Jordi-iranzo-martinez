@@ -29,8 +29,8 @@ El documental completo puede verse de forma gratuita en el archivo abierto de RT
 
 - **Reptiles y anfibios**: [[Lagarto gigante de La Gomera]], [[Lagarto tizón]], [[Lisa gomera]], [[Perenquén de Boettger]], [[Ranita meridional]]
 
-- **Mamíferos**: [[Murciélago de bosque]], [[Murciélago rabudo]], [[Orejudos canarios]]
+- **Mamíferos**: [[Murciélago de bosque]], [[Murciélago rabudo]], [[Orejudo canario]]
 
 - **Invertebrados**: [[Mariposa cleopatra canaria]], [[Mantis religiosa]], [[Ciempiés gigante]], [[Caracol]]
 
-- **Flora** ([[laurisilva]] y [[fayal-brezal]]): [[Viñátigo]], [[Til]], [[Laurel canario]], [[Barbusano]], [[Acebiño]], [[Palo blanco]], [[Faya]], [[Brezo]], [[Cedro canario]], [[Helecho arbóreo]], [[Bicácaro]], [[Geranio de monte]], [[Musgos]], [[Líquenes]]
+- **Flora** ([[laurisilva]] y [[fayal-brezal]]): [[Viñátigo]], [[Til]], [[Laurel canario]], [[Barbusano]], [[Acebiño]], [[Palo blanco]], [[Faya]], [[Brezo]], [[Cedro canario]], [[Helecho arbóreo]], [[Bicácaro]], [[Geranio de monte]], [[Musgo]], [[Líquenes]]

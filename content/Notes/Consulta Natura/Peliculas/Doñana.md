@@ -4,7 +4,7 @@ direction: Carmen Rodríguez
 year: "2025"
 ---
 
-Doñana: Donde la luz se queda a dormir (2023) es un documental de naturaleza español dirigido por Carmen Rodríguez y Joaquín Gutiérrez Acha (producido por Wanda Films con la participación de RTVE) que retrata el pulso vital, los paisajes y la extraordinaria biodiversidad del Parque Nacional de [[Doñana]] a lo largo de su ciclo anual.
+Doñana: Donde la luz se queda a dormir (2023) es un documental de naturaleza español dirigido por Carmen Rodríguez y Joaquín Gutiérrez Acha (producido por Wanda Films con la participación de RTVE) que retrata el pulso vital, los paisajes y la extraordinaria biodiversidad del Parque Nacional de [[Web/content/Notes/Consulta Natura/Peliculas/Doñana]] a lo largo de su ciclo anual.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ylnlvsA89TM?si=D3CsGRUzzvYO04lB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -26,7 +26,7 @@ El documental puede verse de forma gratuita en el catálogo abierto de RTVE Play
 
 - **Mamíferos:** [[Lince ibérico]], [[Ciervo]], [[Gamo]], [[Jabalí]], [[Zorro]], [[Tejón]], [[Meloncillo]], [[Gineta]], [[Conejo]], [[Caballo]]
 
-- **Aves:** [[Águila imperial ibérica]], [[Milano negro]], [[Milano real]], [[Aguilucho lagunero]], [[Buitre leonado]], [[Flamenco común]], [[Espátula]], [[Garza imperial]], [[Garza real]], [[Garceta común]], [[Cigüeña blanca]], [[Cigüeña negra]], [[Ánsar común]], [[Avoceta común]], [[Pagaza piconegra]], [[Focha común]], [[Calamón común]], [[Abejaruco europeo]], [[Web/content/Notes/Consulta Natura/abubilla]], [[Rabilargo]]
+- **Aves:** [[Águila imperial ibérica]], [[Milano negro]], [[Milano real]], [[Aguilucho lagunero]], [[Buitre leonado]], [[Flamenco común]], [[Espátula]], [[Garza imperial]], [[Garza real]], [[Garceta común]], [[Cigüeña blanca]], [[Cigüeña negra]], [[Ánsar común]], [[Avoceta común]], [[Pagaza piconegra]], [[Focha común]], [[Calamón común]], [[Abejaruco]], [[Abubilla]], [[Rabilargo]]
 
 - **Reptiles y anfibios:** [[Galápago europeo]], [[Galápago leproso]], [[Tortuga mora]], [[Camaleón común]], [[Lagarto ocelado]], [[Culebra viperina]], [[Gallipato]], [[Ranita meridional]]
 

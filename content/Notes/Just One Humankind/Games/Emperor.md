@@ -12,7 +12,7 @@ Emperor: Rise of the Middle Kingdom is a 2002 historical city-building video gam
 
 Spanning over three millennia across seven historical campaigns, players act as a regional magistrate and city planner under the Xia, Shang, Zhou, Qin, Han, Sui / Tang, and Song / Jin dynasties—constructing iconic monumental works such as the Great Wall of China, the Grand Canal, the Terracotta Army, and the Imperial Palace.
 
-Setting it apart from earlier games in the series, Emperor introduces [[Feng Shui]] harmony placement for buildings, walled residential elite compounds, multi-ingredient Chinese cuisine, seasonal crop rotation, ancestral and Taoist/Confucian/Buddhist heroes (who physically walk the streets and bless industries), and a simplified diplomatic espionage/trade system.
+Setting it apart from earlier games in the series, Emperor introduces [[Web/content/Notes/Just One Humankind/Feng Shui]] harmony placement for buildings, walled residential elite compounds, multi-ingredient Chinese cuisine, seasonal crop rotation, ancestral and Taoist/Confucian/Buddhist heroes (who physically walk the streets and bless industries), and a simplified diplomatic espionage/trade system.
 
 ### Historical references
 

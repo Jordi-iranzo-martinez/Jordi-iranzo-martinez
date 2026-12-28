@@ -18,4 +18,4 @@ To encourage outdoor exploration, users earn digital badges for discovering diff
 
 Unlike the main iNaturalist platform, Seek does **not** require user registration or an account, does not collect personal data, and never shares your exact GPS location publicly (using broad regional data only to suggest locally common species).
 
-*[[森林浴 (Shinrin-yoku)]], [[Friluftsliv]]*
+*[[Shinrin-yoku]], [[Friluftsliv]]*

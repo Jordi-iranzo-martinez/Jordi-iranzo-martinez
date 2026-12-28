@@ -23,7 +23,7 @@ El documental (100 minutos, apto para todos los públicos) está disponible de f
 
 - **Mamíferos**: [[Lince ibérico]], [[Zorro]], [[Ciervo]], [[Jabalí]], [[Corzo]], [[Gamo]], [[Conejo]], [[Liebre ibérica]], [[Cerdo ibérico]]
 
-- **Aves:** [[Águila imperial ibérica]], [[Águila calzada]], [[Buitre negro]], [[Buitre leonado]], [[Grulla común]], [[Cigüeña negra]], [[Rabilargo]], [[Calandria]], [[Abejaruco]], [[Web/content/Notes/Consulta Natura/abubilla]], [[Somormujo lavanco]]
+- **Aves:** [[Águila imperial ibérica]], [[Águila calzada]], [[Buitre negro]], [[Buitre leonado]], [[Grulla común]], [[Cigüeña negra]], [[Rabilargo]], [[Calandria]], [[Abejaruco]], [[Abubilla]], [[Somormujo lavanco]]
 
 - **Reptiles**: [[Lagartija colinegra]], [[Culebra de cogulla]], [[Culebra de escalera]]
 

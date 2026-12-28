@@ -6,10 +6,7 @@ El [Parque Nacional de Sierra Nevada](https://www.google.es/maps/place/Sierra+Ne
 
 Situado entre las provincias de Granada y Almería (Andalucía), protege 85.883 hectáreas de alta montaña mediterránea (86.208 ha según cartografía actualizada), rodeadas por otras 88.965 hectáreas de Parque Natural, conformando un Espacio Natural protegido de más de 171.800 hectáreas declarado además Reserva de la Biosfera por la UNESCO en 1986.
 
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Tc7XfV-OnPQ?si=1845darpvbhT4VtG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
 #### Geología, glaciarismo y relieve
 
 Enclavado en la Cordillera Penibética, el macizo de Sierra Nevada es el resultado de la colisión entre las placas euroasiática y africana durante la orogenia alpina. A diferencia de los Pirineos o los Picos de Europa (predominantemente calizos), el núcleo de Sierra Nevada está formado por rocas metamórficas silíceas (micasquistos, cuarcitas y filitas) rodeadas por una orla periférica de rocas calizas y dolomías.
@@ -28,9 +25,9 @@ Durante las glaciaciones actuó como refugio para especies árticas y alpinas qu
 
 - **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[Tomillo]], [[Jara]], [[Retama]]).
 
-- **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[melojo]] (*Quercus pyrenaica*), [[castaño]], [[arces]], [[serbal]]es y pinares autóctonos de [[pino silvestre]] nevadense.
+- **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[melojo]] (*Quercus pyrenaica*), [[castaño]], [[arces]], [[Serbal]]es y pinares autóctonos de [[pino silvestre]] nevadense.
 
-- **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[Piorno azul]], [[enebro rastrero]], [[sabina rastrera]] y [[Agracejo]].
+- **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[Piorno azul]], [[enebro rastrero]], [[Sabina rastrera]] y [[Agracejo]].
 
 - **Crioromediterráneo** (Más de 2.800 m): Desierto frío de pedregales y borreguiles donde sobreviven joyas endémicas como la [[Estrella de las nieves]] (*Plantago nivalis*), la [[Violeta de Sierra Nevada]] (*Viola crassiuscula*), la [[Manzanilla real]] (*Artemisia granatensis*, en peligro crítico) y el [[Narciso de Sierra Nevada]] (*Narcissus nevadensis*).
 
@@ -61,6 +58,9 @@ Declarado Parque Natural en 1989 y Parque Nacional en enero de 1999, su gestión
 Al ser una isla fría en el sur de Europa, las especies de cumbre no tienen mayor altitud hacia la que migrar cuando suben las temperaturas. El Observatorio de Cambio Global de Sierra Nevada monitoriza continuamente la reducción de la innivación, el adelanto de la floración y la vulnerabilidad de los borreguiles.
 
 La presencia de la estación de esquí de Pradollano (en el límite del Parque Natural) y la alta afluencia estival obligan a regular los accesos motorizados (el tráfico privado está cortado a partir de la Hoya de la Mora en la vertiente norte y existe un servicio oficial de autobuses lanzadera en verano desde Capileira hasta el Alto del Chorrillo en la vertiente sur).
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vcrUsZ0SfRk?si=Ft1j3DGk0j3Yc07Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BqwOz5M5xKM?si=H-f7k5EQ9LfEAl6z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Sobresalen las rutas de ascensión al Mulhacén (desde Capileira o Trevélez, o pernoctando en el Refugio Poqueira), la ruta de Siete Lagunas, el sendero de Los Cahorros de Monachil y la ruta del Trevenque (en el borde dolomítico). En alta montaña la meteorología cambia bruscamente incluso en verano, y de noviembre a junio es imprescindible equipo técnico invernal (crampones y piolet).
 

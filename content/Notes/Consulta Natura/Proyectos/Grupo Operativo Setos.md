@@ -33,7 +33,7 @@ El proyecto busca que los setos —estructuras vegetales lineales formadas por a
 
 A diferencia de los setos ornamentales de una sola especie (como el ciprés), el GO-Setos apuesta por setos biodiversos y adaptados a cada cultivo:
 
-- **Selección botánica**. Se emplean especies autóctonas mediterráneas resistentes a la sequía (como [[lentisco]], [[romero]], [[Lavanda]], [[coscoja]], [[Espino negro]], [[adelfa]]/baladre, [[taray]] o [[Alcaparra]]), evitando aquellas que puedan actuar como reservorio de plagas o enfermedades del cultivo principal.
+- **Selección botánica**. Se emplean especies autóctonas mediterráneas resistentes a la sequía (como [[lentisco]], [[romero]], [[Lavanda]], [[Coscoja]], [[Espino negro]], [[adelfa]]/baladre, [[taray]] o [[Alcaparra]]), evitando aquellas que puedan actuar como reservorio de plagas o enfermedades del cultivo principal.
 
 - **Estratificación**. Se combinan plantas herbáceas, arbustos bajos y porte arbóreo para crear distintos microhábitats que alberguen tanto insectos como aves insectívoras, reptiles y pequeños mamíferos.
 

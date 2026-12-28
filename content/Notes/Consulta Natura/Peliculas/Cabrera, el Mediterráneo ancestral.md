@@ -19,7 +19,7 @@ El documental puede verse de forma gratuita en el catálogo de RTVE Play (Somos 
 
 #### Especies detacadas
 
-- **Peces marinos**: [[Mero]], [[morena]], [[congrio]], [[dentón]], [[escórpora]], [[salpa]], [[Julia|julias]], [[Serrano|serranos]], [[atún rojo]] y rayas que habitan las praderas submarinas, cuevas y aguas abiertas.
+- **Peces marinos**: [[Mero]], [[morena]], [[congrio]], [[Dentón]], [[Escórpora]], [[salpa]], [[Julia|julias]], [[Serrano|serranos]], [[Atún rojo]] y rayas que habitan las praderas submarinas, cuevas y aguas abiertas.
 
 - **Aves marinas**: [[Gaviota de Audouin]], [[gaviota patiamarilla]], [[pardela balear]], [[pardela cenicienta]], [[cormorán moñudo]] y [[paíño europeo]] que crían en los acantilados e islotes.
 
@@ -29,6 +29,6 @@ El documental puede verse de forma gratuita en el catálogo de RTVE Play (Somos 
 
 - **Mamíferos y reptiles marinos**: [[Delfín mular]], [[delfín listado]] y [[tortuga boba]] que patrullan las aguas protegidas del archipiélago.
 
-- **Invertebrados marinos**: [[Nacra]], [[langosta roja]], [[bogavante]], [[pulpo]] común, [[sepia]], [[coral rojo]] y gorgonias en los fondos profundos.
+- **Invertebrados marinos**: [[Nacra]], [[langosta roja]], [[Bogavante]], [[pulpo]] común, [[sepia]], [[Coral rojo]] y gorgonias en los fondos profundos.
 
-- **Flora marina y terrestre**: Praderas de *[[Posidonia oceanica]]* bajo el agua, y en tierra garriga de [[acebuche]], [[lentisco]], [[palmito]], [[tragamoscas]] y la endémica [[rubia de Cabrera]].
+- **Flora marina y terrestre**: Praderas de *[[Posidonia oceanica]]* bajo el agua, y en tierra garriga de [[acebuche]], [[lentisco]], [[Palmito]], [[tragamoscas]] y la endémica [[Rubia de Cabrera]].
