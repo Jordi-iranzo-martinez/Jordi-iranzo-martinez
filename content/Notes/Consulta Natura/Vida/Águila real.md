@@ -17,7 +17,7 @@ Planea con alas muy largas y anchas ligeramente elevadas en forma de "V" abierta
 
 #### Hábitat y distribución
 
-Está presente en gran parte del hemisferio norte (Norteamérica, Europa, Asia y norte de África). En España —donde habita la subespecie Aquila chrysaetos homeyeri— ocupa prácticamente todos los grandes sistemas montañosos ([[Pirineos]], [[cordillera Cantábrica]], [[Sistema Ibérico]], [[Sistema Central]], [[Sierra Morena]], [[cordilleras Béticas]] y sierras litorales mediterráneas,), faltando solo en las grandes llanuras agrícolas sin relieve y en los archipiélagos.
+Está presente en gran parte del hemisferio norte (Norteamérica, Europa, Asia y norte de África). En España —donde habita la subespecie Aquila chrysaetos homeyeri— ocupa prácticamente todos los grandes sistemas montañosos ([[Pirineos]], [[cordillera Cantábrica]], [[Sistema Ibérico]], [[Sistema Central]], [[Sierra Morena]], [[Cordilleras Béticas]] y sierras litorales mediterráneas,), faltando solo en las grandes llanuras agrícolas sin relieve y en los archipiélagos.
 
 Requiere zonas abruptas con cortados rocosos o grandes árboles para nidificar, combinadas con amplias áreas abiertas (matorrales, parameras, pastizales o dehesas) donde localizar a sus presas.
 

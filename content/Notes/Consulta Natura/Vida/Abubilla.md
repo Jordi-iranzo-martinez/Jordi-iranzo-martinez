@@ -42,6 +42,9 @@ Es un ave estrictamente insectívora que pasa gran parte del día caminando por 
 
 - **Procesado de presas**: Utiliza el pico como palanca para levantar pequeñas piedras y golpea las presas grandes contra el suelo para matarlas y quitarles patas o alas duras antes de tragarlas.
 
+
+
+
 #### Reproducción y su famoso mecanismo de defensa
 
 La temporada de cría comienza entre abril y mayo. A diferencia de otras aves, no construye un nido elaborado con ramas o hierba, sino que aprovecha cavidades ya existentes.

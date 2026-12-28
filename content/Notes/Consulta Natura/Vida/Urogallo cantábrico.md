@@ -16,6 +16,8 @@ El urogallo cantábrico es ligeramente más pequeño y presenta tonalidades más
 
 - **Hembra y pollos**. La hembra presenta un plumaje extraordinariamente críptico pardo rojizo barrado de negro y crema, con una mancha anaranjada en el pecho y cola redondeada castaña listada de negro, diseñado para camuflarse completamente entre la hojarasca y el sotobosque mientras incuba.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QLxmYWSxlJ0?si=LGD2XvP1DZesVniA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Ecología, Hábitat Singular y Comportamiento
 
 A diferencia del resto de subespecies europeas y del urogallo pirenaico —que habitan casi exclusivamente en bosques de coníferas boreales o subalpinos (pinos negros, abetos y píceas)—, el urogallo cantábrico es el único representante de su especie en el mundo adaptado a vivir durante todo el año en bosques caducifolios templados sin coníferas autóctonas:

@@ -1,49 +1,46 @@
 
-Almendrehesa S.L. es una empresa social agroalimentaria constituida en 2016 en Zújar (Granada) por una veintena de agricultores del sureste español para producir, transformar y comercializar alimentos ecológicos y regenerativos que frenen la desertificación y generen rentabilidad rural
+[Almendrehesa](https://www.almendrehesa.es/) (Almendrehesa S.L., conocida también como La Almendrehesa) es una empresa agroalimentaria española fundada en 2016 por un colectivo de agricultores del sureste peninsular, dedicada a la producción y comercialización de frutos secos y otros alimentos procedentes de la agricultura ecológica y regenerativa. 
+
+Nacida al amparo de la asociación [AlVelAl](https://alvelal.es/) y la fundación internacional [Commonland](https://commonland.com/), opera como un caso de negocio emblemático para frenar la desertificación y la despoblación en el altiplano estepario español.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dxACkBxb_lQ?si=EUZfb-Zwb7VYGnpq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-#### Datos Corporativos y Estructura Societaria
 
-Aunque funciona bajo principios cooperativos y de economía social, jurídicamente opera como una Sociedad Limitada para ganar agilidad comercial y acceso a mercados internacionales:
+#### Origen, territorio y el modelo de los «4 Retornos»
 
-- **Sede social y operativa**. Polígono Industrial Hactara, Calle B, Parcela 36, 18811 Zújar (Granada).
+Se constituyó en 2016 impulsada inicialmente por una veintena de agricultores de las comarcas del Altiplano granadino, [Los Vélez](https://www.google.es/maps/place/Los+V%C3%A9lez,+Almer%C3%ADa/@37.6961496,-2.8106566,164569m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd656b510d59a7ad:0x2d2f052a4c5cddb6!8m2!3d37.6483584!4d-2.0768307!16s%2Fg%2F122gwmcz?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) y Alto Almanzora (Almería), y el [Noroeste de la Región de Murcia](Noroeste de la Región de Murcia), una de las zonas semiáridas de Europa más amenazadas por la erosión del suelo y el abandono rural.
 
-- **CIF y objeto social**. NIF B04848206. Su actividad principal registrada (CNAE 4631) es el comercio al por mayor y al por menor, elaboración, envasado y distribución de frutos secos y productos agrícolas.
+La sociedad ha ido sumando productores comprometidos hasta superar los 50 agricultores y ganaderos, que gestionan más de 2.500 hectáreas de cultivo ecológico regenerativo y alrededor de 8.000 hectáreas de superficie total (integrando pastizales, setos y áreas naturales).
 
-- **Gobernanza y socios**. Nació impulsada por 20 agricultores fundadores (con Frank Andreas Gustav Walter Ohlenschlaeger en la presidencia/dirección ejecutiva y Manuel Barnes Tamayo en la vicepresidencia). Hoy agrupa a más de 50 productores locales que siguen gestionando directamente la compañía.
+Su nombre fusiona el cultivo del almendro con el ecosistema tradicional de la dehesa mediterránea. Busca transformar los monocultivos de almendro labrado en agroecosistemas diversos que combinan cultivos leñosos de secano, cubiertas vegetales, plantas aromáticas, ganadería extensiva (como el cordero segureño), apicultura y fauna auxiliar.
 
-- **Alianzas estratégicas**. Se creó como el brazo comercial del ecosistema de la Asociación AlVelAl y con el respaldo de la fundación internacional Commonland bajo el modelo de los «4 Retornos» (natural, económico, social y de inspiración).
+Bajo el marco de la [Asociación AlVelAl](https://alvelal.es/) y [Commonland](https://commonland.com/), cada finca trabaja para generar cuatro tipos de retorno simultáneos: retorno de inspiración (recuperación del orgullo rural), retorno social (creación de empleo y fijación de población), retorno natural (fertilidad del suelo, biodiversidad y retención de agua) y retorno financiero (rentabilidad justa para el productor).
 
-#### Escala Territorial y Capacidad Productiva
+#### Prácticas agrícolas y sostenibilidad
 
-La empresa actúa como tractor económico en un territorio semiárido de alto riesgo de erosión que abarca el Altiplano de Granada, Los Vélez, Alto Almanzora, Guadix y el Noroeste de Murcia:
+Para regenerar suelos empobrecidos en zonas de escasa pluviometría, los socios de Almendrehesa aplican un protocolo técnico estricto:
 
-- **Superficie gestionada**. Los agricultores vinculados suman más de 2.500 hectáreas de cultivo (principalmente almendro de secano, además de olivar, pistacho, vid y nogales) integradas dentro de un paisaje de más de 8.000 hectáreas totales manejadas bajo criterios regenerativos (incluyendo pastizales y zonas naturales).
+- **No laboreo o laboreo mínimo**. Se evita voltear la tierra para proteger la estructura y la microbiología del suelo frente a la erosión eólica e hídrica.
 
-- **Volumen de producción**. La compañía comercializa anualmente entre 500.000 y 600.000 kilos de almendra con cáscara, consolidándose como uno de los principales referentes de almendra ecológica de secano en Andalucía.
+- **Cubiertas vegetales y abonado orgánico**. Se mantienen cubiertas herbáceas entre las calles de los árboles y se incorpora compost y estiércol de ganadería extensiva para elevar el contenido de materia orgánica y capturar carbono atmosférico.
 
-- **Retribución justa**. Su modelo busca independizar al agricultor de las subvenciones pagando precios superiores a los del mercado convencional (llegando a abonar en torno a un 15 % por encima del precio estándar de compra en origen) para compensar el esfuerzo de restaurar el suelo.
+- **Diseño hidrológico** (línea clave y zanjas de infiltración). Se moldean pequeñas curvas de nivel, charcas y retenes para frenar la escorrentía y lograr que cada gota de lluvia se infiltre en el subsuelo.
 
-#### Catálogo de Productos y Marcas
+- **Islas de biodiversidad**. Se plantan setos de especies autóctonas y plantas aromáticas (romero, tomillo, lavanda) para atraer polinizadores y depredadores naturales de plagas.
 
-Todos los artículos cuentan con doble garantía: certificación oficial de agricultura ecológica y protocolos internos de agricultura regenerativa:
+#### Productos y comercialización
 
-- **Almendra** (Producto estrella): Almendra natural en grano, con cáscara, repelada, tostada y laminada. Destacan variedades autóctonas de secano (como Marcona, Largueta o Comuna) y su selección Pepita de Oro.
+La empresa garantiza precios dignos y estables al agricultor (por encima del mercado convencional) transformando y vendiendo directamente sus cosechas tanto en España como en mercados europeos (especialmente Alemania, Países Bajos y Francia):
 
-- **Derivados de almendra**: Harina de almendra desengrasada, aceite de almendra y cremas. Aprovechamiento integral del fruto mediante prensado en frío.
+- **Almendra ecológica regenerativa** («Pepita de Oro»). Es su producto estrella, cultivado principalmente en secano con variedades autóctonas como la Marcona, Largueta, Comuna o Guara. Se comercializa cruda con piel, repelada, tostada, laminada, en harina y en crema de almendra.
 
-- **Otros frutos secos**: Pistacho ecológico y nueces. Cultivados en fincas diversificadas de la red [[AlVelAl]].
-
-- **Aceite y despensa** Aceite de oliva virgen extra (AOVE), miel cruda e infusiones/aromáticas.: Procedentes de las islas de biodiversidad y colmenas integradas en las propias almendrehesas.
+- **Aceite de almendra dulce virgen**. Elaborado mediante prensado en frío a partir de sus propias almendras ecológicas para uso gastronómico y cosmético.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xz4o6ImJQlo?si=stQj7t4XXk9rjwbf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Canales de Venta y Expansión
+- **Otros cultivos del ecosistema**. Conforme los socios han diversificado sus fincas, la marca ha incorporado pistachos, nueces, aceite de oliva virgen extra (AOVE), miel de flores silvestres y hierbas aromáticas producidos bajo los mismos estándares regenerativos.
 
-Almendrehesa S.L. opera en tres niveles comerciales:
+#### Reconocimiento y valor diferencial
 
-- **Venta directa** (B2C). A través de su tienda online oficial, con envíos directos desde Zújar a toda España y Europa.
+Junto con AlVelAl, Almendrehesa está considerada uno de los proyectos piloto más avanzados de Europa en agricultura regenerativa aplicada a climas semiáridos, apareciendo de forma recurrente en documentales divulgativos (como El Escarabajo Verde de RTVE) y estudios académicos sobre adaptación al cambio climático.
 
-- **Comercio especializado y canal Horeca**. Distribuye en tiendas ecológicas, herbolarios, restaurantes y ecoalojamientos que buscan ingredientes de kilómetro cero y bajo impacto ambiental.
-
-- **Venta a granel y exportación** (B2B). Suministra materia prima a industrias agroalimentarias y distribuidores europeos (especialmente en países como Alemania, Países Bajos o Francia) que demandan trazabilidad regenerativa verificada.
+Al ser una sociedad propiedad de los propios agricultores con certificación ecológica oficial y trazabilidad completa desde la parcela hasta el consumidor, representa un modelo genuino de economía regenerativa sin riesgo de greenwashing.

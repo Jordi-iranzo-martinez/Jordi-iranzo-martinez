@@ -44,6 +44,8 @@ Construye plataformas voluminosas de ramas tapizadas con hojas verdes en repisas
 
 Entre febrero y marzo la hembra pone habitualmente 2 huevos (a veces 1 o 3), que incuba durante unos 37–40 días. Los pollos permanecen en el nido alrededor de 60–65 días y realizan sus primeros vuelos entre mayo y junio.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xgx1pQmU0J8?si=vBSHpZCYlnmnnRnt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Estado de conservación y situación en España
 
 En el Catálogo Español de Especies Amenazadas figura como Vulnerable, pero en varias comunidades autónomas está catalogada legalmente En Peligro de Extinción debido a su alarmante regresión en las últimas décadas. Según datos de SEO/BirdLife, en España quedan poco más de 700 parejas reproductoras.
