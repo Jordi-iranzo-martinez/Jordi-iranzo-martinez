@@ -1,0 +1,43 @@
+
+La collalba gris (Oenanthe oenanthe) es un pequeño pájaro paseriforme de la familia Muscicapidae, habitante de pastizales abiertos, pedregales y roquedos de montaña de la península ibérica, célebre por su llamativo diseño caudal blanco y negro en forma de «T» invertida y por protagonizar una de las migraciones más extraordinarias del mundo animal.
+
+Taxonomía y etimología
+
+- **Nombre científico**. Oenanthe oenanthe, descrita originalmente por Carlos Linneo en 1758 bajo el nombre de Motacilla oenanthe.
+- **Clasificación**. Orden Passeriformes, familia Muscicapidae (antiguamente incluida en la familia Turdidae).
+- **Etimología**. Tanto el nombre genérico como el específico (Oenanthe) proceden del griego antiguo oinánthē, formado por oînos («vid» o «vino») y ánthos («flor»), denominación empleada ya por Aristóteles para designar a un ave cuya llegada coincidía con la floración de la vid en primavera. Su nombre común castellano «collalba» deriva de «cuello albo» (blanco).
+- **Subespecies**. Se reconocen tres o cuatro subespecies según las clasificaciones: la nominal (O. o. oenanthe), distribuida por gran parte de Eurasia y el norte peninsular; O. o. libanotica, presente en el sur de Europa (incluida la mayor parte de la península ibérica y Sierra Nevada), Oriente Próximo y Asia central; O. o. leucorhoa (collalba gris groenlandesa), de mayor talla y tonos más rojizos, que cría en Groenlandia, Islandia y el este de Canadá y atraviesa España en paso migratorio; y O. o. seebohmi, propia del norte de África.
+- **Nombres vernáculos**. Còlit gris (catalán y valenciano), pedreiro cincento (gallego), ipurzuri arrunta (euskera), Northern Wheatear (inglés) y Traquet motteux (francés).
+
+Descripción e identificación
+
+- **Dimensiones**. Mide entre 14,5 y 15,5 cm de longitud total, alcanza una envergadura alar de 26 a 32 cm y pesa entre 18 y 30 gramos (siendo los ejemplares de la subespecie groenlandesa O. o. leucorhoa notablemente mayores y más pesados, pudiendo superar los 40 gramos antes de cruzar el océano). Tiene porte erguido, cabeza redondeada, pico fino y negro, y patas largas y negras adaptadas a correr por el suelo.
+- **Macho adulto (plumaje nupcial)**. Presenta un diseño muy elegante y contrastado: píleo, nuca y manto de color gris azulado perla uniforme, frente y una marcada lista superciliar (ceja) de color blanco puro, un antifaz negro intenso que va desde el pico hasta las auriculares pasando por el ojo, alas de color negro azabache, garganta y pecho de tono crema anaranjado o ante cálido, y vientre blanquecino.
+- **Hembra adulta y plumaje otoñal**. La hembra luce tonos mucho más apagados y miméticos: partes superiores de color pardo grisáceo o pardo arenoso, antifaz ocular pardo oscuro poco contrastado, ceja crema y partes inferiores de tono anteado o crema uniforme. En otoño e invierno (plumaje fresco tras la muda), tanto los machos como las hembras y juveniles adoptan tonalidades pardas cálidas con bordes claros en las plumas de las alas, conservando los machos las alas más negras.
+- **Rasgo diagnóstico común (el diseño de la cola)**. En ambos sexos y en todas las edades, al levantar el vuelo muestra un patrón caudal inconfundible: obispillo blanco puro y cola blanca recorrida por una banda terminal negra y una franja central negra que dibujan una característica «T» invertida.
+- **Diferencias con especies similares**. Se distingue de la collalba rubia (Oenanthe hispanica) y la collalba negra (Oenanthe leucura) por tener siempre las partes superiores grises o pardas (nunca blancas o negras) y porque la banda negra terminal de la cola es mucho más ancha y uniforme. Frente a las tarabillas (género Saxicola), es más grande, estilizada, de postura más horizontal al correr y muestra abundante blanco en el obispillo y la cola.
+
+Hábitat y distribución
+
+- **Hábitat**. Es un ave estrictamente terrícola y rupícola que ocupa espacios abiertos, despejados y pedregosos con vegetación herbácea muy corta o matorral ralo: pastizales alpinos y subalpinos, pedreras, gleras, parameras, laderas rocosas, dehesas muy abiertas, eriales, murallas y linderos de piedra seca. Durante los pasos migratorios aparece también en playas, dunas, saladares, marismas y campos labrados.
+- **Distribución en España**. Cría de forma repartida por gran parte de la península ibérica, concentrándose sus mayores densidades en los sistemas montañosos y parameras frescas: cordillera Cantábrica, Pirineos, Sistema Ibérico, Sistema Central, Montes de Toledo y cordilleras Béticas (donde alcanza los 3.300 metros en Sierra Nevada), además de contar con núcleos reproductores más escasos en las Islas Baleares (Mallorca y Menorca). Falta como nidificante en gran parte de las depresiones más áridas del valle del Guadalquivir y el sureste cálido.
+- **Fenología y migración prodigiosa**. Es un migrador transahariano estival estricto que llega a España entre finales de marzo y abril, y emprende el viaje otoñal entre agosto y octubre hacia sus cuarteles de invernada en las sabanas secas del África subsahariana (desde el Sahel hasta África oriental). Protagoniza una de las migraciones más asombrosas entre las aves paseriformes: incluso las poblaciones que crían en Alaska, Canadá y Groenlandia viajan cada otoño hasta el África tropical (recorriendo hasta 14.500 km de ida y otros tantos de vuelta, incluyendo vuelos sin escala sobre el océano Atlántico entre Groenlandia y las costas atlánticas de Europa occidental y España).
+
+Comportamiento y alimentación
+
+- **Conducta**. Pasa la mayor parte del tiempo en el suelo, donde corre con pasos rápidos y se detiene bruscamente manteniendo el cuerpo erguido mientras realiza reverencias nerviosas y agita la cola arriba y abajo. Se posa con frecuencia sobre rocas prominentes, montones de piedras, postes o cercados para vigilar su territorio y otear presas.
+- **Vocalizaciones**. Su reclamo más habitual es un chasquido duro y seco parecido al golpe de dos piedras tipo «chak-chak» o un silbido claro «uit». Su canto nupcial es un gorjeo rápido, vivo y variado con notas ásperas y silbidos que el macho emite desde una roca elevada o durante breves vuelos nupciales ascendentes.
+- **Dieta**. Es fundamentalmente insectívora durante la primavera y el verano, capturando en el suelo escarabajos, saltamontes, grillos, hormigas, orugas, dípteros, arañas, miriápodos y pequeños caracoles. A finales de verano y en otoño complementa su dieta con pequeños frutos silvestres y bayas (enebros, arándanos, saúco, moras) para acumular reservas de grasa antes de cruzar el desierto del Sáhara.
+
+Reproducción
+
+- **Nidificación**. La temporada de cría transcurre entre abril y julio, realizando habitualmente una puesta anual (o dos en cotas bajas y años favorables). Construye el nido siempre oculto en una cavidad natural o artificial a ras de suelo o a baja altura: bajo grandes piedras, en grietas de rocas, entre muros de piedra seca, en madrigueras abandonadas de conejo o topillo, o en tubos y construcciones rurales. El nido es una taza voluminosa y desordenada de hierba seca, musgo y raicillas, tapizada por dentro con pelo, lana y plumas.
+- **Puesta y cría**. La puesta habitual consta de 5 a 6 huevos (raramente 4 a 8) de color azul pálido uniforme (a veces con algunas motas rojizas muy tenues). La hembra incuba principalmente durante unos 13 a 14 días; ambos progenitores ceban activamente a los pollos en el nido durante 14 a 15 días hasta que salen al exterior y completan su desarrollo pocos días después.
+
+Estado de conservación y amenazas
+
+- **Estatus legal**. Catalogada como Preocupación Menor (LC) a escala global por la UICN debido a su enorme área de distribución holártica. En España figura incluida en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) y está evaluada como Casi Amenazada (NT) en el Libro Rojo de las Aves de España (2021) tras registrar un declive poblacional moderado en las últimas décadas.
+- **Principales amenazas**.
+    - **Abandono de la ganadería extensiva y matorralización**. La desaparición del pastoreo tradicional en montañas y parameras provoca la densificación del matorral y el crecimiento de hierba alta, haciéndole perder su hábitat óptimo de suelo despejado y pasto corto.
+    - **Intensificación agrícola y plaguicidas**. La eliminación de majanos, lindes y muros de piedra seca donde nidifica, junto con el uso de insecticidas que reducen sus presas.
+    - **Cambio climático**. La alteración de los pastizales de alta montaña y las sequías recurrentes en sus áreas de invernada del Sahel africano.

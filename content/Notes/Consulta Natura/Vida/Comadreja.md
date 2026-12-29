@@ -1,4 +1,40 @@
 
-
+La comadreja común (Mustela nivalis) es el mamífero carnívoro más pequeño del mundo y el representante de menor tamaño de la familia Mustelidae, un depredador extraordinariamente ágil, audaz y especializado en la caza de roedores en gran parte de la península ibérica y Baleares.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UUjNLuHA_kc?si=caqzcpUhJRtMvTii" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Taxonomía y etimología
+
+- **Nombre científico**. Mustela nivalis, descrita originalmente por Carlos Linneo en 1766.
+
+- **Clasificación**. Orden Carnivora, familia Mustelidae, subfamilia Mustelinae.
+- **Etimología**. El nombre genérico Mustela es la palabra latina clásica para designar a la comadreja o marta (derivada de mus, «ratón», por su especialización en cazar roedores); el epíteto específico nivalis («de las nieves» o «nívea») hace referencia al pelaje completamente blanco que adquieren las poblaciones septentrionales en invierno. Su nombre común castellano «comadreja» deriva afectivamente de «comadre».
+- **Subespecies**. Es una especie politípica con numerosas subespecies descritas en Eurasia y Norteamérica. En la península ibérica habita la subespecie Mustela nivalis iberica (caracterizada por una talla relativamente grande dentro de la especie y la ausencia de muda invernal blanca), mientras que en Mallorca y Menorca se encuentra la población introducida históricamente Mustela nivalis numidica.
+- **Nombres vernáculos**. Mostela (catalán y valenciano), donicela (gallego), erbinude arrunta (euskera), Least Weasel (inglés), Belette d'Europe (francés) y nombres populares castellanos como mostolilla o mona.
+
+Descripción e identificación
+
+- **Dimensiones y dimorfismo sexual**. Posee un cuerpo extraordinariamente alargado, tubular y flexible, con cuello largo, cabeza pequeña y estrecha apenas diferenciada del cuello, orejas cortas y redondeadas, ojos negros brillantes y patas muy cortas. Presenta un acusado dimorfismo sexual en tamaño (los machos pesan alrededor del doble que las hembras) y una marcada variación geográfica: en España, los machos miden entre 19 y 26 cm de longitud cabeza-cuerpo (más 5 a 8 cm de cola) y pesan entre 90 y 180 gramos, mientras que las hembras miden entre 16 y 21 cm y pesan entre 45 y 90 gramos.
+- **Pelaje y coloración**. Luce un pelaje corto, denso y suave de color pardo rojizo o castaño canela uniforme en el dorso, flancos, cabeza, extremidades y cola, que contrasta nítidamente con el blanco puro de la garganta, pecho y vientre. A diferencia de las poblaciones del norte de Europa y de montaña alta (que mudan a blanco puro en invierno), las comadrejas ibéricas conservan el pelaje pardo todo el año.
+- **Línea de demarcación y manchas**. La línea que separa el dorso pardo del vientre blanco suele ser irregular u ondulada, y con frecuencia presenta una o dos pequeñas manchas pardas aisladas en las comisuras de la boca o el pecho.
+- **Diferencias con el armiño (Mustela erminea)**. Aunque ambos tienen una silueta muy similar, el armiño es notablemente más grande y robusto, tiene la cola mucho más larga (más de un tercio de la longitud corporal) y rematada siempre en un inconfundible pincel terminal de pelo negro azabache (en la comadreja la cola es corta y del mismo color pardo que el dorso), y presenta una línea recta y limpia entre el dorso pardo y el vientre blanco amarillento.
+
+Hábitat y distribución
+
+- **Hábitat**. Es una especie extraordinariamente adaptable y generalista que ocupa todo tipo de hábitats desde el nivel del mar hasta superar los 2.500 metros de altitud en los Pirineos y Sierra Nevada, siempre que disponga de abundantes micromamíferos y refugios: prados, campiñas agrícolas con setos y linderos, muros de piedra seca, majanos, dehesas, matorrales mediterráneos, bosques aclarados, marismas, sotos fluviales, huertas, granjas y entornos periurbanos, evitando únicamente los bosques muy cerrados y húmedos sin sotobosque o los desiertos extremos sin agua ni presas.
+- **Distribución en España**. Posee una amplísima distribución holártica por Europa, Asia y Norteamérica. En España está presente de forma continua en toda la península ibérica (siendo más abundante en el norte, mesetas y vegas agrícolas, y más escasa o fluctuante en el sureste árido), así como en las islas de Mallorca y Menorca (donde fue introducida desde la Antigüedad), faltando de forma natural en Ibiza, Formentera, Canarias, Ceuta y Melilla.
+
+Comportamiento y alimentación
+
+- **Conducta y metabolismo extremo**. Es un depredador solitario, territorial y activo tanto de día como de noche (con alternancia de breves periodos de caza y descanso cada pocas horas). Debido a su cuerpo alargado y pequeño tamaño, tiene una elevada relación superficie/volumen que le hace perder calor corporal con rapidez, lo que le exige un metabolismo acelerado y consumir diariamente entre el 30 % y el 50 % de su propio peso en alimento (sin poder sobrevivir más de 24 a 36 horas sin comer).
+- **Técnica de caza**. Su cuerpo estrecho y flexible le permite introducirse directamente en las galerías subterráneas de topillos y ratones para perseguirlos en su propio refugio. Mata a sus presas mediante un certero mordisco en la nuca o la base del cráneo que secciona la médula espinal, siendo capaz de abatir animales mucho mayores que ella, como ratas o conejos jóvenes.
+- **Dieta**. Es un carnívoro estricto altamente especializado en micromamíferos (que suponen más del 80-90 % de su dieta), principalmente topillos (género Microtus), ratones de campo (Apodemus sylvaticus), ratones caseros y morunos, y musarañas. Complementa su alimentación con gazapos de conejo, pequeñas aves y sus huevos, lagartijas, ranas e insectos grandes cuando escasean los roedores.
+
+Reproducción
+
+- **Estrategia reproductora oportunista**. La temporada de cría se extiende de marzo a septiembre, pero está estrechamente ligada a la abundancia de roedores: en años de explosión demográfica de topillos puede reproducirse incluso en invierno y sacar adelante dos o tres camadas anuales.
+- **Gestación y cría**. No presenta implantación diferida (a diferencia del armiño o la marta). Tras una gestación de unos 34 a 37 días, la hembra pare en una madriguera subterránea o hueco de muro tapizado con pelo de sus presas entre 4 y 8 crías (raramente hasta 10) que nacen ciegas, desnudas y pesando apenas 1,5 a 3 gramos. Abren los ojos hacia las 4 semanas, son destetadas a las 5 o 6 semanas y alcanzan la madurez sexual con apenas 3 a 4 meses de edad (pudiendo reproducirse las hembras nacidas en primavera ese mismo verano). Su esperanza de vida en libertad es muy corta, raramente superando los 1 o 2 años debido a la depredación por rapaces nocturnas, zorros, gatos y culebras.
+
+Estado de conservación y relación con el ser humano
+
+- **Estatus legal**. Catalogada como Preocupación Menor (LC) tanto a escala global por la UICN como en el Atlas y Libro Rojo de los Mamíferos Terrestres de España, debido a su amplia distribución y capacidad de adaptación. En España está incluida en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE), aunque algunas administraciones autonómicas han contemplado excepcionalmente medidas de control cinegético muy reguladas.
+- **Papel ecológico y amenazas**. Presta un servicio ecosistémico fundamental en la agricultura como reguladora natural de plagas de topillos y ratones. Sus principales amenazas son el uso indiscriminado de rodenticidas anticoagulantes (que provocan envenenamiento secundario mortal al ingerir roedores intoxicados), la intensificación agrícola con eliminación de linderos, setos y muros de piedra seca, los atropellos en carreteras y la depredación por gatos domésticos y asilvestrados.

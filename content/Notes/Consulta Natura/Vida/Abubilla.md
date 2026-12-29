@@ -2,7 +2,6 @@
 tags:
   - Alba
 ---
-
 La abubilla común (*Upupa epops*) es un ave inconfundible de la fauna mediterránea y euroasiática, célebre por su cresta eréctil en forma de abanico, su vuelo ondulante similar al de una mariposa y su peculiar sistema de defensa en el nido.
 
 

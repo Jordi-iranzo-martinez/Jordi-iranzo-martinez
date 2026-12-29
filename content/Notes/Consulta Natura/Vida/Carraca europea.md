@@ -25,8 +25,6 @@ Es un ave de tamaño mediano (similar al de una paloma o un arrendajo), aspecto 
 
 - **Voz**. Su nombre común es onomatopéyico y alude a su reclamo áspero, seco y repetitivo, similar al sonido de una carraca («rak-rak-rak»).
 
-
-
 #### Comportamiento y alimentación
 
 Es un depredador diurno que pasa gran parte del día posado en lugares despejados con buena visibilidad —como postes de vallados, cables eléctricos, ramas secas o ruinas— desde donde otea el suelo. Al detectar una presa, se lanza en picado para capturarla y regresa al posadero para golpearla antes de tragarla.
@@ -38,7 +36,6 @@ Se alimenta fundamentalmente de grandes invertebrados terrestres, como escarabaj
 Complementa su dieta con pequeños vertebrados (lagartijas, salamanquesas, ranas, micromamíferos) y, ocasionalmente a finales de verano, con frutos carnosos como higos o uvas.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VhzSoUpo9TE?si=1mN54hMcrTJloVPz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 #### Reproducción
 
 No excava sus propios nidos, sino que aprovecha oquedades ya existentes: agujeros hechos por pájaros carpinteros (como el pito real) en árboles viejos (álamos, chopos, encinas, almendros o palmeras), grietas en cortados arcillosos o taludes arenosos, y huecos en construcciones humanas aisladas (muros de piedra, puentes, ruinas o cajas nido instaladas para su conservación).

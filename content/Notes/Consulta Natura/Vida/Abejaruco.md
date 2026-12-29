@@ -2,7 +2,7 @@
 tags:
   - Alba
 ---
-El abejaruco europeo (Merops apiaster) es una de las aves más coloridas y vistosas de la fauna ibérica y europea, conocida por su dieta insectívora especializada y su comportamiento migratorio.
+El abejaruco europeo (*Merops apiaster*) es una de las aves más coloridas y vistosas de la fauna ibérica y europea, conocida por su dieta insectívora especializada y su comportamiento migratorio.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aC3stwAYp_0?si=Mn-7brL8Lzo66WTW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8CUXBK_EAdQ?si=ez3p0QJ60t3Yd2Nj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

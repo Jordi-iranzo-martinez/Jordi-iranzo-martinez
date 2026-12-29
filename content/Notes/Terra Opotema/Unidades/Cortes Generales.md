@@ -1,5 +1,4 @@
 
-
 En España, las Cortes Generales son el órgano constitucional que representa al pueblo español y ejerce la potestad legislativa, presupuestaria y de control sobre el Gobierno. Su regulación principal se encuentra en el Título III de la Constitución Española (artículos 66 a 96).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/s-p_Tayqouw?si=lbqfCoukUFe41BWh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

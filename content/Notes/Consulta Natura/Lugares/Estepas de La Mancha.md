@@ -36,7 +36,7 @@ Las estepas manchegas sostienen uno de los núcleos de avifauna esteparia más r
 
 - **Grandes aves terrestres**. La [[Avutarda]] (*Otis tarda*) —el ave voladora más pesada del mundo— concentra aquí una parte sustancial de su población ibérica y mundial, acompañada por el [[Sisón común]] (*Tetrax tetrax*), cuya población ha sufrido un fuerte declive en las últimas décadas.
 
-- **Pteróclidos y limícolas terrestres**. Destacan la [[Ganga ibérica]] (*Pterocles alchata*) y la [[Web/content/Notes/Just One Humankind/Ganga ortega]] (*Pterocles orientalis*), perfectamente camufladas y capaces de transportar agua en el plumaje pectoral para sus pollos, junto al [[Alcaraván común]] (*Burhinus oedicnemus*), de hábitos crepusculares.
+- **Pteróclidos y limícolas terrestres**. Destacan la [[Ganga ibérica]] (*Pterocles alchata*) y la [[Web/content/Notes/Just One Humankind/Ganga ortega]] (*Pterocles orientalis*), perfectamente camufladas y capaces de transportar agua en el plumaje pectoral para sus pollos, junto al [[Alcaraván]] (*Burhinus oedicnemus*), de hábitos crepusculares.
 
 - **Rapaces esteparias**. El [[Aguilucho cenizo]] (*Circus pygargus*) nidifica directamente en el suelo entre los cultivos de cereal; en invierno se suma el [[Aguilucho pálido]] (*Circus cyaneus*), mientras que el [[Cernícalo primilla]] (*Falco naumanni*) cría en colonias en construcciones rurales (quinterías y palomares).
 

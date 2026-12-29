@@ -17,7 +17,7 @@
 
 - **Castilla y León**: [[Arribes del Duero]], [[Babia y Luna]], [[Cañón del Río Lobos]], [[Hoces del Alto Ebro y Rudrón]], [[Hoces del Río Duratón]], [[Hoces del Río Riaza]], [[Lago de Sanabria y Sierras Segundera y de Porto]], [[Laguna Negra y Circos Glaciares de Urbión]], [[Lagunas Glaciares de Neila]], [[Las Batuecas-Sierra de Francia]], [[Montaña Palentina]], [[Montes Obarenes-San Zadornil]], [[Sierra Norte de Guadarrama]].
 
-- **Cataluña**: [[Aiguamolls de l'Empordà]], [[Alt Pirineu]], [[Cadí-Moixeró]], [[Capçaleres del Ter i del Freser]], [[Cap de Creus]], [[Collserola]], [[Delta del Ebro]], [[El Montgrí, les Illes Medes i el Baix Ter]], [[Els Ports]], [[Montserrat]], [[El tritó de Montseny]], [[Sant Llorenç del Munt i l'Obac]], [[Serra de Montsant]], [[Zona Volcànica de la Garrotxa]].
+- **Cataluña**: [[Aiguamolls de l'Empordà]], [[Alt Pirineu]], [[Cadí-Moixeró]], [[Capçaleres del Ter i del Freser]], [[Cap de Creus]], [[Collserola]], [[Delta del Ebro]], [[El Montgrí, les Illes Medes i el Baix Ter]], [[Els Ports]], [[Montserrat]], [[Tritón de Montseny]], [[Sant Llorenç del Munt i l'Obac]], [[Serra de Montsant]], [[Zona Volcànica de la Garrotxa]].
 
 - **Comunidad Valenciana**: [[Carrascal de la Font Roja]], [[Chera-Sot de Chera]], [[Desert de les Palmes]], [[El Fondo]], [[El Montgó]], [[Hoces del Cabriel]], L'[[Albufera de València]], [[Lagunas de La Mata y Torrevieja]], [[Marjal de Pego-Oliva]], [[Penyagolosa]], [[Penyal d'Ifac]], [[Prat de Cabanes-Torreblanca]], [[Puebla de San Miguel]], [[Salinas de Santa Pola]], [[Serra Calderona]], [[Serra d'Espadà]], [[Serra d'Irta]], [[Serra de Mariola]], [[Serra Gelada]], [[Tinença de Benifassà]], [[Túria]].
 

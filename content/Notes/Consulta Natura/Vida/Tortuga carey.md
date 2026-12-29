@@ -1,65 +1,42 @@
 
-La tortuga carey (*Eretmochelys imbricata*) es una tortuga marina de la familia Cheloniidae y la única especie viva del género Eretmochelys. Es la más tropical de todas las tortugas marinas y una de las más amenazadas del planeta debido al comercio histórico de su caparazón (el carey). 
-
-En aguas españolas su presencia es ocasional y se concentra principalmente en las islas Canarias.
+La tortuga carey (Eretmochelys imbricata) es una tortuga marina de tamaño mediano perteneciente a la familia Cheloniidae, célebre en los arrecifes coralinos tropicales por su pico afilado en forma de pico de halcón y por los vistosos escudos córneos superpuestos de su caparazón (el «carey»), que la llevaron al borde de la extinción por el comercio histórico de joyería y artesanía y que cuenta con registros muy escasos como divagante en aguas españolas.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Mk6yFvtu_iM?si=MtOGzJVLDjTPyaXG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-#### Morfología e identificación
+Taxonomía y etimología
 
-Es una tortuga marina de tamaño mediano y silueta muy estilizada, con dos rasgos anatómicos inconfundibles que la diferencian del resto de quelónidos:
+- **Nombre científico**. Eretmochelys imbricata, descrita originalmente por Carlos Linneo en 1766 bajo el nombre de Testudo imbricata y ubicada posteriormente en el género monotípico Eretmochelys por Leopold Fitzinger en 1843.
+- **Clasificación**. Clase Reptilia, orden Testudines, suborden Cryptodira, familia Cheloniidae.
+- **Etimología**. El nombre genérico Eretmochelys procede del griego antiguo eretmós («remo») y khélys («tortuga»), en alusión a sus aletas anteriores alargadas en forma de remo; el epíteto específico imbricata significa «imbricada» o «superpuesta como las tejas de un tejado» en latín, haciendo referencia directa a la disposición solapada de las placas córneas de su espaldar.
+- **Subespecies**. Se reconocen tradicionalmente dos subespecies geográficas: la subespecie atlántica (Eretmochelys imbricata imbricata), propia del océano Atlántico (desde el Caribe y Brasil hasta África occidental y citas divagantes en aguas europeas), y la subespecie indopacífica (Eretmochelys imbricata bissa), distribuida por los océanos Índico y Pacífico (caracterizada por un espaldar ligeramente más ancho y oscuro).
+- **Nombres vernáculos**. Tortuga carey (castellano), tortuga carei (catalán y valenciano), tartaruga carei (gallego), dortoka kareia (euskera), Hawksbill Sea Turtle (inglés) y Tortue imbriquée (francés).
 
-- **Caparazón imbricado y aserrado**. Los escudos córneos del espaldar se superponen unos sobre otros como las tejas de un tejado (de ahí su epíteto imbricata), formando un borde posterior claramente dentado o aserrado. Presenta tonos ámbar, pardo rojizo, amarillo y negro con un patrón radial veteado muy vistoso.
+Descripción e identificación
 
-- **Cabeza y pico de halcón**. Posee una cabeza estrecha y alargada que remata en un pico córneo fino, afilado y curvado, muy similar al de una rapaz (en inglés se denomina hawksbill turtle). Este pico está adaptado para extraer alimento de grietas estrechas en los arrecifes.
+- **Dimensiones y dimorfismo sexual**. Es una tortuga marina de tamaño mediano y silueta estilizada: los adultos miden habitualmente entre 70 y 90 cm de longitud recta de caparazón (raramente alcanzan el metro) y pesan entre 45 y 80 kilogramos (excepcionalmente hasta 100 kg). Presenta un claro dimorfismo sexual en estado adulto: los machos poseen una cola mucho más larga y gruesa que sobresale ampliamente por detrás del caparazón, un peto ligeramente cóncavo, uñas curvas muy desarrolladas en el borde anterior de las aletas delanteras y tonos más vivos en la cabeza, mientras que las hembras tienen la cola corta que apenas asoma bajo el espaldar.
+- **Caparazón imbricado y borde aserrado (rasgo diagnóstico)**. Su espaldar es estrecho, alargado y ligeramente acorazonado o elíptico, estrechándose hacia atrás. Su rasgo más inconfundible es la disposición de sus placas córneas: posee 4 pares de escudos costales (laterales) a cada lado (el primer par no toca el escudo nucal) y 5 escudos vertebrales centrales, que en ejemplares juveniles y adultos jóvenes se superponen claramente unos sobre otros a modo de tejas (escudos imbricados, aunque en ejemplares muy viejos pueden desgastarse y quedar casi planos). Además, los 12 pares de escudos marginales del borde posterior del espaldar forman un perfil fuertemente dentado o aserrado, muy marcado en todas las edades. El peto (plastrón) es de color amarillo pálido o ámbar claro con 4 pares de escudos inframarginales sin poros.
+- **Cabeza estrecha y pico de halcón**. Tiene una cabeza alargada, estrecha y afilada que termina en un pico córneo prominente, estrecho y fuertemente ganchudo en la mandíbula superior (sin bordes aserrados), extraordinariamente parecido al pico de un ave rapaz (de ahí su nombre inglés Hawksbill). Entre los ojos presenta dos pares de escamas prefrontales, y sus aletas anteriores (relativamente estrechas y alargadas) llevan dos uñas visibles en el borde anterior.
+- **Coloración (el «carey»)**. Luce el caparazón más vistoso y ornamentado de todas las tortugas marinas: un fondo translúcido de color ámbar dorado, miel o amarillo anaranjado salpicado de vetas, manchas y rayos irregulares de color pardo rojizo, castaño oscuro y negro. Las escamas de la cabeza y de las aletas son de color negro o pardo muy oscuro con bordes amarillos o dorados nítidamente delimitados. Las crías recién nacidas (neonatos de unos 4 a 4,5 cm) son de color pardo oscuro o gris negruzco uniforme por arriba y por abajo.
+- **Diferencias con especies similares**. Se distingue con facilidad de la tortuga verde (Chelonia mydas) por su cabeza estrecha con pico ganchudo y 2 pares de escamas prefrontales (cabeza corta y roma con 1 par de prefrontales en la verde), por sus 2 uñas en las aletas anteriores, por el borde posterior del caparazón fuertemente aserrado y por sus escudos imbricados con diseño veteado ambarino. Frente a la tortuga boba (Caretta caretta), es más pequeña y estrecha, tiene 4 pares de escudos costales (5 en la boba) y muestra escudos superpuestos y borde marginal muy dentado.
 
-- **Dimensiones y aletas**. Los adultos miden entre 60 y 90 cm de longitud recta de caparazón (excepcionalmente hasta 1 metro) y pesan entre 45 y 80 kg (con registros máximos de más de 120 kg). Sus aletas delanteras son relativamente largas y presentan dos uñas visibles en el borde anterior.
+Hábitat y distribución
 
-- **Diferencia clave con la tortuga boba** (*Caretta caretta*). La tortuga carey tiene 4 pares de escudos costales (laterales) que no entran en contacto con el escudo nucal, además de dos pares de escamas prefrontales entre los ojos; la tortuga boba tiene 5 pares de escudos costales y su caparazón es liso (no imbricado).
+- **Hábitat**. Tras pasar sus primeros años de vida en aguas oceánicas pelágicas abiertas (asociada a corrientes y balsas de algas flotantes), los juveniles grandes y adultos se establecen en aguas costeras someras tropicales y subtropicales, mostrando una estrecha asociación ecológica con los arrecifes de coral, fondos rocosos ricos en esponjas, lagunas arrecifales, bahías abrigadas y manglares (generalmente a menos de 20-30 metros de profundidad).
+- **Distribución mundial y presencia excepcional en España**. Tiene una distribución circumglobal en los mares tropicales y subtropicales de los océanos Atlántico, Pacífico e Índico. En España y en el mar Mediterráneo es una especie extremadamente rara y estrictamente accidental (divagante): se han registrado contados ejemplares juveniles o subadultos arrastrados por corrientes atlánticas cálidas hacia las Islas Canarias, el golfo de Cádiz, el estrecho de Gibraltar y puntos aislados del litoral mediterráneo español (como Almería, Murcia, Alicante, Cataluña y las Islas Baleares).
 
-#### Alimentación y papel ecológico
+Comportamiento, dieta espongívora y toxicidad
 
-A diferencia de otras tortugas marinas de dieta más generalista, la tortuga carey es una especialista trófica fundamental para la salud de los arrecifes de coral:
+- **Dieta altamente especializada (espongívora)**. A diferencia de las demás tortugas marinas, la tortuga carey es una depredadora bentónica altamente especializada en esponjas marinas (poríferos), que llegan a constituir entre el 70 % y el 95 % de su dieta en los arrecifes coralinos. Gracias a su cabeza estrecha y su pico afilado en forma de pinza o gancho, extrae esponjas incrustantes de grietas estrechas del arrecife (incluidas especies tóxicas cargadas de espículas silíceas y compuestos químicos defensivos que otros animales no pueden ingerir), complementando su dieta con anémonas, corales blandos, briozoos, tunicados, medusas, pequeños crustáceos, moluscos y algas marinas.
+- **Papel clave en la salud de los arrecifes y toxicidad de su carne**. Al consumir selectivamente esponjas de crecimiento rápido que de otro modo competirían y ahogarían a los corales constructores de arrecifes, la tortuga carey desempeña un papel insustituible manteniendo el equilibrio y la biodiversidad de los arrecifes coralinos. Como consecuencia directa de acumular en sus tejidos las toxinas procedentes de las esponjas y dinoflagelados que ingiere, su carne resulta con frecuencia altamente tóxica para el ser humano (quelonitoxismo), habiendo provocado intoxicaciones graves y mortales en comunidades costeras tropicales.
 
-- **Espongívora por excelencia**. Entre el 70 % y el 95 % de su dieta en fase adulta está compuesta por esponjas marinas (muchas de ellas tóxicas y cargadas de espículas de sílice para otros depredadores). Al consumir esponjas de crecimiento rápido, evita que estas asfixien y desplacen a los corales constructores de arrecifes.
+Reproducción
 
-- **Presas complementarias**. También ingiere anémonas, medusas, corales blandos, moluscos, crustáceos, erizos de mar y, ocasionalmente, algas y fanerógamas marinas.
+- **Madurez tardía y fidelidad natal**. Alcanza la madurez sexual entre los 15 y 25 años de edad. Las hembras se reproducen cada 2 a 4 años, realizando migraciones entre sus arrecifes de alimentación y sus playas natales de puesta, donde muestran una marcada fidelidad al lugar de nacimiento.
+- **Anidación críptica bajo vegetación y cría**. A diferencia de otras tortugas marinas que desovan en zonas abiertas de la playa, la tortuga carey prefiere playas tropicales tranquilas y a menudo remonta hasta la franja alta cubierta de arbustos costeros o vegetación litoral para ocultar su nido. En una misma temporada sale de noche entre 3 y 5 veces (separadas por intervalos de unos 14-16 días), excava con sus aletas traseras un hoyo de unos 40-50 cm de profundidad y deposita entre 110 y 160 huevos esféricos de cáscara blanda y blanca (algunas puestas superan los 180 huevos). La incubación dura entre 50 y 70 días, determinándose el sexo de los embriones por la temperatura de la arena (temperaturas superiores a unos 29,5 °C producen mayoritariamente hembras, e inferiores producen machos). Las crías emergen sincronizadamente de noche y corren hacia el mar. En libertad puede superar los 40-50 años de longevidad.
 
-- **Fase juvenil pelágica**. Durante sus primeros años de vida permanece en mar abierto asociada a corrientes y acumulaciones de algas flotantes (como los sargazos), alimentándose de pequeños invertebrados planctónicos.
+Estado de conservación y amenazas
 
-#### Reproducción y ciclo vital
-
-Presenta una tasa de crecimiento baja (de 1 a 4 cm al año) y alcanza la madurez sexual tarde, entre los 16 y 35 años de edad según la región.
-
-Las hembras realizan migraciones entre sus áreas de alimentación y las playas tropicales donde nacieron (filopatría), reproduciéndose en intervalos de 2 a 4 años.
-
-Entre abril y noviembre (según el hemisferio), cada hembra sale a tierra por la noche entre 3 y 6 veces por temporada (con intervalos de unas dos semanas). Excava un nido en la arena —a menudo bajo la vegetación costera— y deposita entre 100 y 160 huevos esféricos por puesta.
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9rFFAliy7-c?si=y55IMJVJHHVKbDbC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-La incubación dura alrededor de 60 días. Como en otras tortugas marinas, la temperatura de la arena determina el sexo de las crías: temperaturas cálidas producen mayor proporción de hembras y temperaturas más frescas generan machos. Al nacer, las crías apenas miden unos 4 cm y pesan alrededor de 15 gramos.
-
-#### Hábitat, distribución y presencia en España
-
-Habita las aguas tropicales y subtropicales de los océanos Atlántico, Índico y Pacífico (entre los 25° N y los 35° S aproximadamente), ligada a arrecifes de coral, fondos rocosos someros, lagunas costeras y manglares.
-
-No nidifica en ninguna playa española, pero aparece como visitante ocasional o divagante:
-
-- **Islas Canarias**: Es la región española donde se registra con mayor regularidad. Según datos de la Red Canaria de Vigilancia de la Biodiversidad Marina (RedPROMAR) y los registros de varamientos de Tortugas Canarias, en los últimos años se han documentado decenas de avistamientos de ejemplares juveniles y subadultos buceando cerca de la costa (en islas como Tenerife, El Hierro, La Palma, Lanzarote y Gran Canaria) y varamientos puntuales.
-
-- **Península y Mediterráneo**: Los registros son excepcionales y corresponden a ejemplares arrastrados por corrientes atlánticas hacia las costas de Galicia y Andalucía atlántica, o entradas muy esporádicas en el mar de Alborán y el Mediterráneo occidental.
-
-#### Estado de conservación y amenazas
-
-La tortuga carey está catalogada a nivel mundial como En Peligro Crítico (CR) en la Lista Roja de la UICN tras haber sufrido una reducción poblacional superior al 80 % en los últimos tres siglos. 
-
-En España está incluida en el Listado de Especies Silvestres en Régimen de Protección Especial y protegida por el convenio CITES (Apéndice I), que prohíbe cualquier comercio internacional.
-
-Sus principales amenazas son:
-
-1. **Comercio ilegal de carey** (*bekko*). Durante siglos fue cazada masivamente para fabricar peinetas, monturas de gafas, joyas, abanicos y objetos decorativos con las placas de su caparazón. Aunque el comercio legal está prohibido desde 1977, la caza furtiva y el mercado negro persisten en varias regiones.
-
-2. **Degradación de los arrecifes de coral**. El blanqueamiento coralino, la acidificación de los océanos y la contaminación destruyen su principal hábitat de alimentación.
-
-3. **Pérdida de playas de puesta**. La urbanización turística del litoral tropical, la iluminación artificial (que desorienta a las crías recién nacidas) y la erosión costera reducen sus zonas de nidificación.
-
-4. **Capturas accidentales y plásticos**. El enmallamiento en redes de pesca artesanal e industrial, las colisiones con embarcaciones y la ingestión de residuos plásticos y redes fantasma.
+- **Estatus legal crítico**. Está catalogada como «En Peligro Crítico» (CR) a escala global en la Lista Roja de la UICN tras haber sufrido un colapso histórico superior al 80 % de sus poblaciones mundiales en los últimos tres siglos. Figura incluida en el Apéndice I del Convenio CITES (prohibición estricta del comercio internacional), en el Anexo IV de la Directiva Hábitats europea, en el Anexo II de los convenios de Berna y Barcelona y en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) en España.
+- **Principales amenazas**.
+    - **Comercio ilegal de «carey»**. Constituyó la causa histórica de su colapso demográfico: millones de ejemplares fueron capturados para arrancar las placas córneas de su caparazón (el valioso «carey») destinadas a fabricar peinetas, abanicos, monturas de gafas, joyas, incrustaciones y objetos decorativos (bekko en Japón), persistiendo aún el tráfico ilícito en mercados negros internacionales.
+    - **Destrucción de arrecifes coralinos y playas de anidación**. El blanqueamiento masivo de los arrecifes de coral provocado por el calentamiento oceánico (que destruye su hábitat y sus esponjas alimento), junto con la urbanización turística, la erosión y la iluminación artificial de las playas tropicales de puesta.
+    - **Capturas accidentales (bycatch) y contaminación**. El ahogamiento accidental en redes de enmalle, redes de arrastre y palangres, el enredo en redes fantasma abandonadas y la ingestión de plásticos marinos.

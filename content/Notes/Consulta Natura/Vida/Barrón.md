@@ -1,0 +1,33 @@
+
+El barrón (Ammophila arenaria, también clasificado en revisiones recientes como Calamagrostis arenaria) es una gramínea perenne rizomatosa especialista en ambientes arenosos costeros, considerada la principal especie ingeniera y fijadora de las dunas móviles del litoral europeo y mediterráneo
+
+
+Taxonomía y morfología
+
+• Clasificación científica. Pertenece al orden Poales y a la familia de las poáceas o gramíneas (Poaceae). Su nombre genérico proviene del griego ammos (arena) y philos (amigo), en alusión directa a su estrecha dependencia de los suelos arenosos. En España y el arco mediterráneo recibe también nombres populares como borró o canya d'arenal (en catalán y valenciano) o carrizo de las dunas.
+• Porte y sistema subterráneo. Es una planta vivaz robusta que forma densas macollas erectas de entre 60 y 120 cm de altura. Bajo tierra desarrolla una extensa y profunda red de rizomas reptantes y raíces fibrosas que se extienden tanto horizontal como verticalmente para anclar la planta en un sustrato en continuo movimiento.
+• Hojas adaptadas a la xerofitia. Sus hojas son largas (hasta 1 metro), estrechas, rígidas, de color verde grisáceo o azulado y terminadas en una punta aguda y punzante. Presentan los bordes enrollados hacia dentro (convolutas) con los estomas protegidos en surcos internos pilosos para reducir al mínimo la transpiración frente al viento seco, la insolación extrema y la salinidad. Un rasgo diagnóstico clave es su lígula membranosa muy larga (de 1 a 3 cm), aguda y profundamente bífida (dividida en dos puntas).
+• Inflorescencia y fruto. Entre abril y junio (y de forma dispersa durante el verano) produce en el extremo de los tallos una panícula muy densa, estrecha y cilíndrica con aspecto de espiga de entre 10 y 25 cm de longitud, de color verde blanquecino al principio y amarillo pajizo al madurar. Cada espiguilla contiene una sola flor hermafrodita, y el fruto es una cariópside (grano) dispersada por el viento.
+
+Hábitat, distribución y papel ecológico
+
+• Distribución geográfica. Es nativa de las costas atlánticas y mediterráneas de Europa y el norte de África. En España está presente en prácticamente todos los sistemas dunares litorales del Cantábrico, Atlántico peninsular, Mediterráneo y Baleares (aunque falta de forma natural en Canarias). Debido a su eficacia para frenar el avance de la arena, fue introducida en el siglo XIX y XX en costas de América del Norte, Sudáfrica, Australia y Nueva Zelanda, donde en algunos lugares se ha comportado como invasora al desplazar a la flora dunar nativa.
+• Protagonista de las dunas blancas. Según el Manual de Hábitats de España del MITECO, define y da nombre al hábitat comunitario de interés europeo 2120 (Dunas móviles de litoral con Ammophila arenaria o dunas blancas), ocupando la segunda banda del ecosistema dunar tras las dunas embrionarias.
+• Dependencia del enterramiento por arena. El barrón no solo tolera quedar sepultado por la arena arrastrada por el viento, sino que necesita el aporte continuo de arena fresca para mantener su vigor. Cuando sus macollas frenan el viento y acumulan arena a su alrededor, sus rizomas emiten rápidamente nuevos brotes verticales que emergen a la superficie, haciendo crecer la duna en altura. Por el contrario, cuando la duna se estabiliza por completo y deja de recibir arena móvil, el barrón pierde vitalidad, envejece y cede paso a otras especies propias de las dunas fijas o grises.
+• Creador de microhábitats. Al actuar como barrera natural frente al viento salino y el movimiento del sustrato, estabiliza el relieve costero y crea condiciones de refugio que permiten la posterior colonización de otras plantas psammófilas (como el cardo marítimo, la azucena de mar o la lechetrezna de las dunas) y fauna invertebrada especializada.
+
+Usos tradicionales, conservación y amenazas
+
+• Aprovechamientos históricos y restauración. Tradicionalmente sus hojas fibrosas y resistentes se empleaban en cestería rural, fabricación de escobas, cordelería y techumbres de barracas o cobertizos costeros. Hoy en día es la especie fundamental en los proyectos de restauración ecológica de sistemas dunares (como en la Devesa de El Saler en València o en Doñana), donde se planta mediante esquejes de rizoma tras instalar empalizadas captadoras de arena.
+• Estado de conservación y amenazas. Aunque a nivel global figura como de Preocupación Menor (LC) por su amplia distribución litoral, sus poblaciones locales sufren una fuerte regresión y fragmentación por la urbanización costera, el pisoteo indiscriminado fuera de las pasarelas de madera, la limpieza mecanizada de playas con maquinaria pesada y la erosión regresiva de los arenales causada por la falta de aportes sedimentarios de los ríos y los temporales marítimos. Por ello, goza de protección legal en diversas comunidades autónomas (como en el catálogo andaluz de flora silvestre) y forma parte de hábitats protegidos por la Directiva Hábitats europea.
+
+Diferencias con otras gramíneas de dunas (Elymus farctus y Saccharum ravennae)
+
+En los arenales y playas ibéricas convive con otras gramíneas de porte similar con las que puede confundirse:
+
+| **Característica**             | **Barrón (_Ammophila arenaria_)**                                  | **Grama de mar (_Elymus farctus_)**                                       | **Caña de ravén / Carrizo (_Saccharum_ / _Phragmites_)**                     |
+| ------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **Zona del sistema dunar**     | **Dunas móviles altas** (dunas blancas o secundarias).             | **Primera línea de playa** (dunas embrionarias, más cerca del mar).       | **Depresiones húmedas interdunares** (malladas) o bordes de marjal.          |
+| **Color y tacto de las hojas** | Verde grisáceo o azulado, **muy rígidas y punzantes**, enrolladas. | Verde glauco muy claro, planas o ligeramente enrolladas, menos punzantes. | Verde intenso, hojas anchas y planas con bordes cortantes (en _Phragmites_). |
+| **Lígula**                     | **Muy larga (1–3 cm), membranosa y bífida** (partida en dos).      | Muy corta o prácticamente inexistente.                                    | Sustituida por una corona de pelos cortos.                                   |
+| **Inflorescencia**             | Espiga cilíndrica **densa, compacta y amarillenta**.               | Espiga laxa y articulada con espiguillas alternas pegadas al eje.         | Penacho plumoso muy grande, sedoso y ramificado.                             |

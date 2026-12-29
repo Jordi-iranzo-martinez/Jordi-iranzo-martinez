@@ -38,7 +38,7 @@ La diversidad de hábitats sostiene alrededor de 340 especies de vertebrados, mu
 
 - **Aves de bosque y alta montaña**. En los bosques maduros de [[Pino negro]] y [[Abeto]] sobreviven poblaciones muy sensibles de [[Urogallo pirenaico]] pirenaico (*Tetrao urogallus aquitanicus*), [[pito negro]] y el raro [[Mochuelo boreal]] (*Aegolius funereus*). En los roquedos y cumbres habitan el [[quebrantahuesos]], el [[águila real]], el lagópodo alpino ([[Lagópodo alpino]] que cambia su plumaje en invierno), el [[treparriscos]] y la [[chova piquigualda]].
 
-- **Mamíferos**. En las praderas y crestas es habitual observar al [[sarrio]] (isard, *Rupicapra pyrenaica pyrenaica*) y la [[Marmota]] (reintroducida en los Pirineos en el siglo XX). En los bosques y torrentes habitan el [[corzo]], el [[ciervo]], el [[Armiño]], la [[Marta]] y el amenazado [[desmán ibérico]] (almesquera).
+- **Mamíferos**. En las praderas y crestas es habitual observar al [[sarrio]] (isard, *Rupicapra pyrenaica pyrenaica*) y la [[Marmota]] (reintroducida en los Pirineos en el siglo XX). En los bosques y torrentes habitan el [[corzo]], el [[ciervo]], el [[Armiño]], la [[Marta]] y el amenazado [[Desmán ibérico]] (almesquera).
 
 - **Fauna acuática y anfibios**. En los arroyos limpios vive el [[tritón pirenaico]] (*Calotriton asper*) y la [[rana bermeja]]. En los lagos habita la [[trucha común]], aunque la introducción histórica de peces exóticos (como el piscardo) en algunos *estanys* supone hoy uno de los principales retos de restauración ecológica del parque.
 

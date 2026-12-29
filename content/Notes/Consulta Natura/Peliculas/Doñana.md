@@ -12,7 +12,7 @@ Doñana: Donde la luz se queda a dormir (2023) es un documental de naturaleza es
 
 El documental recorre las cuatro grandes unidades ecológicas del espacio protegido —las marismas estacionales, las dunas móviles atlánticas, los cotos de monte mediterráneo y las riberas— mostrando cómo el agua marca el ritmo de supervivencia de todas las especies.
 
-Captura el ciclo reproductor y las interacciones de sus especies más icónicas y amenazadas, encabezadas por el [[lince ibérico]] (Lynx pardinus) y el [águila imperial ibérica] (Aquila adalberti), junto a bandadas de [[flamenco]]s, [[Espátula]], [[ciervo]]s en berrea y aves acuáticas en peligro como la [[cerceta pardilla]] y la [[malvasía cabeciblanca]].
+Captura el ciclo reproductor y las interacciones de sus especies más icónicas y amenazadas, encabezadas por el [[lince ibérico]] (Lynx pardinus) y el [águila imperial ibérica] (Aquila adalberti), junto a bandadas de [[Web/content/Notes/Memorias Hispanas/Cultura/Música y danza/Flamenco]]s, [[Espátula]], [[ciervo]]s en berrea y aves acuáticas en peligro como la [[cerceta pardilla]] y la [[malvasía cabeciblanca]].
 
 Con fotografía de alta definición y sonido natural registrado sobre el terreno, la obra invita a reflexionar sobre el valor insustituible de este humedal como estación de paso entre Europa y África frente a la amenaza de la sequía y la presión humana.
 
@@ -26,11 +26,11 @@ El documental puede verse de forma gratuita en el catálogo abierto de RTVE Play
 
 - **Mamíferos:** [[Lince ibérico]], [[Ciervo]], [[Gamo]], [[Jabalí]], [[Zorro]], [[Tejón]], [[Meloncillo]], [[Gineta]], [[Conejo]], [[Caballo]]
 
-- **Aves:** [[Águila imperial ibérica]], [[Milano negro]], [[Milano real]], [[Aguilucho lagunero]], [[Buitre leonado]], [[Flamenco común]], [[Espátula]], [[Garza imperial]], [[Garza real]], [[Garceta común]], [[Cigüeña blanca]], [[Cigüeña negra]], [[Ánsar común]], [[Avoceta común]], [[Pagaza piconegra]], [[Focha común]], [[Calamón común]], [[Abejaruco]], [[Abubilla]], [[Rabilargo]]
+- **Aves:** [[Águila imperial ibérica]], [[Milano negro]], [[Milano real]], [[Aguilucho lagunero]], [[Buitre leonado]], [[Web/content/Notes/Consulta Natura/Vida/Flamenco]], [[Espátula]], [[Garza imperial]], [[Garza real]], [[Garceta común]], [[Cigüeña blanca]], [[Cigüeña negra]], [[Ánsar común]], [[Avoceta común]], [[Pagaza piconegra]], [[Focha común]], [[Calamón común]], [[Abejaruco]], [[Abubilla]], [[Rabilargo]]
 
 - **Reptiles y anfibios:** [[Galápago europeo]], [[Galápago leproso]], [[Tortuga mora]], [[Camaleón común]], [[Lagarto ocelado]], [[Culebra viperina]], [[Gallipato]], [[Ranita meridional]]
 
-- **Peces e invertebrados:** [[Anguila]], [[Lucio]], [[Cangrejo rojo americano]], [[Libélula]], [[Escarabajo pelotero]]
+- **Peces e invertebrados:** [[Anguila]], [[Lucio]], [[Cangrejo rojo americano]], [[Libélula]], [[Escarabajos peloteros]]
 
 - **Flora y ecosistemas:** [[Pino piñonero]], [[Alcornoque]], [[Sabina negra]], [[Enebro marítimo]], [[Barrón]], [[Camarina]], [[Brezo]], [[Jaguarzo]], [[Bayunco]], [[Castilleja]]
 

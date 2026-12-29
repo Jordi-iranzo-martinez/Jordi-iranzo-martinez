@@ -117,6 +117,6 @@
 
 59. Principales impactos y riesgos del cambio climático en España. Diferentes impactos y riesgos sectoriales. [[Web/content/Notes/Terra Opotema/Unidades/PNACC I|Primer Plan Nacional de Adaptación al Cambio Climático]] (PNACC): origen, objetivos y principales resultados. [[Web/content/Notes/Terra Opotema/Unidades/PNACC II|Segundo Plan Nacional de Adaptación al Cambio Climático 2021-2030]].
 
-60. [[Fondo de Carbono]]: [[RD 1494-2011|Real Decreto 1494/2011]] de 24 de octubre, por el que se regula el Fondo de Carbono para una Economía Sostenible. [[RD 214-2025|Real Decreto 214/2025]], de 18 de marzo, por el que se crea el registro de huella de carbono, compensación y proyectos de absorción de dióxido de carbono.
+60. [[Fondo de Carbono]]: [[RD 1151-2025|Real Decreto 1494/2011]] de 24 de octubre, por el que se regula el Fondo de Carbono para una Economía Sostenible. [[RD 214-2025|Real Decreto 214/2025]], de 18 de marzo, por el que se crea el registro de huella de carbono, compensación y proyectos de absorción de dióxido de carbono.
 
 61. La lucha contra el cambio climático en la cooperación al desarrollo. [[Plan Director de la Cooperación española]] y programas específicos medioambientales en la cooperación española. La cooperación con Iberoamérica: la [[RIOCC|Red Iberoamericana de Oficinas de Cambio Climático]] (RIOCC).

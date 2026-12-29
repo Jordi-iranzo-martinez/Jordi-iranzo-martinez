@@ -11,7 +11,7 @@ Dehesa: El bosque del lince ibérico (2020) es un largometraje documental de nat
 
 El documental muestra cómo la [[Dehesa]] —un paisaje aclarado de [[encina|encinas]], [[alcornoque|alcornoques]] y [[quejigo|quejigos]] combinado con pastos y ganadería extensiva— funciona como un refugio ecológico de extraordinaria riqueza biológica en la península.
 
-A través de filmaciones de alta velocidad y seguimiento estacional, captura escenas íntimas de sus especies más amenazadas y características, encabezadas por el [[lince ibérico]] (*Lynx pardinus*) y el [[águila imperial ibérica]] (*Aquila adalberti*), junto a [[buitre negro]], [[meloncillo]], [[cigüeña negra]], [[Grulla común]] invernantes y [[ciervo|ciervos]] en berrea.
+A través de filmaciones de alta velocidad y seguimiento estacional, captura escenas íntimas de sus especies más amenazadas y características, encabezadas por el [[lince ibérico]] (*Lynx pardinus*) y el [[águila imperial ibérica]] (*Aquila adalberti*), junto a [[buitre negro]], [[meloncillo]], [[cigüeña negra]], [[Grulla]] invernantes y [[ciervo|ciervos]] en berrea.
 
 Con sonido directo registrado en el campo por Carlos de Hita, pone en valor la sostenibilidad de los aprovechamientos tradicionales (bellota, corcho, pastoreo) frente a amenazas como la seca de la [[encina]] o la intensificación agraria.
 
@@ -23,7 +23,7 @@ El documental (100 minutos, apto para todos los públicos) está disponible de f
 
 - **Mamíferos**: [[Lince ibérico]], [[Zorro]], [[Ciervo]], [[Jabalí]], [[Corzo]], [[Gamo]], [[Conejo]], [[Liebre ibérica]], [[Cerdo ibérico]]
 
-- **Aves:** [[Águila imperial ibérica]], [[Águila calzada]], [[Buitre negro]], [[Buitre leonado]], [[Grulla común]], [[Cigüeña negra]], [[Rabilargo]], [[Calandria]], [[Abejaruco]], [[Abubilla]], [[Somormujo lavanco]]
+- **Aves:** [[Águila imperial ibérica]], [[Águila calzada]], [[Buitre negro]], [[Buitre leonado]], [[Grulla]], [[Cigüeña negra]], [[Rabilargo]], [[Calandria]], [[Abejaruco]], [[Abubilla]], [[Somormujo lavanco]]
 
 - **Reptiles**: [[Lagartija colinegra]], [[Culebra de cogulla]], [[Culebra de escalera]]
 
