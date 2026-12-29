@@ -21,12 +21,12 @@ While anchored in real events—such as the [[Siege of Paris]] (845), the [[Grea
 
 - **Ragnar's Family (Semi-Legendary Saga Figures):** [[Ragnar Lothbrok]], [[Lagertha]], [[Aslaug]], [[Bjorn Ironside]], [[Ivar the Boneless]], [[Ubbe]], [[Hvitserk]] (often identified with Halfdan Ragnarsson), [[Sigurd Snake-in-the-Eye]], and [[Gyda]].
 
-- **Scandinavian Rulers & Explorers:** [[Rollo]] (first ruler of Normandy), [[Harald Fairhair]] (first King of Norway), [[Halfdan the Black]], [[King Horik I]] (King of Denmark), [[Erik the Red]], Floki (inspired by [[Hrafna-Flóki Vilgerðarson]], early Norse navigator to Iceland), [[Kjetill Flatnose]], and Othere (inspired by [[Ohthere of Hålogaland]]).
+- **Scandinavian Rulers & Explorers:** [[Rollo]] (first ruler of Normandy), [[Harald Fairhair]] (first King of Norway), [[Halfdan the Black]], [[Horik I]] (King of Denmark), [[Erik the Red]], Floki (inspired by [[Hrafna-Flóki Vilgerðarson]], early Norse navigator to Iceland), [[Kjetill Flatnose]], and Othere (inspired by [[Ohthere of Hålogaland]]).
 
 **Anglo-Saxon England** (Historical Rulers & Clergy)
 
-- **Wessex & Mercia:** [[King Ecbert of Wessex]], [[King Aethelwulf of Wessex]], [[Alfred the Great]] (King of Wessex), [[Judith of Flanders]] (daughter of Charles the Bald, wife of Aethelwulf), [[Queen Kwenthrith of Mercia]], [[King Burgred of Mercia]], and [[Bishop Heahmund]] (historical warrior-bishop of Sherborne).
-- **Northumbria & East Anglia:** [[King Aelle of Northumbria]] and [[King Edmund the Martyr]] (of East Anglia).
+- **Wessex & Mercia:** [[King Ecbert of Wessex]], [[King Aethelwulf of Wessex]], [[Alfred the Great]] (King of Wessex), [[Judith of Flanders]] (daughter of Charles the Bald, wife of Aethelwulf), [[Queen Kwenthrith of Mercia]], [[Burgred of Mercia]], and [[Bishop Heahmund]] (historical warrior-bishop of Sherborne).
+- **Northumbria & East Anglia:** [[King Aelle of Northumbria]] and [[Edmund the Martyr]] (of East Anglia).
 
 **Carolingian Dynasty**
 

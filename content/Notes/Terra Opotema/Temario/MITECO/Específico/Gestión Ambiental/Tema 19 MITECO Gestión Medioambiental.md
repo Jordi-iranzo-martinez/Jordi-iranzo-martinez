@@ -1,0 +1,67 @@
+
+#### La utilización del dominio público hidráulico y los distintos usos del agua
+
+Regulada en el **Título IV (artículos 50 a 91) del Texto Refundido de la Ley de Aguas (TRLA)** (Real Decreto Legislativo 1/2001, de 20 de julio) y desarrollada en el **Título II (artículos 50 a 231) del Reglamento del Dominio Público Hidráulico (RDPH)** (Real Decreto 849/1986, de 11 de abril, modificado por el Real Decreto 665/2023, de 18 de julio), la utilización del dominio público hidráulico (DPH) comprende tanto el aprovechamiento de las aguas continentales como la ocupación o uso de los cauces, riberas y lechos de lagos, lagunas y embalses públicos.
+
+- **Clasificación de los usos del agua**. Atendiendo a distintos criterios técnicos y jurídicos establecidos en el TRLA y en el Reglamento de la Planificación Hidrológica (Real Decreto 907/2007), se distinguen:
+  1. **Por la afectación cuantitativa al recurso: usos consuntivos y usos no consuntivos**. Son **usos consuntivos** aquellos en los que el agua detraída se consume en gran parte por evaporación, evapotranspiración o incorporación al producto y no retorna de forma inmediata y directa al dominio público hidráulico en la misma masa o cuantía (abastecimiento urbano, regadíos, ganadería y determinados procesos industriales); son **usos no consuntivos** aquellos en los que el agua utilizada retorna prácticamente en su totalidad al cauce sin merma significativa de cantidad (aprovechamientos hidroeléctricos, refrigeración industrial en circuito abierto, acuicultura, navegación y usos recreativos).
+  2. **Por su destino socioeconómico** (art. 60.3 TRLA y arts. 122 a 139 RDPH). Abastecimiento de poblaciones (incluyendo industrias de poco consumo de agua conectadas a red municipal), regadíos y usos agrarios (incluyendo ganadería), usos industriales para producción de energía eléctrica, otros usos industriales no incluidos en los anteriores, acuicultura, usos recreativos, navegación y transporte acuático, y otros aprovechamientos.
+  3. **Por el título jurídico habilitante**. **Usos comunes generales** (libres sin título), **usos comunes especiales** (sujetos a declaración responsable o autorización administrativa) y **usos privativos** (adquiridos exclusivamente por disposición legal o por concesión administrativa).
+
+#### Priorización de usos
+
+Regulada en los **artículos 59.7 y 60 del TRLA** y en el **artículo 26 del Reglamento de la Planificación Hidrológica**, la ordenación jerárquica de los usos del agua se articula mediante tres reglas fundamentales:
+
+- **Supremacía previa del régimen de caudales ecológicos y prioridad absoluta del abastecimiento a poblaciones** (art. 59.7 y art. 60.3 TRLA). Los **caudales ecológicos** fijados en los Planes Hidrológicos de Cuenca tienen la consideración de **restricción previa que se impone con carácter general a los sistemas de explotación**, dejando a salvo únicamente la **supremacía del abastecimiento a poblaciones** (que ocupa en todo caso el primer lugar en el orden de preferencia y prevalece incluso sobre los caudales ecológicos cuando no exista alternativa técnica ni económicamente viable).
+- **Orden de preferencia establecido en cada Plan Hidrológico de Cuenca** (art. 60.1 y 60.2 TRLA). En las concesiones se observará, a efectos de su otorgamiento, el **orden de preferencia que se establezca en el Plan Hidrológico de la cuenca correspondiente**, teniendo en cuenta las exigencias para la protección y conservación del recurso y su entorno. Toda concesión está sujeta a expropiación forzosa, de conformidad con lo dispuesto en la legislación general sobre la materia, a favor de otro aprovechamiento que le preceda según el orden de preferencia establecido en el Plan Hidrológico de cuenca (art. 60.2 TRLA).
+- **Orden de preferencia supletorio legal** (art. 60.3 TRLA). A falta de orden específico establecido en el Plan Hidrológico de cuenca, se observará con carácter general el siguiente orden de preferencia:
+  1. Abastecimiento de población, incluyendo en su dotación la necesaria para industrias de poco consumo de agua situadas en los núcleos de población y conectadas a la red municipal.
+  2. Regadíos y usos agrarios.
+  3. Usos industriales para producción de energía eléctrica.
+  4. Otros usos industriales no incluidos en los apartados anteriores.
+  5. Acuicultura.
+  6. Usos recreativos.
+  7. Navegación y transporte acuático.
+  8. Otros aprovechamientos.
+  Dentro de cada clase, en caso de incompatibilidad de usos, serán preferidos aquellos de mayor utilidad pública o general, o aquellos que introduzcan mejoras técnicas que redunden en un menor consumo de agua (art. 60.4 TRLA).
+
+#### Los usos comunes y el uso privativo
+
+Los **artículos 50 a 54 del TRLA** y los **artículos 50 a 88 del RDPH** distinguen netamente entre los usos comunes (que no excluyen el disfrute simultáneo por otros ciudadanos) y los usos privativos (que atribuyen la utilización exclusiva de un caudal o volumen determinado):
+
+- **Usos comunes generales** (art. 50 TRLA y art. 50 RDPH). Todos pueden, **sin necesidad de autorización administrativa** y de conformidad con lo que dispongan las Leyes y Reglamentos, usar de las aguas superficiales, mientras discurren por sus cauces naturales, para **beber, bañarse y otros usos domésticos, así como para abrevar el ganado**. Estos usos comunes habrán de llevarse a cabo de forma que **no se produzca una alteración de la calidad y caudal de las aguas**; cuando se trate de aguas que circulen por cauces artificiales (canales o acequias), tendrán, además, las limitaciones derivadas de la protección del acueducto. En ningún caso las aguas podrán ser desviadas de sus cauces o lechos, debiendo respetarse el régimen normal de aprovechamiento. La Ley ampara el uso común general **sin que pueda establecerse prioridad alguna ni exclusividad** en su ejercicio (art. 50.4 TRLA).
+
+- **Usos comunes especiales** (art. 51 TRLA y arts. 51 a 77 RDPH). Son aquellos aprovechamientos del dominio público hidráulico que, sin implicar la exclusión de terceros ni el consumo privativo de agua, presentan circunstancias singulares de peligrosidad, intensidad de uso, ocupación temporal o afección al cauce o márgenes que requieren control administrativo previo mediante **declaración responsable** o **autorización administrativa**, comprendiendo:
+  1. La **navegación y flotación**.
+  2. El **establecimiento de barcas de paso y sus embarcaderos**.
+  3. Cualquier otro uso, no incluido en el artículo 50, que no excluya la utilización del recurso por terceros (tales como aprovechamiento de pastos, siega de vegetación o corta de arbolado en cauces y riberas, extracción de áridos, acampadas colectivas en zona de policía, ejecución de obras puntuales en cauces o zona de policía y cruces aéreos o subterráneos no permanentes).
+
+- **El uso privativo** (arts. 52 a 59 TRLA y arts. 83 y ss. RDPH). Consiste en la utilización exclusiva de un caudal o volumen determinado de aguas públicas (consuntivo o no consuntivo) que excluye su aprovechamiento simultáneo por terceros. De acuerdo con el artículo 52 del TRLA, el derecho al uso privativo del agua **se adquiere únicamente por disposición legal o por concesión administrativa**, quedando expresamente prohibida su adquisición por prescripción adquisitiva o usucapión:
+
+	1. **Uso privativo por disposición legal** (art. 54 TRLA y arts. 84 a 88 RDPH). El propietario de una finca puede aprovechar las **aguas pluviales** que discurran por ella y las **estancadas**, dentro de sus linderos (art. 54.1), así como utilizar en un predio **aguas procedentes de manantiales** situados en su interior y **aprovechar en él aguas subterráneas, cuando el volumen total anual no sobrepase los 7.000 metros cúbicos** (art. 54.2, sujeto a comunicación al Organismo de Cuenca para su inscripción en la Sección B del Registro de Aguas, instalación de contador volumétrico, respeto de distancias reglamentarias de 100 metros entre captaciones y prohibición de nuevas perforaciones sin autorización expresa en masas de agua subterránea declaradas en riesgo de no alcanzar el buen estado conforme al art. 56 TRLA).
+
+	2. **Uso privativo por concesión administrativa** (art. 59 TRLA). Todo uso privativo no amparado en el artículo 54 requiere concesión administrativa previa otorgada por el Organismo de Cuenca con carácter discrecional, temporal (plazo máximo de **setenta y cinco años**), sin perjuicio de tercero, sin garantía estatal sobre los caudales concedidos y subordinada a las previsiones de los Planes Hidrológicos de Cuenca y al régimen de caudales ecológicos.
+
+#### Declaraciones responsables y autorizaciones administrativas
+
+Reguladas en el **artículo 51 bis del TRLA** (introducido por la reforma de simplificación administrativa y consolidado en los **artículos 51 bis a 78 del RDPH** tras las modificaciones del Real Decreto 670/2013 y del Real Decreto 665/2023, en coherencia con el artículo 69 de la Ley 39/2015), la declaración responsable y la autorización administrativa constituyen los dos títulos de control de los usos comunes especiales y de las actuaciones en el dominio público hidráulico y sus zonas de protección:
+
+- **Declaraciones responsables** (art. 51 bis TRLA y arts. 51 bis a 77 RDPH). De acuerdo con el artículo 69 de la Ley 39/2015, la declaración responsable es el documento suscrito por un interesado en el que este manifiesta, bajo su responsabilidad, que cumple con los requisitos establecidos en la normativa vigente para obtener el reconocimiento de un derecho o facultad o para su ejercicio, que dispone de la documentación que así lo acredita, que la pondrá a disposición de la Administración cuando le sea requerida, y que se compromete a mantener el cumplimiento de las anteriores obligaciones durante el período de tiempo inherente a dicho reconocimiento o ejercicio. En el ámbito del dominio público hidráulico (art. 51 bis TRLA), el ejercicio de determinados usos comunes especiales y actividades de escasa incidencia ambiental o hidráulica requiere únicamente la presentación previa de una **declaración responsable ante el Organismo de Cuenca**, con una antelación mínima establecida reglamentariamente (con carácter general **quince días hábiles** antes del inicio de la actividad, salvo plazos específicos como en navegación donde se acompaña de matrícula y seguro), permitiendo iniciar la actividad desde el día fijado sin esperar resolución expresa, sin perjuicio de las facultades de comprobación, control e inspección posterior del Organismo de Cuenca. Se someten a declaración responsable, entre otras actuaciones previstas en el RDPH:
+    
+    1. El ejercicio de la **navegación y flotación** en embalses y tramos fluviales navegables declarados aptos por el Organismo de Cuenca (art. 55 y ss. RDPH, tras desinfectar las embarcaciones para prevenir la propagación del mejillón cebra y otras especies invasoras).
+
+    2. El **aprovechamiento de pastos** en terrenos de dominio público hidráulico y el **corte de hierbas, cañas o leñas muertas** que no afecten a la estabilidad de márgenes ni a la vegetación arbórea de ribera (arts. 66 a 69 RDPH).
+
+    3. Determinadas **obras menores y actuaciones de conservación o mantenimiento** en zona de policía de cien metros fuera de la zona de flujo preferente que no alteren el régimen de corrientes ni afecten a la seguridad frente a inundaciones (art. 78 RDPH tras el Real Decreto 665/2023).
+    
+- **Autorizaciones administrativas** (art. 51 y art. 77 TRLA y arts. 53 a 82 RDPH). Constituyen el acto administrativo previo de control preventivo exigido para aquellos usos comunes especiales, ocupaciones temporales o actuaciones en dominio público hidráulico o zona de policía que, por su mayor intensidad, riesgo hidráulico o afección ambiental, no pueden realizarse mediante mera declaración responsable ni requieren concesión demanial (por no implicar ocupación privativa permanente con obras fijas del art. 53.3 TRLA). Su otorgamiento es discrecional-reglado, tiene carácter temporal y precario (revocable sin indemnización por razones de interés público hidráulico o incumplimiento de condiciones), se entiende hecho sin perjuicio de tercero y devenga, en su caso, el **canon de utilización de los bienes del dominio público hidráulico** (art. 112 TRLA). Requieren **autorización administrativa previa** del Organismo de Cuenca, entre otros supuestos:
+    
+	1. El **establecimiento de barcas de paso y sus embarcaderos** (art. 51.b TRLA y arts. 62 a 65 RDPH).
+	
+	2. La **corta o tala de árboles y vegetación arbórea de ribera** en cauces y zonas de servidumbre y policía (arts. 70 a 72 RDPH).
+	
+	3. La **extracción de áridos** (gravas y arenas) en cauces públicos (arts. 73 a 76 RDPH, sujeta a estrictas limitaciones ambientales y prohibida en reservas naturales fluviales y tramos con déficit sedimentario).
+	
+	4. Las **acampadas colectivas** en la zona de policía de cien metros (art. 77 RDPH, prohibidas en zona de flujo preferente).
+	
+	5. La **ejecución de obras, construcciones, plantaciones, movimientos de tierras, cruces aéreos o subterráneos y modificaciones del relieve** en el cauce, en la **zona de servidumbre de cinco metros** o en la **zona de policía de cien metros** (art. 77 TRLA y arts. 9 bis, 9 ter, 9 quáter, 14 bis y 78 a 82 RDPH, verificando estrictamente la compatibilidad con el régimen de corrientes, la zona de flujo preferente y la ausencia de incremento del riesgo de inundación).

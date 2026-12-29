@@ -1,45 +1,52 @@
 
-El aguilucho pálido (*Circus cyaneus*) es una rapaz diurna de tamaño medio perteneciente a la familia Accipitridae, propia de medios abiertos como landas, brezales, estepas cerealistas y pastizales húmedos. 
+El aguilucho pálido (*Circus cyaneus*) es una rapaz diurna de tamaño mediano, silueta estilizada y vuelo ágil, propia de espacios abiertos, brezales, matorrales atlánticos, marismas y extensas llanuras cerealistas. En la península ibérica presenta una doble faceta fenológica: cuenta con una población reproductora sedentaria restringida principalmente a la mitad norte, mientras que durante el otoño e invierno recibe un contingente muy numeroso de ejemplares invernantes procedentes del norte y centro de Europa que se reparten por casi toda la geografía española.
 
-En España cuenta con una población reproductora reducida y concentrada en el cuadrante noroccidental y norte peninsular, mientras que en invierno recibe miles de ejemplares procedentes del centro y norte de Europa que se reparten por cultivos y humedales de toda la península, incluida la Comunitat Valenciana.
+#### Taxonomía y Nombres Comunes
 
-1. Identificación y dimorfismo sexual
-De acuerdo con las fichas ornitológicas de [SEO/BirdLife](https://www.google.com/goto?url=CAESXQHEIkXXB0Eyk8M8GiBXKyBxiXAbL0WikckLSxXZI9tsWYikslU-Qkk1kLr6Cmr4HV7SxHaG6kOm4RsuudRChJBYYRJ_PLl3Q9Zf_TuT2qN73TysD4DSFRBwBppaFQ) y la [Enciclopedia Virtual de los Vertebrados Españoles (CSIC)](https://www.google.com/goto?url=CAESbAHEIkXXF8gKdaAyY_BAQroq63einppJmj6UOFEmuWda-sQwom56yI4Jy5q2IRQwMpQ_2uL58io2iiWAhMaY_NqHFdsSuYRiZV3A6I9mEAykYExWMKCu6TMogGCeMoF2g7Qau9D7vQnHJvcFrA), mide entre 43 y 52 cm de longitud y alcanza una envergadura alar de 97 a 118 cm. Presenta una silueta esbelta pero ligeramente más compacta y de alas más anchas (con cinco «dedos» o primarias visibles en la punta) que el aguilucho cenizo (Circus pygargus). Al igual que el resto de aguiluchos, vuela patrullando a baja altura con las alas levantadas en forma de «V» abierta y luce una llamativa mancha blanca en la base superior de la cola (obispillo blanco) en ambos sexos y edades.
+- **Nombre científico**. *Circus cyaneus* (Linnaeus, 1766). Tradicionalmente incluía al aguilucho norteamericano (*Circus hudsonius*), considerado hoy como especie independiente.
+- **Familia**. Accipitridae (orden Accipitriformes, dentro del género *Circus* junto al aguilucho cenizo y el aguilucho lagunero).
+- **Otros nombres**. Aguilucho rastrero, *arpella pàl·lida* (en catalán y valenciano), *tartaraña cincenta* o *gatafornela* (en gallego) y *mirotz zuria* (en euskera).
 
-|Edad / Sexo|Peso y proporciones|Rasgos diagnósticos del plumaje|
-|---|---|---|
-|Macho adulto|Más pequeño y ligero (300–400 g).|Plumaje gris azulado claro y uniforme por el dorso, la cabeza y el pecho; vientre blanco puro sin estrías; obispillo blanco muy contrastado y puntas de las alas (primarias) de color negro intenso, sin bandas negras en el centro del ala (a diferencia del macho de aguilucho cenizo).|
-|Hembra adulta|Claramente mayor y más robusta (450–650 g).|Dorso pardo oscuro con un collar facial pálido tipo lechuza y obispillo blanco cuadrado muy visible; partes inferiores crema amarillento densamente estriadas de pardo oscuro (las llamadas «pardo-rayadas»).|
-|Juveniles (1.er año)|Tamaño similar al adulto según sexo.|Muy parecidos a la hembra adulta, pero con las partes inferiores de tono cálido anaranjado o acanelado (rojizo) y un estriado más fino en el pecho.|
+#### Descripción Física e Identificación
 
----
+Es una rapaz de tamaño intermedio entre el grácil aguilucho cenizo y el corpulento aguilucho lagunero, con una longitud de entre 44 y 52 centímetros, una envergadura alar de 1,00 a 1,22 metros y un peso comprendido entre 300 y 700 gramos (siendo las hembras notablemente más grandes y pesadas que los machos). Posee unas alas largas y relativamente anchas con cinco «dedos» (plumas primarias exteriores) bien visibles en sus extremos redondeados, una cola larga con bandas oscuras y un llamativo obispillo blanco puro en ambos sexos y edades.
 
-2. Hábitat, distribución y fenología en España
+Presenta un marcado dimorfismo sexual en el plumaje:
 
-En Europa occidental esta especie muestra dos comportamientos estacionales muy marcados:
+- **Macho adulto**. Muestra un elegante plumaje de color gris perlado o gris azulado muy claro y uniforme en la cabeza, el cuello, el pecho, el dorso y la parte superior de las alas, sin barras negras longitudinales en las plumas secundarias (lo que lo distingue claramente del macho de aguilucho cenizo). Sobre este fondo gris claro contrastan de manera muy nítida las puntas de las alas de color negro intenso (formando una amplia cuña negra terminal), una ancha banda de color blanco puro en la base de la cola (obispillo) y todo el vientre, flancos y parte inferior de las alas de color blanco limpio sin estriado rojizo. Sus ojos son de iris amarillo brillante.
+- **Hembra adulta**. Presenta un plumaje críptico de tonos pardos oscuros en el dorso y color crema o ante claro densamente estriado de pardo en el pecho y el vientre. Destaca por poseer una ancha y brillante mancha blanca en la base de la cola (obispillo blanco muy evidente, más ancho que en la hembra de aguilucho cenizo), una cola larga con cuatro o cinco bandas transversales oscuras bien marcadas y un rostro con disco facial definido por mejillas pardas enmarcadas en blanco.
+- **Ejemplares juveniles**. Se asemejan mucho a las hembras adultas en la parte dorsal, pero presentan el pecho, el vientre y los calzones de un tono rojizo o acanelado cálido con estriado pardo longitudinal bien visible (a diferencia de los jóvenes de aguilucho cenizo, que tienen el vientre rojizo liso sin estrías).
 
-- **Área de cría** (primavera-verano). En España nidifica principalmente en la mitad norte peninsular (Galicia, Asturias, Cantabria, Castilla y León, País Vasco, Navarra, La Rioja, norte de Aragón y puntos aislados de Castilla-La Mancha y Extremadura). Selecciona brezales atlánticos, tojares, landas de montaña, repoblaciones forestales jóvenes y cultivos de cereal extensivo.
+#### Hábitat, Distribución y Migración
 
-- **Invernada y pasos migratorios**. Entre octubre y marzo llegan a España miles de aves procedentes de Escandinavia, Alemania, Francia y Países Bajos. Durante el invierno ocupan llanuras cerealistas de ambas mesetas, el valle del Ebro, Extremadura, Andalucía y los humedales y arrozales del litoral mediterráneo (como l'Albufera de València o el Delta del Ebro), donde suelen agruparse al atardecer en dormideros comunales en el suelo o entre vegetación palustre.
+El aguilucho pálido se distribuye ampliamente por toda Eurasia septentrional y templada, desde la fachada atlántica europea hasta Siberia y el extremo oriente asiático.
 
-3. Alimentación y técnica de caza
-El aguilucho pálido es un depredador especializado en la caza a baja altura que combina una vista aguda con un oído extremadamente fino gracias a su disco facial redondeado (similar al de las rapaces nocturnas):
+En España muestra una distribución estacional claramente diferenciada:
 
-- **Vuelo de prospección**. Bate las alas de forma pausada y elástica alternando cortos planeos en «V» a uno o dos metros del suelo, aprovechando los bordes de caminos, lindes y desniveles para aparecer por sorpresa sobre sus presas.
+- **Población reproductora**. Se concentra casi exclusivamente en el tercio norte peninsular (Galicia, Asturias, Cantabria, País Vasco, Navarra, norte de Castilla y León, La Rioja y puntos del Sistema Ibérico norte y Pirineos), con núcleos aislados y escasos en el Sistema Central. Durante la cría selecciona brezales atlánticos, tojales, piornales, claros de repoblaciones forestales jóvenes, pastizales húmedos de montaña y cultivos de cereal fresco en zonas frescas y lluviosas, desde el nivel del mar hasta los 1.600 metros de altitud.
+- **Población invernante**. Entre octubre y marzo llegan a la península ibérica y a las Islas Baleares miles de ejemplares procedentes de Escandinavia, Gran Bretaña, Francia, Alemania y Europa central. Durante el invierno ocupa de forma generalizada las grandes llanuras cerealistas de ambas mesetas, el valle del Ebro, Extremadura, Andalucía y los humedales litorales y marjales mediterráneos (como L'Albufera de València, el Marjal de Pego-Oliva o el Delta del Ebro), donde aprovecha la abundancia de roedores y pequeñas aves invernantes.
 
-- **Dieta principal**. Se alimenta fundamentalmente de pequeños mamíferos (topillos campesinos, ratones de campo y musarañas) y aves de pequeño y mediano tamaño que habitan en el suelo (alondras, bisbitas, escribanos, perdices jóvenes y codornices), completando su dieta con lagartijas y grandes insectos en verano.
+#### Alimentación y Técnica de Caza
 
-4. Reproducción y ciclo vital
+Caza patrullando a muy baja altura (entre 1 y 4 metros sobre el suelo) con un vuelo boyante, silencioso y errático, alternando unos pocos aleteos profundos y elásticos con largos planeos manteniendo las alas levantadas en una marcada forma de «V» abierta (diedro). Al igual que el resto de los aguiluchos, posee un disco facial de plumas rígidas alrededor de los ojos que canaliza las ondas sonoras hacia sus oídos asimétricos, permitiéndole localizar presas ocultas entre la hierba densa únicamente por el oído.
 
-A diferencia de otras rapaces que nidifican en árboles o roquedos, el aguilucho pálido construye su nido directamente en el suelo, bien oculto entre matorrales densos (brezos, tojos, retamas) o en el interior de campos de cereal.
+Su dieta varía según la estación y el hábitat: durante la época reproductora y el invierno en zonas agrícolas se basa fundamentalmente en pequeños mamíferos (topillos campesinos, ratones de campo, musarañas y gazapos de conejo) y pequeñas aves terrestres (alondras, cogujadas, bisbitas, escribanos, trigueros y pollos de galliformes), complementados ocasionalmente con reptiles (lagartijas) y grandes insectos. En los humedales costeros durante el invierno captura con frecuencia paseriformes palustres y pequeños limícolas.
 
-En primavera los machos ejecutan vuelos nupciales acrobáticos en picado y giros en el aire («danza aérea»), entregando presas en vuelo a la hembra. Entre abril y mayo la hembra pone de 4 a 6 huevos blanco-azulados que incuba sola durante unos 29-31 días mientras el macho la abastece de alimento. Los pollos abandonan el nido a los 32-37 días de nacer. En años de gran abundancia de topillos, los machos pueden ser polígamos (emparejándose con dos o más hembras).
+#### Reproducción y Ciclo Vital
 
+El celo comienza entre marzo y abril con espectaculares exhibiciones aéreas en las que el macho ejecuta ascensos vertiginosos, caídas en picado, volteretas y vuelos ondulantes acompañados de reclamos nasales (*kek-kek-kek*), realizando pases aéreos de alimento a la hembra. Aunque suele ser monógamo, en zonas con alta densidad de topillos puede darse poliginia (un macho emparejado con dos o tres hembras).
 
-5. Estado de conservación y amenazas
+Construye su nido directamente en el suelo, bien oculto bajo matorrales densos de brezo, tojo, retama o entre vegetación herbácea alta y carrizales, formando una plataforma sencilla de ramillas, brezos y hierba seca.
 
-En España está incluido en el Listado de Especies Silvestres en Régimen de Protección Especial y figura catalogado como Vulnerable en el Libro Rojo de las Aves de España, según los criterios de seguimiento poblacional recogidos por el [Ministerio para la Transición Ecológica (MITECO)](https://www.google.com/goto?url=CAESrQEBxCJF1_MhRoDPzWRoghpLK3SDGQfKf34ZmBVVvfBdgiYpQMXuSB5sBteSlI6ZkC2hulyhrIKMrwEtB8W75srO58_K7EuKOEhtZar_IN7JXdz1BSK1a5a6F88s0aL4vXn7OQj5ylB5XCK2THE7c4IfTBEiNb1BYojSrhIjERNn-dTfbfB4N6b6wyIfOxs4s0BkOFarCiXrizGEZKG8OVbeVrp-CD9OfrEvc9Y0iw):
+La puesta tiene lugar entre finales de abril y mayo y consta habitualmente de 4 a 6 huevos de color blanco azulado pálido sin manchas. La incubación dura entre 29 y 31 días y la realiza exclusivamente la hembra, siendo alimentada por el macho. Los pollos nacen cubiertos de plumón blanco crema y permanecen en el nido unos 32 a 38 días antes de emprender sus primeros vuelos en julio. Durante el invierno, los ejemplares muestran un marcado comportamiento gregario al caer la tarde, reuniéndose en dormideros comunales en el suelo entre matorrales bajos, carrizales o barbechos herbáceos.
 
-- Destrucción de nidos por cosechadoras. Cuando cría en cultivos de cereal, el adelanto de las cosechas mecanizadas en junio suele destruir nidos y pollos que aún no saben volar, haciendo indispensables las campañas de localización y salvamento previo a la siega.
-- Transformación del hábitat rural. La intensificación agrícola (concentraciones parcelarias, eliminación de lindes y barbechos), los incendios en brezales atlánticos y el uso de rodenticidas químicos reducen tanto su refugio como su base alimentaria.
-- Infraestructuras energéticas. La colisión con aerogeneradores situados en cordales montañosos y llanuras abiertas (especialmente durante el cortejo aéreo y la invernada) y la electrocución en tendidos eléctricos representan amenazas crecientes para la especie.
+#### Amenazas y Conservación
+
+En España el aguilucho pálido figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE), aunque presenta un estado de conservación más favorable que el del aguilucho cenizo debido a que sus áreas de cría en el norte peninsular están menos expuestas a la siega mecanizada temprana del cereal.
+
+No obstante, enfrenta amenazas importantes tanto en sus áreas de reproducción como en sus cuarteles de invernada:
+
+- **Alteración del matorral y gestión forestal**. Los incendios forestales repetidos, los desbroces mecánicos indiscriminados en época de cría (primavera-verano) y las repoblaciones forestales densas sobre brezales y pastizales destruyen su hábitat reproductor.
+- **Intensificación agrícola y rodenticidas**. En las zonas cerealistas de invernada y cría, el uso masivo de plaguicidas y anticoagulantes para combatir plagas de topillos provoca intoxicaciones secundarias mortales, además de reducir su base alimenticia.
+- **Colisión con aerogeneradores**. La instalación de parques eólicos en cordales montañosos y brezales del norte peninsular coincide directamente con sus zonas de caza y cría, causando mortalidad por impacto.
+- **Caza ilegal y molestias en dormideros**. Durante el invierno los dormideros comunales en el suelo son vulnerables a las molestias por maquinaria agrícola, caza nocturna o depredadores oportunistas.

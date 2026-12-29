@@ -25,7 +25,7 @@ Tiene la cabeza redondeada, ojos grandes y oscuros situados lateralmente que le 
 
 Luce un pelaje denso, suave y críptico de tono pardo grisáceo o pardo rojizo salpicado de pelos negros en el dorso y los flancos, una mancha de color canela o rojizo en la nuca, el vientre blanco grisáceo y una cola corta muy característica: oscura por encima y de color blanco puro por debajo (que exhibe como señal de alarma al huir). Sus patas posteriores son largas y musculosas, adaptadas para correr en zigzag y golpear el suelo para avisar de peligros, mientras que las delanteras son cortas y provistas de fuertes uñas para excavar.
 
-Aunque comparten familia, se distinguen fácilmente: las [[Liebres|liebres]] son notablemente más grandes y esbeltas (2 a 4 kg), tienen patas traseras mucho más largas, orejas mucho más largas que la cabeza con las puntas de color negro intenso, ojos de iris amarillo dorado (oscuro en el conejo), no excavan madrigueras subterráneas y sus crías (lebratos) nacen cubiertas de pelo y con los ojos abiertos, a diferencia de los gazapos de conejo, que nacen ciegos y desnudos en el interior de una madriguera.
+Aunque comparten familia, se distinguen fácilmente: las [[Liebre ibérica|liebres]] son notablemente más grandes y esbeltas (2 a 4 kg), tienen patas traseras mucho más largas, orejas mucho más largas que la cabeza con las puntas de color negro intenso, ojos de iris amarillo dorado (oscuro en el conejo), no excavan madrigueras subterráneas y sus crías (lebratos) nacen cubiertas de pelo y con los ojos abiertos, a diferencia de los gazapos de conejo, que nacen ciegos y desnudos en el interior de una madriguera.
 
 #### Hábitat y distribución
 

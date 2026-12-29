@@ -1,38 +1,58 @@
 
-El acebuche (Olea europaea var. sylvestris) es la forma silvestre y ancestral del olivo mediterráneo, un árbol o arbusto perennifolio de la familia de las oleáceas que constituye uno de los elementos más característicos del bosque y matorral mediterráneo en España. Conocido también como olivera borda (en valenciano y catalán) o zambujo, se distingue del olivo cultivado por su porte más arbustivo y tortuoso, sus ramas espinosas y sus pequeños frutos llamados acebuchinas, de los que se extrae un aceite de altísimo valor antioxidante y cosmético.
+El acebuche (*Olea europaea* var. *sylvestris*) es la variedad silvestre del olivo y el ancestro genético directo de todas las variedades cultivadas de olivo en la cuenca mediterránea.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Olea europaea* var. *sylvestris* (Brot.) Lehr (en ocasiones citado como subespecie o *Olea oleaster*).
+
+- **Familia**. Oleaceae (la misma que el fresno, el jazmín o el aligustre).
+
+- **Otros nombres**. Olivo silvestre, *olivera borde* (en Valencia y Cataluña), *ullastre* (en Baleares y Cataluña), *zambujo* (en Portugal y zonas de Extremadura/Andalucía) o *cimbuche*.
+
+#### Descripción Botánica y Morfología
+
+Es un arbusto grande o árbol de hoja perenne, de crecimiento muy lento y gran longevidad, que suele medir entre 2 y 6 metros, aunque en condiciones óptimas y sin presión ganadera puede alcanzar los 8-10 metros.
+
+Presenta un tronco corto, grueso y muy retorcido, con corteza grisácea que se agrieta profundamente con la edad. A diferencia del olivo cultivado, sus ramas jóvenes tienen sección cuadrangular, tono ceniciento y desarrollan espinas (ramas espinescentes) como defensa frente a herbívoros.
+
+Las hojas son perennes, opuestas, simples, duras (coriáceas) y más pequeñas y redondeadas u ovaladas que las del olivo doméstico. Tienen un color verde oscuro brillante por el haz y un tono gris plateado por el envés debido a una densa capa de pelos escamosos (peltados) que reducen la pérdida de agua por transpiración.
+
+Las flores aparecen en primavera (abril-junio) agrupadas en pequeños racimos axilares. Son diminutas (5-8 mm), de color blanco cremoso y con cuatro pétalos soldados en la base. Su polinización es principalmente anemófila (por el viento), aunque también atrae insectos.
+
+El fruto (la acebuchina) ,adura en otoño e invierno. Es una drupa ovoide de pequeño tamaño (apenas 1-1,5 cm), de color verde al principio y negro-morado al madurar. Tiene un hueso proporcionalmente muy grande y poca pulpa, de sabor muy amargo y astringente.
 
 
-1. Morfología y Diferencias frente al Olivo Cultivado
+#### Morfología y Diferencias frente al Olivo Cultivado
 
 Aunque pertenecen a la misma especie botánica (Olea europaea), siglos de domesticación agrícola han diferenciado claramente al olivo cultivado (var. europaea) de su ancestro silvestre (var. sylvestris), según recogen las guías botánicas de Arbolapp (CSIC) y el Real Jardín Botánico:
 
-
-|**Característica**|**Acebuche (_Olea europaea_ var. _sylvestris_)**|**Olivo cultivado (_Olea europaea_ var. _europaea_)**|
+|Característica|Acebuche (_var. sylvestris_)|Olivo cultivado (_var. europaea_)|
 |---|---|---|
-|**Porte y tronco**|Arbusto denso o pequeño árbol (2 a 10 m) de tronco corto, tortuoso y muy ramificado desde la base.|Árbol de porte más abierto y moldeado por la poda agrícola (hasta 10-15 m).|
-|**Ramas jóvenes**|Rígidas, intrincadas, de sección cuadrangular y con **extremos espinosos** (espinescentes).|Flexibles, cilíndricas y **carentes de espinas**.|
-|**Hojas**|Más pequeñas (2 a 6 cm), elípticas u ovadas en rebrotes jóvenes y lanceoladas en ramas altas; verde oscuro por el haz y plateadas por el envés.|Más largas y estrechas (5 a 8 cm), lanceoladas, de tono verde grisáceo más uniforme.|
-|**Fruto (drupa)**|**Acebuchina**: muy pequeña (1 a 1,5 cm), redondeada u ovoide, con poca pulpa y hueso proporcionalmente grande; pasa de verde a morado y negro.|**Aceituna**: mucho mayor (1,5 a 4 cm), carnosa y con alto contenido graso seleccionado para rendimiento oleícola|
+|**Porte**|Arbustivo, achaparrado y muy ramificado.|Arbóreo, con copa más abierta por la poda.|
+|**Ramas**|Espinosas en ejemplares jóvenes o ramoneados.|Inermes (sin espinas).|
+|**Hojas**|Más cortas, anchas, ovaladas o elípticas.|Más largas, estrechas y lanceoladas.|
+|**Fruto**|Pequeño (< 15 mm), poca carne y hueso grande.|Grande (> 15 mm), abundante pulpa oleosa.|
+|**Reproducción**|Por semilla (dispersada por aves).|Vegetativa (estaquillado o injerto sobre acebuche).|
+
+(Nota: Si un olivo cultivado se abandona y se reproduce por semilla, sus descendientes revierten hacia las formas silvestres, proceso conocido como asilvestramiento).
 
 
-(Nota: En las Islas Canarias habita de forma autóctona una subespecie endémica emparentada, Olea europaea subsp. cerasiformis, también llamada acebuche canario).
+#### Hábitat, Ecología y Distribución
 
-2. Ecología, Distribución y Los Acebuchales (Hábitat 9320)
+Es nativo de toda la cuenca mediterránea. En España abunda en el sur, este y centro peninsular (Andalucía, Extremadura, Comunitat Valenciana, Cataluña, Región de Murcia, Castilla-La Mancha) y en las Islas Baleares (donde forma extensos ullastrars), además de aparecer de forma puntual en zonas térmicas de la cornisa cantábrica.
 
-• Requerimientos ambientales. Es una especie eminentemente termófila y xerófila: soporta temperaturas estivales extremas y sequías prolongadas gracias a sus hojas coriáceas cubiertas de pelos escamosos en el envés que reducen la transpiración, pero es muy sensible a las heladas intensas y continuadas, por lo que evita las zonas continentales frías del interior peninsular.
-• Distribución en España. Se extiende por toda la franja litoral y prelitoral mediterránea y atlántica cálida: Andalucía, Extremadura, Comunitat Valenciana, Región de Murcia, Cataluña, Illes Balears y Canarias, así como en las vegas bajas del Tajo y Guadiana, desde el nivel del mar hasta unos 1.000 metros de altitud. Crece sobre todo tipo de suelos, mostrando preferencia por sustratos calizos, margosos y arcillosos (bujeos).
-• Los acebuchales como Hábitat Protegido. Cuando domina el paisaje formando bosques esclerófilos densos junto al algarrobo (Ceratonia siliqua), el lentisco, el palmito, el mirto o la coscoja, constituye el Hábitat de Interés Comunitario 9320 («Bosques de Olea y Ceratonia») catalogado por el Ministerio para la Transición Ecológica (MITECO). En Doñana, por ejemplo, destacan los célebres acebuches centenarios del Rocío, declarados Monumento Natural.
-• Importancia para la fauna. Las acebuchinas maduran en otoño e invierno, convirtiéndose en una fuente energética vital para millones de aves migratorias e invernantes (zorzales, currucas, estorninos, palomas torcaces) que dispersan sus semillas a larga distancia, además de alimentar a ungulados silvestres y ganado extensivo.
+Es una especie termófila y heliófila (necesita mucho sol y calor). Resiste extraordinariamente bien la sequía estival y los suelos pobres o pedregosos, pero tolera mal las heladas intensas. Suele crecer desde el nivel del mar hasta los 1.000-1.500 metros de altitud.
 
-3. Usos Tradicionales, Agronómicos y Medicinales
+Forma parte esencial del bosque y matorral mediterráneo (encinares, alcornocales, lentiscares y garrigas). Sus frutos maduran en otoño-invierno, sirviendo de alimento clave para aves frugívoras migratorias e invernantes como zorzales, mirlos, currucas, estorninos y palomas torcaces, que dispersan sus semillas a larga distancia.
 
-• Patrón de injerto agrícola. Debido a su sistema radicular profundo, su resistencia a la sequía y su rusticidad frente a enfermedades del suelo, el acebuche se ha utilizado históricamente —y se sigue empleando en viveros— como portainjerto sobre el que se injertan las variedades comerciales de olivo.
-• Madera de ebanistería y carbón. Su madera es extraordinariamente dura, pesada, densa, de grano fino y veta muy decorativa, con la ventaja de ser prácticamente inmune a la carcoma. Se aprecia mucho en tornería, mangos de herramientas, tallas, ebanistería artesanal y proporciona una leña y un carbón vegetal de altísimo poder calorífico.
-• Fitoterapia. Sus hojas son ricas en oleuropeína, un polifenol con reconocidas propiedades hipotensoras (ayuda a reducir la tensión arterial), vasodilatadoras, hipoglucemiantes y antioxidantes, empleadas tradicionalmente en infusiones medicinales.
-• Jardinería xerófila y arte bonsái. Por su bajo mantenimiento y resistencia hídrica se utiliza en restauración paisajística, setos mediterráneos y como una de las especies favoritas en España para el cultivo de bonsái (Olea europaea sylvestris o ullastre), gracias a su facilidad de brotación y la belleza de su madera muerta.
+#### Usos e Importancia Cultural y Agronómica
 
-4. El Aceite de Acebuchina: Un «Súper AOVE» Escaso
+Históricamente, muchos olivares mediterráneos se crearon injertando variedades productivas directamente sobre acebuches silvestres ya arraigados en el monte, aprovechando su sistema radicular profundo y su resistencia a enfermedades y sequía.
 
-Aunque la acebuchina tiene un rendimiento graso muy bajo (apenas entre un 5 % y un 10 % de aceite frente al 20-25 % de una aceituna cultivada, necesitándose unos 15-20 kg de fruto silvestre para obtener un litro), su extracción en frío produce un aceite virgen extra muy cotizado:
-• Perfil nutricional y antioxidante. Investigaciones realizadas por universidades andaluzas (como la Universidad de Sevilla) han comprobado que el aceite de acebuchina contiene hasta el triple de polifenoles, tocoferoles (vitamina E) y esteroles que un aceite de oliva virgen extra convencional, lo que le confiere un notable efecto protector cardiovascular, antiinflamatorio, neuroprotector y beneficioso frente al estrés oxidativo ocular y cutáneo.
-• Gastronomía y cosmética. En cata resulta un aceite fluido, muy aromático, con notas intensas de hierba silvestre, tomillo, romero o frutos rojos y un toque picante marcado debido a su riqueza fenólica. Debido a su escasez y elevado precio, se emplea en crudo en alta gastronomía y como ingrediente activo en dermocosmética para tratar dermatitis atópica y envejecimiento de la piel.
+Aunque el rendimiento graso es muy bajo (se necesitan unos 20 kg de acebuchinas para obtener 1 litro de aceite frente a los 4-5 kg de aceituna convencional), el aceite resultante es muy apreciado en gastronomía y cosmética por su altísima concentración de polifenoles, antioxidantes y vitamina E.
+
+La madera es extremadamente dura, densa, pesada y de veteado muy vistoso, utilizada tradicionalmente para ebanistería fina, tornería, mangos de herramientas y varas.
+
+Sus ramas tiernas sirven de alimento al ganado (ramoneo) y su leña tiene un altísimo poder calorífico.
+
+En la actualidad, investigaciones científicas (como las del CSIC y el INIA) estudian el genoma del acebuche para mejorar la resistencia de los olivares modernos frente al cambio climático, la escasez hídrica y plagas como Xylella fastidiosa.

@@ -470,3 +470,13 @@ Una vez cerrada la línea, cargaban contra el enemigo, mientras los vélites se 
 
 ![[Web/content/Visual/Pasted image 20260810183827.png]]
 
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8NGBG5pKAAY?si=If30qTJBkmKltpgG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/eR-J_JSBNTI?si=skixK3pkgKhjVPEZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

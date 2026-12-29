@@ -1,38 +1,61 @@
 
-El águila pescadora (Pandion haliaetus) es un ave rapaz diurna cosmopolita de tamaño medio-grande, única representante de la familia Pandionidae, altamente especializada en una dieta basada casi exclusivamente en peces vivos. Presente en todos los continentes salvo la Antártida, en España sufrió una severa regresión durante el siglo XX hasta quedar confinada a los archipiélagos balear y canario, pero gracias a exitosos proyectos de reintroducción ha vuelto a criar de forma estable en la península ibérica.
+El águila pescadora (*Pandion haliaetus*) es una rapaz diurna de distribución prácticamente cosmopolita, altamente especializada en la captura de peces vivos tanto en aguas dulces como marinas. Única representante viviente de su familia, destaca por su silueta estrecha y angulosa en vuelo, su plumaje fuertemente contrastado en blanco y pardo oscuro, y sus extraordinarias adaptaciones anatómicas para zambullirse en el agua y sujetar presas resbaladizas.
 
-1. Identificación y Adaptaciones Anatómicas a la Pesca
+#### Taxonomía y Nombres Comunes
 
-A diferencia de las águilas verdaderas (familia Accipitridae), el águila pescadora presenta una anatomía evolutiva diseñada al milímetro para detectar, capturar y transportar presas resbaladizas bajo el agua, como recoge la ficha ornitológica de SEO/BirdLife:
-• Tamaño y silueta en vuelo. Mide entre 52 y 60 cm de longitud, alcanza una envergadura alar de 145 a 170 cm y pesa entre 1,2 y 2 kg (las hembras son algo mayores y presentan un collar pectoral más marcado). En vuelo es inconfundible por sus alas largas y estrechas flexionadas en ángulo en la articulación carpiana (recordando la silueta de una gran gaviota), con una mancha negra muy nítida en cada «muñeca» por debajo.
-• Plumaje y cabeza. Muestra el dorso y la parte superior de las alas de color pardo oscuro uniforme y las partes inferiores de un blanco puro. Su cabeza es blanca con una ancha franja negra que cruza el ojo hasta la nuca y un pequeño penacho de plumas eréctiles en la coronilla; sus ojos son de color amarillo intenso.
-• Plumaje impermeable y válvulas nasales. Sus plumas son muy densas, aceitosas y compactas para evitar empaparse al sumergirse, y cuenta con fosas nasales que se cierran herméticamente durante la zambullida.
-• Garras especializadas y dedo reversible. Sus patas son largas, pálidas y desprovistas de plumas en los tarsos. Las plantas de sus dedos están recubiertas de espículas córneas (escamosidades rugosas) y uñas largas, muy curvas y cilíndricas. Además, posee un dedo exterior reversible (zigodactilia facultativa) que puede girar hacia atrás para sujetar al pez con dos dedos por delante y dos por detrás, orientándolo siempre aerodinámicamente con la cabeza hacia delante durante el vuelo.
+- **Nombre científico**. *Pandion haliaetus* (Linnaeus, 1758). Algunas clasificaciones taxonómicas reconocen como especie independiente al águila pescadora oriental (*Pandion cristatus*), distribuida por Australasia.
+- **Familia**. Pandionidae (único género y especie de esta familia dentro del orden Accipitriformes).
+- **Otros nombres**. Guincho (en las Islas Canarias), *àguila pescadora* (en catalán y valenciano), *aguia pescadora* (en gallego) y *arrano arrantzalea* (en euskera).
 
-2. Técnica de Caza y Alimentación
+#### Descripción Física e Identificación
 
-• Dieta piscívora. Más del 98 % de su alimentación consiste en peces de entre 150 y 400 gramos capturados cerca de la superficie (lisas, mújoles, carpas, barbos, lubinas, salpas o doradas en aguas salobres y marinas, y ciprínidos en embalses y ríos). Solo de forma muy excepcional captura anfibios, pequeñas aves o micromamíferos.
-• Cernido y picado espectacular. Patrulla entre 10 y 40 metros sobre el agua; al localizar un pez (gracias a su aguda visión que corrige la refracción de la luz en el agua), se detiene cerniéndose unos segundos y se lanza en picado con las alas semiplegadas y las patas adelantadas justo antes del impacto. Puede sumergirse casi por completo, sacudiéndose el agua en el aire nada más remontar el vuelo.
+Es una rapaz de tamaño mediano a grande, con una longitud de entre 52 y 60 centímetros, una notable envergadura alar de 1,45 a 1,70 metros y un peso que oscila entre 1,2 y 2 kilogramos (siendo las hembras ligeramente mayores y más corpulentas que los machos).
 
-3. Distribución, Población y Reintroducción en España
+Su plumaje presenta un contraste bicolor muy marcado que facilita su identificación a gran distancia. Toda la parte dorsal (manto, obispillo y cara superior de las alas) es de color pardo oscuro uniforme, mientras que las partes inferiores (pecho, vientre y calzones) son de color blanco puro, atravesadas únicamente por un collar o banda pectoral de plumas pardas moteadas más evidente en las hembras.
 
-En España conviven aves residentes en las islas, aves migratorias del norte de Europa que cruzan la península en paso o pasan aquí el invierno, y una población reproductora peninsular recuperada tras su extinción histórica:
-• Poblaciones insulares (autóctonas históricas). Mantiene núcleos reproductores consolidados en Illes Balears (principalmente en acantilados costeros de Mallorca, Menorca, Cabrera e Ibiza) y en las Islas Canarias (en disminución crítica en las últimas décadas, confinada a acantilados marinos de Tenerife, La Gomera, El Hierro y el archipiélago Chinijo).
-• Regreso a la Península Ibérica. Desaparecida como reproductora continental en los años ochenta por la persecución directa, la alteración de ríos y el uso de pesticidas como el DDT, fue recuperada mediante proyectos pioneros de cría campestre (hacking) con pollos donados por Escocia, Finlandia y Alemania, coordinados por la Junta de Andalucía, la Fundación Migres y el MITECO. Hoy cría con éxito en embalses y marismas de Andalucía (Cádiz y Huelva, como Odiel o Barbate), Extremadura y Castilla-La Mancha, superando ya las 40-50 parejas reproductoras en España.
-• Reintroducción en la Comunitat Valenciana. En el litoral mediterráneo peninsular destaca el proyecto desarrollado desde 2019 en el Parque Natural del Marjal de Pego-Oliva (entre Alicante y Valencia) y el entorno del Parque Natural de l'Albufera, impulsado por la Generalitat Valenciana y la Fundación Iberdrola con ejemplares procedentes de Escocia y el norte de Europa, donde ya se han logrado las primeras reproducciones naturales tras décadas de ausencia, además de ser un ave invernante habitual en los humedales valencianos.
+La cabeza es mayoritariamente blanca con una pequeña cresta nucal de plumas eréctiles y una ancha banda o antifaz de color pardo negruzco que parte de la base del pico, atraviesa los ojos de iris amarillo intenso y desciende por los lados del cuello hasta unirse con el dorso. En vuelo vista desde abajo, muestra las alas largas, estrechas y claramente acodadas en el carpo (recordando a la silueta de una gran gaviota), con una característica mancha carpal negra muy definida y las puntas de las plumas primarias oscuras y digitadas.
 
-4. Reproducción y Estrategia Migratoria
+Los ejemplares juveniles son muy similares a los adultos, pero se distinguen durante su primer año por tener los bordes de las plumas del dorso y de las alas ribeteados de color crema o ante claro (lo que les da un aspecto escamado), un collar pectoral más difuso y los ojos de tono anaranjado.
 
-• Nidos voluminosos. Construye enormes plataformas de ramas, palos, algas y restos vegetales en lo alto de árboles secos, postes, plataformas artificiales o repisas de acantilados marinos tranquilos, reutilizando y ampliando el mismo nido año tras año hasta superar el metro y medio de diámetro.
-• Cría. Entre marzo y abril la hembra pone de 2 a 3 huevos blancos con manchas pardo-rojizas, incubados durante unos 35 a 38 días (principalmente por la hembra mientras el macho pesca para ambos). Los pollos vuelan a los 50-55 días de nacer y alcanzan la madurez sexual a los 3 años.
-• Migración. Las poblaciones del norte y centro de Europa migran en otoño hacia África occidental (Senegal, Gambia, Guinea-Bisáu) atravesando la península ibérica y el Estrecho de Gibraltar, mientras que los ejemplares nacidos en el Mediterráneo y Canarias son mayoritariamente sedentarios o dispersivos de corto radio.
+#### Adaptaciones Especializadas para la Pesca
 
-5. Estado de Conservación y Amenazas
+El águila pescadora posee un conjunto único de adaptaciones morfológicas y fisiológicas diseñadas exclusivamente para la caza acuática:
 
-Está catalogada como especie Vulnerable en el Catálogo Español de Especies Amenazadas (y en peligro crítico en Canarias). Aunque su tendencia en la península es positiva, sigue enfrentando riesgos importantes:
-• Electrocución y colisión. Los apoyos de tendidos eléctricos sin aislar situados cerca de ríos, embalses y marismas (usados como atalayas de pesca o descanso) y los parques eólicos en corredores migratorios son su mayor causa de mortalidad no natural.
-• Molestias humanas en época de cría. Las actividades náuticas recreativas (piragüismo, embarcaciones a motor, pesca deportiva desde orilla) y el senderismo cerca de los nidos entre febrero y julio provocan el abandono de las puestas.
-• Degradación de humedales y contaminación. La desecación de marismas, la pérdida de calidad del agua, los vertidos químicos y los enganches con sedales, anzuelos o redes abandonadas amenazan su supervivencia.
+- **Dedo exterior reversible**. A diferencia de casi todas las demás rapaces diurnas (excepto los búhos), puede girar hacia atrás su dedo exterior (zigodactilia facultativa), permitiendo agarrar los peces con dos dedos por delante y dos por detrás para asegurar una sujeción equilibrada.
+- **Espículas plantares**. La planta de sus dedos está recubierta de pequeñas escamas puntiagudas y ásperas (espículas) que actúan como papel de lija para impedir que los peces viscosos se escapen.
+- **Uñas muy curvadas y largas**. Sus garras son cilíndricas, de sección redondeada y extraordinariamente curvadas, funcionando como auténticos garfios.
+- **Válvulas nasales**. Sus fosas nasales poseen membranas que se cierran herméticamente en el momento del impacto contra el agua, evitando su entrada en las vías respiratorias.
+- **Plumaje denso e impermeable**. Su plumaje es muy compacto y aceitoso, lo que evita que se empape durante la inmersión y le permite remontar el vuelo directamente desde la superficie del agua.
+
+#### Hábitat y Distribución
+
+Es una de las aves con mayor distribución mundial, presente en todos los continentes excepto la Antártida. En Europa cría principalmente en Escandinavia, Escocia, los países bálticos, Europa central y puntos concretos de la cuenca mediterránea.
+
+En España presenta dos situaciones poblacionales bien diferenciadas: por un lado, existe una pequeña población reproductora sedentaria en las Islas Baleares (Menorca, Mallorca y Cabrera), las Islas Canarias (donde recibe el nombre local de guincho y cría en acantilados marinos) y en Andalucía (Cádiz, Huelva, Sevilla y Málaga, donde la especie se extinguió en la península a finales del siglo XX y fue recuperada con éxito mediante proyectos de reintroducción a partir de 2003, expandiéndose también hacia embalses de Extremadura y zonas costeras de Urdaibai en el País Vasco y el Parque Natural de la Marjal de Pego-Oliva en la Comunitat Valenciana).
+
+Por otro lado, durante los pasos migratorios (primavera y otoño) y la invernada, España recibe numerosos ejemplares procedentes del norte y centro de Europa. En esta época es relativamente frecuente observarla en humedales costeros, albuferas (como L'Albufera de València o el Delta del Ebro), marismas, estuarios, bahías tranquilas y grandes embalses del interior peninsular.
+
+#### Alimentación y Técnica de Caza
+
+Su dieta está compuesta casi en un 99 % por peces vivos capturados cerca de la superficie del agua (generalmente a menos de un metro de profundidad), con pesos habituales de entre 150 y 500 gramos. En aguas dulces consume carpas, barbos, bogas, lucios, percas y truchas, mientras que en ambientes costeros y marismas captura mújoles (lisas), doradas, lubinas, salpas y peces planos.
+
+Localiza a sus presas patrullando en vuelo a alturas de entre 15 y 40 metros sobre el agua, alternando batidos pausados con planeos y breves cernidos en el aire (vuelo estacionario) cuando detecta un pez cerca de la superficie. Una vez fijado el objetivo, pliega las alas y se lanza en un picado rápido y oblicuo, extendiendo las patas hacia adelante justo antes de chocar con el agua con un gran salpicón.
+
+Tras sumergirse total o parcialmente durante apenas uno o dos segundos, emerge batiendo con fuerza sus largas alas para despegar. Una vez en el aire, sacude vigorosamente el cuerpo para desprenderse del agua y coloca el pez alineado longitudinalmente bajo su cuerpo con la cabeza apuntando hacia adelante para reducir la resistencia aerodinámica durante el traslado hacia un posadero elevado o el nido.
+
+#### Reproducción y Ciclo Vital
+
+Es una especie monógama con una fuerte fidelidad tanto a la pareja como al lugar de nidificación, reutilizando y ampliando el mismo nido año tras año hasta formar enormes estructuras de ramas, palos, algas secas y restos diversos que pueden superar los 1,5 metros de diámetro y altura.
+
+En los ambientes costeros mediterráneos y macaronésicos (Baleares y Canarias) sitúa sus nidos en pináculos rocosos, islotes o repisas de acantilados marinos inaccesibles, mientras que en el interior peninsular y el norte de Europa prefiere las copas despejadas de grandes árboles (pinos, alcornoques o árboles secos junto al agua) o plataformas artificiales instaladas para favorecer su cría.
+
+La puesta tiene lugar entre marzo y abril en las poblaciones mediterráneas (abril-mayo en el norte) y consta de 2 a 3 huevos de color blanco cremoso intensamente manchados de pardo rojizo. La incubación dura unos 35-38 días y corre a cargo principalmente de la hembra, mientras el macho se ocupa de pescar y aportar alimento tanto a su pareja como a los pollos tras la eclosión. Los jóvenes abandonan el nido alrededor de los 50-55 días de vida, permaneciendo unas semanas más bajo el cuidado parental mientras aprenden a pescar por sí mismos.
+
+#### Amenazas y Conservación
+
+Durante los siglos XIX y XX el águila pescadora sufrió una drástica regresión en toda Europa y llegó a extinguirse como reproductora en España peninsular en la década de 1980 debido a la persecución directa por disparos, el expolio de nidos, la transformación de los humedales y el envenenamiento por pesticidas organoclorados (como el DDT), que provocaban el adelgazamiento de la cáscara de los huevos y el fracaso reproductor.
+
+Actualmente está catalogada como «Vulnerable» en el Catálogo Español de Especies Amenazadas (con las poblaciones de Canarias y Baleares sometidas a planes específicos de recuperación). Aunque las poblaciones europeas muestran una tendencia general positiva gracias a la prohibición de pesticidas persistentes y a los programas de reintroducción mediante cría campestre (*hacking*), la especie sigue enfrentándose a amenazas importantes como la electrocución y colisión con tendidos eléctricos cercanos a masas de agua, las molestias humanas (embarcaciones recreativas, deportes acuáticos o senderismo) cerca de los nidos durante la época de cría, el enredo con sedales y artes de pesca abandonados y la degradación de los ecosistemas acuáticos.
 
 
 

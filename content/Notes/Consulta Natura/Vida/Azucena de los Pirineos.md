@@ -1,39 +1,55 @@
 
-La azucena de los Pirineos (Lilium pyrenaicum) es una vistosa planta bulbosa perenne de montaña, endémica de los sistemas montañosos del suroeste de Europa, muy apreciada por sus llamativas flores colgantes amarillas en forma de turbante.
+La **azucena de los Pirineos** (*Lilium pyrenaicum*) es una planta herbácea bulbosa perenne de gran porte y extraordinaria belleza perteneciente a la familia de las liliáceas, endémica de los Pirineos y las montañas del norte de la península ibérica y suroeste de Francia. 
 
-#### Taxonomía y morfología
+Inconfundible por sus **vistosas flores colgantes en forma de turbante** de color **amarillo limón o amarillo verdoso salpicado de puntos negros o pardo purpúreos** en su interior, sus llamativos estambres de anteras rojo anaranjado intenso y su aroma intenso y penetrante, constituye una de las joyas florísticas más emblemáticas de los prados subalpinos y claros de bosques montanos del norte español.
 
-• Clasificación científica. Pertenece al orden Liliales y a la familia de las liliáceas (Liliaceae), dentro del género Lilium. También recibe nombres populares como lirio de los Pirineos, azucena amarilla, flor de lis o marcòlic groc en catalán.
-• Porte y órgano subterráneo. Es una hierba vivaz y glabra que brota de un bulbo subterráneo escamoso y carnoso (formado por escamas amarillentas), del que emerge un tallo erecto, robusto y muy folioso que alcanza entre 40 cm y 1,30 metros de altura.
-• Hojas. Presenta abundantes hojas dispuestas de forma alterna y muy densa a lo largo de todo el tallo. Son sésiles (sin pecíolo), estrechamente lanceoladas o lineares, con nerviación paralela y un haz verde brillante.
-• Flores en turbante. Entre junio y agosto desarrolla una inflorescencia terminal en racimo con entre 1 y 12 flores colgantes (péndulas) sobre largos pedúnculos arqueados. Sus seis tépalos son de color amarillo intenso (a veces con tonos anaranjados o rojizos en variedades orientales), salpicados de pequeños puntos o estrías pardo-negruzcas en su interior, y se curvan fuertemente hacia atrás recordando a un turbante turco.
-• Estambres y aroma peculiar. Del centro de la flor sobresalen seis largos estambres colgantes con grandes anteras de color rojo anaranjado intenso que contrastan con el amarillo de los pétalos. A diferencia de otras azucenas cultivadas, desprende un olor almizclado fuerte y algo desagradable para el olfato humano, diseñado para atraer a polinizadores específicos.
-• Fruto. Tras la polinización produce una cápsula erecta, ovoide y trilobulada que al madurar se abre para liberar numerosas semillas planas dispersadas por el viento.
+#### Taxonomía y Nombres Comunes
 
-#### Hábitat y distribución
+- **Nombre científico**. *Lilium pyrenaicum* Gouan (descrita por el botánico francés Antoine Gouan en 1773; el epíteto específico *pyrenaicum* alude a su origen pirenaico). Forma parte del grupo europeo de azucenas de flor en turbante (sección *Liriotypus* del género *Lilium*, estrechamente emparentada con la azucena silvestre o martagón *Lilium martagon* y con los lirios amarillos balcánicos y caucásicos como *Lilium carniolicum* y *Lilium ponticum*).
+- **Familia**. Liliaceae (orden Liliales, familia que agrupa a las azucenas verdaderas del género *Lilium*, los tulipanes silvestres *Tulipa*, las fritilarias *Fritillaria* y el diente de perro *Erythronium dens-canis*).
+- **Otros nombres**. Lirio de los Pirineos, azucena amarilla de montaña, *lliri dels Pirineus* o *consolda groga* (en catalán), *lirio dos Pireneos* (en gallego) y *Pirinioetako zitori horia* (en euskera).
 
-• Endemismo pirenaico-cantábrico. Su área de distribución natural se concentra en las cordilleras del suroeste europeo: los Pirineos (vertientes española y francesa), la cordillera Cantábrica, los Montes Vascos y el sur de Francia (Macizo Central).
-• Presencia en España. Se extiende por el tercio norte peninsular desde Galicia y Asturias hasta Cataluña (destacando enclaves como el Parque Nacional de Aigüestortes, el macizo de Posets-Maladeta, el valle de Benasque o el Parque Natural de Urkiola).
-• Preferencia de entornos. Crece en los pisos montano y subalpino, habitualmente entre los 1.000 y los 2.100 metros de altitud. Ocupa herbazales megafórbicos húmedos, prados de siega, claros y márgenes de bosques (hayedos, abetales y pinares de pino negro) y laderas rocosas sombrías sobre suelos profundos, frescos y ricos en materia orgánica.
+#### Descripción Botánica y Morfología
 
-#### Ecología y polinización
+Es una planta herbácea vivaz geófita que pasa el invierno bajo tierra en forma de un **bulbo escamoso subterráneo** grande, ovoide y blanquecino (de 5 a 8 centímetros de diámetro), formado por numerosas escamas carnosas superpuestas sin túnica externa, del cual emerge cada primavera un tallo aéreo erecto, robusto, cilíndrico, liso y sin ramificar que alcanza habitualmente entre **40 y 100 centímetros de altura** (pudiendo llegar excepcionalmente hasta los 120-130 centímetros en ejemplares vigorosos crecientes en suelos fértiles y frescos).
 
-• Estrategia de polinización. El fuerte aroma almizclado de sus flores y la abundante producción de néctar en los surcos basales de los tépalos atraen principalmente a dípteros (moscas de las flores o sírfidos), escarabajos y grandes lepidópteros diurnos y crepusculares.
-• Ciclo estacional. Pasa el invierno en estado de latencia bajo tierra protegida por su bulbo y la cubierta de nieve. Brota con fuerza tras el deshielo primaveral, florece en pleno verano y seca su parte aérea en otoño tras dispersar las semillas.
-• Toxicidad. Como ocurre en la mayoría de especies del género Lilium, contiene alcaloides y compuestos tóxicos (especialmente peligrosos para los gatos y otros mamíferos si ingieren los bulbos o las hojas).
+Su morfología reúne rasgos diagnósticos muy claros que permiten identificarla con total seguridad:
 
-#### Estado de conservación y amenazas
+- **Hojas numerosas y alternas**. A diferencia de la azucena silvestre (*Lilium martagon*), que tiene las hojas dispuestas en verticilos en forma de rueda alrededor del tallo, la azucena de los Pirineos presenta **numerosas hojas alternas, sésiles (sin pecíolo) y densamente dispuestas en espiral** a lo largo de todo el tallo (entre 50 y más de 100 hojas por planta). Son estrechamente lanceoladas o linear-lanceoladas (de 5 a 12 centímetros de longitud por 0,8 a 2 centímetros de ancho), de color **verde brillante**, glabras en ambas caras (salvo finos cilios microscópicos en los márgenes y los nervios del envés) y recorridas por nervios paralelos bien marcados.
+- **Flores en turbante amarillo punteado**. La floración tiene lugar a principios y mediados del verano (**entre junio y julio**, raramente hasta principios de agosto en cotas altas). El extremo del tallo se remata en una inflorescencia racemosa laxa compuesta por entre **1 y 12 flores grandes y péndulas** (colgantes sobre largos pedicelos arqueados). Cada flor (de 4 a 6 centímetros de diámetro) está formada por seis tépalos lanceolados de color **amarillo vivo, amarillo limón o amarillo verdoso**, fuertemente **curvados y enrollados hacia atrás** adoptando la característica forma de **«turbante»**, con la cara interna salpicada de abundantes **pequeños puntos y rayitas de color negro o pardo purpúreo oscuro** concentrados hacia la garganta. Del centro de la flor sobresalen seis largos estambres divergentes rematados en grandes **anteras oscilantes cargadas de polen de color rojo anaranjado intenso o bermellón brillante** (contraste cromático espectacular sobre el amarillo) y un estilo largo con estigma trilobulado. Sus flores desprenden un **aroma muy intenso, pesado y penetrante** (algo desagradable a corta distancia para algunas personas, adaptado a atraer moscas, sírfidos, escarabajos y polillas polinizadoras).
+- **Fruto y semillas**. El fruto es una **cápsula erecta, ovoide-oblonga y con seis ángulos marcados** (de 3 a 4,5 centímetros de longitud), que madura a finales del verano abriéndose longitudinalmente en tres valvas para liberar numerosas semillas planas, delgadas y aladas de color pardo claro, dispersadas por el viento (anemocoria).
 
-• Protección legal. Aunque a escala global no está catalogada en peligro crítico, en España sus poblaciones suelen ser dispersas y localizadas, por lo que goza de protección legal en varias comunidades autónomas (figura como especie protegida o de atención preferente en los catálogos de flora de Cataluña, Aragón, País Vasco y Castilla y León).
-• Principales amenazas. Su principal factor de riesgo es la recolección indiscriminada por parte de excursionistas debido a la espectacularidad de sus flores (cortar el tallo impide la producción de semillas y debilita el bulbo). También le afectan el sobrepastoreo intensivo en prados subalpinos, la apertura de pistas forestales y las heladas tardías o sequías estivales derivadas del cambio climático.
+#### Diferencias frente a Otras Liliáceas Silvestres de Montaña Afines
 
-#### Diferencias con el martagón (Lilium martagon)
+En los bosques y prados de montaña del norte de España convive con la **azucena silvestre o martagón** (*Lilium martagon*) y puede compararse con especies próximas como la **falsa azucena** (*Paradisia liliastrum*) o la **meleagria** (*Fritillaria pyrenaica*):
 
-En los mismos bosques y prados de montaña del norte peninsular convive con otra azucena silvestre muy emparentada, el martagón, con la que comparte la forma de turbante pero de la que se distingue fácilmente:
+|Característica|Azucena de los Pirineos (*Lilium pyrenaicum*)|Azucena silvestre / Martagón (*Lilium martagon*)|Falsa azucena (*Paradisia liliastrum*)|
+|---|---|---|---|
+|**Color de las flores**|**Amarillo limón** punteado de negro en el interior.|**Rosa purpúreo o violáceo** moteado de púrpura oscuro.|**Blanco puro** con anteras amarillas (sin puntos).|
+|**Forma de la flor**|Péndula en **turbante** (tépalos muy enrollados hacia atrás).|Péndula en **turbante** (tépalos muy enrollados hacia atrás).|Acampanada abierta en forma de embudo o trompeta.|
+|**Disposición de las hojas**|Numerosas hojas **alternas** en espiral a lo largo del tallo.|Hojas agrupadas en **verticilos** (rosetas) alrededor del tallo.|Hojas lineares acintadas concentradas en la base.|
+|**Distribución en España**|Endémica del norte: **Pirineos, Cordillera Cantábrica y Galicia oriental**.|Amplia en montañas de la mitad norte y centro peninsular.|Prados subalpinos de **Pirineos y Cordillera Cantábrica**.|
 
-| Característica               | Azucena de los Pirineos (_Lilium pyrenaicum_)               | Martagón (_Lilium martagon_)                                              |
-| ---------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------- |
-| **Color de la flor**         | **Amarillo intenso** con pequeños puntos oscuros.           | **Rosa violáceo o púrpura** con manchas oscuras más grandes.              |
-| **Disposición de las hojas** | **Alternas** y muy numerosas a lo largo de todo el tallo.   | Agrupadas en **verticilos** (pisos radiales) en la parte media del tallo. |
-| **Hábitat preferente**       | Herbazales abiertos, laderas iluminadas y bordes de bosque. | Interior de bosques frescos y sombríos (hayedos, robledales).             |
-| **Aroma**                    | Fuerte y almizclado (algo desagradable).                    | Dulce y suave, más intenso al anochecer                                   |
+#### Hábitat y Distribución
+
+La azucena de los Pirineos es un **endemismo del suroeste de Europa** cuya área de distribución mundial abarca exclusivamente la **cordillera Pirenaica** (en ambas vertientes: Francia —desde los Pirineos Atlánticos hasta el Ariège y Aude— y España —desde Navarra y Aragón hasta Cataluña—), el extremo sur del Macizo Central francés (Montaña Negra) y las montañas del **norte y noroeste de España** a lo largo de los **Montes Vascos, la Cordillera Cantábrica y las montañas orientales de Galicia** (os Ancares y o Courel en Lugo y Ourense), habiéndose naturalizado también puntualmente en puntos de Gran Bretaña a partir de cultivos ornamentales victorianos. Falta por completo en el centro, sur y este peninsular y en ambos archipiélagos.
+
+Habita en los pisos montano y subalpino, generalmente entre los **700 y los 2.200 metros de altitud** (alcanzando su óptimo entre los 1.100 y los 1.800 metros). Selecciona ambientes frescos, húmedos y luminosos con suelos profundos, ricos en materia orgánica y bien drenados (tanto calizos como silíceos): **prados de siega montanos y subalpinos**, megaforbios (comunidades de hierbas altas húmedas), claros y orlas herbáceas de **hayedos, abetales, robledales de roble albar y pinares de pino negro**, brezales y piornales aclarados, taludes frescos, bordes de arroyos de montaña y pedregales húmedos estabilizados.
+
+#### Ecología, Polinización y Toxicidad
+
+Es una especie de crecimiento lento y vida prolongada que tarda entre **4 y 6 años** desde la germinación de la semilla hasta alcanzar el tamaño de bulbo suficiente para florecer por primera vez. Su polinización es principalmente **entomófila** (llevada a cabo por grandes mariposas diurnas y nocturnas, abejorros, sírfidos y escarabajos atraídos tanto por el color amarillo contrastado como por el néctar acumulado en el surco basal de los tépalos y el intenso olor floral).
+
+Al igual que la mayoría de las especies del género *Lilium*, toda la planta —y especialmente su bulbo subterráneo— contiene alcaloides esteroideos y compuestos cardiotóxicos que la hacen **tóxica para el ganado y los animales domésticos** (particularmente peligrosa para los gatos domésticos, en quienes cualquier parte de *Lilium* puede provocar fallo renal agudo), motivo por el cual el ganado vacuno y ovino suele evitar ramonearla en los prados de montaña.
+
+#### Amenazas y Conservación
+
+En España y Francia la azucena de los Pirineos cuenta con **protección legal específica en varias comunidades autónomas y parques naturales** (como en el Parque Nacional de Ordesa y Monte Perdido, el Parque Nacional d'Aigüestortes i Estany de Sant Maurici, Aragón, Cataluña, Navarra y Castilla y León, donde está prohibido su arranque, recolección o comercialización en el medio natural), figurando catalogada como «Preocupación Menor» a escala global en la Lista Roja de la UICN gracias a la relativa amplitud de su distribución montana pirenaico-cantábrica, aunque sus poblaciones son naturalmente dispersas y con bajas densidades locales.
+
+Sus principales factores de amenaza son:
+
+- **Recolección ilegal de flores y extracción de bulbos**. Debido a la espectacular belleza de sus flores amarillas, sigue sufriendo el corte de varas florales por excursionistas (lo que impide la producción de semillas de ese año) y el arranque furtivo de bulbos para jardinería privada.
+
+- **Abandono de los prados de siega tradicionales y matorralización**. La desaparición de la siega estival tardía (después de la fructificación) y del pastoreo extensivo equilibrado provoca la invasión de matorral denso y arbolado cerrado que desplaza a las comunidades herbáceas heliófilas de megaforbios donde prospera.
+
+- **Cambio climático y apertura de infraestructuras de montaña**. El aumento de las temperaturas estivales, las sequías en media montaña y la construcción o ampliación de pistas forestales y estaciones de esquí fragmentan sus poblaciones más localizadas.

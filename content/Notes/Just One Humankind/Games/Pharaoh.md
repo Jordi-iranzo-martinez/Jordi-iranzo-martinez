@@ -71,4 +71,4 @@ Players appease five major Egyptian deitiesâ€”Osiris, Ra, Ptah, Seth, and Bastâ€
 
 - **Mesopotamia & Persia:** [[Babylonians]], [[Assyrian Empire|Assyrians]], [[Achaemenid Persian Empire]]
 
-- **Mediterranean & Classical Powers:** [[Minoan Civilization|Minoans]], [[Mycenaean Greece|Mycenaeans]], [[Ancient Greece|Greeks]], [[Macedonians|Macedonians]], [[Web/content/Notes/Just One Humankind/Romans]] (Republicans)
+- **Mediterranean & Classical Powers:** [[Minoan Civilization|Minoans]], [[Mycenaean Greece|Mycenaeans]], [[Ancient Greece|Greeks]], [[Macedonians|Macedonians]], [[Romans]] (Republicans)

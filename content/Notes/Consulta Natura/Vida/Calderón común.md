@@ -1,51 +1,67 @@
 
-El calderón común o calderón de aleta larga (Globicephala melas) es un cetáceo odontoceto de gran tamaño perteneciente a la familia de los delfínidos, célebre por su cabeza redondeada y bulbosa, su coloración negra brillante y sus fuertes lazos sociales matrilineales.
+El calderón común (*Globicephala melas*), también conocido como calderón de aleta larga, es un cetáceo odontoceto (con dientes) de gran tamaño perteneciente a la familia de los delfínidos, célebre por su cabeza globosa y redondeada, su coloración negro azabache uniforme con una característica mancha blanca en forma de ancla en el pecho, sus largas aletas pectorales falcadas y su extraordinaria cohesión social en manadas matrilineales muy unidas. En aguas españolas mantiene una importante población residente en el estrecho de Gibraltar y el mar de Alborán, además de ser habitual en el Atlántico noroeste, el mar Cantábrico y el Mediterráneo occidental.
 
+#### Taxonomía y Nombres Comunes
 
-Taxonomía y morfología
+- **Nombre científico**. *Globicephala melas* (Traill, 1809) (el nombre del género procede del latín *globus*, «globo», y del griego *kephalé*, «cabeza», y el epíteto *melas* significa «negro»). Se reconocen dos subespecies geográficamente aisladas: la subespecie del Atlántico norte y mar Mediterráneo (*Globicephala melas melas*) y la subespecie circumpolar del hemisferio sur (*Globicephala melas edwardii*).
+- **Familia**. Delphinidae (orden Artiodactyla, infraorden Cetacea, estrechamente emparentado con la orca *Orcinus orca*, la falsa orca *Pseudorca crassidens*, el calderón tropical *Globicephala macrorhynchus* y el calderón gris *Grampus griseus*).
+- **Otros nombres**. Calderón de aleta larga, ballena piloto, *cap d'olla negre* (en catalán, valenciano y baleárico), *caldeirón común* (en gallego) y *izurde hegaluzea* (en euskera).
 
-• Clasificación científica. Pertenece al orden Artiodactyla (infraorden Cetacea), al suborden de los odontocetos (Odontoceti) y a la familia de los delfínidos (Delphinidae), dentro de la subfamilia Globicephalinae. Pese a que en inglés se le conoce como pilot whale (ballena piloto), taxonómicamente es uno de los delfines más grandes del mundo, solo superado por la orca. En catalán y valenciano recibe el nombre de cap d'olla negre o calderó comú.
-• Dimensiones y dimorfismo sexual. Presenta un marcado dimorfismo sexual en tamaño. Los machos adultos alcanzan entre 5,5 y 6,7 metros de longitud y pueden superar las 2,3–3 toneladas de peso, mientras que las hembras adultas miden entre 4 y 5,5 metros y rondan 1–1,5 toneladas. Las crías nacen midiendo entre 1,4 y 2 metros.
-• Cabeza globosa (melón). Su rasgo más característico es su cabeza redondeada en forma de «caldero», dotada de un melón frontal muy prominente y bulboso (órgano graso empleado para enfocar los sonidos de ecolocalización) y un pico extremadamente corto y apenas esbozado. Con la edad, especialmente en los machos viejos, el melón crece hasta sobresalir por delante de la mandíbula superior.
-• Aletas diagnósticas. Posee una aleta dorsal baja, muy falcada y con una base extraordinariamente ancha, situada ligeramente por delante de la mitad del dorso. Sus aletas pectorales son muy largas y estrechas (representan entre el 18 % y el 27 % de la longitud total del cuerpo) y forman un ángulo o «codo» muy marcado en su borde anterior.
-• Coloración. Es de color negro azabache o pardo grisáceo muy oscuro casi uniforme. Presenta una mancha blanca o gris clara en la zona ventral con forma de ancla o «W» en el pecho que se prolonga en una estrecha banda hasta la región genital, además de una tenue marca gris clara detrás del ojo y una «silla de montar» grisácea detrás de la aleta dorsal en algunos ejemplares adultos.
+#### Descripción Física y Morfología
 
-Hábitat y distribución
+Es uno de los miembros más grandes de la familia de los delfines (superado únicamente por la orca), presentando una constitución robusta y musculosa con un marcado dimorfismo sexual en tamaño: los machos adultos alcanzan habitualmente entre 5,5 y 6,5 metros de longitud (excepcionalmente hasta 7 metros) y un peso de entre 2 y 3 toneladas, mientras que las hembras adultas miden entre 4 y 5 metros y pesan alrededor de 1 a 1,5 toneladas.
 
-• Distribución antitropical. Tiene una distribución discontinua en aguas frías y templadas de ambos hemisferios (Atlántico norte, Mediterráneo occidental y todo el cinturón circumpolar del hemisferio sur), estando ausente en las aguas tropicales ecuatoriales (donde es sustituido por el calderón tropical).
-• Presencia en España. Según el atlas de la Sociedad Española para la Conservación y Estudio de los Mamíferos (SECEM) y las fichas de biodiversidad marina del MITECO, en aguas españolas se distribuye ampliamente por el mar Cantábrico, las costas de Galicia, el golfo de Cádiz y el Mediterráneo occidental, destacando poblaciones residentes muy estudiadas en el estrecho de Gibraltar, el mar de Alborán, el golfo de Vera y el entorno de las islas Baleares.
-• Preferencia batimétrica. Habita principalmente aguas profundas sobre el talud continental, fosas marinas y cañones submarinos (habitualmente entre 200 y más de 1.000 metros de profundidad), aunque realiza incursiones hacia aguas costeras siguiendo los desplazamientos estacionales de sus presas.
+Su rasgo morfológico más llamativo es su cabeza voluminosa, redondeada y bulbosa (en forma de melón muy prominente que sobresale ligeramente por delante de la mandíbula superior en los machos adultos más viejos), desprovista casi por completo de hocico o pico diferenciado. La línea de la boca es ancha y ligeramente curvada hacia arriba, armada con entre 8 y 13 pares de dientes cónicos pequeños y puntiagudos en la parte delantera de cada mandíbula, adaptados a sujetar presas blandas y resbaladizas como los calamares.
 
-Alimentación y comportamiento
+La coloración general del cuerpo es de un intenso color negro azabache o gris pizarra muy oscuro y brillante en todo el dorso, los flancos y la cabeza, con tres marcas claras diagnósticas: una llamativa mancha de color blanco grisáceo o crema en la garganta y el pecho en forma de ancla invertida o corazón (que se prolonga hacia atrás en una estrecha banda ventral clara), una mancha gris pálida difusa en forma de silla de montar detrás de la aleta dorsal y una tenue línea clara oblicua detrás de cada ojo.
 
-• Especialista en cefalópodos. Se alimenta mayoritariamente de calamares pelágicos y bentónicos (como Todarodes sagittatus o Loligo spp.), complementando su dieta con pulpos y peces demersales o pelágicos (merluza, bacaladilla, caballa o jurel). Un adulto ingiere entre 30 y 50 kg de alimento al día.
-• Inmersiones nocturnas. Caza sobre todo durante la noche, cuando los calamares ascienden hacia capas más superficiales, realizando inmersiones de entre 10 y 20 minutos hasta profundidades de 300 a 600 metros (o más) guiado por ecolocalización.
-• Comportamiento en superficie. Nada a velocidad moderada y suele descansar agrupado en superficie dejando asomar su lomo redondeado y su característica aleta dorsal. Es frecuente observarlo realizando spyhopping (sacando la cabeza verticalmente fuera del agua para observar el entorno) y golpes de cola (lobtailing).
+La aleta dorsal es muy característica: está situada en el tercio anterior del cuerpo (adelantada respecto al centro), es baja, de base extraordinariamente ancha, gruesa y fuertemente falcada hacia atrás con la punta redondeada (más grande y gruesa en los machos adultos). Sus aletas pectorales son excepcionalmente largas, estrechas y puntiagudas en forma de hoz o sable (miden entre el 18 % y el 27 % de la longitud total del cuerpo, superando el metro de largo), rasgo diagnóstico clave para diferenciarlo del calderón tropical. El pedúnculo caudal es alto, comprimido lateralmente y muy musculoso, rematado en una aleta caudal oscura con una marcada escotadura central.
 
-Estructura social y reproducción
+#### Diferencias frente al Calderón Tropical (*Globicephala macrorhynchus*)
 
-• Sociedad matrilineal permanente. Es uno de los cetáceos más gregarios y cohesionados del océano. Vive en clanes familiares matrilineales muy estables (de 10 a 30 individuos, aunque varios grupos pueden reunirse temporalmente formando superbandos de cientos de ejemplares durante la caza o las migraciones). A diferencia de otros mamíferos, ni los machos ni las hembras abandonan el grupo natal: los machos se aparean fuera de su clan durante los encuentros temporales entre distintos grupos, evitando así la endogamia.
-• Varamientos masivos. Este fortísimo vínculo social explica por qué es una de las especies más propensas a sufrir varamientos masivos en costas: si un individuo enfermo o desorientado encalla y emite llamadas de auxilio, el resto del clan suele seguirlo hasta la orilla negándose a abandonarlo.
-• Ciclo reproductor y longevidad. Las hembras alcanzan la madurez sexual hacia los 6–7 años y los machos alrededor de los 12 años. Tras una gestación de 12 a 16 meses, nace una única cría que mama durante más de 2–3 años. Las hembras paren una vez cada 3 a 5 años, experimentan menopausia tras los 35–40 años (participando después como abuelas en el cuidado del clan) y pueden superar los 60 años de vida.
+En aguas atlánticas y del sur de España coinciden ambas especies del género *Globicephala*, muy difíciles de distinguir en el mar a simple vista pero diferenciables por su distribución y rasgos anatómicos:
 
-Estado de conservación y amenazas
+|Característica|Calderón común (*Globicephala melas*)|Calderón tropical (*Globicephala macrorhynchus*)|
+|---|---|---|
+|**Distribución en España**|Atlántico norte, Cantábrico, estrecho de Gibraltar, mar de Alborán y Mediterráneo occidental.|Islas Canarias (muy abundante y residente); raro en la península ibérica.|
+|**Longitud de aletas pectorales**|Muy largas (18-27 % de la longitud corporal) y con codo angular marcado.|Más cortas (14-19 % de la longitud corporal) y de curvatura más suave.|
+|**Número de dientes**|Entre 8 y 13 pares por hemimandíbula.|Entre 7 y 9 pares por hemimandíbula.|
+|**Preferencia térmica**|Aguas frías y templadas.|Aguas tropicales, subtropicales y templado-cálidas.|
 
-• Catalogación. A escala global figura como de Preocupación Menor (LC) en la Lista Roja de la UICN, pero la subpoblación del mar Mediterráneo está catalogada como En Peligro (EN) debido a su aislamiento genético y al declive observado en las últimas décadas, figurando incluida como especie Vulnerable (VU) en el Catálogo Español de Especies Amenazadas.
-• Principales amenazas. En aguas españolas y europeas le afectan especialmente:
-	• Tráfico marítimo y colisiones. La intensa densidad de buques mercantes y ferris de alta velocidad (especialmente en el estrecho de Gibraltar y el mar de Alborán) provoca colisiones directas y estrés acústico que altera su comportamiento de alimentación y descanso.
-	• Enmallamiento pesquero y contaminación. Las capturas accidentales en redes de enmalle y palangres, la ingestión de plásticos y la elevada bioacumulación de metales pesados y compuestos organoclorados en sus tejidos (que compromete su sistema inmunitario y reproductor).
-	• Caza tradicional en el Atlántico norte. Fuera de aguas comunitarias, sigue siendo objeto de cazas dirigidas tradicionales (grindadráp) en las islas Feroe.
+#### Hábitat y Distribución
 
-Diferencias con los otros dos calderones de tu lista (G. macrorhynchus y Grampus griseus)
+El calderón común tiene una distribución bipolar discontinua: habita en las aguas frías y templadas del Atlántico norte (desde Carolina del Norte y las Azores hasta Groenlandia, Islandia, Noruega y el mar del Norte) y en el mar Mediterráneo occidental, mientras que la subespecie austral rodea todo el hemisferio sur en aguas subantárticas y templadas.
 
-En aguas españolas coexiste con el calderón tropical (muy abundante en Canarias) y con el calderón gris (frecuente en el Mediterráneo y Atlántico), ambos incluidos en tu carpeta Consulta Natura:
+En España está presente de forma regular tanto en las aguas pelágicas y de talud continental del mar Cantábrico y Galicia como en el golfo de Cádiz, el estrecho de Gibraltar (donde habita una población residente muy estudiada de alrededor de 250-300 individuos), el mar de Alborán, el golfo de Vera y las aguas profundas del mar Mediterráneo occidental (mar Balear, canal de Ibiza y talud catalano-valenciano, siendo en cambio muy raro en el Mediterráneo oriental).
 
-|**Característica**|**Calderón común (_Globicephala melas_)**|**Calderón tropical (_Globicephala macrorhynchus_)**|**Calderón gris (_Grampus griseus_)**|
-|---|---|---|---|
-|**Distribución en España**|**Península y Baleares** (Atlántico y Mediterráneo).|**Islas Canarias** (y aguas más cálidas; raro en península).|**Todo el litoral español** (Mediterráneo, Atlántico y Canarias).|
-|**Longitud de aleta pectoral**|**Muy larga** (18–27 % del cuerpo) con «codo» marcado.|**Más corta** (14–19 % del cuerpo) y curva más suave.|Larga y apuntada, pero cuerpo más estilizado.|
-|**Coloración y marcas**|**Negro azabache** uniforme con mancha ventral blanca en «W».|Negro o pardo muy oscuro, prácticamente indistinguible en color.|Gris oscuro en jóvenes que se vuelve **blanco/gris claro lleno de cicatrices** en adultos.|
-|**Perfil de la cabeza**|Melón muy bulboso y redondeado sin surco vertical.|Melón globoso muy similar al común.|Frente abombada con un **surco vertical en forma de «V»** en el centro.|
+Ocupa principalmente aguas profundas oceánicas y zonas de talud continental y cañones submarinos (por encima de los 200-1.000 metros de profundidad), acercándose estacionalmente a aguas costeras siguiendo los desplazamientos de los bancos de cefalópodos y peces pelágicos.
 
+#### Comportamiento Social y Alimentación
+
+El calderón común es uno de los mamíferos marinos más intensamente sociales y gregarios que existen. Vive formando grupos familiares matrilineales muy estables y cohesionados (compuestos habitualmente por entre 10 y 50 individuos emparentados —hembras adultas, crías y machos descendientes—), que con frecuencia se reúnen temporalmente en grandes agregaciones de cientos de ejemplares para alimentarse o desplazarse. A diferencia de la mayoría de los mamíferos, ni los machos ni las hembras suelen abandonar su manada natal de por vida, produciéndose el apareamiento cuando distintos grupos familiares se encuentran temporalmente en el océano (evitando así la endogamia).
+
+Es un animal muy activo en superficie que suele mostrar comportamientos sociales visibles como el *spyhopping* (sacar la cabeza verticalmente fuera del agua para observar el entorno), el *lobtailing* (golpear el agua con la cola), el descanso inmóvil en grupo formando balsas en superficie y una vocalización acústica extraordinariamente rica y compleja (silbidos modulados, llamadas pulsadas y chasquidos de ecolocalización) con repertorios vocales propios de cada manada. Precisamente esta fortísima cohesión social provoca que, cuando un individuo enfermo, desorientado o herido se acerca a la costa, toda la manada lo siga negándose a abandonarlo, dando lugar a célebres y trágicos **varamientos masivos** en playas.
+
+Su dieta se basa fundamentalmente en cefalópodos pelágicos y demersales (calamares, potas *Todarodes sagittatus* y *Illex coindetii*, sepias y pulpos), complementados cuando escasean con peces gregarios como caballas, jureles, merluzas, bacaladillas y arenques. Realiza inmersiones de búsqueda de alimento habitualmente de entre 200 y 600 metros de profundidad (pudiendo superar los 800 metros) y de 10 a 16 minutos de duración, desplazándose en el fondo a gran velocidad para capturar calamares mediante ecolocalización.
+
+#### Reproducción y Ciclo Vital
+
+Las hembras alcanzan la madurez sexual entre los 6 y los 8 años de edad (con unos 3,6-3,8 metros de longitud) y los machos mucho más tarde, hacia los 12 años (cuando miden cerca de 4,5-5 metros). La gestación es muy prolongada, durando entre 12 y 15 meses, y culmina en el nacimiento de una única cría de alrededor de 1,7 a 2 metros de longitud y unos 75-100 kilogramos de peso.
+
+El intervalo entre nacimientos es de 3 a 5 años y el periodo de lactancia se prolonga durante al menos dos o tres años (pudiendo mamar ocasionalmente hasta los 5 años o más). Al igual que las orcas y los seres humanos, las hembras de calderón común experimentan una clara **menopausia** hacia los 35-40 años de edad, dejando de reproducirse pero viviendo hasta los 55-65 años para ejercer un papel vital como abuelas líderes que transmiten conocimiento ecológico y cuidan de las crías del grupo (los machos tienen una esperanza de vida menor, de unos 35-45 años).
+
+#### Amenazas y Conservación
+
+En España el calderón común está incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) —y catalogado como **«Vulnerable»** en el Catálogo Español de Especies Amenazadas para la subpoblación mediterránea y del estrecho de Gibraltar—.
+
+Sus principales factores de amenaza de origen humano son:
+
+- **Tráfico marítimo intenso y colisiones**. En corredores marítimos críticos como el estrecho de Gibraltar y el mar de Alborán, el tránsito continuo de grandes mercantes, ferris rápidos y embarcaciones recreativas provoca colisiones mortales y altera sus patrones de descanso y comunicación acústica.
+
+- **Contaminación química y bioacumulación**. Al ocupar un nivel trófico elevado y ser muy longevo, acumula en su tejido adiposo concentraciones muy altas de contaminantes persistentes (policlorobifenilos o PCB, pesticidas organoclorados y metales pesados como mercurio y cadmio) que debilitan su sistema inmunitario y reducen su fertilidad (habiendo sufrido brotes mortales de morbillivirus en el Mediterráneo asociados a la inmunodepresión por contaminantes).
+
+- **Captura accidental en artes de pesca y basuras marinas**. Queda atrapado ocasionalmente en redes de deriva ilegales, redes de arrastre pelágico y palangres, además de sufrir obstrucciones digestivas mortales por ingestión accidental de bolsas y residuos plásticos confundidos con calamares.
+
+- **Contaminación acústica submarina y caza histórica**. Los sónares militares activos y las prospecciones sísmicas interfieren con su orientación y pueden desencadenar varamientos masivos. Asimismo, aunque está protegido en la Unión Europea, sigue siendo objeto de caza tradicional (_grindadráp_) en las Islas Feroe.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LWZyDqMzr9Q?si=O8wmqZCaZLUl4CZy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

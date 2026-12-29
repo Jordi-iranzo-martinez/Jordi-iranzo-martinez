@@ -3,20 +3,30 @@
 La víbora hocicuda (Vipera latastei) es un reptil escamoso venenoso de la familia Viperidae, la serpiente venenosa más ampliamente distribuida de la península ibérica y un componente característico de los matorrales mediterráneos, roquedos y sierras de España.
 
 
-Taxonomía y etimología
+#### Taxonomía y etimología
 
 - **Nombre científico**. Vipera latastei, descrita originalmente por el herpetólogo francés Eduardo Boscá en 1878 a partir de ejemplares de la ciudad de Valencia.
+
 - **Clasificación**. Orden Squamata, suborden Serpentes, familia Viperidae, subfamilia Viperinae.
+
 - **Etimología**. El nombre genérico Vipera es la palabra latina clásica para designar a la víbora (derivada de vivus, «vivo», y parere, «parir», en alusión a su reproducción ovovivípara); el epíteto específico latastei honra al zoólogo y herpetólogo francés Fernand Lataste, amigo y colaborador de Eduardo Boscá.
-- **Subespecies**. Se reconocen tradicionalmente dos subespecies con diferenciación morfológica y genética: la subespecie nominal (Vipera latastei latastei), distribuida por el centro, este y norte de la península ibérica (incluidas la Comunitat Valenciana, Cataluña, Aragón, ambas mesetas y cordillera Cantábrica), y la subespecie meridional (Vipera latastei gaditana), propia del suroeste peninsular (Andalucía occidental, sur de Extremadura y sur de Portugal) y el norte de África (Marruecos, Argelia y Túnez), caracterizada por tener un apéndice nasal aún más largo y mayor número de escamas dorsales y ventrales.
+
+- **Subespecies**. Se reconocen tradicionalmente dos subespecies con diferenciación morfológica y genética: 
+	- la subespecie nominal (Vipera latastei latastei), distribuida por el centro, este y norte de la península ibérica (incluidas la Comunitat Valenciana, Cataluña, Aragón, ambas mesetas y cordillera Cantábrica), y 
+	- la subespecie meridional (Vipera latastei gaditana), propia del suroeste peninsular (Andalucía occidental, sur de Extremadura y sur de Portugal) y el norte de África (Marruecos, Argelia y Túnez), caracterizada por tener un apéndice nasal aún más largo y mayor número de escamas dorsales y ventrales.
+
 - **Nombres vernáculos**. Víbora hocicuda o víbora de Lataste (castellano), escurçó ibèric o escurçó banyut (catalán y valenciano), víbora fociñuda (gallego), sugegorri muturluzea (euskera), Lataste's Viper o Snub-nosed Viper (inglés) y Vipère de Lataste (francés).
 
-Descripción e identificación
+#### Descripción e identificación
 
 - **Dimensiones y dimorfismo sexual**. Es una serpiente de tamaño pequeño a mediano y complexión gruesa y robusta: los adultos miden habitualmente entre 50 y 65 cm de longitud total (alcanzando excepcionalmente hasta 75-80 cm en ejemplares muy viejos), siendo las hembras ligeramente más grandes y corpulentas que los machos, mientras que estos últimos poseen una cola proporcionalmente más larga.
+
 - **Cabeza y el «cuerno» nasal (rasgo diagnóstico)**. Tiene una cabeza grande, ancha, aplanada y de forma triangular muy marcada, claramente diferenciada del cuello estrecho y recubierta en su parte superior por numerosas escamas pequeñas e irregulares (en lugar de grandes placas simétricas como en las culebras). Su rasgo más inconfundible es un apéndice nasal prominente y respingón en la punta del hocico (formado por 3 a 7 pequeñas escamas apicales), que le confiere un perfil puntiagudo característico.
+
 - **Ojos y escamas**. Sus ojos tienen el iris de color dorado, cobrizo o gris amarillento y una pupila vertical elíptica muy marcada (adaptación a la visión crepuscular y nocturna). Las escamas dorsales son fuertemente carenadas (recorridas por una quilla longitudinal que les da aspecto áspero) y se disponen en 21 hileras en el centro del cuerpo (23 en algunos ejemplares meridionales). La cola es muy corta y se estrecha bruscamente detrás de la cloaca.
+
 - **Coloración y diseño dorsal**. Luce una librea altamente críptica sobre fondo gris ceniza, pardo grisáceo, pardo rojizo o crema arenoso: a lo largo del dorso corre una banda oscura continua en zigzag o festoneada (más contrastada y negra en los machos, y más parda o difusa en las hembras), flanqueada por una hilera de manchas oscuras redondeadas en los costados y una banda oscura que parte desde detrás del ojo hasta la comisura de la boca. El vientre es gris oscuro o negruzco salpicado de puntos claros, y el extremo inferior de la cola suele presentar coloración amarillenta o anaranjada brillante (especialmente en los juveniles, que la emplean como señuelo caudal para atraer presas).
+
 - **Aparato venenoso (dentición solenoglifa)**. Posee dos grandes colmillos anteriores huecos y retráctiles alojados en el maxilar superior que permanecen plegados contra el paladar cuando la boca está cerrada y se proyectan hacia delante al abrirla para inocular veneno desde las glándulas parótidas. Su veneno es fundamentalmente hemotóxico y citotóxico (con menor componente neurotóxico que el de la víbora áspid): resulta mortal para sus pequeñas presas pero rara vez es letal para un adulto humano sano, aunque requiere siempre atención médica hospitalaria urgente.
 - **Diferencias con especies similares**.
     - **Culebra viperina (Natrix maura)**. Aunque imita el diseño en zigzag y aplana la cabeza adoptando forma triangular cuando se siente amenazada, es completamente inofensiva, vive ligada al agua, tiene pupila redonda, grandes placas simétricas en la cabeza, hocico redondeado sin cuerno nasal y ocelos con centro claro en los flancos.

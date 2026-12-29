@@ -1,56 +1,68 @@
 
-La posidonia (*Posidonia oceanica*) es una planta marina superior (fanerógama) endémica del mar Mediterráneo —no un alga— que forma extensas praderas submarinas entre la superficie y los 30–40 metros de profundidad, consideradas uno de los ecosistemas más productivos, biodiversos y clave para la protección costera y la captura de carbono en España.
+La posidonia oceánica (*Posidonia oceanica*) no es un alga, sino una **planta superior marina** (fanerógama submarina con raíces, tallos, hojas, flores y frutos) perteneciente a la familia de las posidoniáceas y endémica exclusiva del mar Mediterráneo. Constituye la piedra angular ecológica del litoral mediterráneo español —incluido el litoral de la Comunitat Valenciana y las Islas Baleares, donde sus praderas entre Ibiza y Formentera fueron declaradas Patrimonio de la Humanidad por la UNESCO—, desempeñando funciones insustituibles en la producción de oxígeno marino, el secuestro de carbono azul, el refugio de cientos de especies y la protección natural de las playas frente a la erosión.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Posidonia oceanica* (L.) Delile (única especie mediterránea del género *Posidonia*, cuyo nombre honra a Poseidón, dios griego del mar; las restantes ocho especies del género habitan exclusivamente en aguas templadas de Australia).
+- **Familia**. Posidoniaceae (orden Alismatales, monocotiledónea marina adaptada evolutivamente hace unos 100 millones de años desde ancestros terrestres al medio marino sumergido).
+- **Otros nombres**. Alga de vidrieros, altina, *posidònia* o *alga* (en catalán, valenciano y baleárico) y *itsas-belarra* (en euskera).
+
+#### Descripción Botánica y Morfología
+
+A diferencia de las algas marinas —que carecen de tejidos conductores verdaderos y se fijan mediante rizoides superficiales—, *Posidonia oceanica* posee una organización cormofítica completa altamente adaptada a la vida sumergida:
+
+- **Rizomas y raíces (la «mata»)**. Desarrolla tallos subterráneos leñosos (rizomas) de color pardo oscuro recubiertos por las vainas fibrosas persistentes de las hojas muertas, provistos de verdaderas raíces que anclan firmemente la planta al sustrato arenoso o rocoso y absorben nutrientes. Los rizomas crecen tanto horizontalmente (rizomas plagiotropos, que colonizan nuevo terreno a un ritmo muy lento de apenas 1 a 6 centímetros por año) como verticalmente (rizomas ortotropos, que crecen hacia arriba para evitar quedar enterrados por la sedimentación). Esta combinación de rizomas entrelazados, raíces y sedimento atrapado forma estructuras orgánicas compactas de varios metros de espesor denominadas **«matas»**, extraordinariamente longevas (algunos clones submarinos mediterráneos superan los miles de años de antigüedad, contándose entre los organismos vivos más antiguos del planeta).
+- **Hojas acintadas**. De cada haz foliar nacen entre 4 y 8 hojas acintadas, planas, flexibles y redondeadas en el ápice, de entre 40 y 120 centímetros de longitud por 0,8 a 1,2 centímetros de ancho, recorridas por 13 a 17 nervios paralelos. Son de color verde intenso y brillante cuando son jóvenes, tornándose pardas en otoño cuando las hojas más viejas mueren y se desprenden por su base dejando la vaina fibrosa adherida al rizoma.
+- **Flores y frutos («aceitunas de mar»)**. Aunque se reproduce mayoritariamente de forma asexual (clonal) mediante la fragmentación y crecimiento de sus rizomas, también realiza reproducción sexual. Florece de forma irregular en otoño (entre septiembre y noviembre, especialmente tras veranos cálidos), produciendo inflorescencias verdosas en espiga ocultas entre las hojas y polinizadas directamente bajo el agua (polinización hidrófila). Tras la fecundación maduran en primavera (de abril a junio) unos frutos carnosos flotantes de forma ovoide y color verde oliváceo (de 2 a 3 centímetros de longitud) conocidos popularmente como **«aceitunas de mar»**, que flotan impulsados por las corrientes hasta que se abren y liberan una única semilla pesada que cae al fondo para germinar si encuentra un sustrato adecuado.
+- **Egagrópilas marinas («pelotas de mar»)**. El movimiento oscilatorio del oleaje en fondos someros desenreda las fibras celulósicas de las vainas foliares muertas y las compacta formando unas esferas u ovoides fibrosos de color pardo claro muy características que aparecen varadas en las orillas de las playas mediterráneas.
+
+#### Diferencias frente a Otras Fanerógamas Marinas del Mediterráneo
+
+En los fondos sedimentarios del litoral mediterráneo español convive con otras plantas marinas sumergidas —principalmente la seba o grama marina (*Cymodocea nodosa*) y la zostera marina (*Zostera marina* / *Zostera noltei*)—, de las que se distingue claramente por su porte, anchura foliar y rizomas:
+
+|Característica|Posidonia oceánica (*Posidonia oceanica*)|Seba / Grama marina (*Cymodocea nodosa*)|Zostera enana (*Zostera noltei*)|
+|---|---|---|---|
+|**Ancho y largo de hojas**|Muy anchas (8-12 mm) y largas (40-120 cm), con ápice redondeado.|Estrechas (2-4 mm) y más cortas (15-45 cm), con dientes diminutos en la punta.|Muy estrechas (1-2 mm) y cortas (10-30 cm), con ápice escotado.|
+|**Rizomas**|Muy gruesos (1-1,5 cm), oscuros y cubiertos de fibras pardas persistentes.|Delgados (2-4 mm), lisos, rosados o blanquecinos, sin fibras.|Muy finos (1-2 mm), lisos y pardo amarillentos.|
+|**Hábitat preferente**|Aguas marinas limpias, bien oxigenadas y de salinidad estable (1-40 m).|Aguas someras, bahías abrigadas, puertos y lagunas salobres.|Zonas intermareales fangosas muy someras y estuarios.|
+|**Arribazones en playa**|Forma grandes acumulaciones de hojas pardas y «pelotas» fibrosas.|Restos foliares finos y escasos.|Restos diminutos en orillas fangosas.|
+
+#### Hábitat y Distribución
+
+La posidonia oceánica es un **endemismo estricto del mar Mediterráneo**, distribuyéndose a lo largo de gran parte de sus costas (desde el estrecho de Gibraltar y el mar de Alborán hasta el mar Egeo y el Levante mediterráneo, faltando únicamente en las zonas muy influidas por grandes aportes de agua dulce como el norte del mar Adriático o el delta del Nilo y en el mar Negro).
+
+En España forma extensas praderas submarinas a lo largo de todo el litoral mediterráneo peninsular y balear: Andalucía oriental (Cabo de Gata, costas de Almería, Granada y Málaga), Región de Murcia (Cabo de Palos, Calblanque, Mazarrón), toda la **Comunitat Valenciana** (especialmente en las costas de Alicante —Tabarca, Santa Pola, Serra Gelada, Peñón de Ifach, Cabo de San Antonio, Dénia— y en enclaves de Valencia y Castellón como Cullera, Oropesa, Peñíscola y las Islas Columbretes), Cataluña (Costa Brava y litoral tarraconense) y especialmente en las **Islas Baleares** (Mallorca, Menorca, Ibiza y Formentera, donde se encuentran las praderas más extensas, densas y mejor conservadas de todo el Mediterráneo).
+
+Habita desde apenas 0,5 metros de profundidad (formando en bahías abrigadas estructuras superficiales denominadas «arrecifes barrera» que afloran en superficie) hasta los **35-40 metros de profundidad**, límite marcado por la penetración de la luz solar necesaria para realizar la fotosíntesis (por lo que requiere aguas transparentes, limpias, bien oxigenadas, sin contaminación orgánica y con salinidad marina estable entre 36 y 39 ‰).
+
+#### Importancia Ecológica y Servicios Ecosistémicos
+
+Las praderas de *Posidonia oceanica* constituyen el ecosistema clímax y de mayor biodiversidad del Mediterráneo, desempeñando un papel ecológico equivalente al de los bosques terrestres maduros o los arrecifes de coral:
+
+- **Fábrica de oxígeno y sumidero de «carbono azul»**. Un solo metro cuadrado de pradera densa puede producir entre 10 y 20 litros de oxígeno al día (siendo conocida como el «pulmón del Mediterráneo»). Además, sus «matas» subterráneas retienen y almacenan carbono orgánico durante milenios a una tasa por hectárea muy superior a la de los bosques tropicales, actuando como uno de los sumideros naturales más eficaces frente al cambio climático.
+- **Refugio y guardería de biodiversidad marina**. Alberga más de 400 especies de vegetales marinos (algas epífitas sobre sus hojas) y más de 1.000 especies de animales marinos, funcionando como zona crítica de puesta, cría y refugio para numerosas especies de interés pesquero y ecológico: nacras (*Pinna nobilis*), caballitos de mar (*Hippocampus* spp.), meros, dentones, sargos, doradas, salmonetes, serranos, lábridos, pulpos, sepias, estrellas de mar y erizos.
+- **Protección física de las playas y consolidación de fondos**. Sus largas hojas amortiguan la energía del oleaje y reducen la velocidad de las corrientes de fondo, favoreciendo la sedimentación de arena y evitando la erosión costera. Asimismo, las hojas muertas arrastradas por los temporales otoñales e invernales forman en la orilla los llamados **arribazones de posidonia**, que actúan como un escudo natural que protege la arena de las playas frente a los temporales de invierno y nutre los sistemas dunares costeros.
+
+#### Amenazas y Conservación
+
+En España y en toda la Unión Europea las praderas de *Posidonia oceanica* gozan del máximo nivel de protección legal: están catalogadas como **Hábitat Natural de Interés Comunitario Prioritario** por la Directiva Hábitats (código 1120), la especie está incluida en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE)**, y comunidades autónomas como las Islas Baleares y la Comunitat Valenciana cuentan con decretos específicos que regulan estrictamente su conservación y prohíben el fondeo sobre ellas.
+
+Debido a su crecimiento extraordinariamente lento (tarda siglos en regenerarse una vez destruida), sus principales factores de amenaza tienen un impacto muy grave y duradero:
+
+- **Pesca de arrastre ilegal en fondos someros**. El paso de redes de arrastre sobre las praderas arranca de cuajo las matas centenarias y destruye irreversiblemente el ecosistema.
+
+- **Fondeo incontrolado de embarcaciones recreativas**. Las anclas y cadenas de barcos y yates que fondean sobre las praderas durante el verano aran y fragmentan las matas cada vez que bornean con el viento, haciendo indispensable el uso de campos de boyas ecológicas o el fondeo exclusivo sobre fondos de arena blanca.
+
+- **Contaminación litoral, emisarios y desaladoras**. Los vertidos urbanos e industriales sin depurar, la eutrofización que enturbia el agua y reduce la luz, y los vertidos de salmuera hipersalina procedentes de plantas desalinizadoras dañan gravemente la fisiología de la planta (extremadamente sensible al exceso de salinidad).
+
+- **Obras marítimas, regeneraciones artificiales de playas y especies invasoras**. La construcción de puertos deportivos, los dragados de arena sobre praderas, la retirada mecánica inadecuada de los arribazones en playas naturales y la competencia de algas exóticas invasoras (como _Caulerpa cylindracea_ y _Lophocladia lallemandii_) junto con el calentamiento del mar Mediterráneo amenazan su supervivencia a largo plazo.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/v2XJfwAq89I?si=2vazb2KltQG0cxkW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1WJyGaHN5oI?si=f4Ponhs6hrV3a0K9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Morfología y Diferencias con las Algas
 
-A diferencia de las algas (que carecen de tejidos conductores verdaderos y se fijan mediante rizoides), Posidonia oceanica es una planta con flores adaptada secundariamente a la vida marina:
-
-- **Rizomas y "mata"**. Posee tallos subterráneos leñosos (rizomas) que crecen tanto horizontalmente (colonizando el fondo) como verticalmente (para evitar quedar enterrados por la sedimentación). El entrelazado denso de rizomas muertos, raíces y sedimento atrapado forma terrazas submarinas de varios metros de espesor denominadas "mata", auténticos archivos biogeoquímicos del Mediterráneo.
-
-- **Hojas acintadas**. Crecen en haces de 5 a 8 hojas planas, verdes y redondeadas en el ápice, de unos 1 cm de ancho y hasta 1 metro de longitud, que se renuevan estacionalmente (en otoño pierden las hojas más viejas, que llegan a las playas formando los característicos arribazones).
-
-- **Floración y frutos** ("olivas de mar"). Florece en otoño de forma irregular (con mayor intensidad tras veranos cálidos) produciendo inflorescencias verdosas. En primavera libera frutos flotantes verdes y carnosos conocidos popularmente como olivas de mar, que dispersan una única semilla arrastrados por las corrientes superficiales.
-
-- **Egagrópilas**. El oleaje deshilacha las fibras resistentes de las bases foliares muertas y las compacta formando bolas pardas y fibrosas que suelen aparecer acumuladas en la orilla de las playas mediterráneas.
-
-#### Funciones Ecológicas y Servicios Ecosistémicos
-
-Las praderas de posidonia desempeñan un papel equivalente al de los bosques primarios en tierra firme:
-
-- **Refugio de biodiversidad**. Albergan más de 400 especies de vegetales marinos y más de 1.000 especies de animales (peces juveniles de interés pesquero, caballitos de mar, cefalópodos, esponjas, equinodermos y moluscos amenazados como la nacra común, Pinna nobilis).
-
-- **Protección costera frente a la erosión**. Sus densas praderas amortiguan la energía del oleaje antes de que llegue a la costa, fijan los sedimentos del fondo marino y forman arribazones de hojas muertas en las playas durante el invierno que actúan como barrera natural contra los temporales, evitando la pérdida de arena.
-
-- **Sumidero de carbono azul y oxigenación**. Son uno de los sumideros naturales de carbono más eficientes del planeta: retienen grandes cantidades de CO2 atmosférico de forma permanente dentro de la "mata" durante milenios y producen enormes volúmenes de oxígeno disuelto (hasta 14–20 litros diarios por metro cuadrado en épocas de máxima luz), manteniendo la transparencia cristalina de las aguas mediterráneas.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/HAx3lYxNEYg?si=YfrGpKUv7mVI28a6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-#### Amenazas
-
-A pesar de su extraordinaria resistencia natural a lo largo de milenios, la lentitud de su crecimiento hace que cualquier destrucción mecánica o química tarde siglos en recuperarse:
-
-- **Fondeo incontrolado de embarcaciones**. El arrastre de anclas y cadenas sobre el fondo marino arranca de raíz los rizomas y fragmenta las praderas, provocando surcos de erosión que destruyen en minutos lo que tardó siglos en crecer.
-
-- **Contaminación, eutrofización y salmueras**. Los vertidos urbanos e industriales sin depurar, la escorrentía agrícola rica en nitratos y el vertido concentrado de salmueras procedentes de plantas desalinizadoras aumentan la turbidez del agua, reducen la luz necesaria para la fotosíntesis y resultan tóxicos para la planta.
-
-- **Obras litorales y pesca de arrastre ilegal**. La construcción de puertos deportivos, espigones, regeneraciones artificiales de playas y el paso ilegal de barcos de arrastre en fondos someros sepultan o destruyen directamente la estructura de la pradera.
-
-- **Cambio climático y algas invasoras**. El calentamiento acelerado del mar Mediterráneo (olas de calor marinas) provoca episodios de mortalidad masiva y floraciones anómalas, debilitando las praderas frente a la competencia de algas exóticas invasoras como Caulerpa cylindracea y Lophocladia lallemandii.
-
-#### Conservación y Marco Legal en España
-
-El [Real Decreto 191/2026](https://www.boe.es/buscar/act.php?id=BOE-A-2026-5877), establece un marco jurídico homogéneo en todo el litoral mediterráneo español que prohíbe fondear directamente sobre praderas de *Posidonia oceanica* y *Cymodocea nodosa*, restringe nuevas instalaciones de acuicultura sobre estos hábitats e impulsa la cartografía unificada y la restauración ecológica.
-
-Comunidades como las Islas Baleares ([Decreto 25/2018](https://caib.es/sites/institutestudisautonomics/f/367988)) y la Comunitat Valenciana ([Decreto 64/2022 del Consell](https://mediambient.gva.es/documents/91061501/383788442/Decreto+64_2022+Protecci%C3%B3n+faner%C3%B3gamas+marinas.pdf/e0876608-b849-568c-5133-4f47a739f4c2)) fueron pioneras en prohibir el fondeo libre sobre posidonia, instalar campos de boyas ecológicas de bajo impacto, proteger los arribazones de hojas muertas en playas naturales y desplegar servicios de vigilancia marítima y aplicaciones móviles de geolocalización para navegantes.
-
-Sus praderas cuentan con máxima protección en enclaves como el Parque Natural de [[Ses Salines d'Eivissa i Formentera]] (declarado Patrimonio Mundial por la UNESCO en gran parte gracias a sus praderas milenarias), el Parque Nacional del [[Archipiélago de Cabrera]], las [[Islas Columbretes]], el Parque Natural de [[Serra Gelada]], la Reserva Marina de [[Isla de Tabarca]] y el Parque Natural de [[Cabo de Gata-Níjar]].
-
-Diversos proyectos científicos y de colaboración público-privada (como Projecte Posidònia en la Comunitat Valenciana o iniciativas del IEO-CSIC y Red Eléctrica) trabajan en el trasplante de fragmentos desprendidos por temporales (esquejes naturales) para reforestar fondos degradados.
-
-
 
 

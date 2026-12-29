@@ -1,54 +1,62 @@
 
-La alondra ricotí (*Chersophilus duponti*) es un ave paseriforme esteparia de la familia Alaudidae, inconfundible por su pico largo y curvado hacia abajo (único entre las alondras europeas), su plumaje críptico pardo-rojizo y su carácter extraordinariamente esquivo.
+La alondra ricotí (*Chersophilus duponti*), también conocida como rocín o alondra de Dupont, es un pequeño ave paseriforme esteparia extremadamente esquiva y singular, considerada una de las joyas más amenazadas de la avifauna europea. España alberga la única población reproductora de todo el continente europeo, restringida a estepas naturales y parameras de matorral bajo de la península ibérica, donde resulta mucho más fácil escuchar su inquietante canto aflautado al amanecer que lograr observarla entre la vegetación.
 
-Es una de las aves más amenazadas y difíciles de observar de Europa occidental, estrictamente ligada a matorrales esteparios de baja altura y muy sensible a la fragmentación del hábitat.
+#### Taxonomía y Nombres Comunes
 
-#### Taxonomía, etimología y subespecies
+- **Nombre científico**. *Chersophilus duponti* (Vieillot, 1824) (única especie del género monotípico *Chersophilus*; el epíteto *duponti* honra al naturalista francés Léonard Puech Dupont). Se reconocen dos subespecies: la subespecie nominal (*Chersophilus duponti duponti*), presente en la península ibérica, Marruecos, Argelia y Túnez, y la subespecie oriental (*Chersophilus duponti margaritae*), distribuida por el noreste de Argelia, Túnez, Libia y Egipto.
+- **Familia**. Alaudidae (orden Passeriformes, familia que agrupa a alondras, cogujadas, calandrias y terreras).
+- **Otros nombres**. Alondra de Dupont, rocín (en Aragón, Castilla y León y Castilla-La Mancha), *alosa becuda* (en catalán y valenciano) y *Dupont hegatsabala* (en euskera).
 
-Pertenece al orden Passeriformes, familia Alaudidae y género monotípico Chersophilus. El epíteto duponti honra al naturalista y coleccionista francés Henri Dupont, que describió el taxón en el siglo XIX.
+#### Descripción Física e Identificación
 
-Se reconocen habitualmente dos subespecies geográficas:
+Es un aláudido de tamaño mediano, porte estilizado y cuello notablemente largo y esbelto, con una longitud de entre 17 y 18 centímetros, una envergadura alar de 28 a 32 centímetros y un peso reducido de apenas 32 a 47 gramos. Su silueta terrestre es muy característica y recuerda superficialmente a la de una pequeña ave limícola o una abubilla en miniatura, debido a su postura erguida, sus patas largas de color carne rosado y, sobre todo, su pico excepcionalmente largo, fino y claramente curvado hacia abajo (rasgo único entre todos los aláudidos europeos).
 
-- *Chersophilus duponti duponti*. Presente en el ámbito europeo (núcleo principal en el interior y valle del Ebro) y en el norte de África.
+No presenta dimorfismo sexual apreciable en el plumaje (aunque los machos son ligeramente mayores y tienen el pico algo más largo que las hembras). Su coloración es extraordinariamente críptica y mimética con los suelos pedregosos y los matorrales bajos esteparios:
 
-- *Chersophilus duponti margaritae*. Propia de regiones áridas del norte de África (con diferencias sutiles de tonalidad y proporciones respecto a la forma nominal).
+- **Partes superiores y cabeza**. El dorso, el obispillo y las coberteras alares son de color pardo grisáceo o pardo rojizo (varía según el color del suelo de cada región, predominando tonos grisáceos en páramos calizos y rojizos en suelos arcillosos o ferruginosos) intensamente moteado y escamado de negro y pardo oscuro con finos bordes claros en las plumas. Carece de cresta cefálica prominente y muestra una cabeza estrecha atravesada por una fina lista pileal clara en el centro de la coronilla y una ceja pálida poco marcada sobre el ojo oscuro.
+- **Partes inferiores**. La garganta es blanco sucio, enmarcada por dos finas bigoteras oscuras que descienden desde la base del pico; el pecho es de tono crema anteado salpicado de manchas y estrías oscuras en forma de lágrima, mientras que el vientre es blanco limpio sin estrías.
+- **Cola y alas**. Presenta una cola relativamente larga, estrecha y oscura con las plumas rectrices exteriores de color blanco puro (visibles cuando emprende un vuelo rasante breve) y alas cortas y redondeadas que apenas utiliza, ya que prefiere desplazarse corriendo velozmente entre las matas.
 
-#### Identificación y rasgos morfológicos
+#### Diferencias frente a Otros Aláudidos Ibéricos
 
-Su silueta y plumaje están hechos para pasar desapercibidos entre matas bajas, yesos, arcillas y pedregales:
-• Dimensiones. Alrededor de 17–19 cm de longitud total, con porte esbelto y cola relativamente corta.
-• Pico diagnóstico. Largo, fino y claramente curvado hacia abajo, un rasgo clave para separarla de otras alondras, calandrias o cogujadas.
-• Cabeza y plumaje. Dorso pardo-arenoso o rojizo con listado oscuro; lista pileal clara central muy marcada en la cabeza; partes inferiores blanquecinas o anteadas con moteado/estriado pectoral. En vuelo muestra un diseño sobrio sin contrastes llamativos, a menudo con bordes claros discretos en las rectrices externas.
-• Sin dimorfismo acusado. Machos y hembras comparten un aspecto muy similar, aunque los machos suelen ser algo mayores.
+Aunque comparte hábitat con otras especies de aláudidos esteparios, su morfología y comportamiento la hacen inconfundible cuando se observa con detenimiento:
 
-3. Comportamiento, voz y alimentación
+|Característica|Alondra ricotí (*Chersophilus duponti*)|Cogujada común (*Galerida cristata*)|Alondra común (*Alauda arvensis*)|
+|---|---|---|---|
+|**Forma del pico**|Muy largo, fino y claramente curvado hacia abajo.|Largo, robusto y casi recto o muy ligeramente curvo.|Corto, recto y cónico.|
+|**Cresta cefálica**|Ausente (cabeza lisa y estrecha).|Muy larga, fina y puntiaguda, siempre erguida.|Corta y redondeada, a menudo abatida.|
+|**Cuello y patas**|Cuello muy largo y esbelto; patas largas rosadas.|Cuello corto; cuerpo rechoncho.|Cuello corto; cuerpo compacto.|
+|**Comportamiento ante peligro**|Corre agachada con gran rapidez ocultándose entre matas; raramente vuela.|Vuela a corta distancia o se posa en piedras y postes.|Emprende vuelos altos o largos en bando.|
 
-• Conducta elusiva y pedestre. Pasa la mayor parte del tiempo caminando o corriendo entre matas; prefiere escabullirse antes que volar, y cuando se levanta suele hacerlo a ras de suelo en trayectos cortos.
-• Repertorio acústico. Destaca por su canto crepuscular y nocturno (y también en amaneceres tranquilos): un silbido melancólico, pausado y penetrante, a menudo descrito como un «tu-ii» o «vi-ú» bisilábico que resuena en la estepa abierta.
-• Dieta. Principalmente invertebrados terrestres (escarabajos, hormigas, ortópteros, arañas y larvas) recolectados sobre el suelo o entre la base de los caméfitos, complementados en menor medida con materia vegetal según la estación.
+#### Hábitat y Distribución
 
-4. Hábitat, distribución y fenología
+La alondra ricotí presenta una distribución mundial muy fragmentada y restringida exclusivamente a la región mediterránea occidental y norteafricana (España, Marruecos, Argelia, Túnez y Egipto), habiéndose extinguido como reproductora en Francia a principios del siglo XX.
 
-• Ecología esteparia estricta. Depende de estepas arbustivas de porte bajo y cobertura fragmentada (dominadas por tomillares, ontinares, sisallares o matorrales gipsícolas/halófilos), donde el mosaico de suelo desnudo y matas de unos 20–60 cm permite desplazarse y cazar.
-• Distribución y fragmentación. Su presencia se reparte en núcleos aislados y muy vulnerables (con fuerte peso en el interior peninsular y el valle del Ebro, además de poblaciones norteafricanas), lo que reduce el flujo génico entre manchas.
-• Sedentarismo y movimientos. Es mayoritariamente residente en sus áreas de cría, con desplazamientos locales o dispersivos limitados fuera del periodo reproductor.
+En España —único país europeo donde cría— sus poblaciones están muy fragmentadas y confinadas a enclaves esteparios concretos de la mitad oriental e interior peninsular, entre los 200 y los 1.500 metros de altitud. Sus principales núcleos poblacionales se reparten entre Aragón (valle del Ebro, Monegros, parameras de Teruel y serranías ibéricas, que albergan más de la mitad de la población española), Castilla y León (parameras de Soria, Burgos y Segovia), Castilla-La Mancha (parameras de Guadalajara, Cuenca y estepas de Albacete), Navarra, La Rioja, el interior de Cataluña (Lleida), puntos aislados del interior de la Comunitat Valenciana (en el Rincón de Ademuz, Valencia, donde cuenta con un núcleo relíctico muy amenazado) y pequeños enclaves en Andalucía oriental (Almería y Granada) y Murcia.
 
-5. Reproducción y ciclo vital
+Es una especie estrictamente esteparia, sedentaria y extraordinariamente exigente en la selección de su hábitat. Ocupa únicamente llanuras o pendientes muy suaves (inferiores al 10-15 % de inclinación) cubiertas por matorral natural bajo de porte almohadillado y cobertura abierta (de entre 20 y 40 centímetros de altura, como tomillares, espliegares, aliagares bajos, cambronales, sisallares o espartales ralos), intercalado con abundantes claros de suelo desnudo o pedregoso. Evita por completo los cultivos agrícolas intensivos, los bosques, los matorrales altos y densos, y los terrenos escarpados.
 
-• Nidificación. Construye un nido en copa en el suelo, bien oculto bajo la protección de una mata densa (a menudo con entrada lateral o semicubierta).
-• Puesta y cría. La temporada reproductora se concentra en primavera y principios de verano (con puestas habituales de pocos huevos, frecuentemente 2–4 según el año y la disponibilidad de presas). La incubación y el ceba de los pollos exigen tranquilidad en el territorio, ya que las molestias repetidas provocan abandonos.
+#### Comportamiento y Canto
 
-#### Conservación y amenazas
+Es una de las aves más difíciles de observar de toda la fauna ibérica debido a su carácter extremadamente esquivo, terrestre y críptico. Pasa la mayor parte del día caminando y corriendo a gran velocidad con el cuerpo agachado entre los pasillos abiertos del matorral bajo, deteniéndose bruscamente detrás de una mata donde su plumaje la vuelve invisible. Solo levanta el vuelo en última instancia, realizando un vuelo bajo, rápido y errático de pocos metros antes de volver a zambullirse entre los arbustos.
 
-La alondra ricotí es un caso de manual de biología de la conservación por su combinación de especialización ecológica y aislamiento poblacional:
+Su presencia en el territorio se detecta casi exclusivamente a través de su canto, emitido principalmente durante el crepúsculo matutino (desde una hora antes del amanecer hasta poco después de la salida del sol) y, en menor medida, al anochecer, entre febrero y junio. El macho canta tanto posado sobre pequeñas piedras o matas como realizando cortos vuelos territoriales ascendentes a baja altura. Su canto es inconfundible y de gran belleza acústica: consta de varias frases breves, aflautadas, melancólicas y ligeramente nasales con un característico efecto ventrílocuo que dificulta localizar la dirección exacta de donde procede (*huí-huí-juú*, similar a un silbido humano lejano), acompañadas de imitaciones de otras aves esteparias y un peculiar sonido mecánico producido por el batir de sus alas al caer al suelo.
 
-- **Pérdida y alteración del hábitat**. Roturación agrícola, cambios de uso del suelo, repoblaciones forestales inadecuadas y expansión de infraestructuras (incluidos tendidos, pistas y proyectos energéticos mal ubicados en estepas).
+#### Alimentación y Reproducción
 
-- **Efecto isla y depresión demográfica**. Al quedar las poblaciones divididas en manchas pequeñas, los eventos climáticos adversos (sequías prolongadas o golpes de calor) o la depredación local tienen un impacto desproporcionado.
+Su dieta se adapta a la disponibilidad estacional de los medios esteparios áridos. Durante la primavera y el verano es mayoritariamente insectívora, capturando en el suelo y entre las raíces de los matorrales escarabajos (tenebriónidos y curculiónidos), saltamontes, grillos, hormigas, orugas, arañas y pequeños caracoles, utilizando su largo pico curvado para escarbar en la tierra suelta y extraer larvas subterráneas. En otoño e invierno incorpora a su alimentación una proporción importante de semillas de plantas silvestres esteparias.
 
-- **Molestias humanas**. Tránsito fuera de pistas, ganadería mal planificada en momentos críticos o presión fotográfica en territorios de canto.
+Es una especie monógama y territorial. La época de cría transcurre entre marzo y junio, pudiendo realizar dos puestas anuales si las condiciones primaverales son favorables. La hembra construye un nido muy bien oculto directamente en el suelo, excavando una pequeña depresión bajo la protección de una mata de tomillo, espliego o aliaga (orientada habitualmente hacia el norte o el este para protegerla del sol más intenso) y tapizándola con tallos secos, hierbas finas y pelos.
 
+La puesta consta habitualmente de 3 a 4 huevos de color blanco cremoso o verdoso pálido finamente moteados de pardo y gris. La incubación dura unos 12-13 días y corre a cargo de la hembra. Los pollos nacen cubiertos de un denso plumón pardo amarillento y son alimentados con insectos por ambos progenitores; abandonan el nido caminando a los 8-9 días de edad —antes de saber volar— dispersándose entre el matorral cercano para reducir el riesgo de depredación, y alcanzan la capacidad de vuelo hacia los 16-18 días.
 
+#### Amenazas y Conservación
+
+La alondra ricotí se encuentra al borde de la extinción en Europa. En España ha sufrido un colapso poblacional superior al 50 % en apenas dos décadas (estimándose su población nacional en menos de 2.000-2.500 parejas reproductoras muy aisladas entre sí), por lo que en 2023 fue catalogada legalmente como especie **«En Peligro de Extinción»** en el Catálogo Español de Especies Amenazadas.
+
+Sus principales factores de amenaza son:
+
+- **Pérdida y fragmentación de las estepas naturales**. La roturación de páramos y matorrales naturales para convertirlos en cultivos agrícolas, las repoblaciones forestales de pinos sobre terrenos esteparios y la implantación masiva de parques eólicos y plantas solares fotovoltaicas sobre llano destruyen y aíslan sus escasos núcleos habitables.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xZXRRipx3Qk?si=FaC9CpbYJk2OfcD3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

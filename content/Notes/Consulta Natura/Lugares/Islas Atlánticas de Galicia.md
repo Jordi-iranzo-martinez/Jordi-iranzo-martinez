@@ -28,11 +28,11 @@ Aunque pertenecen a la región eurosiberiana, las islas reciben menos precipitac
 
 Declarado Parque Nacional en julio de 2002, su mayor riqueza reside bajo el agua, ya que el 86 % de su territorio es marino.
 
-- **Fondos marinos y algas**. Los fondos rocosos albergan densos bosques de algas pardas (laminarias), mientras que en las zonas arenosas destacan los [[Web/content/Notes/Consulta Natura/Vida/Fondos de maërl]] (algas calcáreas). En estas aguas habitan el [[pulpo]], el [[Centollo]], la [[Nécora]], el [[Caballito de mar]], anémonas, corales y cetáceos como el [[Delfín mular]].
+- **Fondos marinos y algas**. Los fondos rocosos albergan densos bosques de algas pardas (laminarias), mientras que en las zonas arenosas destacan los [[Fondos de maërl 1]] (algas calcáreas). En estas aguas habitan el [[pulpo]], el [[Centollo]], la [[Nécora]], el [[Caballito de mar]], anémonas, corales y cetáceos como el [[Delfín mular]].
 
 - **Aves marinas**. Los acantilados acogen algunas de las colonias de cría más importantes de Europa, destacando la [[gaviota patiamarilla]] (con más de 16.500 parejas reproductoras) y el [[cormorán moñudo]]. También es zona de paso para [[Alcas]], [[Araos]] y [[Pardelas]].
 
-- **Flora singular**. La vegetación terrestre está adaptada al viento salino y a suelos pobres, predominando el matorral atlántico de [[Tojo]] y [[Brezo]]. Entre sus endemismos y rarezas botánicas sobresalen la [[Xesta de Ons]] (*Cytisus insularis*), la [[Camariña]] (*Corema album*) y la *[[Linaria arenaria]]* en las dunas, además de la [[Laurisilva de Cortegada]].
+- **Flora singular**. La vegetación terrestre está adaptada al viento salino y a suelos pobres, predominando el matorral atlántico de [[Tojo]] y [[Brezales]]. Entre sus endemismos y rarezas botánicas sobresalen la [[Xesta de Ons]] (*Cytisus insularis*), la [[Camariña]] (*Corema album*) y la *[[Linaria arenaria]]* en las dunas, además de la [[Laurisilva de Cortegada]].
 
 - **Fauna terrestre**. Debido al aislamiento insular, no hay grandes mamíferos depredadores, lo que ha permitido adaptaciones evolutivas únicas en reptiles y anfibios como el [[Lagarto ocelado]] y la [[Salamandra común]] (que en estas islas presenta hábitos vivíparos).
 

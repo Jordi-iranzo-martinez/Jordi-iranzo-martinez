@@ -45,6 +45,17 @@ Su estructura formal es la siguiente:
 *Demarcaciones marinas españolas. Fuente: [Ministerio de medio ambiente](https://www.miteco.gob.es/es/costas/temas/proteccion-medio-marino/estrategias-marinas/eemm_eemmespana.html)*
 
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VDGawiK2_gA?si=wDFgw8V_Ys1UkCuY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/OOFR_SQxUAQ?si=exl1SgXzlisGecqZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+
 Las estrategias marinas son los instrumentos de planificación de cada demarcación marina y constituyen el marco general al que deberán ajustarse las diferentes políticas sectoriales y actuaciones administrativas con incidencia en el medio marino. 
 
 Deben incluir los aspectos siguientes:

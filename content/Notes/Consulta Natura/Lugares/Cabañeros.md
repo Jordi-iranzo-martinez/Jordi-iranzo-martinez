@@ -22,9 +22,9 @@ Conocido popularmente como el «Serengueti español» por sus extensas llanuras 
 
 El parque alberga cerca de un millar de especies vegetales gracias a sus distintos microclimas y suelos silíceos:
 
-- **Bosques esclerófilos y caducifolios**. En las zonas más secas y soleadas dominan los [[Encinares]] y [[Alcornoque]]. En las umbrías y fondos de valle más frescos crecen magníficos [[Web/content/Notes/Consulta Natura/Vida/Quejigares]] y [[Rebollares]] (roble melojo).
+- **Bosques esclerófilos y caducifolios**. En las zonas más secas y soleadas dominan los [[Encinares]] y [[Alcornoque]]. En las umbrías y fondos de valle más frescos crecen magníficos [[Quejigares]] y [[Rebollares]] (roble melojo).
 
-- **Matorral mediterráneo**. Gran parte de las laderas están tapizadas por un aromático sotobosque de [[Jara pringosa]] y [[Jara cervuna]], [[Brezo]], [[Madroño]], [[romero]], [[Cantueso]] y [[Cornicabra]].
+- **Matorral mediterráneo**. Gran parte de las laderas están tapizadas por un aromático sotobosque de [[Jara pringosa]] y [[Jara cervuna]], [[Brezales]], [[Madroño]], [[romero]], [[Cantueso]] y [[Cornicabra]].
 
 - **Reliquias atlánticas y ribera**. En las gargantas húmedas y bordes de los ríos sobreviven especies impropias del entorno seco manchego, como el [[Tejo]], el [[Acebo]], el [[Abedul]], el [[Aliso]], el [[Fresno]], el [[Arraclán]] y plantas carnívoras como la [[Drosera]] en las turberas.
 

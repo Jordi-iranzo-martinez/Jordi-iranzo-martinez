@@ -26,7 +26,7 @@ El marcado gradiente altitudinal permite observar hasta once ecosistemas distint
 
 - **Bosques de ladera**. Entre los 1.200 y los 1.900 metros dominan los extensos bosques de [[Pino silvestre]] (*Pinus sylvestris*), conocidos por sus troncos rectos y corteza anaranjada en las zonas altas (especialmente emblemáticos en Valsaín y la Fuenfría). En cotas algo inferiores aparecen [[Rebollares]] (roble melojo), [[Encinares]] y [[Acebo]].
 
-- **Matorral de alta montaña**. Por encima del límite del bosque (1.900–2.200 m) el viento y la nieve dan paso al [[Piornal serrano]] (*Cytisus oromediterraneus*), acompañado de [[Enebro rastrero]] y [[Brezo]], que tiñen las laderas de amarillo intenso en primavera.
+- **Matorral de alta montaña**. Por encima del límite del bosque (1.900–2.200 m) el viento y la nieve dan paso al [[Piornal serrano]] (*Cytisus oromediterraneus*), acompañado de [[Enebro rastrero]] y [[Brezales]], que tiñen las laderas de amarillo intenso en primavera.
 
 - **Pastizales psicroxerófilos y turberas**. En las cumbres más altas y frías sobreviven pastizales adaptados a suelos helados y pedregales, junto a humedales y cervunales de altura donde crecen especies endémicas como el [[Hieracio de Peñalara]] o el [[Narciso de montaña]].
 

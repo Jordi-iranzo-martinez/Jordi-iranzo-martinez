@@ -1,7 +1,3 @@
----
-tags:
-  - Consulta_Natura
----
 Arbolapp es una aplicación gratuita desarrollada por el Consejo Superior de Investigaciones Científicas (CSIC) y el Real Jardín Botánico (RJB) para identificar de forma sencilla y con rigor científico los árboles silvestres de la península ibérica, las islas Baleares y Andorra
 
 Incluye 143 especies (agrupadas en 122 fichas), abarcando todos los árboles autóctonos y los más frecuentemente asilvestrados de España peninsular, Portugal continental, Baleares y Andorra. _(Nota: no incluye especies exclusivas de parques o jardines urbanos, y para el archipiélago canario existe una versión independiente llamada Arbolapp Canarias)._

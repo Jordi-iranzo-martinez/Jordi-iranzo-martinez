@@ -2,56 +2,57 @@
 tags:
   - Alba
 ---
-El burro o asno doméstico (Equus africanus asinus, también citado como Equus asinus) es un mamífero perisodáctilo de la familia de los équidos, descendiente domesticado del asno salvaje africano, que ha desempeñado un papel decisivo en la historia de la agricultura, el transporte y la cultura rural mediterránea durante milenios.
+El burro o asno doméstico (*Equus africanus asinus*) es un mamífero perisodáctilo de la familia de los équidos, domesticado hace más de 5.000 años en el noreste de África a partir del asno salvaje africano (*Equus africanus*). A lo largo de la historia de la cuenca mediterránea y de la península ibérica ha desempeñado un papel insustituible en la agricultura tradicional, el transporte rural, el pastoreo trashumante y el mantenimiento de los paisajes agroforestales, destacando por su extraordinaria resistencia física, su sobriedad alimentaria, su longevidad y su notable inteligencia.
 
-Taxonomía y origen evolutivo
+#### Taxonomía y Nombres Comunes
 
-• Clasificación científica. Pertenece al orden Perissodactyla (ungulados de dedos impares), a la familia Equidae y al género Equus, dentro de la especie Equus africanus. Según el contexto recibe nombres tradicionales como asno, jumento, borrico, pollino (ejemplar joven) o garañón (macho semental).
-• Origen y domesticación. Procede de la domesticación de subespecies del asno salvaje africano (Equus africanus) —principalmente el asno salvaje nubio (E. a. africanus) y el somalí (E. a. somaliensis)— iniciada en el noreste de África y el valle del Nilo hacia el V o VI milenio a. C., antes incluso de que se generalizara la doma del caballo. Llegó a la península ibérica hace más de 3.000 años a través de los intercambios comerciales mediterráneos.
+- **Nombre científico**. *Equus africanus asinus* Linnaeus, 1758 (en ocasiones citado como especie independiente *Equus asinus* L.). Desciende directamente del asno salvaje africano (*Equus africanus*), concretamente de las subespecies nubia (*E. a. africanus*) y somalí (*E. a. somaliensis*).
+- **Familia**. Equidae (orden Perissodactyla, la misma familia que los caballos *Equus ferus caballus* y las cebras).
+- **Otros nombres**. Asno, borrico, pollino (ejemplar joven), jumento, *ruc* o *ase* (en catalán, valenciano y baleárico), *burro* o *asno* (en gallego) y *astoa* (en euskera).
 
-Morfología y adaptaciones fisiológicas
+#### Descripción Física y Morfología
 
-• Dimensiones variables. Su tamaño cambia notablemente según la raza: la alzada a la cruz oscila entre los 0,90 m en razas pequeñas o miniatura y más de 1,60 m en grandes razas de tiro como el asno catalán, el andaluz o el zamorano-leonés, con pesos comprendidos entre los 80 y los 480 kg.
-• Rasgos anatómicos distintivos. Posee una cabeza grande y proporcionada, orejas muy largas y móviles (que funcionan tanto para captar sonidos a gran distancia como para disipar el calor corporal), cuello recto, crin corta y erecta, cruz poco destacada y una cola rematada en un mechón de cerdas largas únicamente en su extremo.
-• Capas y marcas primitivas. Predominan los pelajes gris pardo (rucio), castaño, negro o blanco, a menudo con el hocico, el contorno de los ojos y el vientre más claros. Muchos ejemplares conservan rasgos ancestrales como la raya de mulo (una línea oscura a lo largo del dorso) y la cruz de San Andrés (una banda oscura transversal sobre los hombros), además de cebraduras en las extremidades.
-• Adaptación a entornos áridos y escarpados. Herencia de su origen desértico, tiene cascos más estrechos, verticales y elásticos que los del caballo, que le proporcionan una pisada extraordinariamente segura en terrenos pedregosos y de montaña. Además, soporta pérdidas de agua corporal de hasta un 25–30 % sin sufrir alteraciones graves y puede rehidratarse rápidamente bebiendo grandes volúmenes en pocos minutos.
-• Longevidad. Es un animal muy longevo: en condiciones de cuidado adecuadas vive habitualmente entre 25 y 40 años.
+Es un équido de tamaño pequeño a mediano, constitución compacta y musculosa, y extremidades delgadas pero extraordinariamente fuertes y seguras, con una altura a la cruz que oscila entre los 0,90 y los 1,55 metros (según la raza, desde pequeños burros sardos o enanos hasta grandes razas de tiro como el asno zamorano-leonés, el catalán o el andaluz) y un peso comprendido entre los 150 y los 450 kilogramos.
 
-Alimentación y ecología
+Su morfología presenta rasgos muy característicos heredados de sus ancestros desérticos y rocosos del Cuerno de África y Nubia:
 
-• Herbívoro rústico de alta eficiencia. Su sistema digestivo está adaptado para aprovechar forrajes secos, fibrosos y pobres en nutrientes (paja, cardos, zarzas, brotes leñosos, cortezas y pastos secos) que otros herbívoros rechazan, gracias a una fermentación cecocólica muy eficiente y un tránsito intestinal más lento que el del caballo.
-• Papel ecológico en el paisaje ibérico. En la actualidad cumple una función ambiental muy valiosa en el mantenimiento de ecosistemas agroforestales tradicionales: mediante el pastoreo extensivo controla el matorral pirófito (previene incendios forestales en montes y cortafuegos), mantiene abiertos pastizales de montaña y dispersa semillas.
+- **Cabeza y orejas**. Posee una cabeza grande y proporcionadamente pesada en relación con el cuerpo, un cuello recto sin crin larga y abundante (la crin es corta, rígida y erecta), y unas orejas excepcionalmente largas y móviles (que pueden superar los 25-30 centímetros), diseñadas tanto para captar sonidos a gran distancia en espacios abiertos como para disipar el exceso de calor corporal mediante su rica vascularización.
+- **Pelaje y marcas primitivas**. El pelaje habitual es de color gris ceniciento, pardo oscuro, negro o castaño (y ocasionalmente blanco o ruano en razas como la andaluza), con el hocico, el contorno de los ojos y la región ventral de color blanco puro o gris muy claro. Muchas razas conservan las marcas primitivas de su ancestro salvaje: una raya oscura longitudinal a lo largo de la columna vertebral («raya de mulo») cruzada por una banda oscura transversal sobre los hombros («cruz de San Andrés») y, en ocasiones, finas rayas horizontales oscuras en las patas.
+- **Cascos y cola**. A diferencia del caballo, sus cascos son más pequeños, estrechos, verticales y de tejido córneo mucho más duro y elástico, lo que le proporciona una pisada extremadamente firme y segura en terrenos escarpados, pedregosos y resbaladizos. Su cola es delgada y está recubierta de pelo corto, rematando únicamente en un mechón de cerdas largas en el extremo (similar a la cola de los bóvidos).
+- **Vocalización**. Emite un sonido único e inconfundible en el reino animal, el rebuzno (*hi-haa*), producido gracias a una estructura particular de su laringe y sacos guturales que le permite vocalizar tanto al inspirar como al espirar, audible a más de 2 o 3 kilómetros de distancia en zonas abiertas.
 
-Comportamiento y reproducción
+#### Diferencias frente al Caballo (*Equus ferus caballus*) e Híbridos
 
-• Psicología y carácter. Frente al tópico injustificado de la «terquedad», posee un instinto de autoconservación muy desarrollado: ante un peligro desconocido, en lugar de huir en estampida como el caballo, tiende a detenerse, evaluar el riesgo y negarse a avanzar si percibe inseguridad. Es un animal inteligente, sociable, curioso y con gran memoria espacial.
-• Comunicación sonora. Emite el característico rebuzno (sonido bifásico producido tanto al inspirar como al espirar gracias a la estructura de su laringe), audible a más de 3 kilómetros de distancia para comunicarse con otros individuos o marcar territorio.
-• Ciclo reproductor y gestación. Alcanza la madurez sexual entre los 1,5 y los 2,5 años. La gestación es más larga que en la yegua, durando alrededor de 12 meses (entre 360 y 380 días), tras los cuales nace habitualmente una única cría (buche o pollino) que se incorpora a los pocos minutos de nacer.
-• Hibridación con el caballo. Cuenta con 62 cromosomas (frente a los 64 del caballo). Su cruce produce híbridos viables pero generalmente estériles (con 63 cromosomas): el mulo o mula (cruce de burro semental y yegua) y el burdégano (cruce de caballo semental y burra), animales muy apreciados históricamente por combinar la fuerza del caballo con la resistencia y sobriedad del burro.
+Aunque pertenecen al mismo género y pueden cruzarse entre sí, burros y caballos presentan claras diferencias anatómicas, fisiológicas y etológicas:
 
-Razas autóctonas españolas y conservación
-
-• Riesgo de extinción por mecanización. La rápida mecanización del campo español a partir de mediados del siglo XX provocó un desplome drástico de los censos asnales al perder su función tradicional como animal de carga, labranza y trilla.
-• Razas oficiales en España. Según el Catálogo Oficial de Razas de Ganado de España del Ministerio de Agricultura (MAPA), existen 6 razas autóctonas españolas, todas ellas catalogadas en peligro de extinción:
-	• Asno Andaluz (o andaluz-cordobés). Gran alzada (1,45–1,60 m), capa torda (blanca o gris clara) y gran nobleza.
-	• Asno Catalán. De gran porte (hasta 1,65 m), capa negra o castaña muy oscura con hocico y axilas claros; históricamente muy exportado para mejorar razas mulares.
-	• Asno Zamorano-Leonés. De gran tamaño y fuerte estructura ósea, famoso por su pelaje largo y lanoso («vedijas») de color negro mal teñido.
-	• Asno Mallorquín. Emparentado con el tronco catalán, de tamaño medio-grande y capa negra con degradaciones claras.
-	• Asno de las Encartaciones. Originario de Bizkaia, es la raza ibérica más pequeña (alzada inferior a 1,20 m), muy rústica y de capa castaña o negra.
-	• Asno Majorero. Endémico de Fuerteventura y el archipiélago canario, pequeño (1,00–1,20 m), ligero y de capa rucia con raya de mulo muy marcada.
-• Nuevos usos actuales. Hoy su conservación se impulsa mediante programas de cría selectiva, proyectos de desbroce ecológico preventivo contra incendios, ecoturismo rural, asnoterapia y su empleo como guardián de rebaños de ovejas o cabras frente a cánidos, dado su fuerte instinto protector frente a intrusos.
-
-
-Diferencias principales entre el burro (Equus africanus asinus) y el caballo (Equus ferus caballus)
-
-Aunque pertenecen al mismo género (Equus), presentan diferencias anatómicas y fisiológicas notables:
-
-
-|**Característica**|**Burro (_Equus africanus asinus_)**|**Caballo (_Equus ferus caballus_)**|
+|Característica|Burro (*Equus africanus asinus*)|Caballo (*Equus ferus caballus*)|
 |---|---|---|
-|**Orejas**|**Muy largas** y anchas, con bordes oscuros.|**Cortas** y apuntadas.|
-|**Crin y cola**|Crin **corta y erecta**; cola tipo «pincel» con pelo largo solo en la punta.|Crin **larga y caída**; cola poblada desde la base.|
-|**Cascos**|**Más estrechos, verticales y duros** (adaptados a roca).|Más anchos y redondeados (adaptados a llanuras).|
-|**Espejuelos (callosidades)**|Solo presentes en las **extremidades anteriores**.|Presentes en las **cuatro extremidades**.|
-|**Voz y gestación**|Rebuzno; gestación de **~12 meses**.|Relincho; gestación de **~11 meses**.|
-|**Reacción ante el peligro**|Se detiene y evalúa antes de moverse.|Tiende a la huida rápida en grupo.|
+|**Origen evolutivo**|Estepas áridas y zonas rocosas del noreste de África.|Praderas templadas abiertas de Eurasia.|
+|**Orejas y crin**|Orejas muy largas; crin corta, erecta y sin flequillo frontal.|Orejas cortas; crin larga y caída con flequillo sobre la frente.|
+|**Cola**|Con pelo corto en la base y mechón largo solo en la punta.|Cubierta de cerdas largas desde la misma base.|
+|**Cascos**|Pequeños, estrechos, verticales y muy duros.|Anchos, redondeados y más planos.|
+|**Reacción ante el peligro**|Tiende a detenerse, evaluar el riesgo y defenderse coceando o mordiendo.|Tiende a huir al galope de inmediato en manada.|
+|**Longevidad**|Muy longevo (entre 30 y 45 años en buenas condiciones).|Menor (entre 20 y 30 años).|
+
+*(Nota: El cruce entre un burro macho y una yegua produce un **mulo** o **mula**, mientras que el cruce entre un caballo semental y una burra da lugar a un **burdégano**. Ambos híbridos son prácticamente siempre estériles debido a la diferencia en el número de cromosomas: el burro posee 62 cromosomas y el caballo 64, generando híbridos con 63 cromosomas que impiden la meiosis normal).*
+
+#### Fisiología, Alimentación y Comportamiento
+
+Debido a su evolución en entornos semidesérticos pobres en recursos, el burro posee un sistema digestivo extraordinariamente eficiente capaz de aprovechar forrajes fibrosos, leñosos y de bajo valor nutritivo (paja, rastrojos, cardos, ramas de arbustos mediterráneos, hierba seca) que resultarían insuficientes o perjudiciales para un caballo. Su dieta se basa en fibra vegetal rica en celulosa, requiriendo muy poca cantidad de concentrados o cereales (el exceso de azúcares o proteínas provoca fácilmente sobrepeso, laminitis e hiperlipemia). Asimismo, tolera una deshidratación de hasta el 20-30 % de su peso corporal y es capaz de rehidratarse bebiendo grandes cantidades de agua en pocos minutos sin sufrir alteraciones osmóticas.
+
+Desde el punto de vista etológico, el burro es un animal social, territorial, curioso y dotado de una notable memoria espacial y capacidad de aprendizaje. Su fama popular de «terco» o «testarudo» responde en realidad a un instinto de autoconservación muy desarrollado: a diferencia del caballo, que fue seleccionado para obedecer órdenes rápidas incluso frente a situaciones de riesgo, el burro evalúa detenidamente el terreno y se niega a avanzar si percibe peligro real (como suelos inestables, barrancos o cargas excesivas), resultando en cambio sumamente dócil, afectuoso y colaborador cuando establece un vínculo de confianza.
+
+#### Historia, Razas Autóctonas Españolas y Conservación
+
+El burro fue domesticado hace unos 5.000-6.000 años en el valle del Nilo y el Cuerno de África (Egipto y Nubia), extendiéndose rápidamente por Oriente Próximo y toda la cuenca mediterránea (introducido en la península ibérica por fenicios y romanos), donde revolucionó el transporte terrestre y el comercio agrícola antes de la invención del motor de combustión.
+
+España llegó a contar a mediados del siglo XX con más de un millón de burros y seis razas autóctonas históricamente reconocidas, todas ellas catalogadas actualmente como **Razas Autóctonas en Peligro de Extinción** por el Ministerio de Agricultura debido a la mecanización del campo:
+
+- **Asno zamorano-leonés**. De gran talla (1,35-1,55 m), robusto y de pelaje negro o castaño muy oscuro con pelo largo y lanoso («rastrero») en cuerpo, orejas y extremidades; muy apreciado históricamente para la producción de grandes mulas.
+- **Asno catalán (*ase català*)**. De gran alzada (hasta 1,50-1,60 m), esbelto, elegante y de capa negra brillante con hocico, vientre y contorno ocular blancos; raza fundadora de muchas líneas americanas de burros de gran talla.
+- **Asno andaluz o cordobés**. De gran tamaño (1,45-1,55 m), porte noble y característico pelaje blanco tordo o ruano muy claro.
+- **Asno de las Encartaciones**. De talla pequeña (menos de 1,20 m), rústico y ágil, originario del País Vasco y Cantabria.
+- **Asno mallorquín (*ase mallorquí*)**. De alzada media-alta, capa negra o parda oscura con marcas blancas faciales y ventrales, propio de las Islas Baleares.
+- **Burro majorero**. De talla pequeña-media (1,00-1,25 m), extremidades muy finas y pelaje gris claro con raya de mulo y cruz de San Andrés muy marcadas; única raza equina autóctona de las Islas Canarias (Fuerteventura y Lanzarote).
+
+En la actualidad, tras haber estado al borde de la desaparición por el abandono rural, el burro vive una etapa de revalorización ecológica y social gracias a nuevos aprovechamientos sostenibles: se emplea eficazmente en **silvicultura preventiva y control de incendios forestales** (ramoneando matorral en cortafuegos y bosques mediterráneos donde no entra la maquinaria), en ganadería extensiva como **animal guardián** de rebaños de ovejas frente a perros asilvestrados o lobos (debido a su fuerte instinto territorial frente a cánidos), en **asinoterapia** (terapias asistidas con animales para personas con diversidad funcional), en ecoturismo rural y en la producción artesanal de cosméticos elaborados con leche de burra.

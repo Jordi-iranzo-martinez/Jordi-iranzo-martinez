@@ -34,11 +34,11 @@ Age of Mythology: Retold modernized the original pantheons ([[Greeks]], [[Egypti
 
 #### Heroes
 
-- **[[Greeks]]**: [[Jason]], [[Web/content/Notes/Just One Humankind/Heracles]], [[Odysseus]], [[Bellerophon]], [[Ajax]], [[Achilles]], [[Chiron]], [[Perseus]], [[Theseus]], [[Atalanta]], [[Hippolyta]], [[Polyphemus]], [[Orpheus]], [[Iolaus]], [[Icarus]], [[King Midas]], and [[The Argo]] (naval hero).
+- **[[Greeks]]**: [[Jason]], [[Web/content/Notes/Just One Humankind/Mythology/People/Heracles]], [[Odysseus]], [[Bellerophon]], [[Ajax]], [[Achilles]], [[Chiron]], [[Perseus]], [[Theseus]], [[Atalanta]], [[Hippolyta]], [[Polyphemus]], [[Orpheus]], [[Iolaus]], [[Icarus]], [[King Midas]], and [[The Argo]] (naval hero).
 
 - **[[Egyptians]]**: 
 
-- **[[Norse]]**: [[Hersir]], [[Godi]], [[King Folstag]]
+- **[[Norse]]**: [[Hersir]], [[Godi]], [[Folstag]]
 
 - **Atlantean** (Titans & Primordials): 
 

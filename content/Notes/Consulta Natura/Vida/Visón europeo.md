@@ -2,7 +2,6 @@
 tags:
   - Situación_crítica
 ---
-
 El visón europeo (*Mustela lutreola*) es un pequeño mamífero carnívoro semiacuático de la familia de los mustélidos que está catalogado En Peligro de Extinción y declarado oficialmente "En Situación Crítica" en España, considerado el mamífero más amenazado del continente europeo.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YesgB92kr1o?si=voqQrQQ2k6pez4lV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

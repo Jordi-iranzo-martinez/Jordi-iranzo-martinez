@@ -1,0 +1,51 @@
+
+El pino rojo (*Pinus sylvestris*), conocido más frecuentemente en España como **pino silvestre** o **pino albar**, es una conífera perennifolia de gran porte perteneciente a la familia de las pináceas, célebre por la característica coloración **rojo asalmonado o anaranjado vivo** de la corteza de su tronco superior y sus ramas altas (rasgo inconfundible que da origen a su nombre común).
+
+Constituye el pino con mayor área de distribución natural del planeta —extendiéndose desde las montañas de la península ibérica hasta Siberia oriental— y el árbol forestal más emblemático de los bosques subalpinos y montanos del interior y norte de España.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Pinus sylvestris* L. (en las montañas de España se han descrito diversas variedades o ecotipos geográficos adaptados a las condiciones mediterráneas de montaña, destacando la variedad ibérica *Pinus sylvestris* var. *iberica* Svoboda y el ecotipo endémico aislado de Sierra Nevada *Pinus sylvestris* var. *nevadensis* H. Christ).
+
+- **Familia**. Pinaceae (orden Pinales, la misma familia que el pino carrasco *Pinus halepensis*, el pino negral *Pinus pinaster*, el pino laricio *Pinus nigra*, el pino piñonero *Pinus pinea*, el pino negro *Pinus uncinata*, los abetos y los cedros).
+
+- **Otros nombres**. Pino silvestre, pino albar, pino de Valsaín, pino de Soria, pino serrano, *pi roig* (en catalán y valenciano), *piñeiro bravo* o *piñeiro silvestre* (en gallego) y *pinu gorria* (en euskera).
+
+#### Descripción Botánica y Morfología
+
+Es un árbol perennifolio de talla grande y porte majestuoso y esbelto, que alcanza habitualmente entre 20 y 35 metros de altura (pudiendo superar los 40 metros en ejemplares monumentales crecientes en bosques maduros y suelos profundos como los de Valsaín o el Sistema Ibérico), con un tronco recto y cilíndrico limpio de ramas en su parte inferior y una copa cónica o piramidal en los ejemplares jóvenes que se vuelve ancha, irregular, abierta y algo aparasolada con la edad.
+
+Su rasgo diagnóstico más llamativo e inconfundible en el campo es su **corteza bicolor**: en la parte baja del tronco viejo es gruesa, rugosa, de color pardo grisáceo oscuro y profundamente agrietada en placas escamosas, mientras que en el tercio superior del tronco y en todas las ramas gruesas y medianas es muy fina, lisa, papirácea y de un vibrante color **rojo anaranjado, asalmonado o cobrizo brillante**, desprendiéndose continuamente en finas láminas translúcidas.
+
+Las hojas son **acículas** perennes (persisten en el árbol entre 2 y 4 años), agrupadas en fascículos de **dos en dos** (de 3 a 7 centímetros de longitud por 1 a 2 milímetros de ancho), relativamente cortas, rígidas, punzantes, ligeramente retorcidas sobre sí mismas y de un característico color **verde azulado o glauco** (más claro en su cara interna por las filas de estomas). Las yemas invernales son ovoides, puntiagudas, de color pardo rojizo y generalmente no resinosas o apenas cubiertas de resina.
+
+La floración tiene lugar a finales de la primavera, entre mayo y junio. Es una especie **monoica** y polinizada por el viento (anemofilia): los conos masculinos son pequeños, ovoides y de color amarillo azufre brillante, agrupados en espigas densas en la base de los brotes nuevos del año que liberan enormes nubes de polen amarillo; los conos femeninos son diminutos, globosos y de color rojo violáceo o rosado, situados en el extremo de los brotes jóvenes.
+
+Las **piñas** (estróbilos femeninos maduros) tienen maduración bienal (tardan dos años en madurar, abriéndose en la primavera del tercer año): son pequeñas a medianas (de 3 a 7 centímetros de longitud por 2 a 3,5 centímetros de ancho), de forma cónico-ovoide algo asimétrica y apuntada, cortamente pedunculadas y reflejas (dirigidas hacia atrás sobre la rama), de color pardo grisáceo mate y con escamas provistas de un escudete romboidal poco prominente. Contienen pequeños piñones oscuros de 3 a 5 milímetros dotados de un ala membranosa tres o cuatro veces más larga que la semilla, dispersados eficazmente por el viento (anemocoria).
+
+#### Diferencias frente a Otros Pinos Autóctonos Ibéricos de Montaña
+
+En los sistemas montañosos de la península ibérica convive frecuentemente con el pino negro (*Pinus uncinata*), el pino laricio o salgareño (*Pinus nigra*) y el pino negral o resinero (*Pinus pinaster*), de los que se distingue fácilmente por su corteza roja superior y sus acículas cortas azuladas:
+
+|Característica|Pino rojo / silvestre (*Pinus sylvestris*)|Pino negro (*Pinus uncinata*)|Pino laricio / salgareño (*Pinus nigra*)|
+|---|---|---|---|
+|**Corteza superior y ramas**|Rojo anaranjado o asalmonado vivo, fina y papirácea.|Gris parduzca o negruzca oscura, rugosa hasta la copa.|Gris plateada o blanquecina ceniza muy clara.|
+|**Acículas (agujas)**|Cortas (3-7 cm), rígidas, retorcidas y verde azuladas (glaucas).|Cortas (4-8 cm), muy rígidas, densas y verde oscuro brillante.|Largas (8-15 cm), flexibles y de color verde oscuro intenso.|
+|**Piñas**|Pequeñas (3-7 cm), pardo grisáceas mate, escudetes poco salientes.|Pequeñas (4-7 cm), asimétricas, con escamas ganchudas curvas.|Medianas (5-8 cm), pardo amarillentas brillantes y simétricas.|
+|**Altitud y ecología**|Montano y subalpino (1.000-2.000 m); soporta frío extremo.|Subalpino estricto (1.600-2.400 m); Pirineos y puntos del Sistema Ibérico.|Supramediterráneo y montano seco (800-1.600 m); calizas.|
+
+#### Hábitat, Ecología y Distribución
+
+El pino rojo posee la distribución geográfica más extensa de todas las especies del género *Pinus* y una de las mayores de cualquier árbol del mundo: abarca desde Escocia y las montañas de España hasta los montes Urales, toda Siberia hasta el océano Pacífico, el Cáucaso y el norte de Asia central. En la península ibérica alcanza el límite suroccidental mundial de su área natural.
+
+En España forma extensos bosques naturales en todos los grandes sistemas montañosos del norte, centro y este peninsular: **Pirineos y Prepirineos** (Aragón, Cataluña y Navarra), **Cordillera Cantábrica** (especialmente en las vertientes leonesa y palentina, con masas relictas notables como el pinar de Lillo), **Sistema Central** (sierra de Guadarrama —pinares de Valsaín, Navafría, Cercedilla y Lozoya—, sierra de Gredos y sierra de Ayllón), todo el **Sistema Ibérico** (Soria, Burgos, La Rioja, Zaragoza, Teruel —sierra de Albarracín, Gúdar y Javalambre—, Guadalajara, Cuenca y las montañas más altas del interior de la **Comunitat Valenciana**, donde el *pi roig* alcanza su límite oriental mediterráneo en el macizo de **Penyagolosa**, **Els Ports**, la **Tinença de Benifassà**, el **Alt Maestrat** y el **Rincón de Ademuz**), además de mantener una población aislada y relíctica de extraordinario valor biogeográfico en las cordilleras Béticas (**Sierra Nevada** y **Sierra de Baza**, en Granada y Almería). Falta de forma natural en las Islas Baleares y las Islas Canarias.
+
+Habita en el piso montano y subalpino, generalmente entre los **1.000 y los 2.100 metros de altitud** (descendiendo hasta los 600-800 metros en laderas norte frescas de Pirineos y Navarra). Es una especie marcadamente **criófila y heliófila** (amante de la luz plena): resiste fríos invernales extremos (soportando temperaturas inferiores a -30 °C o -40 °C), nevadas abundantes y vientos helados, pero es sensible a la sequía estival intensa y a las altas temperaturas, razón por la cual en las montañas mediterráneas queda confinado a las cotas altas y umbrías. Es indiferente a la naturaleza química del suelo, prosperando tanto sobre sustratos silíceos (granitos, cuarcitas, pizarras y areniscas) como sobre suelos calizos y dolomíticos.
+
+Los bosques de pino rojo constituyen ecosistemas de altísimo valor ecológico que albergan una fauna forestal especializada, destacando aves como el piquituerto común (*Loxia curvirostra*), el carbonero garrapinos, el herrerillo capuchino, el reyezuelo sencillo y listado, el trepador azul, el pico picapinos, el pito negro (*Dryocopus martius*), el azor, el búho chico y el mochuelo boreal en Pirineos, así como mamíferos como la ardilla roja, el corzo, el ciervo, el jabalí, la marta y el oso pardo cantábrico y pirenaico, además de producir una riquísima variedad de setas micorrícicas muy apreciadas (níscalos *Lactarius deliciosus*, boletos *Boletus edulis* y *B. pinophilus*, rebozuelos y negrillas).
+
+#### Usos Forestales, Madera y Conservación
+
+La madera del pino rojo es una de las maderas de conífera más apreciadas y versátiles de toda Europa y España (comercializada internacionalmente bajo el nombre de «pino rojo del norte» o «pino de Valsaín»): presenta albura blanco amarillenta y duramen pardo rojizo claro, es semipesada, recta, elástica, muy resistente mecánicamente, fácil de trabajar y con buena durabilidad natural gracias a su contenido en resina. Tradicionalmente se empleó de forma masiva para mástiles de barcos (de gran importancia histórica en los astilleros reales), vigas estructurales, carpintería fina de puertas y ventanas, tarimas, ebanistería, postes y pasta de papel, siendo hoy objeto de ordenaciones forestales sostenibles certificadas en comarcas como Pinares de Soria-Burgos, Valsaín, Albarracín y Pirineos.
+
+En la Unión Europea y en España los pinares naturales relictuos de alta montaña mediterránea —concretamente los **Pinares (sud-)mediterráneos de pinos negros endémicos y pino silvestre ibérico** (como los de Sierra Nevada, Sierra de Baza, Penyagolosa y Cordillera Cantábrica)— están protegidos como **Hábitat Natural de Interés Comunitario Prioritario** por la Directiva Hábitats (código 9530). Su principal amenaza a medio y largo plazo es el **cambio climático**: al encontrarse en el límite meridional y térmico de su distribución mundial, el aumento de las temperaturas y las sequías estivales extremas provocan episodios de decaimiento forestal, mayor vulnerabilidad frente a plagas perforadoras (escolítidos) y defoliadoras (procesionaria del pino _Thaumetopoea pityocampa_, que asciende cada vez a mayor altitud), grandes incendios forestales de copa y el desplazamiento progresivo por especies más termófilas como la encina, el quejigo o el pino laricio.

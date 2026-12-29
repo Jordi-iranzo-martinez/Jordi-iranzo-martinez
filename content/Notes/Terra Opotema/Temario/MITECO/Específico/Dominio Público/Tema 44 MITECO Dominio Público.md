@@ -1,0 +1,60 @@
+
+#### Fauna Bentónica de Invertebrados como Elemento de Calidad Biológico y Sensibilidad a las Presiones
+
+De acuerdo con el **Anexo V de la Directiva 2000/60/CE (Directiva Marco del Agua)** y el **Real Decreto 817/2015, de 11 de septiembre**, por el que se establecen los criterios de seguimiento y evaluación del estado de las aguas superficiales y las normas de calidad ambiental, la fauna bentónica de invertebrados (macroinvertebrados bentónicos: organismos invertebrados visibles a simple vista, retenidos habitualmente en mallas de 250 a 500 micrómetros, que habitan asociados al lecho fluvial, lacustre, estuarino o marino, tales como insectos acuáticos en fase larvaria o adulta —efemerópteros, plecópteros, tricópteros, dípteros, coleópteros y odonatos—, crustáceos, moluscos, anélidos oligoquetos e hirudíneos y platelmintos) constituye uno de los elementos de calidad biológicos esenciales en todas las categorías de masas de agua superficial (ríos, lagos, aguas de transición y aguas costeras).
+
+- **Ventajas como bioindicadores**. Presentan elevada diversidad taxonómica, amplia distribución geográfica, ciclos de vida relativamente largos (de meses a varios años) que integran las condiciones ambientales acumuladas en el tiempo (a diferencia del muestreo fisicoquímico puntual), movilidad limitada que refleja las condiciones locales del tramo y respuestas diferenciadas, predecibles y cuantificables frente a perturbaciones físicas y químicas.
+
+- **Sensibilidad a las presiones**. Cada grupo taxonómico posee un rango específico de tolerancia ecológica frente a las presiones antropogénicas:
+
+	1. **Contaminación orgánica y caída del oxígeno disuelto**. Los órdenes **Ephemeroptera** (efémeras), **Plecoptera** (plecópteros) y **Trichoptera** (tricópteros) —conocidos conjuntamente como grupo **EPT**— presentan branquias externas o cutícula muy permeable con altas exigencias de oxígeno disuelto y aguas limpias, desapareciendo rápidamente ante vertidos orgánicos; por el contrario, organismos tolerantes con hemoglobina o respiración aérea como los quironómidos rojos (*Chironomus* spp.), oligoquetos tubifícidos (*Tubifex*), hirudíneos (sanguijuelas), dípteros psicódidos y determinados gasterópodos pulmonados (*Physella*) proliferan masivamente en ambientes hipóxicos y polisaprobios.
+
+	2. **Alteraciones hidromorfológicas y regulación de caudales**. La colmatación por sedimentos finos, encauzamientos, dragados y fluctuaciones bruscas de caudal (*hydropeaking*) destruyen los microhábitats intersticiales de grava y canto rodado, eliminando taxones reófilos y litófilos especializados.
+
+	3. **Acidificación y contaminación química o salinización**. Los plecópteros y determinados efemerópteros y crustáceos anfípodos (*Gammarus*, *Echinogammarus*) son extremadamente sensibles a la acidificación y a metales pesados o plaguicidas, mientras que la salinización por retornos de riego o vertidos salinos sustituye la fauna dulceacuícola sensible por taxones eurihalinos tolerantes.
+
+	4. **Enriquecimiento orgánico y perturbación de fondos en aguas de transición y costeras**. En estuarios y fondos marinos sedimentarios, los equinodermos, ciertos moluscos bivalvos y poliquetos sensibles desaparecen ante hipoxia o acumulación de materia orgánica, siendo sustituidos por poliquetos oportunistas como *Capitella capitata* o *Malacoceros fuliginosus*.
+
+#### Técnicas de Muestreo e Identificación y Normas Nacionales e Internacionales
+
+La obtención de resultados comparables y trazables exige aplicar técnicas estandarizadas de recolección y determinación taxonómica conforme a las normas internacionales **UNE-EN ISO** y protocolos técnicos del Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO):
+
+- **Técnicas de muestreo en campo**:
+
+	1. **En ríos vadeables (muestreo multihábitat proporcional)**. Se emplea una **red de mano tipo Surber o red tipo Kick-net** (mango largo con marco cuadrado de 25 x 25 cm o 30 x 30 cm y luz de malla estándar de **500 micrómetros**). Se aplica la técnica de pataleo o removido manual del sustrato (*kick sampling*) durante un tiempo o superficie estandarizada, repartiendo veinte unidades de muestreo (habitualmente 20 patadas o barridos de 0,5 m) proporcionalmente a la cobertura real de los distintos **microhábitats** presentes en el tramo fluvial de 50-100 metros (rápidos con bloques y cantos, gravas, arenas, limos, macrófitos sumergidos, vegetación de orilla y hojarasca acumulada).
+
+	2. **En grandes ríos profundos no vadeables y lagos o embalses**. Se utilizan **dragas tomamuestras de fondo** (draga **Ekman**, **Van Veen** o **Ponar**) accionadas desde embarcación para recolectar sedimentos blandos en zonas profundas, complementadas con redes de arrastre litoral o sustratos artificiales colonizables.
+
+	3. **En aguas de transición y aguas costeras (fondos blandos submareales e intermareales)**. Se emplean dragas cuantitativas tipo **Van Veen** (superficie estándar de 0,1 m²) o testigos cilíndricos (*corers*) en zonas intermareales, tamizando el sedimento *in situ* a través de tamices de **1 mm** (o 0,5 mm en estuarios) con agua de mar filtrada.
+
+- **Técnicas de identificación en laboratorio**. Tras fijar la muestra en campo (habitualmente en etanol al 70-96 % o formol tamponado al 4 % en muestras marinas, debidamente etiquetada y bajo cadena de custodia), en el laboratorio se procede al lavado, tamizado y **triado o separación** de los organismos bajo lupa binocular (estereomicroscopio) sobre bandejas blancas cuadriculadas (aplicando submuestreo estandarizado únicamente cuando la abundancia sea masiva), conservándolos en etanol al 70 %. La **identificación taxonómica** se realiza mediante microscopía estereoscópica y óptica utilizando claves dicotómicas especializadas de la fauna ibérica y europea hasta el **nivel de familia** (suficiente para los índices fluviales oficiales IBMWP y METI en España) o hasta **nivel de género o especie** (exigido para los índices marinos AMBI/M-AMBI y para estudios específicos de biodiversidad o especies protegidas/invasoras).
+
+- **Normas nacionales e internacionales aplicables**:
+
+	1. **UNE-EN ISO 10870:2012**. Directrices para la selección de métodos y dispositivos de muestreo de macroinvertebrados bentónicos en aguas dulces.
+
+	2. **UNE-EN 16150:2012**. Calidad del agua: guía para el muestreo multihábitat proporcional de macroinvertebrados bentónicos en ríos vadeables.
+
+	3. **UNE-EN ISO 16665:2014**. Directrices para el muestreo cuantitativo y procesamiento de muestras de macrofauna de fondos blandos marinos.
+
+	4. **UNE-EN 15196:2006** y **UNE-EN 14996:2006** (guías de aseguramiento de calidad en muestreos biológicos y taxonomía), junto con el **Real Decreto 817/2015** y los protocolos oficiales aprobados por la Dirección General del Agua del MITECO.
+
+#### Protocolos de Muestreo, Laboratorio y Cálculo de Índices Oficiales en España
+
+La Dirección General del Agua del MITECO estableció protocolos técnicos armonizados de obligado cumplimiento para las redes de control de los Organismos de Cuenca y Comunidades Autónomas (Protocolo de muestreo y laboratorio de fauna bentónica de invertebrados en ríos vadeables, Código ML-R-FI-2013 y actualizaciones posteriores conforme a la Decisión (UE) 2024/721):
+
+- **Protocolo oficial de campo y laboratorio en ríos vadeables (MITECO)**:
+
+	1. **Época de muestreo**. Se realiza preferentemente en **primavera o inicio de verano** (tras el período de aguas altas invernales y antes del estiaje extremo, garantizando la presencia de estadios larvarios desarrollados identificables), evitando muestrear inmediatamente después de crecidas extraordinarias (esperando al menos 2-4 semanas para permitir la recolonización).
+	
+	2. **Ejecución en campo y ficha de muestreo**. Caracterización previa del tramo de 100 m estimando visualmente el porcentaje de cada microhábitat (mínimo 5 % de cobertura para ser muestreado), ejecución de las **20 unidades de muestreo** repartidas proporcionalmente con red de 500 $\mu\text{m}$ avanzando siempre **aguas arriba** para no enturbiar ni alterar las zonas aún no muestreadas, cribado y limpieza preliminar de piedras y ramas grandes, fijación en bote estanco con etanol y cumplimentación de la ficha de campo (coordenadas, parámetros *in situ*, presiones locales y porcentaje de hábitats).
+	
+	3. **Procesamiento en laboratorio**. Lavado sobre tamiz de 500 $\mu\text{m}$, triado completo de la muestra (o submuestreo regulado cuando supere ampliamente los 300-500 individuos, revisando siempre el resto de la bandeja para detectar familias raras de un solo ejemplar que puntúan en índices de presencia/ausencia), recuento de individuos por familia e identificación taxonómica sometida a control de calidad interno y externo.
+
+- **Cálculo de los índices oficiales de evaluación en España** (Anexo II del Real Decreto 817/2015):
+
+	1. **Índice** IBMWP **(_Iberian Biological Monitoring Working Party_)**. Es el índice biótico de referencia histórica en los ríos españoles (adaptación ibérica del índice británico BMWP por Alba-Tercedor y Sánchez-Ortega). Es un índice cualitativo basado exclusivamente en la **presencia o ausencia de familias** de macroinvertebrados (no depende de la abundancia relativa), asignando a cada familia presente en la muestra una **puntuación de tolerancia comprendida entre 1 y 10** (10 puntos para las familias más sensibles a la contaminación, como _Perlidae_, _Chloroperlidae_, _Heptageniidae_, _Leptophlebiidae_, _Philopotamidae_ o _Blephariceridae_; puntuaciones intermedias de 4 a 7 para familias moderadamente tolerantes como _Baetidae_, _Gammaridae_ o _Hydropsychidae_; y 1 a 3 puntos para las familias más tolerantes como _Chironomidae_, _Tubificidae_, _Culicidae_ o _Physidae_). La puntuación total del IBMWP se obtiene sumando los valores individuales de todas las familias identificadas en el punto de muestreo, dividiéndose posteriormente entre el valor de referencia de su ecotipo fluvial para obtener la Ratio de Calidad Ecológica (**EQR-IBMWP**).
+
+	2. Índice Multimétrico METI **(_Macroinvertebrate Ecological Transboundary Index_ / Índice Multimétrico Español)**. Adoptado oficialmente en España para cumplir los requisitos de la Directiva Marco del Agua (que exige integrar métricas de composición, abundancia, diversidad y sensibilidad, y no solo presencia/ausencia) e intercalibrado en las Decisiones europeas (Decisión (UE) 2018/229 y Decisión (UE) 2024/721). Combina mediante media ponderada normalizada a EQR cuatro métricas complementarias adaptadas a cada grupo de ecotipos fluviales: la **puntuación IBMWP** (sensibilidad a la contaminación), el **número total de familias o riqueza taxonómica** (diversidad), el **índice IASPT** (_Iberian Average Score Per Taxon_, cociente entre la puntuación IBMWP y el número de familias puntuables, independiente del esfuerzo de muestreo) y una métrica de **composición y abundancia relativa de grupos sensibles** (como el porcentaje o número de familias de **EPT** o de coleópteros/plecópteros/tricópteros —**% EPTCD**— o el índice de diversidad de Shannon-Wiener según el ecotipo mediterráneo o atlántico), proporcionando el valor oficial de **EQR-METI** que clasifica el estado ecológico del elemento biológico en Muy Bueno, Bueno, Moderado, Deficiente o Malo.
+
+	3. **Índices oficiales en aguas de transición y aguas costeras (AMBI y M-AMBI)**. En los fondos blandos de estuarios y costas españolas se utiliza el índice **AMBI** (_AZTI's Marine Biotic Index_, desarrollado por Borja et al.), que clasifica las especies bentónicas en cinco grupos ecológicos según su sensibilidad al enriquecimiento orgánico (desde el Grupo I de especies muy sensibles hasta el Grupo V de especies oportunistas de primer orden) ponderando sus abundancias relativas, y el índice multimétrico **M-AMBI** (_Multivariate AMBI_), que integra mediante análisis factorial el índice AMBI, la riqueza específica ($S$) y la diversidad de Shannon-Wiener ($H'$) comparándolos con las condiciones de referencia de cada tipología costera o de transición para obtener el EQR oficial.

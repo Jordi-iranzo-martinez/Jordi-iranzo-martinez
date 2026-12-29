@@ -1,43 +1,56 @@
 
-El delfín de dientes rugosos o esteno (Steno bredanensis) es un cetáceo odontoceto pelágico de la familia Delphinidae, inconfundible por su perfil cefálico cónico desprovisto de surco entre el melón y el hocico (similar al de un reptil), que habita aguas profundas tropicales y subtropicales y mantiene una presencia regular en el archipiélago canario
+El delfín de dientes rugosos (*Steno bredanensis*) es un cetáceo odontoceto (con dientes) oceánico perteneciente a la familia de los delfínidos, fácilmente reconocible por su perfil cefálico cónico y continuo —desprovisto del surco que separa el melón del hocico en casi todos los demás delfines— y por la peculiar textura estriada de sus dientes. Aunque habita principalmente aguas tropicales, subtropicales y templado-cálidas de todo el planeta, en España cuenta con presencia regular en aguas profundas de las **Islas Canarias** y registros puntuales en el Atlántico sur y el mar Mediterráneo.
 
-Taxonomía y etimología
+#### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. Steno bredanensis, descrita originalmente por Georges Cuvier en 1823 y publicada formalmente por René Primevère Lesson en 1828 bajo el nombre de Delphinus bredanensis. Es el único representante vivo del género Steno (especie monotípica).
+- **Nombre científico**. *Steno bredanensis* (G. Cuvier in Lesson, 1828) (única especie viviente del género monotípico *Steno*; el nombre del género procede del griego *stenós*, «estrecho», en alusión a su hocico alargado y estrecho, y el epíteto específico honra al naturalista neerlandés Jacob van Breda).
+- **Familia**. Delphinidae (orden Artiodactyla, infraorden Cetacea, familia que agrupa a los delfines oceánicos, calderones y orcas).
+- **Otros nombres**. Delfín esteno, delfín de pico estrecho, *dofí de dents rugoses* (en catalán y valenciano), *golfiño de dentes rugosos* (en gallego) y *izurde hortz-zimurra* (en euskera).
 
-- **Clasificación**. Orden Artiodactyla (infraorden Cetacea), parvorden Odontoceti, familia Delphinidae.
-- **Etimología**. El nombre genérico Steno procede del griego antiguo stenós («estrecho»), en alusión a su hocico fino y alargado; el epíteto específico bredanensis honra al naturalista y artista neerlandés Jacob van Breda, cuyos dibujos permitieron a Cuvier describir la especie. Su nombre común alude a las finas estrías o arrugas verticales que recorren el esmalte de sus dientes.
-- **Nombres vernáculos**. Delfín de dientes rugosos o esteno (castellano), dofí de dents rugoses o estè (catalán y valenciano), golfiño de dentes rugosos (gallego), izurde hortz-zimurra (euskera), Rough-toothed Dolphin (inglés) y Sténo (francés).
+#### Descripción Física e Identificación
 
-Descripción e identificación
+Es un delfín de tamaño mediano a grande y constitución esbelta pero musculosa, con una longitud corporal adulta de entre 2,10 y 2,65 metros (excepcionalmente hasta 2,80 metros) y un peso comprendido entre 100 y 155 kilogramos, siendo los machos adultos ligeramente más grandes y robustos que las hembras.
 
-- **Dimensiones y dimorfismo sexual**. Es un delfín de tamaño mediano-grande y complexión robusta y hidrodinámica. Los adultos miden entre 2,1 y 2,65 metros de longitud total (excepcionalmente hasta 2,8 m) y pesan entre 100 y 155 kilogramos, siendo los machos ligeramente mayores y más pesados que las hembras.
-- **Perfil cefálico «reptiliano» (rasgo diagnóstico)**. Su característica más inconfundible en el mar es la forma de su cabeza: a diferencia de casi todos los demás delfines, carece de un surco o pliegue marcado entre la frente (melón) y el rostro, presentando un perfil cónico, alargado y continuo desde el espiráculo hasta la punta del hocico que le confiere un aspecto peculiar, casi reptiliano.
-- **Aletas y dentición**. Posee una aleta dorsal alta, prominente y falcada situada en el centro del dorso, y unas aletas pectorales notablemente grandes, anchas y largas en proporción al cuerpo (implantadas bastante atrás). Sus mandíbulas albergan entre 20 y 27 pares de dientes cónicos relativamente grandes cuya corona presenta finas crestas o rugosidades longitudinales verticales (apreciables al tacto o de cerca, y más marcadas en ejemplares adultos).
-- **Coloración**. El dorso y la parte superior de los flancos lucen una capa estrecha y bien delimitada de color gris oscuro o gris azulado pizarra que se ensancha ligeramente por debajo de la aleta dorsal, mientras que los flancos inferiores son de color gris claro plateado. El vientre, la garganta, los labios y la punta del hocico son de color blanco puro o rosado, con frecuencia salpicados de manchas claras irregulares, motas rosadas o cicatrices redondeadas (provocadas por tiburones cigarro como Isistius brasiliensis) que se acumulan con la edad.
-- **Diferencias con especies similares**. En el mar puede confundirse a distancia con el delfín mular (Tursiops truncatus), pero se distingue por su perfil cefálico cónico continuo sin melón abombado, sus labios y mandíbula inferior blancos, sus aletas pectorales mucho más grandes y sus hábitos estrictamente oceánicos. Frente al delfín listado (Stenella coeruleoalba) y al delfín común (Delphinus delphis), es mayor, más robusto, tiene el pico fusionado con la frente y carece de bandas o parches laterales contrastados.
+Su anatomía presenta rasgos morfológicos inconfundibles que lo distinguen de cualquier otro delfínido:
 
-Hábitat y distribución
+- **Cabeza cónica sin surco rostral**. Es su rasgo diagnóstico más llamativo en el mar: carece del pliegue o depresión transversal que separa habitualmente el melón (frente) del pico en delfines como el mular o el común. En su lugar, la frente desciende en una pendiente recta y continua hacia un hocico largo, estrecho y puntiagudo, otorgándole un perfil hidrodinámico que recuerda superficialmente al de un reptil o un pequeño zifio.
+- **Dientes con esmalte estriado**. Posee entre 20 y 27 pares de dientes en cada mandíbula, cuya corona presenta numerosas crestas o arrugas verticales finas en el esmalte (de ahí su nombre común), adaptación que mejora la sujeción de presas grandes, duras o muy resbaladizas.
+- **Coloración y manchas**. El dorso y la parte superior de la cabeza lucen una capa estrecha bien definida de color **gris oscuro o gris pizarra azulado**, que contrasta con los flancos más claros de tono gris plateado o gris parduzco. El vientre, la garganta y la mandíbula inferior son de color blanco puro o rosado, salpicados con frecuencia en los adultos por numerosas manchas irregulares blancas, rosadas o grisáceas y cicatrices lineales provocadas por parásitos, tiburones cigarro (*Isistius*) o interacciones sociales.
+- **Aletas**. Posee una aleta dorsal alta, prominente y claramente falcada situada en el centro del dorso, y unas aletas pectorales excepcionalmente largas, anchas y situadas en posición baja en el cuerpo (representan hasta el 17-19 % de la longitud total), lo que le confiere una gran maniobrabilidad a alta velocidad.
 
-- **Hábitat**. Es una especie esencialmente pelágica y oceánica que habita aguas profundas templado-cálidas, subtropicales y tropicales más allá de la plataforma continental (generalmente por encima de los 500-1.000 metros de profundidad), aunque en islas oceánicas donde el talud cae abruptamente cerca de la costa se aproxima con frecuencia a pocas millas del litoral.
-- **Distribución mundial y presencia en España**. Tiene una distribución pantropical en los océanos Atlántico, Pacífico e Índico (entre los 40° N y los 35° S). En aguas españolas está presente de forma regular durante todo el año en el archipiélago canario —siendo una especie habitual en las aguas profundas del suroeste de Tenerife, La Gomera, La Palma, El Hierro y Gran Canaria—, mientras que en el mar Mediterráneo (donde durante mucho tiempo se consideró meramente accidental) los estudios recientes indican la existencia de un pequeño núcleo residente o visitante regular en el Mediterráneo oriental, siendo rarísimo en aguas mediterráneas o atlánticas peninsulares.
+#### Diferencias frente a Otros Delfines Oceánicos Afines
 
-Comportamiento, inteligencia y alimentación
+En aguas de las Islas Canarias o el Atlántico español puede confundirse a distancia con el delfín mular (*Tursiops truncatus*) o el delfín listado (*Stenella coeruleoalba*), pero su perfil cefálico y patrón dorsal permiten diferenciarlo:
 
-- **Conducta social y natación sincronizada**. Es un delfín sociable que suele desplazarse en manadas cohesionadas de entre 10 y 30 individuos (pudiendo agruparse en escuelas de más de 100 ejemplares en alta mar). Se distingue por su peculiar estilo de natación: con frecuencia nadan en filas muy apretadas y perfectamente sincronizadas («navegación en formación»), rompiendo la superficie del agua con la cabeza y el dorso en un ángulo bajo. En ocasiones se acerca a surfear las olas de proa de las embarcaciones y forma grupos mixtos junto a calderones tropicales (Globicephala macrorhynchus), delfines mulares o delfines moteados.
-- **Capacidades cognitivas**. Los estudios científicos en comportamiento de cetáceos destacan al esteno como uno de los delfínidos con mayor capacidad de aprendizaje, imitación, cooperación social y resolución de problemas complejos, llegando a transmitir técnicas de caza entre individuos del grupo.
-- **Vocalizaciones**. Emite clics de ecolocalización de banda ancha de alta frecuencia y silbidos cortos de frecuencia modulada (generalmente más breves y de menor rango frecuencial que los de otros delfínidos), empleando la ecolocalización activa mientras busca alimento cerca de la superficie.
-- **Dieta**. Es un depredador pelágico oportunista que captura presas en aguas superficiales y mesopelágicas (hasta unos 200-400 metros de profundidad): peces epipelágicos y oceánicos (peces voladores, agujas, llampugas o dorados, caballas, jureles, atunes jóvenes, peces linterna) y cefalópodos (calamares y potas). A menudo utiliza la superficie del mar como barrera para acorralar y desgarrar peces grandes en cooperación con otros miembros de la manada.
+|Característica|Delfín de dientes rugosos (*Steno bredanensis*)|Delfín mular (*Tursiops truncatus*)|Delfín listado (*Stenella coeruleoalba*)|
+|---|---|---|---|
+|**Perfil de la cabeza**|Cónico y continuo, sin surco ni escalón entre frente y pico.|Frente redondeada bien separada del pico corto y grueso por un surco.|Melón definido separado de un pico largo y fino.|
+|**Capa dorsal**|Estrecha, oscura y bien delimitada en lo alto del dorso.|Gris uniforme difuminado progresivamente hacia los flancos.|Capa oscura con llamarada clara hacia la aleta dorsal y líneas negras laterales.|
+|**Aletas pectorales**|Muy largas y anchas.|De tamaño moderado y falcadas.|Pequeñas y estrechas.|
+|**Hábitat preferente**|Estrictamente oceánico en aguas profundas (> 500-1.000 m).|Tanto costero de plataforma como oceánico.|Oceánico y pelágico en aguas profundas.|
 
-Reproducción
+#### Hábitat y Distribución
 
-- **Ciclo vital y madurez**. Debido a sus costumbres pelágicas, los datos sobre su biología reproductiva proceden principalmente de varamientos. Las hembras alcanzan la madurez sexual hacia los 9-10 años de edad (cuando miden alrededor de 2,1-2,2 metros) y los machos entre los 10 y 14 años (en torno a 2,25 metros).
-- **Gestación y cría**. Tras una gestación estimada de unos 11 a 12 meses, la hembra pare una única cría de aproximadamente 95 a 105 cm de longitud, que permanece estrechamente vinculada a la madre durante los primeros años de vida. Su longevidad estimada supera los 32 a 36 años.
+El delfín de dientes rugosos posee una distribución circumglobal en aguas tropicales, subtropicales y templado-cálidas de los océanos Atlántico, Pacífico e Índico (generalmente entre los 40° de latitud norte y los 35° de latitud sur).
 
-Estado de conservación y amenazas
+En España su área de presencia regular se concentra en las aguas profundas del archipiélago de las **Islas Canarias** (especialmente alrededor de Tenerife, La Gomera, El Hierro, La Palma y Gran Canaria, donde se observa durante todo el año), además de registrarse de forma ocasional o divagante en el golfo de Cádiz, el estrecho de Gibraltar, el mar de Alborán y puntos puntuales del mar Mediterráneo occidental (donde no existe una población residente establecida, aunque se han documentado incursiones y avistamientos históricos).
 
-- **Estatus legal**. Catalogado como Preocupación Menor (LC) a escala global en la Lista Roja de la UICN dada su amplia distribución pantropical, aunque se carece de estimaciones poblacionales precisas en gran parte de su área oceánica. En España está protegido e incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) y en el Catálogo Canario de Especies Protegidas (como especie de interés para los ecosistemas canarios).
-- **Principales amenazas**.
-    - **Capturas accidentales (bycatch)**. El enmalle en redes de enmalle a la deriva, redes de cerco atuneras y palangres pelágicos en aguas oceánicas.
-    - **Contaminación acústica submarina**. El ruido intenso generado por prospecciones sísmicas, sónares militares y tráfico marítimo de alta velocidad, que interfiere en su sistema de ecolocalización y puede inducir varamientos masivos.
-    - **Contaminación química, plásticos y molestias turísticas**. La bioacumulación de compuestos organoclorados (PCB) y metales pesados en su capa de grasa, la ingestión de plásticos flotantes y el acoso puntual por embarcaciones de avistamiento de cetáceos en Canarias que no respetan las distancias legales.
+Es una especie eminentemente **oceánica y pelágica** que selecciona aguas profundas por fuera de la plataforma continental (habitualmente superiores a los 500-1.500 metros de profundidad) con temperaturas superficiales cálidas (por encima de los 20-25 °C).
+
+#### Comportamiento Social, Alimentación y Reproducción
+
+Es un cetáceo activo, ágil y sociable que suele desplazarse en grupos cohesionados de entre 10 y 30 individuos (pudiendo formar agregaciones temporales mayores en zonas de abundante alimento o asociarse con otros cetáceos como calderones tropicales, delfines mulares o atunes). Cuando navega a gran velocidad suele nadar justo por debajo de la superficie dejando asomar la cabeza y la aleta dorsal de forma característica («surfeando» las olas), aunque también aprovecha ocasionalmente la proa de las embarcaciones.
+
+Su dieta es oportunista y variada dentro del ecosistema pelágico y mesopelágico: se alimenta de peces oceánicos y de profundidad (peces voladores, agujas, caballas, jureles, dorados o lampugas jóvenes, peces linterna y merluzas) y cefalópodos (calamares y pulpos pelágicos). Gracias a sus potentes mandíbulas y dientes estriados es capaz de capturar y desgarrar presas relativamente grandes en comparación con su tamaño corporal, habiéndose documentado también episodios de alimentación cooperativa en grupo.
+
+Alcanza la madurez sexual entre los 9 y los 14 años de edad (con unos 2,10-2,25 metros de longitud). La gestación dura aproximadamente entre 11 y 12 meses, dando lugar a una única cría de alrededor de 1 metro de longitud al nacer que permanece estrechamente vinculada a su madre durante varios años. En libertad su esperanza de vida se estima entre 30 y 35 años.
+
+#### Amenazas y Conservación
+
+En España el delfín de dientes rugosos está incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) —con especial seguimiento en la demarcación marina canaria— y figura catalogado como «Preocupación Menor» a nivel global en la Lista Roja de la UICN.
+
+Sus principales amenazas de origen humano en los océanos tropicales y templados son:
+
+- **Captura accidental en artes de pesca (bycatch)**. Queda atrapado con frecuencia en redes de cerco pelágico (especialmente en pesquerías tropicales de túnidos), redes de deriva y palangres oceánicos.
+- **Contaminación acústica submarina y química**. El ruido intenso de sónares militares, prospecciones sísmicas y tráfico marítimo interfiere en su sistema de ecolocalización, mientras que la bioacumulación de metales pesados y compuestos organoclorados en su tejido adiposo afecta su salud inmunitaria y reproductora.
+- **Ingestión de residuos plásticos**. Al alimentarse en aguas abiertas cerca de frentes oceánicos donde se concentran basuras flotantes, sufre obstrucciones digestivas por ingestión accidental de plásticos.

@@ -1,7 +1,7 @@
 
 El jamón ibérico de bellota es el producto estrella y la máxima joya de la gastronomía española. Se trata de un jamón curado obtenido de las extremidades posteriores de cerdos de raza ibérica que han sido criados en libertad en la dehesa y alimentados exclusivamente con bellotas, hierbas y recursos naturales durante la última etapa de su engorde (la montanera).
 
-*[[España]], [[Web/content/Notes/Consulta Natura/Peliculas/Dehesa]], [[Pig]]*
+*[[España]], [[Web/content/Notes/Consulta Natura/Películas/Dehesa]], [[Pig]]*
 
 En España, la legislación exige identificar cada pieza con un precinto de color inviolable según su pureza racial y alimentación. Solo dos etiquetas corresponden al jamón de bellota:
 

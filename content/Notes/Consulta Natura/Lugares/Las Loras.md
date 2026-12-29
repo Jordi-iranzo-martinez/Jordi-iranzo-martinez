@@ -23,7 +23,7 @@ Las Loras constituyen una frontera geológica natural donde los sedimentos marin
 
 La posición geográfica de Las Loras en la frontera entre la región biogeográfica eurosiberiana (atlántica) y la mediterránea genera una extraordinaria riqueza biológica y arqueológica:
 
-- **Mosaico vegetal de transición**. En las laderas húmedas y umbrías de los cañones prosperan hayedos, robledales de [[melojo]] (*Quercus pyrenaica*) y bosques mixtos de ribera ([[aliso]], [[fresno]] y [[Sauce]]); en las solanas crecen encinares ([[encina]]), quejigares ([[quejigo]]) y [[Sabina albar]] (*Juniperus thurifera*), mientras que en las parameras altas y ventosas dominan brezales ([[brezo]], tomillares ([[tomillo]]) y pastizales calcícolas ricos en orquídeas silvestres.
+- **Mosaico vegetal de transición**. En las laderas húmedas y umbrías de los cañones prosperan hayedos, robledales de [[melojo]] (*Quercus pyrenaica*) y bosques mixtos de ribera ([[aliso]], [[fresno]] y [[Sauce]]); en las solanas crecen encinares ([[encina]]), quejigares ([[quejigo]]) y [[Sabina albar]] (*Juniperus thurifera*), mientras que en las parameras altas y ventosas dominan brezales ([[Brezales]], tomillares ([[tomillo]]) y pastizales calcícolas ricos en orquídeas silvestres.
 
 - **Fauna rupícola y fluvial**. Los farallones de las loras y los cañones del Ebro y Rudrón albergan importantes colonias de [[buitre leonado]], [[alimoche]], [[águila real]], [[águila perdicera]], [[halcón peregrino]] y [[Búho real]]. En los cursos fluviales cristalinos habitan la [[nutria]], el [[Desmán ibérico]] y el [[Mirlo acuático]], además de poblaciones de [[lobo ibérico]] y [[gato montés]] en las zonas forestales y de matorral.
 

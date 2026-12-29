@@ -1,47 +1,60 @@
 
-El alcaraván común (Burhinus oedicnemus) es un ave esteparia de hábitos crepusculares y nocturnos perteneciente a la familia Burhinidae, fácilmente reconocible por su plumaje críptico pardo estriado, sus grandes ojos de iris amarillo brillante y sus largas patas amarillas de articulaciones engrosadas. 
+El alcaraván común (*Burhinus oedicnemus*) es un ave esteparia de hábitos crepusculares y nocturnos, perteneciente al orden de los charadriformes, aunque a diferencia de la mayoría de sus parientes limícolas está completamente adaptado a ambientes secos, áridos y abiertos lejos del agua. Destaca por su extraordinario plumaje críptico de tonos terrosos, su cabeza grande y redondeada con enormes ojos de color amarillo brillante y su inquietante canto aflautado que resuena en las noches primaverales de las llanuras mediterráneas.
 
-En España mantiene una de las poblaciones reproductoras más importantes de Europa occidental, desempeñando un papel ecológico clave como indicador de la salud de los agrosistemas extensivos, pastizales áridos y estepas naturales.
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Burhinus oedicnemus* (Linnaeus, 1758). En España habitan dos subespecies: la subespecie nominal (*Burhinus oedicnemus oedicnemus*) en la península ibérica y Baleares, y la subespecie endémica macaronésica (*Burhinus oedicnemus insularum*) en las Islas Canarias orientales (Fuerteventura, Lanzarote y La Graciosa), además de *B. o. distinctus* en Canarias centrales y occidentales.
+- **Familia**. Burhinidae (orden Charadriiformes, emparentada evolutivamente con los ostreros, cigüeñuelas y avocetas).
+- **Otros nombres**. Alcaraván común, chorlito de tierra, *torlit* (en Cataluña, Comunitat Valenciana y Baleares), *alcaraván* (en Galicia), *atxalaparra* (en el País Vasco) y *alcaraván* o *perenquén* (en algunas zonas de Canarias).
+
+#### Descripción Física e Identificación
+
+Es un ave de tamaño mediano y porte esbelto y terrestre, con una longitud de entre 40 y 44 centímetros, una envergadura alar de 76 a 88 centímetros y un peso que oscila entre los 350 y los 550 gramos. Presenta una constitución muy característica: cabeza grande y redondeada sin cresta, cuello corto, cuerpo alargado y horizontal, y patas largas, delgadas y de color amarillo verdoso con la articulación tibiotarsiana (talón) notablemente engrosada (rasgo que da origen a su epíteto científico *oedicnemus*, «pierna hinchada»).
+
+Su rasgo facial más llamativo son sus enormes ojos redondos de iris amarillo limón brillante, rodeados de una ceja y una bigotera blancas delimitadas por líneas oscuras, una clara adaptación a su actividad crepuscular y nocturna. El pico es corto, recto, robusto y puntiagudo, de color amarillo intenso en la mitad basal y negro en la punta.
+
+El plumaje es extremadamente críptico en ambos sexos (no existe dimorfismo sexual apreciable): toda la parte dorsal (cabeza, cuello, manto y alas plegadas) es de color pardo arenoso o gris terroso densamente listado de pardo oscuro y negro, mientras que el pecho y los flancos son blanco cremoso con finas estrías verticales oscuras y el vientre es blanco limpio. Sobre el ala plegada destaca una franja longitudinal clara bordeada arriba y abajo por dos líneas oscuras.
+
+En vuelo muestra un diseño alar muy contrastado y diagnóstico: las alas son largas, anchas y algo apuntadas, de color pardo arenoso por encima con plumas de vuelo (rémiges) negras atravesadas por dos llamativas manchas o paneles blancos en la punta y en la base de las primarias.
+
+#### Hábitat, Distribución y Migración
+
+El alcaraván común se distribuye por el sur y oeste de Europa, el norte de África, los archipiélagos macaronésicos y Asia occidental y central hasta Oriente Próximo y el Cáucaso.
+
+En España está ampliamente repartido por casi toda la península ibérica —siendo especialmente abundante en las estepas cerealistas, dehesas abiertas, parameras y llanuras secas de Extremadura, Castilla-La Mancha, Andalucía, Aragón, Castilla y León, Región de Murcia y la Comunitat Valenciana—, así como en las Islas Baleares (Mallorca, Menorca, Ibiza y Formentera) y las Islas Canarias. Únicamente escasea o falta en la cornisa cantábrica húmeda, Galicia y las áreas montañosas abruptas o densamente forestadas.
+
+Habita desde el nivel del mar hasta los 1.200 metros de altitud. Selecciona terrenos llanos o suavemente ondulados, secos, soleados y con vegetación baja o escasa donde pueda caminar y correr con rapidez manteniendo una amplia visibilidad: estepas naturales, tomillares, espartales, barbechos, eriales, cultivos extensivos de secano (cereal, olivares y almendrales aclarados), pastizales pedregosos, ramblas secas, dunas costeras y saladares secos.
+
+En cuanto a sus movimientos, las poblaciones españolas son mayoritariamente sedentarias o realizan desplazamientos dispersivos cortos tras la época de cría, agrupándose en otoño e invierno en bandos laxos (que pueden superar varias decenas de individuos) en zonas favorables como barbechos, rastrojos y bordes de humedales secos, donde además reciben ejemplares invernantes procedentes de Europa central y Francia.
+
+#### Comportamiento y Alimentación
+
+Es un ave eminentemente crepuscular y nocturna, además de extremadamente esquiva y cautelosa. Durante las horas centrales del día permanece inmóvil y agazapada en el suelo o a la sombra de un pequeño matorral o piedra, confiando plenamente en su camuflaje para pasar desapercibida. Ante la aproximación de un peligro, primero corre agachada con pasos rápidos y sigilosos con el cuello estirado hacia adelante antes de emprender un vuelo bajo, rápido y directo con aleteos poco profundos.
+
+Al caer la tarde y durante toda la noche cobra gran actividad, emitiendo su característico repertorio vocal: un reclamo fuerte, aflautado, penetrante y melancólico (*kur-lí, kur-lí*) que recuerda al del zarapito y que sirve para mantener el contacto entre individuos y delimitar territorios.
+
+Su dieta es principalmente insectívora y carnívora, capturando presas terrestres en el suelo mediante rápidas carreras y picotazos precisos. Se alimenta de grandes insectos (escarabajos tenebriónidos y carábidos, saltamontes, grillos, grillotopos, tijeretas, orugas), caracoles terrestres, lombrices de tierra, arañas, ciempiés y, ocasionalmente, pequeños vertebrados como lagartijas, salamanquesas, ratones de campo, topillos, ranas y pollos de pequeñas aves terrestres.
+
+#### Reproducción y Ciclo Vital
+
+El celo comienza a finales del invierno o principios de la primavera (febrero-marzo en el sur y litoral mediterráneo; marzo-abril en el interior), momento en que las parejas realizan ceremonias nupciales en el suelo con reverencias, despliegue de alas y cola y vocalizaciones nocturnas muy sonoras.
+
+No construye un nido elaborado: la hembra escarba una somera depresión en el suelo desnudo o pedregoso, a menudo junto a una piedra, un pequeño arbusto o entre terrones de tierra en un barbecho o cultivo abierto, rodeándola ocasionalmente de piedrecitas, conchas de caracol o excrementos secos de conejo.
+
+La puesta tiene lugar entre marzo y junio (con frecuencia realiza dos puestas anuales en el ámbito mediterráneo) y consta habitualmente de 2 huevos (raramente 1 o 3) de color pardo amarillento o crema intensamente moteados y jaspeados de pardo oscuro y gris, perfectamente mimetizados con el entorno. Ambos progenitores comparten la incubación durante unos 25 a 27 días. Los pollos son nidífugos (nacen cubiertos de un denso plumón arenoso rayado de negro y abandonan el nido a las pocas horas de nacer), permaneciendo agachados e inmóviles ante cualquier alarma hasta que completan su desarrollo y comienzan a volar hacia las seis semanas de vida.
+
+#### Amenazas y Conservación
+
+En España el alcaraván común está incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) y catalogado como «Vulnerable» en el Libro Rojo de las Aves de España (con las subespecies canarias sometidas a medidas específicas de protección) debido al declive acusado de sus poblaciones en gran parte del territorio.
+
+Al tratarse de un ave estrictamente ligada a los agroecosistemas extensivos y esteparios, sus principales amenazas derivan de la rápida transformación del medio rural:
+
+- **Intensificación agrícola y pérdida de barbechos**. La desaparición de los barbechos tradicionales, eriales y linderos herbáceos, la concentración parcelaria y la sustitución de los cultivos extensivos de secano por regadíos intensivos o plantaciones leñosas en seto (olivar, almendral, viñedo) eliminan su hábitat de cría y alimentación.
+- **Destrucción de nidos por labores agrícolas**. El laboreo mecánico de barbechos y cultivos (arado, gradeo, pase de cultivador) durante la primavera (abril-junio) aplasta directamente las puestas y los pollos mimetizados en el suelo.
+- **Uso masivo de plaguicidas**. Los insecticidas y herbicidas empleados en la agricultura moderna reducen drásticamente la biomasa de grandes insectos (escarabajos, ortópteros) de los que depende su supervivencia.
+- **Ocupación del suelo por infraestructuras y depredación**. La instalación de grandes plantas solares fotovoltaicas sobre terrenos esteparios y de secano, las urbanizaciones dispersas, los atropellos en caminos y carreteras rurales (especialmente de noche, cuando acude a cazar insectos atraídos por el asfalto caliente) y el aumento de depredadores oportunistas (zorros, jabalíes, córvidos y perros sueltos) agravan su situación poblacional.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/DwWAWICy7Ns?si=VVnL-gsh63GjoHbl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-1. Taxonomía, etimología y subespecies en España
-
-• Clasificación. Pertenece al orden Charadriiformes (aves limícolas y afines, aunque adaptado por completo a medios terrestres secos), familia Burhinidae y género Burhinus. El nombre genérico procede del griego bous (buey) y rhis (nariz), aludiendo a su pico robusto, mientras que el epíteto oedicnemus significa literalmente «pierna hinchada» (del griego oidos, hinchazón, y kneme, pierna), en referencia al engrosamiento característico de sus articulaciones tibiotarsales («rodillas»).
-• Subespecies presentes en España. En el territorio español se reconocen tres subespecies diferenciadas por su tamaño, tonalidad del plumaje y aislamiento geográfico:
-	• Burhinus oedicnemus oedicnemus. Presente en la mayor parte de la España peninsular y las Islas Baleares; de tono pardo más cálido y oscuro.
-	• Burhinus oedicnemus insularum. Endémica de las islas orientales de Canarias (Fuerteventura, Lanzarote, La Graciosa, Alegranza y Lobos); más pequeña y de plumaje más pálido y arenoso.
-	• Burhinus oedicnemus distinctus. Endémica de las islas centrales y occidentales de Canarias (Gran Canaria, Tenerife, La Gomera, El Hierro y La Palma); de tono dorsal más oscuro y contraste marcado.
-
-2. Identificación y rasgos morfológicos
-
-De acuerdo con las fichas ornitológicas de SEO/BirdLife y la Enciclopedia Virtual de los Vertebrados Españoles (CSIC), su anatomía combina el camuflaje extremo con adaptaciones propias de un ave corredora y nocturna:
-• Tamaño y silueta. Mide entre 40 y 44 cm de longitud, alcanza una envergadura alar de 77 a 85 cm y pesa entre 370 y 460 gramos (sin dimorfismo sexual visible). Presenta un cuerpo estilizado, cuello relativamente corto, cabeza grande y redondeada y postura horizontal al caminar o correr rápidamente por el suelo antes de emprender el vuelo.
-• Cabeza y ojos diagnósticos. Luce unos grandes ojos de iris amarillo intenso adaptados a la visión crepuscular, enmarcados por una lista superciliar blanca y una franja malar oscura que realzan su expresión fiera. Su pico es corto, recto, robusto, amarillo en la base y negro en la punta.
-• Plumaje críptico y diseño en vuelo. En reposo muestra un plumaje pardo arenoso o grisáceo densamente veteado y listado de negro y ocre, con el vientre blanquecino y una doble franja alar clara y oscura en las coberteras que lo hace prácticamente invisible sobre la tierra seca y los pedregales. Al levantar el vuelo —habitualmente bajo y directo— revela un diseño alar muy contrastado en blanco y negro en las plumas primarias y secundarias.
-• Patas. Largas, de color amarillo verdoso y con tres dedos cortos dirigidos hacia delante (carece de dedo posterior, rasgo típico de aves corredoras).
-
-3. Comportamiento, voz y alimentación
-
-• Actividad crepuscular y nocturna. Durante las horas centrales del día permanece agachado e inmóvil confiado en su extraordinario camuflaje, echado sobre el suelo con el cuello estirado hacia delante si detecta peligro. Al caer la tarde y durante la noche se vuelve muy activo y ruidoso.
-• Canto inconfundible. Al anochecer emite series de silbidos aflautados, agudos y melancólicos ascendentes («kur-lí, kur-lí») que recuerdan al canto de un zarapito (en inglés se denomina Eurasian stone-curlew, «zarapito de piedra») y que resuenan a gran distancia en las llanuras abiertas.
-• Dieta mayoritariamente invertebrada. Se alimenta fundamentalmente en el suelo mediante carreras cortas y picotazos rápidos, consumiendo escarabajos, saltamontes, grillos, larvas de insectos, caracoles terrestres, lombrices y milpiés, complementados ocasionalmente con pequeños vertebrados como lagartijas, topillos, ratones o pollos de aves que anidan en el suelo.
-
-4. Hábitat, distribución y fenología en España
-
-• Preferencias de hábitat. Selecciona terrenos llanos o suavemente ondulados, despejados, áridos y con escasa cobertura arbórea: estepas naturales, barbechos, cultivos extensivos de cereal de secano, viñedos y olivares tradicionales, eriales, pastizales pedregosos, ramblas secas y saladares costeros. Necesita visibilidad amplia para detectar depredadores a distancia.
-• Distribución en España. Se distribuye ampliamente por toda la España mediterránea y semiárida (ambas mesetas, valle del Ebro, Extremadura, Andalucía, Región de Murcia, interior y litoral mediterráneo), así como en Baleares y Canarias, evitando únicamente las zonas montañosas elevadas y la franja húmeda galaico-cantábrica.
-• Movimientos migratorios. Las poblaciones españolas son mayoritariamente residentes, aunque realizan desplazamientos dispersivos tras la cría formando bandos invernales de decenas de individuos en dormideros tradicionales; además, en otoño e invierno llegan ejemplares migratorios procedentes de Francia, Reino Unido y Europa central.
-
-5. Reproducción y ciclo vital
-
-• Nidificación en el suelo. Es una especie monógama y territorial que no construye nido propiamente dicho: excava una somera depresión en el suelo desnudo o pedregoso, a veces rodeada de pequeñas piedrecitas, excrementos secos de conejo o ramitas, entre marzo y julio.
-• Puesta y cuidado parental. La hembra pone habitualmente 2 huevos de color crema o pardo claro densamente salpicados de manchas y trazos oscuros (mimetizados por completo con las piedras del entorno). Ambos progenitores comparten la incubación durante unos 25 a 27 días.
-• Pollos nidífugos. Al nacer, los pollos están cubiertos de un plumón críptico pardo con dos líneas negras dorsales; abandonan el nido a las pocas horas y se agachan completamente inmóviles ante cualquier señal de alarma de los padres. Completan su desarrollo y comienzan a volar a los 36-42 días de vida, siendo habitual que las parejas realicen una segunda puesta anual si las condiciones primaverales son favorables.
-
-6. Estado de conservación y amenazas
-
-Aunque a escala global está catalogado como de «Preocupación menor», en Europa y España experimenta una tendencia regresiva moderada que ha llevado a incluirlo en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) y a catalogar las subespecies canarias (insularum y distinctus) como «Vulnerables» en el Catálogo Español de Especies Amenazadas:
-• Intensificación agrícola. La transformación de cultivos tradicionales de secano en regadíos intensivos, la reducción de barbechos y linderos, el uso masivo de insecticidas (que eliminan su fuente principal de alimento) y la destrucción accidental de puestas por maquinaria agrícola (tractores, gradas y cosechadoras) constituyen su principal amenaza en la península.
-• Ocupación del suelo e infraestructuras. La implantación de grandes plantas solares fotovoltaicas sobre terrenos esteparios, la urbanización costera (especialmente crítica en Canarias y Baleares) y las molestias por tránsito de vehículos todo terreno, perros sueltos y ganado en época de cría fragmentan su hábitat y provocan el fracaso de las nidadas.
 

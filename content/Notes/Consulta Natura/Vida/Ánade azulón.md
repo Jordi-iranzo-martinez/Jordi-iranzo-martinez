@@ -2,44 +2,65 @@
 tags:
   - Alba
 ---
-El ánade azulón o ánade real (Anas platyrhynchos) es el pato silvestre más abundante, extendido y reconocible del hemisferio norte, perteneciente a la familia Anatidae y ancestro directo de la práctica totalidad de los patos domésticos. Su enorme plasticidad ecológica le permite habitar desde marismas naturales y ríos de montaña hasta parques urbanos, actuando como pieza clave en los ecosistemas acuáticos y como especie cinegética principal entre las aves acuáticas.
+El ánade azulón (*Anas platyrhynchos*), conocido también como ánade real, es el pato de superficie más abundante, conocido y ampliamente distribuido de todo el hemisferio norte y de la península ibérica. Ancestro salvaje directo de la inmensa mayoría de las razas de patos domésticos del mundo, destaca por el espectacular dimorfismo sexual de los adultos en plumaje nupcial —con la inconfundible cabeza y cuello de color **verde esmeralda iridiscente**, el collar blanco y el pecho castaño púrpura de los machos frente al plumaje pardo moteado críptico de las hembras—, así como por su extraordinaria plasticidad ecológica que le permite prosperar desde humedales naturales y marismas hasta parques urbanos y canales de riego.
 
-1. Taxonomía, etimología y domesticación
+#### Taxonomía y Nombres Comunes
 
-• Clasificación. Pertenece al orden Anseriformes, familia Anatidae (subfamilia Anatinae, patos de superficie o nadadores) y género Anas.
-• Etimología. Anas significa «pato» en latín, mientras que platyrhynchos procede del griego platýs («ancho») y rhýnchos («pico»), en alusión directa a su pico ancho y aplanado adaptado para filtrar alimento.
-• Origen del pato doméstico e hibridación. Salvo el pato criollo o mudo (Cairina moschata, de origen americano), todas las razas de patos domésticos (como el pato Pekín o el corredor indio) descienden de la domesticación de Anas platyrhynchos. Posee una altísima facilidad para hibridarse con otros patos del género Anas (como el ánade rabudo, el friso o el silbón) y con patos domésticos asilvestrados, lo que representa un problema de contaminación genética en algunos humedales.
+- **Nombre científico**. *Anas platyrhynchos* Linnaeus, 1758 (en Eurasia, la península ibérica y ambos archipiélagos habita la subespecie nominal *Anas platyrhynchos platyrhynchos*).
+- **Familia**. Anatidae (orden Anseriformes, subfamilia Anatinae, el grupo de los patos nadadores o de superficie).
+- **Otros nombres**. Ánade real, pato real, *collverd* (en catalán, valenciano y baleárico), *lavanco* o *pato real* (en gallego) y *basahatea* (en euskera).
 
-2. Identificación y dimorfismo sexual estacional
+#### Descripción Física e Identificación
 
-De acuerdo con las fichas ornitológicas de SEO/BirdLife y la Enciclopedia Virtual de los Vertebrados Españoles (CSIC), mide entre 50 y 65 cm de longitud, alcanza una envergadura alar de 81 a 98 cm y pesa entre 0,8 y 1,4 kg. Presenta un acusado dimorfismo sexual durante la mayor parte del año, con un rasgo común en ambos sexos y edades: el espejuelo alar de color azul violáceo metálico intenso bordeado por delante y por detrás por sendas franjas blancas (de donde toma su nombre común «azulón»).
-• Macho adulto en plumaje nupcial (otoño a primavera). Inconfundible por su cabeza y cuello de color verde botella iridiscente, delimitados en la base por un fino collar blanco; pecho de tono castaño purpúreo intenso; dorso y flancos gris ceniza finamente vermiculados; pico amarillo verdoso uniforme; patas naranja vivo; y plumas centrales de la cola negras y rizadas hacia arriba en forma de rizo.
-• Hembra adulta. Plumaje críptico pardo amarillento densamente moteado y listado de pardo oscuro en todo el cuerpo (adaptación para pasar inadvertida mientras incuba en el suelo), lista ocular oscura bien marcada, pico pardo anaranjado con manchas oscuras en el centro y patas naranjas.
-• Macho en plumaje de eclipse (verano). Tras la época de cría (junio-agosto), el macho muda todas sus plumas de vuelo de golpe —quedando incapaz de volar durante unas 3-4 semanas— y adopta un plumaje apagado muy similar al de la hembra, del que se distingue por conservar su pico amarillo verdoso liso (sin manchas oscuras) y el pecho algo más rojizo uniforme.
+Es un pato de superficie de tamaño grande y constitución robusta y compacta, con una longitud corporal de entre **50 y 65 centímetros**, una envergadura alar de 81 a 98 centímetros y un peso adulto que oscila entre los **850 y los 1.400 gramos** (siendo los machos por lo general ligeramente mayores y más pesados que las hembras). Posee patas palmeadas de color naranja vivo o rojo anaranjado, una cabeza redondeada y un pico ancho y plano dotado de laminillas filtradoras laterales.
 
-3. Ecología, alimentación y comportamiento
+Presenta un marcado **dimorfismo sexual y estacional** en el plumaje:
 
-• Pato de superficie (nadador). A diferencia de los patos buceadores (como los porrones), el ánade azulón rara vez se sumerge por completo: se alimenta nadando en aguas someras (de menos de 1 metro de profundidad) basculando el cuerpo hacia delante con la cabeza sumergida y la cola apuntando verticalmente hacia arriba, o ramoneando en tierra firme.
-• Dieta omnívora y oportunista. Utiliza las laminillas córneas del borde de su pico para filtrar el agua y el limo. Su dieta varía según la estación: en otoño e invierno es mayoritariamente vegetariana (semillas de plantas palustres, brotes tiernos, raíces acuáticas, bellotas caídas en dehesas inundables y granos de cereal o arroz tras la cosecha), mientras que en primavera y verano (especialmente las hembras ponedoras y los pollos en crecimiento) incorpora gran cantidad de invertebrados acuáticos (larvas de insectos, mosquitos, moluscos, crustáceos, gusanos) y pequeños renacuajos.
-• Adaptabilidad urbana. Tolera extraordinariamente la presencia humana, colonizando estanques de parques urbanos, canales de riego y embalses artificiales donde pierde su natural esquivez.
+- **Macho adulto en plumaje nupcial (otoño a primavera)**. Exhibe una cabeza y parte superior del cuello de intenso color **verde botella o verde esmeralda metálico iridiscente**, delimitado en su base por un estrecho y nítido **collar de color blanco puro**. El pecho es de un profundo color **castaño rojizo o púrpura oscuro**, el dorso es pardo grisáceo y los flancos y el vientre son de color gris blanquecino muy finamente vermiculado. La región caudal (obispillo y coberteras) es de color **negro azabache brillante**, destacando dos o tres plumas centrales de la cola rizadas hacia arriba en forma de gancho («rizos nupciales»), mientras que su pico es de color **amarillo verdoso o amarillo oliva uniforme**.
+- **Hembra adulta y ejemplares juveniles**. Presentan un plumaje extraordinariamente críptico adaptado al camuflaje durante la incubación: todo el cuerpo y la cabeza son de color **pardo leonado o ante cálido densamente moteado, veteado y escamado de pardo oscuro y negro**, con una lista ocular oscura bien marcada sobre la mejilla clara y el pico de color **naranja parduzco manchado de negro o pardo oscuro** en el centro (sin el amarillo uniforme del macho).
+- **Macho en plumaje de eclipse (verano)**. Durante la muda estival tras la cría (entre junio y agosto), los machos pierden temporalmente su llamativo plumaje nupcial y adquieren un plumaje pardo moteado muy parecido al de la hembra, conservando únicamente su pico amarillo verdoso uniforme y el pecho algo más rojizo y liso para diferenciarse.
+- **Espejuelo alar diagnóstico (en ambos sexos y edades)**. Tanto machos como hembras muestran en vuelo o al estirar el ala un llamativo **espejuelo rectangular de color azul violeta metálico iridiscente**, enmarcado tanto por delante como por detrás por una doble banda estrecha negra y otra de color **blanco puro brillante** (rasgo clave para identificarlos en vuelo a distancia).
 
-4. Hábitat, distribución y fenología
+#### Diferencias frente a Otros Patos de Superficie Ibéricos Afines
 
-• Hábitat ubicuo. Ocupa prácticamente cualquier masa de agua dulce, salobre o costera abrigada: marismas, deltas, lagunas, embalses, ríos de corriente lenta, charcas ganaderas, arrozales y parques urbanos, desde el nivel del mar hasta lagunas de alta montaña por encima de los 2.000 metros.
-• Distribución y movimientos migratorios. Es el anátido reproductor más abundante y ampliamente distribuido de toda la península ibérica e Islas Baleares (presente también de forma puntual o asilvestrada en Canarias). En nuestras latitudes la población local es mayoritariamente residente o dispersiva, pero entre octubre y marzo recibe un contingente masivo de ejemplares invernantes procedentes del norte y centro de Europa (Escandinavia, Países Bajos, Alemania, Francia y países bálticos).
+En marismas, lagunas y embalses españoles convive con diversas anátidas de superficie, pudiendo confundirse sobre todo las hembras de azulón con las del ánade friso (*Mareca strepera*) o el ánade rabudo (*Anas acuta*):
 
-5. Reproducción y ciclo vital
+|Característica|Ánade azulón (*Anas platyrhynchos*)|Ánade friso (*Mareca strepera*)|Ánade rabudo (*Anas acuta*)|
+|---|---|---|---|
+|**Macho adulto nupcial**|Cabeza verde brillante, collar blanco, pecho castaño, pico amarillo.|Gris parduzco finamente vermiculado, pecho escamado, popa negra.|Cabeza pardo chocolate con banda blanca lateral; cola muy larga y aguda.|
+|**Espejuelo alar (ambos sexos)**|Azul violeta metálico bordeado de negro y **dos franjas blancas**.|**Blanco puro** cuadrado muy visible en vuelo.|Bronce verdoso o pardo con borde posterior blanco/crema.|
+|**Color del pico (hembra)**|Naranja parduzco con mancha oscura irregular en el centro.|Gris oscuro con bordes laterales naranja vivo muy marcados.|Gris azulado o gris pizarra uniforme.|
+|**Silueta y cuello**|Robusto, cuello mediano y cola corta.|Algo menor y más esbelto, cabeza redondeada.|Muy estilizado, cuello muy largo y fino, cola puntiaguda.|
 
-• Cortejo comunal en otoño e invierno. Los emparejamientos comienzan ya en otoño mediante exhibiciones acuáticas grupales en las que varios machos rodean a una hembra realizando sacudidas de cabeza, silbidos agudos y levantamientos del cuerpo sobre el agua. Las parejas son monógamas estacionales (se disuelven en cuanto empieza la incubación).
-• Nidificación versátil. La hembra construye un nido en forma de cuenco tapizado con abundante plumón que ella misma se arranca del pecho. Aunque suele situarlo en el suelo bien oculto entre juncos, zarzas o hierba alta cerca del agua, muestra una notable plasticidad para anidar en huecos de árboles viejos, nidos abandonados de córvidos o rapaces, e incluso en jardineras o terrazas urbanas elevadas.
-• Cría precoz (pollos nidífugos). Entre febrero y junio pone de 7 a 12 huevos de color verde grisáceo o crema pálido, que incuba exclusivamente la hembra durante unos 27-28 días. Nada más secarse el plumón, los patitos abandonan el nido siguiendo a la madre hacia el agua (saltando desde alturas considerables si nacieron en un árbol o edificio), nadan y buscan alimento por sí mismos desde el primer día y alcanzan la capacidad de vuelo a los 50-60 días.
+#### Hábitat, Distribución y Migración
 
-6. Estado de conservación, gestión y amenazas
+El ánade azulón posee una vasta distribución holártica que abarca prácticamente toda Europa, Asia templada y subártica y Norteamérica, habiendo sido además introducido en regiones como Australia y Nueva Zelanda.
 
-Catalogado como de «Preocupación menor» a escala global y europea por su elevada población y capacidad reproductora, es una especie cinegética regulada por las órdenes anuales de vedas, aunque enfrenta problemas ambientales relevantes en los humedales:
-• Plumbismo (intoxicación por plomo). Al ingerir piedrecitas (grit) del fondo de lagunas y marismas para triturar el alimento en su molleja, traga perdigones de plomo acumulados históricamente en el sedimento, sufriendo envenenamiento crónico o agudo.
-• Botulismo aviar. En veranos muy calurosos con descenso del nivel hídrico y aguas estancadas pobres en oxígeno, la proliferación de la bacteria Clostridium botulinum provoca episodios de mortalidad masiva en ánades azulones y otras aves acuáticas.
-• Degradación hídrica e hibridación urbana. La desecación de humedales por sequías y sobreexplotación de acuíferos reduce su éxito reproductor, mientras que en parques periurbanos la suelta irresponsable de patos domésticos favorece la hibridación y la transmisión de enfermedades aviares.
+En España es el anátido más abundante y ubicuo, presente como reproductor sedentario e invernante en la práctica totalidad de la península ibérica, las **Islas Baleares** y de forma más localizada en las **Islas Canarias**. En la **Comunitat Valenciana** constituye la anátida emblemática por excelencia (*collverd*), con poblaciones reproductoras e invernantes muy numerosas en **L'Albufera de València y sus arrozales**, el **Marjal de Pego-Oliva**, el **Marjal del Moro**, el **Prat de Cabanes-Torreblanca**, el **Parque Natural de El Hondo**, las **Salinas de Santa Pola**, embalses interiores y tramos fluviales y acequias de las tres provincias.
+
+Muestra una enorme versatilidad ecológica, ocupando desde el nivel del mar hasta superar los 1.800-2.000 metros de altitud en lagunas de montaña: marismas, albuferas, arrozales, deltas, lagunas endorreicas, embalses, ríos de curso lento, canales, acequias, salinas, estuarios e incluso parques urbanos y jardines con estanques. A las poblaciones ibéricas mayoritariamente sedentarias se suman entre octubre y marzo decenas de miles de ejemplares invernantes procedentes de Europa central y septentrional.
+
+#### Comportamiento, Alimentación y Reproducción
+
+Es un pato gregario fuera de la época de cría —formando bandos mixtos muy numerosos en otoño e invierno— y activo tanto de día como de noche (con frecuentes desplazamientos crepusculares entre los dormideros diurnos en aguas abiertas y las zonas de alimentación en arrozales o rastrojos). A diferencia de los patos buceadores, se alimenta en superficie filtrando el agua con las laminillas de su pico o basculando el cuerpo verticalmente («haciendo el pino» con la cola hacia arriba) para alcanzar el fondo somero sin llegar a sumergirse por completo, además de pastar en tierra firme. Al levantar el vuelo despega casi verticalmente desde el agua con un potente aleteo acompañado de los característicos graznidos sonoros y descendentes de la hembra (*cuac-cuac-cuac*, mientras que el macho emite un reclamo más suave y nasal).
+
+Su dieta es **omnívora y sumamente oportunista**, variando según la estación: en otoño e invierno es mayoritariamente vegetariana, consumiendo semillas, brotes, raíces y hojas de plantas acuáticas y palustres, grano de arroz caído tras la cosecha, bellotas, hierbas terrestres y algas; en primavera y verano incorpora una elevada proporción de **invertebrados acuáticos y terrestres** (larvas de insectos, mosquitos, caracoles, babosas, lombrices, pequeños crustáceos), renacuajos y alevines de peces, imprescindibles para el crecimiento de los patitos.
+
+El celo comienza muy temprano, ya desde el otoño y pleno invierno, con vistosas paradas nupciales grupales en el agua en las que varios machos rodean a una hembra estirando el cuello, sumergiendo el pico para lanzar chorros de agua y arqueando el cuerpo mientras silban. La nidificación transcurre entre **febrero y julio** (con puestas más tempranas en el sur y este peninsular). La hembra construye un nido bien oculto en el suelo entre vegetación densa cerca del agua (carrizales, juncales, zarzales, márgenes de acequias o incluso en huecos de árboles viejos), tapizado abundantemente con plumón gris parduzco arrancado de su propio pecho.
+
+La puesta consta habitualmente de **8 a 12 huevos** (pudiendo variar entre 6 y 14) de color gris verdoso o crema oliváceo pálido. La hembra incuba sola durante unos **26 a 28 días** (abandonando el macho la vigilancia una vez avanzada la incubación). Los pollos son **nidífugos**: nacen cubiertos de plumón pardo oscuro y amarillo vivo, abandonan el nido a las pocas horas de secarse y siguen a su madre nadando y alimentándose por sí mismos hasta completar su desarrollo y realizar sus primeros vuelos alrededor de las **7 a 8 semanas** de vida.
+
+#### Amenazas, Gestión y Conservación
+
+En España el ánade azulón goza de poblaciones abundantes y estables («Preocupación Menor» en la Lista Roja de la UICN), siendo la principal especie cinegética dentro de las aves acuáticas (con aprovechamiento regulado en cotos de humedales y arrozales mediante vedas y cupos específicos).
+
+A pesar de su gran abundancia y adaptabilidad, enfrenta problemas locales y amenazas ecológicas relevantes:
+
+- **Contaminación genética por hibridación con patos domésticos y exóticos**. Constituye uno de sus mayores problemas biológicos: el cruce frecuente en parques urbanos y humedales humanizados con patos domésticos abandonados (como el pato pekín blanco o el pato criollo *Cairina moschata*) y con anátidas alóctonas escapadas produce híbridos de plumaje aberrante (ejemplares blancos, negros o gigantes) que diluyen el acervo genético silvestre.
+
+- **Plumbismo y botulismo aviar**. La ingestión de perdigones de plomo antiguos acumulados en los sedimentos de humedales (donde la munición de plomo está prohibida) y los brotes estivales de **botulismo** (_Clostridium botulinum_) desencadenados por altas temperaturas, bajo nivel hídrico y aguas eutrofizadas provocan mortalidades masivas puntuales en marismas y albuferas.
+    
+- **Alteración hídrica y degradación de marjales**. Las sequías prolongadas, la salinización excesiva o la desecación de zonas húmedas reducen sus áreas óptimas de cría e invernada.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ipz8wDL5e04?si=nH7yIDSTeXTM5dCN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

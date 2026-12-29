@@ -25,7 +25,7 @@ Durante las glaciaciones actuó como refugio para especies árticas y alpinas qu
 
 - **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[Tomillo]], [[Jara]], [[Retama]]).
 
-- **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[melojo]] (*Quercus pyrenaica*), [[castaño]], [[arces]], [[Serbal]]es y pinares autóctonos de [[pino silvestre]] nevadense.
+- **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[melojo]] (*Quercus pyrenaica*), [[castaño]], [[Arces]], [[Serbal]]es y pinares autóctonos de [[pino silvestre]] nevadense.
 
 - **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[Piorno azul]], [[enebro rastrero]], [[Sabina rastrera]] y [[Agracejo]].
 

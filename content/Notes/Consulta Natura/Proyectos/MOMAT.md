@@ -22,7 +22,7 @@ Para abarcar especies con tamaños, hábitos nocturnos y comportamientos muy div
 
 - **Fototrampeo**: Instalación de cámaras trampa al paso, sin cebo y a la altura de la rodilla, operativas durante un mínimo de 28 días en cuadrículas UTM de 10 × 10 km. Carnívoros medianos ([[gato montés]], [[gineta]], [[tejón]], [[garduña]], [[meloncillo]], [[zorro]]), ungulados ([[ciervo]], [[corzo]], [[jabalí]]) y lagomorfos.
 
-- **Inventarios por indicios**: Rastreo a pie alrededor de un punto determinado durante 30 minutos, fotografiando e identificando huellas, excrementos, rascaderos o avistamientos. Mamíferos medianos y grandes identificables por rastros claros ([[nutria]], [[tejón]], [[Zorro]], [[jabalí]], [[Conejo]], [[liebre ibérica]]).
+- **Inventarios por indicios**: Rastreo a pie alrededor de un punto determinado durante 30 minutos, fotografiando e identificando huellas, excrementos, rascaderos o avistamientos. Mamíferos medianos y grandes identificables por rastros claros ([[nutria]], [[tejón]], [[Zorro]], [[jabalí]], [[Conejo]], [[Liebre ibérica]]).
 
 - **Análisis de egagrópilas**: Recogida de lotes de unas 30 egagrópilas de lechuza común para extraer, identificar y contar los cráneos de su interior siguiendo el protocolo de SEMICE. Micromamíferos terrestres (ratones de campo, musarañas, topillos, ratas).
 

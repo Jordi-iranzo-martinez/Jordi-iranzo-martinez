@@ -22,7 +22,7 @@ El medio marino representa más del 98 % de la superficie total del parque y alb
 
 - **[[Praderas de Posidonia oceanica]]** (0 – 45 m): Planta marina endémica del Mediterráneo que forma bosques sumergidos hasta su límite máximo de profundidad conocida (45 m). Oxigena el agua, fija carbono azul, frena la erosión costera y sirve de guardería para alevines y moluscos como la [[Nacra]] (*Pinna nobilis*).
 
-- **[[Fondos de maërl]] y [[Coralígeno]]** (40 – 100 m): Comunidades estructuradas por algas rojas calcáreas de crecimiento muy lento que generan refugios tridimensionales de altísima biodiversidad para esponjas, gorgonias, briozoos y crustáceos.
+- **[[Fondos de maërl 1]] y [[Coralígeno]]** (40 – 100 m): Comunidades estructuradas por algas rojas calcáreas de crecimiento muy lento que generan refugios tridimensionales de altísima biodiversidad para esponjas, gorgonias, briozoos y crustáceos.
 
 - **Fosas, cañones y escarpes profundos** (Más de 100 m): Incorporados tras la ampliación de 2019; incluyen zonas de afloramiento de nutrientes frente al talud continental que atraen especies pelágicas y oceánicas.
 

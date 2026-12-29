@@ -1,51 +1,57 @@
 
-El alcatraz atlántico (Morus bassanus) es el ave marina de mayor envergadura del Atlántico Norte, perteneciente a la familia Sulidae, célebre por sus espectaculares zambullidas verticales a alta velocidad y por su plumaje adulto blanco puro con las puntas de las alas negras. 
+El alcatraz atlántico (*Morus bassanus*) es la mayor y más espectacular de las aves marinas del Atlántico norte, célebre por su gran envergadura alar, su plumaje blanco níveo con las puntas de las alas negras y su extraordinaria técnica de pesca mediante zambullidas verticales en picado a gran velocidad desde decenas de metros de altura. En España es un ave pelágica invernante y migradora muy abundante a lo largo de todas las costas atlánticas, cantábricas y mediterráneas.
 
-En España no cría, pero constituye una de las aves pelágicas más abundantes y características durante los pasos migratorios y la invernada a lo largo de toda la fachada atlántica, cantábrica y mediterránea.
+#### Taxonomía y Nombres Comunes
 
+- **Nombre científico**. *Morus bassanus* (Linnaeus, 1758) (anteriormente clasificado como *Sula bassana*; su epíteto específico hace referencia a la roca Bass Rock en Escocia, una de sus mayores colonias históricas).
 
-1. Taxonomía, etimología y anatomía especializada
+- **Familia**. Sulidae (orden Suliformes, familia que agrupa a los alcatraces y piqueros tropicales, emparentada con los cormoranes y las fragatas).
 
-• Clasificación. Pertenece al orden Suliformes, familia Sulidae y género Morus (junto con el alcatraz de El Cabo, Morus capensis, y el alcatraz australiano, Morus serrator). El nombre específico bassanus hace referencia a la isla escocesa de Bass Rock en el fiordo de Forth, sede de una de las mayores colonias históricas de cría del mundo.
-• Adaptaciones hidrodinámicas al impacto. Dado que se lanza al agua desde alturas de 10 a 40 metros alcanzando velocidades cercanas a los 100 km/h, su anatomía presenta extraordinarias adaptaciones evolutivas:
-	• Cráneo reforzado y sacos aéreos subcutáneos. Posee una red de bolsas de aire bajo la piel del cuello y el pecho que actúan como un colchón neumático amortiguando el golpe contra la superficie del mar.
-	• Carencia de narinas externas. Sus orificios nasales externos están cerrados de forma permanente (respira a través de las comisuras del pico con membranas móviles) para evitar que entre agua a presión durante el picado.
-	• Ojos frontales. Sus ojos de iris azul pálido están orientados hacia delante, proporcionándole una visión binocular precisa para calcular la distancia y profundidad exacta de los bancos de peces.
+- **Otros nombres**. Alcatraz común, *mascarell* o *mascarell atlàntic* (en Cataluña, Comunitat Valenciana y Baleares), *masato* o *mascato* (en Galicia) y *zanga arrunta* (en el País Vasco).
 
-2. Identificación y maduración progresiva del plumaje
+#### Descripción Física e Identificación
 
-De acuerdo con las fichas ornitológicas de SEO/BirdLife y la Enciclopedia Virtual de los Vertebrados Españoles (CSIC), es un ave inconfundible por su silueta aerodinámica en forma de cruz o cigarro puro (cabeza y pico largos y cónicos por delante, cola larga y puntiaguda por detrás, y alas muy largas y estrechas):
-• Dimensiones. Mide entre 85 y 97 cm de longitud, alcanza una envergadura alar de 165 a 180 cm y pesa entre 2,3 y 3,6 kg (sin dimorfismo sexual externo).
-• Pico y rostro. Posee un pico largo, robusto y cónico de color gris azulado pálido con finas líneas longitudinales negras, enmarcado por una zona de piel desnuda negra alrededor de los ojos y la garganta que realza su expresión. Sus patas son negras con membranas interdigitales completas (totipalmeadas) recorridas por líneas verde-azuladas o amarillentas.
-• Evolución del plumaje por edades (tarda 4 a 5 años en alcanzar el aspecto adulto):
+Es una de las aves marinas más grandes del hemisferio norte, con una longitud corporal de entre 85 y 100 centímetros, una imponente envergadura alar de 1,65 a 1,80 metros y un peso que oscila entre los 2,3 y los 3,6 kilogramos. Presenta una silueta inconfundible en vuelo: cuerpo fusiforme y muy aerodinámico en forma de puro o torpedo, cuello largo y musculoso, cabeza cónica que se prolonga en un pico largo, robusto y puntiagudo, alas muy largas, estrechas y apuntadas, y cola larga en forma de cuña.
 
-- **Juvenil** (1.er año): Plumaje enteramente pardo oscuro o negruzco finamente moteado de blanco en el dorso y alas, con pico oscuro; recuerda a un págalo grande pero mucho más estilizado.
+El plumaje experimenta una lenta y progresiva transformación a lo largo de los primeros cinco años de vida hasta alcanzar la librea definitiva de adulto:
 
-- **Inmaduro** (2.º y 3.er año): Aparecen grandes parches blancos irregulares en la cabeza, el pecho y el centro de las alas («aspecto de tablero de ajedrez» o teclas de piano), reduciéndose progresivamente el tono pardo oscuro.
+- **Adulto (a partir del quinto año)**. Exhibe un plumaje general de color blanco puro brillante en todo el cuerpo, el dorso, la cola y la mayor parte de las alas, sobre el que destacan de forma muy nítida las puntas de las alas (plumas primarias) de color negro intenso. La cabeza y la parte posterior del cuello están teñidas de un llamativo color amarillo dorado o crema anaranjado cálido (más intenso durante la época reproductora). El pico es de color gris azulado pálido con finas líneas negras longitudinales, la piel desnuda alrededor de la base del pico y los ojos es negra, y el iris ocular es de color azul hielo muy claro. Sus patas son negruzcas con finas líneas longitudinales de color verde azulado o amarillento que recorren los dedos totalmente palmeados (totipalmeados).
+- **Juveniles e inmaduros (de 1 a 4 años)**. Los jóvenes de primer año presentan un plumaje completamente pardo negruzco o gris pizarra oscuro finamente salpicado de pequeñas motas blancas en el dorso y las alas. A lo largo del segundo, tercer y cuarto año van adquiriendo progresivamente manchas blancas en la cabeza, el vientre, el obispillo y las coberteras alares (aspecto de «tablero de ajedrez» o «piano») hasta completar el plumaje blanco adulto.
 
-- **Subadulto** (4.º año): Casi blanco por completo, conservando únicamente algunas plumas negras dispersas en las secundarias de las alas y en el centro de la cola.
+#### Adaptaciones Anatómicas para la Zambullida
 
-- **Adulto** (+5 años): Plumaje blanco níveo en todo el cuerpo, con la cabeza y el cuello teñidos de un intenso amarillo dorado o crema y las puntas de las alas (primarias externas) de color negro azabache.
+El alcatraz atlántico está equipado con notables adaptaciones evolutivas que le permiten impactar contra la superficie del mar a velocidades cercanas a los 100 kilómetros por hora sin sufrir lesiones:
 
+- **Cráneo reforzado y sin fosas nasales externas**. Posee un cráneo grueso y esponjoso que absorbe el impacto, y carece de narinas externas abiertas (respira a través de unas hendiduras secundarias situadas en la comisura del pico cubiertas por una membrana móvil), evitando la entrada violenta de agua a presión.
+- **Sacos aéreos subcutáneos**. Bajo la piel del pecho, el cuello y los hombros dispone de una red de sacos aéreos conectados al sistema respiratorio que actúan como un auténtico airbag amortiguador en el momento del choque contra el agua.
+- **Visión binocular frontal**. A diferencia de la mayoría de las aves, sus ojos están orientados hacia adelante, proporcionándole una visión estereoscópica muy precisa para calcular la profundidad y velocidad de los peces sumergidos.
+- **Membrana nictitante**. Cuenta con un tercer párpado transparente muy resistente que protege los ojos durante la inmersión.
 
+#### Hábitat, Distribución y Migración
 
-3. Hábitat, alimentación y técnica de pesca
+El alcatraz atlántico es una especie estrictamente marina que cría en grandes colonias densas situadas en islas rocosas escarpadas y acantilados inaccesibles a ambos lados del Atlántico norte (principalmente en Escocia, Irlanda, Gales, Islandia, Noruega, Francia y el este de Canadá, destacando colonias monumentales como Bass Rock, Saint Kilda o Eldey).
 
-• Vida estrictamente pelágica. Pasa toda su vida en mar abierto, preferentemente sobre aguas de plataforma continental ricas en pesca, acercándose a tierra únicamente para reproducirse o cuando es empujado por fuertes temporales invernales.
-• Pesca en picado y persecución submarina. Localiza los bancos de peces desde el aire patrullando entre 15 y 40 metros de altura; al detectar una presa, pliega las alas hacia atrás formando una flecha perfecta y se zambulle verticalmente penetrando varios metros bajo el agua (pudiendo descender hasta 15-20 metros impulsándose con sus patas palmeadas y alas semiabiertas). A menudo traga el pez bajo el agua antes de emerger a la superficie.
-• Dieta piscívora. Se alimenta fundamentalmente de peces pelágicos que forman grandes cardúmenes (caballas, arenques, sardinas, boquerones, espadines, lanzones y jureles), aprovechando también con frecuencia los descartes pesqueros arrojados por los barcos arrastreros, a los que sigue en grandes bandos.
+En España no se reproduce, pero es un ave migradora e invernante muy abundante entre septiembre y abril (con presencia puntual de ejemplares inmaduros durante todo el año). Durante los pasos migratorios y el invierno patrulla tanto las aguas de la plataforma continental del Cantábrico y el Atlántico (Galicia, Asturias, Cantabria, País Vasco y golfo de Cádiz) como todo el mar Mediterráneo occidental (costas de Andalucía, Murcia, Comunitat Valenciana, Cataluña e Islas Baleares), penetrando a través del estrecho de Gibraltar en busca de aguas templadas ricas en pescado azul.
 
-4. Reproducción y ciclo vital
+Salvo en la época de cría, lleva una vida completamente pelágica en mar abierto o a pocos kilómetros de la costa, siendo fácilmente observable desde cabos costeros y playas durante los temporales de viento marino, cuando se acerca más al litoral.
 
-• Grandes colonias atlánticas. Es una especie colonial, monógama y muy longeva (puede vivir más de 25 a 35 años en libertad). Cría entre marzo y septiembre formando colonias densísimas de miles o decenas de miles de parejas en islas escarpadas y acantilados del Atlántico Norte (Reino Unido, Irlanda, Islandia, Noruega, Islas Feroe, Bretaña francesa y costas orientales de Canadá), manteniendo distancias fijas entre nidos marcadas por el alcance de sus picotazos.
-• Nido y puesta única. Construye un nido troncocónico elevado a base de algas, hierba, tierra y restos flotantes (incluidos lamentablemente plásticos marinos) compactados con excrementos. La hembra pone un único huevo azul pálido cubierto de una capa calcárea blanca, que ambos progenitores incuban durante 43 a 45 días envolviéndolo con las membranas cálidas de sus patas (ya que carecen de placa incubatriz en el pecho).
-• Desarrollo y salto al mar. El pollo nace desnudo y negro, cubriéndose pronto de un espeso plumón blanco lanoso. Es alimentado por regurgitación durante unos 90 días hasta alcanzar un peso superior al de sus padres; entonces abandona el nido saltando al mar y pasa sus primeras semanas nadando en la superficie mientras consume sus reservas de grasa y aprende a volar y pescar por sí mismo.
+#### Alimentación y Técnica de Pesca
 
-5. Presencia en España, estado de conservación y amenazas
+Su dieta es casi exclusivamente piscívora y se basa en peces pelágicos gregarios de tamaño pequeño a mediano que forman bancos cerca de la superficie, como sardinas, boquerones, caballas, jureles, arenques, lanzones, agujas y boga, aprovechando también los descartes pesqueros arrojados por los barcos arrastreros y cerqueros.
 
-En España no nidifica, pero es uno de los protagonistas del paso migratorio marítimo otoñal (septiembre-noviembre) y primaveral (febrero-abril), así como un invernante común tanto en el Cantábrico y Galicia como en el golfo de Cádiz, el mar de Alborán, Baleares y todo el litoral mediterráneo peninsular (siendo habitual verlo pescando a pocos cientos de metros de la costa en invierno o tras temporales de levante y norte).
-A escala global está catalogado como de «Preocupación menor» tras haberse recuperado notablemente durante el siglo XX del expolio histórico de huevos y pollos, pero en España figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) y afronta importantes amenazas en el medio marino:
-• Gripe aviar de alta patogenicidad (IAAP H5N1). En los últimos años (especialmente desde 2022) las colonias del Atlántico Norte y las aves invernantes en costas europeas y españolas sufrieron episodios de mortalidad masiva sin precedentes por brotes de influenza aviar, que diezmaron algunas de las mayores colonias británicas e islandesas y provocaron numerosas arribazones en playas españolas.
-• Captura accidental en artes de pesca (bycatch). Al lanzarse tras bancos de peces y seguir pesqueros, muere ahogado con frecuencia al quedar atrapado en palangres de superficie, redes de enmalle y artes de arrastre.
-• Contaminación por plásticos y vertidos. Utiliza restos de redes sintéticas y plásticos flotantes para construir sus nidos, provocando el estrangulamiento de miles de pollos y adultos en las colonias, además de sufrir el impacto de mareas negras y sentinazos en sus áreas de invernada.
-• Parques eólicos marinos (offshore) y sobrepesca. La instalación de aerogeneradores marinos en sus corredores migratorios de plataforma continental y la sobreexplotación de peces pelágicos pequeños (como caballa o boquerón) reducen su hábitat de alimentación y aumentan el riesgo de colisión.
+Su técnica de caza es una de las más espectaculares del mundo animal. Patrulla en vuelo a alturas de entre 10 y 40 metros sobre el mar y, al localizar un banco de peces, se detiene brevemente en el aire, pliega sus largas alas hacia atrás en forma de flecha o lanza y se precipita verticalmente en picado hacia el agua, entrando con una mínima salpicadura y alcanzando profundidades de entre 5 y 15 metros (pudiendo impulsarse aún más bajo el agua usando sus alas y patas palmeadas hasta superar los 20 metros). Traga las presas bajo el agua antes de salir a la superficie para remontar el vuelo. Con frecuencia pescadores y otros animales marinos (delfines, atunes, gaviotas y pardelas) aprovechan los frenesíes alimenticios de los bandos de alcatraces para localizar bancos de peces.
+
+#### Reproducción y Ciclo Vital
+
+En primavera regresa a sus colonias natales del Atlántico norte, donde forma parejas monógamas muy fieles que suelen ocupar el mismo nido año tras año dentro de colonias extremadamente compactas y ruidosas (separados entre sí únicamente por la distancia que alcanza el pico de un ave incubando). Construye un nido voluminoso en forma de cono truncado acumulando algas marinas, hierbas, plumas y restos flotantes cementados con sus propios excrementos.
+
+La puesta consta de un único huevo de color blanco azulado pálido cubierto de una capa calcárea. Ambos progenitores comparten la incubación durante unos 43-45 días envolviendo el huevo con las membranas interdigitales de sus patas muy vascularizadas, ya que carecen de placa incubatriz en el abdomen. El pollo nace desnudo y negro, cubriéndose pronto de un denso plumón blanco, y permanece en el nido unos 90 días alimentado por regurgitación por ambos padres hasta alcanzar un peso superior al de los adultos. Una vez desarrollado, se lanza al mar desde el acantilado y comienza una vida independiente nadando y pescando por sí mismo.
+
+#### Amenazas y Conservación
+
+En España el alcatraz atlántico figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE). Aunque sus poblaciones globales mostraron una notable recuperación a lo largo del siglo XX tras cesar la recolección humana de huevos y pollos en las colonias del norte de Europa, actualmente enfrenta graves amenazas marinas y sanitarias:
+
+- **Enfermedades epidémicas (gripe aviar altamente patógena)**. En los últimos años los brotes de influenza aviar (H5N1) han causado mortalidades masivas en las principales colonias reproductoras europeas y en las costas ibéricas, diezmanando decenas de miles de ejemplares adultos.
+- **Basuras marinas y enredos con plásticos**. Los adultos recogen con frecuencia restos de redes fantasma, cabos sintéticos y plásticos flotantes para construir sus nidos, provocando el estrangulamiento o atrapamiento mortal tanto de los adultos como de los pollos en la colonia.
+- **Captura accidental en artes de pesca (bycatch)**. Queda atrapado en palangres de superficie, redes de enmalle y aparejos de pesca cuando bucea tras los cebos o los peces capturados.
+- **Vertidos de hidrocarburos, sobrepesca y parques eólicos marinos**. Los derrames de petróleo en rutas marítimas, la sobreexplotación de peces pelágicos (sardina, boquerón, caballa) y la colisión o desplazamiento por infraestructuras eólicas *offshore* en sus corredores migratorios constituyen riesgos crecientes para la especie.

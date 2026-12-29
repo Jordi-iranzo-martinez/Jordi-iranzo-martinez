@@ -2,48 +2,55 @@
 tags:
   - Alba
 ---
-El aguilucho lagunero occidental (*Circus aeruginosus*) es una rapaz diurna de tamaño medio perteneciente a la familia Accipitridae, estrechamente ligada a los humedales, carrizales y zonas palustres de Europa y Asia.
+El aguilucho lagunero occidental (*Circus aeruginosus*) es la mayor y más corpulenta de las especies de aguiluchos europeas, constituyendo la rapaz diurna más característica y representativa de los humedales, carrizales y marismas de la península ibérica. A diferencia de sus parientes esteparios, está estrechamente ligado a las zonas húmedas con vegetación palustre densa, donde patrulla incansablemente a baja altura sobre el agua y el carrizo.
 
-En España es el mayor y más robusto de los aguiluchos ibéricos, desempeñando un papel ecológico esencial como depredador regulador en lagunas, marismas y arrozales, con poblaciones residentes reforzadas cada invierno por miles de aves procedentes del centro y norte de Europa.
+#### Taxonomía y Nombres Comunes
 
+- **Nombre científico**. *Circus aeruginosus* (Linnaeus, 1758).
+- **Familia**. Accipitridae (orden Accipitriformes, dentro del género *Circus* junto al aguilucho cenizo y el aguilucho pálido).
+- **Otros nombres**. Aguilucho lagunero occidental, *arpella vulgar* (en catalán y valenciano), *tartaraña das xunqueiras* (en gallego) y *zingira-mirotza* (en euskera).
 
-#### Identificación y Marcado Dimorfismo Sexual
+#### Descripción Física e Identificación
 
-De acuerdo con las fichas ornitológicas de SEO/BirdLife y la Enciclopedia Virtual de los Vertebrados Españoles (CSIC), presenta una silueta inconfundible en vuelo: alas largas y anchas mantenidas en forma de «V» abierta (diedro) mientras planea a baja altura sobre la vegetación palustre, cola larga y uniforme (sin el obispillo blanco típico de los aguiluchos pálido y cenizo) y patas largas y amarillas. 
+Es una rapaz de tamaño mediano a grande, notablemente más ancha de alas y pesada que el aguilucho cenizo o el pálido, con una longitud de entre 48 y 56 centímetros, una envergadura alar de 1,15 a 1,35 metros y un peso que oscila entre los 450 y los 850 gramos (siendo las hembras considerablemente mayores y más corpulentas que los machos).
 
-Mide entre 48 y 56 cm de longitud y tiene una envergadura de 115 a 130 cm.
-Presenta uno de los dimorfismos sexuales más acusados entre las rapaces europeas:
+Posee unas alas largas y relativamente anchas con cinco «dedos» (plumas primarias exteriores) bien visibles en las puntas, una cola larga y redondeada sin manchas blancas en el obispillo y patas largas y amarillas. En vuelo planea manteniendo las alas claramente levantadas formando una «V» abierta (diedro positivo), alternando planeos boyantes sobre la vegetación palustre con aleteos lentos y profundos.
 
-- **Macho adulto**. Plumaje tricolor muy vistoso. Cabeza y pecho de tono crema claro densamente estriados de oscuro, dorso y coberteras alares de color castaño rojizo intenso, vientre pardo rojizo, cola y centro de las alas gris plateado y puntas de las alas (primarias) de color negro muy contrastadas.
+Presenta un marcado dimorfismo sexual y una notable variación de plumaje según la edad:
 
-- **Hembra adulta**. Más grande y pesada que el macho (hasta 750-800 g frente a 500-600 g). Es de color pardo chocolate oscuro uniforme en todo el cuerpo y las alas, con un contraste muy llamativo de color blanco amarillento o crema en la coronilla, la garganta y el borde anterior de las alas (hombros).
+- **Macho adulto**. Exhibe un plumaje tricolor muy vistoso e inconfundible. La cabeza, el cuello y el pecho son de color crema o pajizo claro densamente estriados de pardo oscuro. El dorso (manto) y las coberteras interiores de las alas son de color pardo castaño oscuro, el vientre y los calzones son de tono castaño rojizo o herrumbre, y las alas muestran un patrón tridimensional muy llamativo: coberteras pardas, un amplio panel central de color gris azulado plateado y las puntas (plumas primarias exteriores) de color negro intenso. La cola es de color gris plateado uniforme sin bandas.
+- **Hembra adulta**. Muestra un plumaje general de color pardo chocolate oscuro muy uniforme en todo el cuerpo, las alas y la cola, sobre el que destacan de forma muy contrastada la parte superior de la cabeza (píleo), la garganta y el borde anterior de los hombros de color blanco cremoso o amarillo pajizo limpio, atravesados por un antifaz oscuro a la altura de los ojos.
+- **Ejemplares juveniles**. Se parecen mucho a las hembras adultas por su cuerpo pardo oscuro uniforme, pero tienen el píleo y la garganta de color pardo dorado o rojizo (más oscuro y menos contrastado que las hembras adultas) y carecen habitualmente de las manchas claras en los hombros.
 
-- **Juveniles**. Muy parecidos a la hembra adulta, pero de tono pardo más oscuro y uniforme, con la mancha crema limitada habitualmente a la parte superior de la cabeza y la garganta (careciendo de las manchas claras en los hombros durante su primer año).
+#### Hábitat, Distribución y Migración
 
-#### Hábitat, Alimentación y Estrategia de Caza
+El aguilucho lagunero occidental tiene una amplia distribución paleártica que abarca gran parte de Europa, el noroeste de África y Asia central y occidental.
 
-Cría casi exclusivamente en humedales con extensas masas de vegetación palustre emergente (carrizales de *Phragmites australis*, espadañales, juncales y masiega), tanto en lagunas interiores como en marismas costeras, deltas y embalses. Fuera de la época reproductora frecuenta también arrozales inundados y cultivos cercanos.
+En España está presente de forma amplia como reproductor en los principales humedales, marismas, deltas, albuferas, lagunas interiores y grandes embalses con cinturones bien desarrollados de vegetación palustre (carrizo, enea, masiega o juncos). Sus núcleos reproductores más importantes se encuentran en las marismas del Guadalquivir (Doñana), el Delta del Ebro, las lagunas de Castilla-La Mancha (Tablas de Daimiel, lagunas de La Mancha húmeda), los humedales de Castilla y León (Villafáfila, Laguna de la Nava), Extremadura, Aragón (Laguna de Gallocanta) y los humedales litorales mediterráneos (como L'Albufera de València, el Marjal de Pego-Oliva, el Parque Natural de El Hondo o S'Albufera de Mallorca).
 
-Patrulla lentamente a pocos metros sobre el carrizal y los canales, alternando aleteos pausados con planeos en «V» para sorprender a sus presas, ayudándose de un disco facial ligeramente desarrollado que concentra los sonidos entre la vegetación densa.
+En cuanto a sus movimientos, las poblaciones reproductoras ibéricas son mayoritariamente sedentarias o realizan desplazamientos dispersivos cortos, aunque durante el otoño e invierno la población española aumenta de forma espectacular con la llegada de miles de ejemplares invernantes procedentes del norte y centro de Europa, concentrándose en grandes dormideros comunales dentro de los carrizales y arrozales inundados.
 
-Se alimenta principalmente de aves acuáticas (pollos y adultos de fochas, gallinetas, ánades y paseriformes de carrizal), pequeños mamíferos (topillos, ratas de agua, conejos jóvenes), anfibios, peces (como carpas en aguas someras), reptiles, grandes insectos e incluso carroña en invierno.
+#### Alimentación y Técnica de Caza
 
-#### Reproducción y Dinámica Poblacional en España
+Es un depredador oportunista y generalista muy versátil que adapta su dieta a la oferta estacional de los ecosistemas acuáticos y las zonas agrícolas colindantes. Su alimentación incluye aves acuáticas de tamaño pequeño y mediano (pollos y adultos de fochas, gallinetas, patos, rálidos, limícolas y paseriformes palustres como carriceros y escribanos), pequeños mamíferos (ratas de agua, topillos, ratones, conejos jóvenes), peces enfermos o atrapados en aguas someras, anfibios (ranas), reptiles (culebras de agua, pequeños galápagos), grandes insectos acuáticos y, con frecuencia durante el invierno, carroña o aves heridas durante la temporada cinegética.
 
-En marzo-abril los machos realizan espectaculares vuelos acrobáticos en picado a gran altura («montaña rusa») acompañados de reclamos agudos. Construyen una plataforma voluminosa de tallos de carrizo y espadaña oculta en el interior de carrizales densos e inundados (a salvo de depredadores terrestres como zorros o jabalíes).
+Caza patrullando sistemáticamente a muy baja altura (entre 1 y 4 metros) por encima de los carrizales, canales, arrozales y orillas de lagunas, utilizando tanto la vista como su agudo oído (potenciado por su disco facial) para localizar presas ocultas entre la vegetación antes de girar bruscamente y dejarse caer sobre ellas con las garras extendidas.
 
-La hembra pone entre 4 y 5 huevos blanco-azulados que incuba sola durante unos 33-36 días, mientras el macho le lleva alimento y se lo entrega a menudo en pleno vuelo. Los pollos abandonan el nido a los 35-40 días y se independizan unas semanas después. En ocasiones los machos pueden ser polígamos (emparejándose con dos hembras simultáneamente).
+#### Reproducción y Ciclo Vital
 
-En la península ibérica es una especie residente con importante presencia reproductora en las grandes cuencas interiores (Mancha Húmeda, valle del Ebro, cuenca del Duero, Guadalquivir y Extremadura) y en los principales humedales litorales. 
+El celo comienza a finales del invierno (febrero-marzo), momento en que los machos ejecutan espectaculares vuelos nupciales acrobáticos a gran altura con ascensos verticales, picados en espiral, volteretas y sonoros reclamos aflautados. Aunque suele ser monógamo, en hábitats con muy alta densidad de presas se dan con cierta frecuencia casos de poliginia en los que un mismo macho atiende a dos o tres hembras simultáneamente.
 
-#### Estado de Conservación y Amenazas
+Construye un nido voluminoso (de 70 a 100 centímetros de diámetro y hasta 50-80 centímetros de altura sobre el nivel del agua) oculto en el interior de masas densas e inundadas de carrizo (*Phragmites australis*) o enea (*Typha* spp.), acumulando tallos secos de vegetación palustre y ramas.
 
-Tras sufrir un dramático declive histórico por la desecación de humedales y el uso masivo de pesticidas organoclorados, la prohibición de estos químicos y la protección de zonas húmedas permitieron su recuperación en Europa y España (figurando actualmente en el Listado de Especies Silvestres en Régimen de Protección Especial). 
+La puesta tiene lugar entre finales de marzo y mayo y consta habitualmente de 4 a 5 huevos (a veces entre 3 y 7) de color blanco azulado pálido sin manchas. La incubación dura entre 31 y 36 días y la realiza casi exclusivamente la hembra, siendo alimentada por el macho mediante entregas de presas en el aire sobre el carrizal. Los pollos nacen cubiertos de plumón blanco crema y permanecen en el nido entre 35 y 40 días antes de realizar sus primeros vuelos en junio o julio.
 
-No obstante, persisten amenazas importantes:
+#### Amenazas y Conservación
 
-- **Degradación y desecación de humedales**. La sobreexplotación de acuíferos (como en Doñana o las Tablas de Daimiel) y las sequías prolongadas dejan los carrizales en seco, permitiendo el acceso de depredadores terrestres a los nidos y provocando fracasos reproductores masivos.
+El aguilucho lagunero sufrió un severo declive en España y en toda Europa entre las décadas de 1950 y 1980 debido a la desecación masiva de humedales, la persecución directa por disparos, las quemas de carrizales y la contaminación agrícola por pesticidas organoclorados. Gracias a la protección legal de la especie (incluida actualmente en el Listado de Especies Silvestres en Régimen de Protección Especial, LESRPE) y a la conservación de las zonas húmedas, sus poblaciones experimentaron una notable recuperación a partir de finales del siglo XX.
 
-- **Quema o siega inadecuada de carrizales**. Las quemas incontroladas o desbroces de vegetación palustre durante la primavera (abril-julio) destruyen directamente nidos y pollos.
+No obstante, en varias regiones españolas la especie vuelve a mostrar síntomas de estancamiento o regresión local debido a diversas amenazas:
 
-- **Intoxicación y caza ilegal**. El plumbismo (envenenamiento por ingestión de perdigones de plomo presentes en presas heridas o en el fango de los humedales), los plaguicidas agrícolas y los disparos ilegales durante la media veda o caza de acuáticas siguen causando bajas relevantes.
+- **Degradación y desecación de humedales**. La sobreexplotación de acuíferos, las sequías prolongadas agravadas por el cambio climático y la pérdida de calidad del agua reducen la extensión y vitalidad de los carrizales donde nidifica.
+- **Gestión inadecuada de la vegetación palustre**. La siega, quema o limpieza mecánica de carrizales y acequias durante la primavera y el inicio del verano destruye directamente las puestas y los pollos en el nido.
+- **Intoxicación por plomo (plumbismo)**. Al depredar sobre aves acuáticas heridas durante la caza o carroñear en humedales cinegéticos, ingiere perdigones de plomo acumulados en las presas o en el sedimento, sufriendo graves envenenamientos crónicos o agudos.
+- **Uso ilegal de venenos y molestias humanas**. Los cebos envenenados en cotos colindantes a zonas húmedas y el tránsito no regulado de embarcaciones o senderistas cerca de las áreas de cría provocan el abandono de nidos.

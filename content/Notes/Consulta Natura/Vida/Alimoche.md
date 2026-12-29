@@ -1,92 +1,67 @@
 
-El alimoche común (*Neophron percnopterus*) es una rapaz carroñera de la familia Accipitridae, el único representante vivo del género Neophron y el buitre más pequeño de Europa.
+El alimoche común (*Neophron percnopterus*) es el más pequeño y singular de los cuatro buitres que habitan en Europa y la península ibérica. A diferencia del buitre leonado o el buitre negro, es un ave migradora transahariana que llega cada primavera procedente del África subsahariana para reproducirse, destacando por su plumaje adulto blanco y negro, su rostro desnudo de color amarillo vivo y su sorprendente capacidad para utilizar piedras como herramientas para romper huevos.
 
-En España cuenta con diversos nombres vernáculos según la región, como *guirre* (en Canarias), *abanto* (en zonas del centro y sur peninsular), *miloca* (en Aragón) o *aufrany* (en Cataluña y Comunidad Valenciana).
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Neophron percnopterus* (Linnaeus, 1758). En España habitan dos subespecies claramente diferenciadas: la subespecie nominal (*Neophron percnopterus percnopterus*) en la península ibérica y las Islas Baleares, y la subespecie endémica sedentaria de las Islas Canarias orientales, el guirre (*Neophron percnopterus majorensis*).
+
+- **Familia**. Accipitridae (orden Accipitriformes, perteneciente a la subfamilia Gypaetinae junto al quebrantahuesos, linaje evolutivo distinto al de los buitres del género *Gyps*).
+
+- **Otros nombres**. Alimoche común, buitre sabio, abanto, boñiguero, milano blanco, *aufrany* (en catalán y valenciano), *voitre branco* (en gallego), *sai zuria* (en euskera) y *guirre* (en Canarias).
+
+#### Descripción Física e Identificación
+
+Es una rapaz carroñera de tamaño mediano, notablemente menor y más ligera que el resto de los buitres ibéricos, con una longitud corporal de entre 58 y 70 centímetros, una envergadura alar de 1,55 a 1,70 metros y un peso que oscila entre 1,6 y 2,4 kilogramos. Posee alas largas y relativamente estrechas, cuello corto recubierto de una característica gorguera o melena de plumas largas y despeinadas en la nuca, y una cola larga con forma romboidal o de cuña muy marcada en vuelo (rasgo diagnóstico que lo diferencia a gran distancia de cualquier otra rapaz europea).
+
+Su plumaje atraviesa varias mudas a lo largo de los primeros cinco años de vida hasta alcanzar la librea definitiva de adulto:
+
+- **Ejemplares adultos (a partir del quinto año)**. Presentan un plumaje general de color blanco puro (a menudo teñido de tonos ocres o ferruginosos en el pecho y la melena nucal debido a su costumbre de bañarse en aguas y barros ricos en óxido de hierro), que contrasta vivamente con las plumas de vuelo de las alas (rémiges primarias y secundarias) de color negro intenso. La cara está desprovista de plumas (adaptación higiénica para introducir la cabeza en cadáveres) y muestra una piel arrugada de color amarillo anaranjado brillante, rematada por un pico largo, fino y ganchudo de color amarillo en la base y negro en la punta. Sus patas son de color carne o gris rosado.
+- **Ejemplares juveniles e inmaduros (de 1 a 4 años)**. Los jóvenes de primer año tienen un plumaje completamente pardo oscuro o negruzco uniforme con la piel facial de color gris azulado o grisáceo. Durante el segundo, tercer y cuarto año van aclarando progresivamente el cuerpo, las coberteras alares y la cola con manchas blancas y cremosas hasta adquirir el aspecto adulto completo.
+
+#### Hábitat, Distribución y Migración
+
+El alimoche común tiene una amplia distribución en el Viejo Mundo que abarca la cuenca mediterránea, Europa meridional, el norte y el África subsahariana, Oriente Próximo, Asia central e India.
+
+En España cuenta con una de las poblaciones reproductoras más importantes de Europa (alrededor de 1.500 parejas reproductoras), repartida por los principales sistemas montañosos, cañones fluviales y áreas escarpadas del interior y norte peninsular: Pirineos, Cordillera Cantábrica, Sistema Ibérico, valle del Ebro, arribes del Duero y Tajo, Extremadura, Sistema Central y sierras béticas andaluzas, además de una pequeña población sedentaria en las Islas Baleares (Menorca y Mallorca) y la población endémica de guirres en Fuerteventura y Lanzarote (Canarias). En la Comunitat Valenciana es una especie reproductora escasa y localizada en cortados rocosos del interior de Castellón (Els Ports, Alt Maestrat y Penyagolosa) y puntos del interior de Valencia y Alicante, además de observarse regularmente en paso migratorio.
+
+Selecciona paisajes abiertos con baja cobertura arbórea y abundancia de ganadería extensiva o fauna silvestre donde buscar alimento (estepas, dehesas, pastizales de montaña, parameras y cultivos de secano), siempre vinculados a cortados rocosos, cantiles calizos, barrancos escarpados o cuevas donde situar sus nidos a salvo de depredadores terrestres.
+
+Las poblaciones peninsulares son migradoras transaharianas estrictas: llegan a España entre febrero y marzo, crían durante la primavera y el verano, y entre finales de agosto y septiembre emprenden el viaje hacia el sur cruzando el estrecho de Gibraltar para pasar el invierno en las sabanas secas del Sahel (Mauritania, Mali, Senegal y Níger).
+
+#### Alimentación y Uso de Herramientas
+
+Es un carroñero oportunista y versátil con una dieta mucho más variada y menos especializada en grandes reses que la del buitre leonado. Debido a su pico fino y débil, no puede desgarrar pieles gruesas, por lo que en las carroñas espera a que los grandes buitres abran el cadáver para aprovechar los restos tendinosos, vísceras y piltrafas adheridas a los huesos.
+
+Complementa su dieta con pequeños animales muertos atropellados en carreteras (conejos, erizos, reptiles, aves), placentas y restos de partos del ganado extensivo, insectos coprófagos, caracoles, anfibios, peces varados, basura orgánica en vertederos y excrementos de ungulados (de los cuales obtiene carotenoides, pigmentos vegetales responsables del intenso color amarillo anaranjado de su piel facial).
+
+El alimoche es mundialmente célebre en etología por ser una de las pocas aves capaces de fabricar o utilizar herramientas. Cuando encuentra huevos de aves de gran tamaño y cáscara dura (como los de avestruz en África o de avutarda, grulla o cigüeña), toma con el pico una piedra redondeada de entre 100 y 300 gramos y la lanza repetidamente con un golpe seco de cuello contra el huevo hasta que logra romperlo para sorber su contenido.
+
+#### Reproducción y Ciclo Vital
+
+Es una especie monógama con fuertes vínculos de pareja y gran fidelidad a sus territorios de cría, regresando cada primavera al mismo cantil rocoso. El cortejo incluye vuelos acrobáticos en pareja con picados, giros sincronizados y exhibiciones mutuas en la repisa del nido.
+
+Nidifica en cuevas pequeñas, oquedades o repisas protegidas de cortados rocosos inaccesibles, acumulando una plataforma desordenada de ramas, lana de oveja, pelos, huesos secos y restos diversos. La puesta tiene lugar entre finales de marzo y abril y consta habitualmente de 2 huevos de color blanco cremoso intensamente manchados de pardo rojizo o púrpura.
+
+Ambos progenitores comparten la incubación durante unos 42 días. Los pollos nacen cubiertos de plumón gris parduzco y permanecen en el nido entre 70 y 80 días antes de emprender sus primeros vuelos en julio o agosto, realizando poco después su primera migración hacia África junto a otros ejemplares.
+
+#### Amenazas y Conservación
+
+El alimoche común está catalogado como especie «En Peligro» a nivel mundial por la UICN y figura como «Vulnerable» en el Catálogo Español de Especies Amenazadas (con la subespecie canaria, el guirre, catalogada como «En Peligro de Extinción»). Tras sufrir un acusado declive en Europa y España durante las últimas décadas del siglo XX, sus poblaciones muestran actualmente cierta estabilización o leve recuperación gracias a los programas de conservación y alimentación suplementaria (muladares), aunque sigue expuesto a graves amenazas:
+
+- **Uso ilegal de cebos envenenados**. Es su principal causa de mortalidad no natural en la península ibérica; al alimentarse de pequeñas carroñas y restos dispersos en el campo, cae con extrema facilidad en los venenos colocados ilegalmente en cotos de caza o explotaciones ganaderas.
+- **Electrocución y colisión con tendidos eléctricos y aerogeneradores**. Los apoyos eléctricos sin aislar en zonas abiertas y los parques eólicos situados en crestas montañosas y rutas migratorias provocan numerosas bajas cada año.
+- **Cierre de muladares y cambios sanitarios ganaderos**. La retirada sistemática de cadáveres de ganado en el campo y el abandono de la ganadería extensiva tradicional reducen su disponibilidad trófica.
+- **Molestias en las áreas de cría y amenazas en África**. La escalada deportiva no regulada en cortados rocosos durante la primavera, el tránsito de vehículos cerca de los cantiles y la caza furtiva o intoxicación con pesticidas en sus cuarteles de invernada del Sahel comprometen la supervivencia de adultos y juveniles.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/K9j_2JsTbZ8?si=IXu7OchVKqCM9Ph7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
-#### Taxonomía y subespecies
-
-La especie se divide en tres subespecies reconocidas a nivel mundial, diferenciadas por su distribución geográfica, tamaño y coloración del pico:
-
-- **Alimoche** (*N. p. percnopterus*) (Sur de Europa, norte y este de África, Oriente Medio, Asia Central y noroeste de la India).: Pico oscuro/negro; tamaño estándar de la especie.
-
-- **Guirre canario** (*N. p. majorensis*) (Endémica de las islas Canarias orientales (principalmente Fuerteventura y Lanzarote)): Un 16 % más pesado y un 3 % más grande que la subespecie nominal; sedentaria.
-
-- **Alimoche indio** (*N. p. ginginianus*) (Subcontinente indio (India y Nepal, excepto el extremo noroeste).): Pico de color marfil claro en lugar de negro y tamaño ligeramente menor.
-
-#### Morfología e identificación
-
-No presenta dimorfismo sexual evidente en el plumaje (machos y hembras son visualmente iguales, aunque las hembras suelen ser ligeramente más pesadas). Sin embargo, muestra una marked diferencia por edad:
-
-- **Adultos** (a partir de los 5 años). Plumaje mayoritariamente blanco sucio o cremoso, a menudo teñido de tonos ferruginosos por los baños de barro rico en óxido de hierro. Las plumas de vuelo (rémiges primarias y secundarias) son negras, creando un fuerte contraste en vuelo. Posee una gorguera de plumas largas y despeinadas en la nuca, cara desnuda de color amarillo intenso y pico fino, largo y ganchudo.
-
-- **Jóvenes e inmaduros**. Nacen con plumaje pardo oscuro casi negro y cara gris azulada. A través de mudas sucesivas anuales, van aclarando su plumaje hasta completar la librea adulta hacia el quinto año de vida.
-
-- **Silueta en vuelo**. Longitud de 55 a 66 cm, envergadura de 1,50 a 1,80 metros y peso de entre 1,6 y 2,4 kg. Se distingue fácilmente de otras rapaces por sus alas relativamente estrechas y puntiagudas y su cola larga en forma de cuña.
-
-- **Vocalizaciones**. Es un ave habitualmente silenciosa, aunque emite suaves silbidos, siseos o gruñidos durante el cortejo o en disputas en el nido.
-
-#### Alimentación y uso de herramientas
-
-A diferencia de los grandes buitres (como el leonado o el negro), su pico fino no le permite desgarrar pieles gruesas ni abrir grandes cadáveres. Por ello ocupa un nicho ecológico oportunista y muy variado:
-
-- **Dieta carroñera**. Aprovecha los restos pequeños (tendones, piltrafillas) que dejan los grandes buitres en las carroñas, además de cadáveres de animales pequeños y medianos (conejos, reptiles, aves, peces).
-
-- **Caza activa y desperdicios**. Depreda sobre insectos, larvas, pequeños roedores y anfibios, y acude con frecuencia a muladares, vertederos y estercoleros.
-
-- **Coprofagia**. Consume excrementos de ganado (especialmente de oveja y vaca). Estos contienen carotenoides, pigmentos que su organismo asimila para mantener el color amarillo brillante de su rostro, señal visual clave para la selección sexual.
-
-- **Uso de herramientas**. Es una de las pocas aves del mundo que emplea instrumentos. Cuando encuentra huevos grandes de cáscara gruesa (como los de avestruz en África o de otras aves grandes), toma una piedra redondeada con el pico y la lanza repetidamente contra el huevo hasta fracturarlo.
-
-#### Reproducción y ciclo vital
-
-Es una especie monógama que suele mantener la misma pareja y el mismo territorio durante toda su vida, mostrando una fuerte filopatria (tendencia a regresar a la zona donde nació).
-
-Cría en paredes rocosas, cortados fluviales, acantilados marinos y barrancos, seleccionando cuevas, oquedades o repisas protegidas. Muy rara vez nidifica en árboles.
-
-En la construcción del nido acumula ramas, huesos, excrementos secos y abundante lana de oveja o pelo de animales para tapizar el cuenco y aislar térmicamente la puesta.
-
-Entre finales de marzo y abril pone habitualmente 2 huevos (en ocasiones 1 y rara vez 3) de color blanco con manchas rojizas. Ambos progenitores incuban durante unos 42 días.
-
-Los pollos permanecen en el nido entre 70 y 85 días antes de realizar sus primeros vuelos (en julio o agosto). Debido al cainismo (competencia entre hermanos) o la escasez de alimento, muchas parejas sacan adelante un solo pollo por temporada.
-
-Puede superar los 25-30 años en libertad (en cautividad se han registrado ejemplares de más de 35 años).
-
-#### Distribución y migración
-
-Se extiende por la cuenca mediterránea, África subsahariana, Oriente Medio, Asia Central y el subcontinente indio.
-
-Las poblaciones europeas continentales son migradoras estivales. Llegan a Europa entre febrero y marzo y regresan en septiembre cruzando el mar Mediterráneo por puntos estrechos como el estrecho de Gibraltar o el Bósforo para invernar en el Sahel africano. 
-
-Los jóvenes suelen permanecer en África durante sus primeros dos o tres años antes de regresar al norte.
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/46zXMuN6sqE?si=I1T89eGorHNf0EuI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Según los censos de SEO/BirdLife, España alberga cerca del 40 % de la población reproductora europea (alrededor de 1.500 parejas en la Península y Baleares, más unas 75-80 parejas en Canarias).
-
-- **Núcleos peninsulares**: [[Cordillera Cantábrica]], [[Pirineos]], valle del Ebro, [[Sistema Ibérico]], Arribes del Duero, Extremadura, [[Sierra Morena]] y sierras béticas (Cazorla y Cádiz). Está ausente como reproductor en Galicia, la mayor parte del litoral mediterráneo y la meseta sur.
-
-- **Poblaciones sedentarias**: En Mallorca, Menorca y las islas Canarias orientales (Fuerteventura y Lanzarote) los ejemplares son residentes durante todo el año.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9ZYADNK4VlA?si=xqTdcycxIm1PA9xr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Estado de conservación y amenazas
-
-A nivel global está catalogado como En Peligro en la Lista Roja de la UICN debido al drástico declive sufrido en las últimas décadas (especialmente en India y África). En España figura como Vulnerable en el Catálogo Español de Especies Amenazadas (y En Peligro de Extinción en el caso del guirre canario).
-
-Sus principales factores de amenaza son:
-
-1. **Venenos ilegales.** Es extremadamente sensible al uso de cebos envenenados destinados al control de depredadores, siendo esta su principal causa de mortalidad no natural en España.
-
-2. **Infraestructuras energéticas.** Colisión con aerogeneradores en parques eólicos y electrocución en apoyos de tendidos eléctricos.
-
-3. **Reducción de alimento.** El cierre de muladares tradicionales tras normativas sanitarias, la intensificación ganadera (estabulación frente a ganadería extensiva) y el declive de especies presa como el conejo de monte.
-
-4. **Molestias en áreas de cría.** Escalada deportiva, senderismo no regulado y trabajos forestales cerca de los cortados rocosos durante la época reproductora (marzo-agosto).
-
-5. **Intoxicación por fármacos veterinarios y plomo.** Ingesta de carroñas tratadas con antiinflamatorios (como el diclofenaco) o animales abatidos con munición de plomo
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/zQU680Gt0B8?si=zSjgKg3gknHwvs_u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

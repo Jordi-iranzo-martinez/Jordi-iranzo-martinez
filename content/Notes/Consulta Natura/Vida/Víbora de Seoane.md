@@ -1,7 +1,7 @@
 
 La víbora de Seoane o víbora cantábrica (Vipera seoanei) es un reptil escamoso venenoso de la familia Viperidae, endémico del tercio norte húmedo de la península ibérica y el extremo suroeste de Francia, célebre por su extraordinario polimorfismo cromático y por ser la única víbora restringida al ámbito bioclimático atlántico-cantábrico.
 
-Taxonomía y etimología
+#### Taxonomía y etimología
 
 - **Nombre científico**. Vipera seoanei, descrita originalmente por el herpetólogo francés Fernand Lataste en 1879 a partir de ejemplares de Cabañas (A Coruña, Galicia) como una variedad de la víbora áspid y elevada posteriormente a rango de especie plena por los estudios morfológicos y genéticos de Hubert Saint Girons y Raymond Duguy en 1976.
 - **Clasificación**. Orden Squamata, suborden Serpentes, familia Viperidae, subfamilia Viperinae.
@@ -9,7 +9,7 @@ Taxonomía y etimología
 - **Subespecies y variación geográfica**. Se reconocen tradicionalmente dos subespecies con diferenciación morfológica: la subespecie nominal (Vipera seoanei seoanei), distribuida por la mayor parte del área atlántica desde Galicia hasta el País Vasco y el extremo suroeste francés, y la subespecie montana (Vipera seoanei cantabrica), propia de las vertientes meridionales más secas y elevadas de la cordillera Cantábrica (norte de León, Palencia y Burgos), caracterizada por una menor anchura relativa de la cabeza, escamas ventrales menos numerosas y menor frecuencia de ejemplares melánicos.
 - **Nombres vernáculos**. Víbora de Seoane o víbora cantábrica (castellano), víbora de Seoane o víbora cantábrica (gallego), sugegorri kantauriarra (euskera), escurçó cantàbric (catalán), Seoane's Viper o Iberian Cross Adder (inglés) y Vipère de Seoane (francés).
 
-Descripción e identificación
+#### Descripción e identificación
 
 - **Dimensiones y dimorfismo sexual**. Es una víbora de tamaño pequeño a mediano y cuerpo relativamente grueso y cilíndrico: los adultos miden habitualmente entre 45 y 60 cm de longitud total (alcanzando excepcionalmente hasta 70-75 cm en ejemplares grandes de Galicia o Asturias). Las hembras suelen ser ligeramente más largas y corpulentas que los machos, mientras que estos presentan una cola proporcionalmente más larga (en torno al 14-16 % de la longitud total frente al 11-13 % en las hembras).
 - **Cabeza y hocico plano (rasgo diagnóstico)**. Tiene una cabeza triangular y bien diferenciada del cuello estrecho, pero proporcionalmente algo más pequeña y estrecha que la de la víbora hocicuda o la víbora áspid. Su rasgo morfológico más distintivo frente a las otras dos víboras ibéricas es el perfil del hocico: es redondeado y completamente plano (nunca respingón ni con apéndice nasal), con el canto rostral ligeramente anguloso y la parte superior de la cabeza cubierta con frecuencia por placas frontales y parietales relativamente grandes y bien definidas (a diferencia del mosaico de escamas diminutas de la víbora hocicuda y la áspid).
@@ -22,22 +22,22 @@ Descripción e identificación
 - **Aparato venenoso (dentición solenoglifa)**. Posee dos colmillos anteriores huecos y retráctiles conectados a glándulas venenosas. Su veneno es fundamentalmente hemotóxico y citotóxico (con potencia moderada a alta según la población, especialmente en los ejemplares montanos de la subespecie cantabrica), causando dolor intenso, edema local y alteraciones de la coagulación; rara vez resulta mortal en adultos humanos sanos, pero toda mordedura requiere evacuación médica urgente.
 - **Diferencias con especies similares**. En su área de distribución norteña no convive casi nunca con la víbora hocicuda (Vipera latastei, que tiene apéndice nasal en el hocico y ocupa zonas más secas y mediterráneas) ni con la víbora áspid (Vipera aspis, que tiene el hocico ligeramente levantado y se distribuye desde el norte de Burgos y Álava hacia los Pirineos). Frente a las culebras autóctonas inofensivas como la culebra lisa europea (Coronella austriaca) o la culebra viperina (Natrix maura), se distingue de inmediato por su pupila vertical elíptica, su cola corta y brusca, y sus escamas dorsales fuertemente carenadas.
 
-Hábitat y distribución
+#### Hábitat y distribución
 
 - **Hábitat**. Es una especie estrictamente ligada al clima templado-húmedo oceánico (región bioclimática eurosiberiana) con precipitaciones abundantes y moderada insolación. Selecciona claros y bordes de bosques caducifolios (robledales, hayedos, castañares, abedulares), brezales atlánticos, tojales, helechales, prados de siega con setos vivos, muros de piedra seca, turberas y matorrales subalpinos de brezo y enebro rastrero, desde el nivel del mar en las costas gallegas y cantábricas hasta los 1.900 metros de altitud en la cordillera Cantábrica.
 - **Distribución geográfica**. Es un endemismo del noroeste y norte de la península ibérica cuya área mundial abarca Galicia, el extremo norte de Portugal (Parque Nacional de Peneda-Gerês), Asturias, Cantabria, el norte de Castilla y León (norte de León, Palencia y Burgos), País Vasco, el noroeste de Navarra y una pequeña franja contigua en el extremo suroeste de Francia (Pirineos Atlánticos y Landas).
 
-Comportamiento y alimentación
+#### Comportamiento y alimentación
 
 - **Conducta y termorregulación**. Es una serpiente de actividad fundamentalmente diurna (aunque en días muy calurosos de verano puede desplazarse al atardecer), tranquila y poco agresiva, que pasa muchas horas soleándose cerca de la cobertura densa de tojos, brezos, helechos o piedras para mantener su temperatura corporal en entornos frescos. Realiza hibernación invernal de unos cuatro a cinco meses (desde finales de octubre o noviembre hasta marzo o abril) en galerías subterráneas, grietas rocosas o tocones huecos.
 - **Dieta**. Es un depredador terrestre que caza tanto al acecho como buscando activamente entre la vegetación baja. Su dieta está compuesta mayoritariamente por micromamíferos (topillos rojos, topillos campesinos, ratones de campo, musarañas), complementados con reptiles (lagartijas roqueras, lagartijas de turbera, lución), anfibios (ranas bermejas, tritones) y pollos de aves que anidan en el suelo; los ejemplares juveniles consumen con frecuencia pequeñas lagartijas, crías de anfibios e invertebrados.
 
-Reproducción
+#### Reproducción
 
 - **Ciclo reproductor y celo**. El apareamiento tiene lugar en primavera (entre abril y mayo, poco después de salir de la hibernación), periodo en el que los machos realizan desplazamientos activos en busca de hembras y entablan combates ritualizados entrelazando sus cuerpos. Al igual que otras víboras norteñas, las hembras suelen reproducirse cada dos años (ciclo bianual) para recuperar sus reservas grasas.
 - **Ovoviviparismo y crías**. Es una especie ovovivípara: tras una gestación de entre 3,5 y 4 meses, la hembra pare entre finales de agosto y octubre de 2 a 10 crías (habitualmente entre 4 y 7) completamente formadas, que miden entre 14 y 19 cm de longitud y son independientes desde el nacimiento. Alcanzan la madurez sexual entre los 3 y 4 años de edad y pueden vivir entre 10 y 15 años en libertad.
 
-Estado de conservación y amenazas
+#### Estado de conservación y amenazas
 
 - **Estatus legal**. Catalogada como Preocupación Menor (LC) en la Lista Roja de la UICN (aunque con poblaciones localmente en regresión) y incluida en el Atlas y Libro Rojo de los Anfibios y Reptiles de España. En España figura protegida dentro del Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE), siendo ilegal su captura o muerte.
 - **Principales amenazas**.

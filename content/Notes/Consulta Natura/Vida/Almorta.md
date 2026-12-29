@@ -1,36 +1,47 @@
-La almorta (Lathyrus sativus L.), conocida también como guija, tito, muela, pito o pedruelo, es una planta herbácea anual de la familia de las leguminosas (fabáceas) célebre tanto por su extraordinaria resistencia a la sequía y a los suelos pobres como por contener una neurotoxina natural (ODAP) que, consumida de forma continuada y abundante como base de la dieta, provoca una grave enfermedad neurológica irreversible llamada latirismo. En España constituye un cultivo histórico profundamente ligado a la gastronomía tradicional manchega y castellana (las célebres gachas de almortas), cuya comercialización para consumo humano estuvo prohibida durante décadas hasta su regulación específica con límites máximos de toxina.
 
-1. Taxonomía, origen y parentesco
+La almorta (*Lathyrus sativus*) es una planta herbácea anual perteneciente a la familia de las leguminosas, cultivada desde hace milenios en la cuenca mediterránea, Asia meridional y África oriental tanto para la obtención de sus semillas comestibles (con las que se elabora tradicionalmente la harina de almortas para las gachas manchegas) como para forraje animal. Extremadamente rústica y resistente a la sequía extrema y a los suelos pobres, posee una célebre dualidad histórica y toxicológica: ha servido como alimento de supervivencia en épocas de hambruna, pero su consumo abusivo y continuado provoca el latirismo, una grave enfermedad neurológica irreversible.
 
-• Clasificación. Pertenece al orden Fabales, familia Fabaceae y género Lathyrus (el mismo género que el guisante de olor ornamental, Lathyrus odoratus, y otras especies forrajeras como el cicerón, Lathyrus cicera, o el almortón).
-• Origen histórico. Es uno de los cultivos más antiguos del mundo (domesticado hace más de 6.000-8.000 años en el Mediterráneo oriental y los Balcanes) y se expandió por el sur de Europa, el norte de África, Oriente Próximo y el subcontinente indio (donde se conoce como khesari dal) como cultivo de subsistencia seguro frente a las malas cosechas de cereales.
+#### Taxonomía y Nombres Comunes
 
-2. Identificación y rasgos morfológicos
+- **Nombre científico**. *Lathyrus sativus* L.
+- **Familia**. Fabaceae (Leguminosae, la misma familia que el guisante, la lenteja, el garbanzo, el haba o la veza).
+- **Otros nombres**. Muela, tito, guija, pedruelo, chicharro, diente de muerto, *guixa* o *caixal* (en catalán y valenciano), *chícharo* o *hervella* (en gallego) y *ilartxoa* (en euskera).
 
-De acuerdo con los inventarios botánicos de Flora Ibérica (CSIC) y las fichas agronómicas de leguminosas del Ministerio de Agricultura, Pesca y Alimentación (MAPA), presenta rasgos muy distintivos frente a otras leguminosas cultivadas:
-• Porte y tallos alados. Planta herbácea anual de porte rastrero, trepador o semierecto que alcanza entre 30 y 90 cm de altura, muy ramificada desde la base. Sus tallos son característicamente cuadrangulares y claramente alados (con dos expansiones membranosas longitudinales bien visibles), lampiños y de color verde azulado (glaucos).
-• Hojas y zarcillos. Hojas compuestas formadas por un pecíolo alado, un único par de folíolos muy estrechos y alargados (lineares o estrechamente lanceolados, de 4 a 10 cm de largo) y rematadas en el extremo por un zarcillo simple o ramificado en tres con el que se agarra a las plantas vecinas.
-• Flores. Solitarias sobre largos pedúnculos axilares (de 3 a 6 cm), con la típica corola amariposada de las fabáceas de tamaño vistoso (1,5 a 2,5 cm). Pueden ser de color azul intenso, violáceo, rosado o blanco puro (con venas azuladas en el estandarte). Florece entre abril y junio.
-• Fruto y semillas angulosas. El fruto es una legumbre (vaina) corta, ancha y comprimida (de 2,5 a 4,5 cm de largo por 1-1,5 cm de ancho) que presenta dos alas estrechas a lo largo del margen dorsal. Contiene entre 2 y 5 semillas muy características: grandes, aplanadas, de forma angular o cuneiforme (como pequeñas muelas o cuñas irregulares) y color blanco crema, grisáceo o pardusco jaspeado.
+#### Descripción Botánica y Morfología
 
-3. Ecología y requerimientos agronómicos
+Es una planta herbácea anual, glabra (sin pelos) y de porte trepador, ascendente o rastrero, con tallos muy ramificados desde la base que alcanzan entre 30 y 80 centímetros de longitud. Desarrolla un sistema radicular pivotante profundo dotado de numerosos nódulos simbióticos colonizados por bacterias del género *Rhizobium*, capaces de fijar nitrógeno atmosférico en el suelo.
 
-La almorta es considerada una de las leguminosas más rústicas de la agricultura mediterránea y semiárida:
-• Resistencia extrema a la sequía y al frío. Gracias a un sistema radicular pivotante muy profundo, soporta sequías severas (prospera con precipitaciones anuales de apenas 250-400 mm donde fracasan el garbanzo o la lenteja) y tolera heladas moderadas de invierno.
-• Adaptación a suelos difíciles. Crece sin dificultad en suelos pobres, pedregosos, arcillosos pesados o calizos (con pH entre 6 y 8,5), tolerando incluso cierto grado de encharcamiento temporal o salinidad moderada.
-• Fijación de nitrógeno. Como buena leguminosa, establece simbiosis radicular con bacterias del género Rhizobium, fijando nitrógeno atmosférico en el suelo y actuando como un excelente cultivo mejorante en las rotaciones de cereal de secano (principalmente en Castilla-La Mancha, Castilla y León, Aragón y Andalucía).
+Los tallos son delgados, flexibles y claramente alados (presentan dos estrechas alas membranáceas longitudinales a ambos lados que les confieren una sección comprimida o cuadrangular).
 
-4. Toxicidad: La Neurotoxina ODAP y el Latirismo
+Las hojas son alternas y compuestas (paripinnadas), provistas en su base de un par de estípulas estrechas y lanceoladas. Cada hoja consta habitualmente de un único par (más raramente dos pares) de folíolos largos y estrechos, de forma linear-lanceolada (de 3 a 8 centímetros de longitud por 3 a 10 milímetros de ancho), de margen entero y color verde azulado o glauco, rematando el raquis foliar en un zarcillo terminal ramificado (bífido o trífido) con el que la planta se enreda y sujeta a los tallos vecinos.
 
-El rasgo más célebre y delicado de Lathyrus sativus reside en su bioquímica:
-• El agente tóxico (β-ODAP). Las semillas contienen un aminoácido no proteico neurotóxico denominado ácido β-N-oxalil-L-α,β-diaminopropiónico (β-ODAP o BOAA), cuyo contenido varía entre el 0,1 % y más del 1 % según la variedad genética y las condiciones de estrés hídrico (las plantas sometidas a sequía extrema acumulan más toxina).
-• ¿Qué es el neurolatirismo? Cuando la harina o el grano de almorta se consumen de manera masiva, continuada y casi exclusiva durante varias semanas o meses (superando generalmente el 30 % del aporte calórico diario en contextos de hambruna o escasez), el β-ODAP actúa como un potente agonista de los receptores de glutamato en el sistema nervioso central, provocando la degeneración irreversible de las neuronas motoras de la médula espinal.
-	• Síntomas clínicos: Comienza con calambres, dolor lumbar y rigidez en las pantorrillas, progresando hacia una parálisis espástica irreversible de las extremidades inferiores (marcha en tijera, necesidad de muletas o silla de ruedas en fases avanzadas), sin afectar a las facultades mentales ni a la sensibilidad.
-• Episodio histórico en España. Durante la posguerra española (años 1940), la extrema escasez de alimentos llevó a miles de familias a alimentarse casi exclusivamente de gachas y pan elaborados con harina de almorta, desencadenando un brote grave de latirismo (con más de un millar de personas afectadas con parálisis permanente), lo que motivó que en 1944 (y posteriormente en el Código Alimentario Español de 1967) se prohibiera su comercialización para consumo humano.
+La floración tiene lugar en primavera, entre abril y junio. Las flores nacen solitarias en las axilas de las hojas sobre pedúnculos largos y delgados. Son flores papilionáceas (amariposadas) vistosas, de 1,5 a 2,5 centímetros de longitud, de color blanco puro, azul cielo, violeta pálido o rosado (a menudo blancas con venas azuladas en el estandarte). Son mayoritariamente autógamas (se autopolinizan), aunque también reciben visitas de insectos himenópteros.
 
-5. Situación Legal Actual y Usos Gastronómicos
+El fruto es una legumbre (vaina) plana, oblonga y algo ancha, de 2,5 a 4,5 centímetros de longitud por 1 a 1,8 centímetros de ancho, que presenta dos estrechas alas o quillas longitudinales muy características a lo largo de su sutura dorsal (rasgo diagnóstico de la especie). En su interior alberga entre 3 y 5 semillas grandes, duras y de forma angulosa o cuneiforme muy peculiar (irregulares, aplastadas y con aspecto de muela o diente, origen de nombres populares como «muela» o «diente de muerto»), de color blanco amarillento, crema o grisáceo marmoreado.
 
-De acuerdo con los informes científicos de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN), el consumo esporádico y moderado de almortas no supone riesgo para la salud, siempre que se controlen los niveles de toxina y la frecuencia de ingesta:
-• Regulación vigente en España. Tras décadas en las que se vendía únicamente como «pienso para animales» pese a su uso culinario tradicional, el Real Decreto 465/2003 (modificado por el Real Decreto 1020/2018) volvió a autorizar legalmente la comercialización de harina y grano de almorta para consumo humano en España, fijando un límite máximo legal de 0,15 % (1.500 mg/kg) de β-ODAP y exigiendo en el etiquetado la advertencia sanitaria de no realizar un consumo frecuente o continuado.
-• Gastronomía tradicional. En regiones como Castilla-La Mancha (Cuenca, Albacete, Ciudad Real, Toledo), Madrid y partes de Castilla y León, su harina tostada es la base insustituible de las gachas manchegas (elaboradas con panceta, ajo, pimentón y agua o caldo), y sus semillas enteras remojadas y cocidas (procesos que además reducen sustancialmente el contenido de ODAP soluble en agua) se emplean en potajes tradicionales de invierno.
-• Mejora genética y uso forrajero. Actualmente, centros de investigación agronómica (como el ICARDA y el CSIC) desarrollan variedades modernas de almorta con niveles ultrabajos de β-ODAP (< 0,04 %) para aprovechar su extraordinaria resiliencia frente al cambio climático como fuente sostenible de proteína vegetal y forraje ganadero.
+#### Diferencias frente a Otras Leguminosas Cultivadas Afines
+
+En el ámbito agronómico mediterráneo la almorta pertenece al mismo género que el almortón o tito fino (*Lathyrus cicera*) y guarda similitud ecológica con otras leguminosas de grano de secano:
+
+|Característica|Almorta (*Lathyrus sativus*)|Almortón (*Lathyrus cicera*)|Guisante común (*Pisum sativum*)|
+|---|---|---|---|
+|**Forma de los folíolos**|1 par de folíolos largos y muy estrechos (lineares).|1 par de folíolos estrechos y puntiagudos.|1 a 3 pares de folíolos anchos y ovalados.|
+|**Color de las flores**|Blanco, azul pálido o violáceo.|Rojo ladrillo o anaranjado salmón.|Blanco puro o bicolor púrpura-rosado.|
+|**Vaina (legumbre)**|Plana y ancha, con dos alas marcadas en el dorso.|Más estrecha y cilíndrica, con un surco dorsal sin alas.|Alargada, cilíndrica o ligeramente aplastada, sin alas.|
+|**Forma de la semilla**|Angulosa, cúbica o en forma de cuña/muela.|Angulosa, más pequeña y de tono pardo rojizo.|Esférica (redondeada) y lisa o arrugada.|
+
+#### Hábitat, Ecología y Distribución
+
+El origen exacto de la almorta se sitúa en el Mediterráneo oriental y los Balcanes, donde fue una de las primeras plantas domesticadas durante el Neolítico hace unos 8.000 años, extendiéndose rápidamente por toda la cuenca mediterránea, Europa meridional, Oriente Próximo, India, Bangladés y Etiopía.
+
+En España se cultiva de forma tradicional (y aparece ocasionalmente asilvestrada en bordes de caminos, barbechos y linderos de cultivos) en zonas de secano interior, especialmente en Castilla-La Mancha (Cuenca, Albacete, Ciudad Real, Toledo), Castilla y León (donde se denominan «titos» en Burgos, Palencia y Valladolid), Aragón, Extremadura y el interior de Andalucía y la Comunitat Valenciana, desde el nivel del mar hasta los 1.200 metros de altitud.
+
+Es una de las leguminosas agrícolas más rústicas que existen: tolera temperaturas extremas (tanto heladas invernales como calor intenso), prospera en suelos pobres, pedregosos, arcillosos o calizos donde otros cultivos fracasan y sobrevive a sequías extremas e incluso a encharcamientos temporales gracias a su potente sistema radicular.
+
+#### Usos Gastronómicos, Agronómicos y Toxicidad (Latirismo)
+
+Desde el punto de vista nutricional, las semillas de almorta poseen un contenido proteico muy elevado (entre el 25 % y el 30 %), además de abundantes hidratos de carbono complejos, fibra y minerales, lo que la convirtió históricamente en un cultivo estratégico de seguridad alimentaria:
+
+- **Gastronomía tradicional**. Sus semillas secas se muelen finamente para obtener la harina de almortas, ingrediente esencial de las tradicionales **gachas manchegas**, así como de purés, potajes, tortas y guisos en Castilla y León (como los «titos» cocidos de Burgos y Palencia) o en Italia (*cicerchia*).
+- **Uso forrajero y mejora del suelo**. Se emplea como cultivo forrajero en verde, henificado o en grano para alimentación animal, y actúa como un excelente cultivo mejorante en rotaciones agrícolas de secano al fijar nitrógeno atmosférico y reducir la necesidad de fertilizantes.
+- **Toxicidad y latirismo**. Las semillas de almorta contienen un aminoácido neurotóxico no proteico denominado **ODAP** (ácido β-N-oxalil-L-α,β-diaminopropiónico, también conocido como BOAA). Cuando la almorta se consume de forma ocasional y bien cocinada (tras remojo prolongado y cocción, que eliminan gran parte de la toxina soluble en agua), es completamente segura. Sin embargo, cuando constituye la base exclusiva o mayoritaria de la dieta diaria durante varios meses —como ocurrió en España durante la hambruna de la posguerra en la década de 1940, episodio inmortalizado por Francisco de Goya en su grabado *Gracias a la almorta*—, provoca el **neurolatirismo**: una enfermedad neurodegenerativa crónica e irreversible caracterizada por la parálisis espástica progresiva de las extremidades inferiores debido a la lesión de las neuronas motoras de la médula espinal. En España su venta para consumo humano estuvo restringida legalmente durante décadas tras la posguerra, permitiéndose hoy su comercialización controlada tras demostrarse su inocuidad en consumos esporádicos y desarrollarse variedades modernas con contenido ultrabajo en ODAP.

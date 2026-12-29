@@ -1,39 +1,48 @@
 
-El álamo blanco (Populus alba L.), conocido también como chopo blanco o àlber en la Comunitat Valenciana y Cataluña, es un gran árbol caducifolio de la familia de las salicáceas muy característico de los bosques de ribera (sotos y alamedas) de España, fácilmente reconocible por el llamativo contraste blanco plateado del envés de sus hojas y de su corteza lisa. Desempeña un papel ecológico esencial en la protección de márgenes fluviales frente a la erosión y es una de las especies ornamentales y forestales más emblemáticas de la cuenca mediterránea.
+El álamo blanco (*Populus alba*) es un árbol caducifolio de gran porte, crecimiento muy rápido y copa amplia e irregular, emblemático de los bosques de ribera y sotos fluviales de la cuenca mediterránea y Europa central. Se reconoce fácilmente a distancia por el llamativo contraste cromático de su follaje: hojas de un verde oscuro brillante por el haz y cubiertas por una densa borra algodonosa de color blanco puro en el envés que centellea con el viento.
 
+#### Taxonomía y Nombres Comunes
 
-1. Descripción Botánica y Rasgos Diagnósticos
+- **Nombre científico**. *Populus alba* L.
+- **Familia**. Salicaceae (la misma familia que los sauces, las mimbreras y el resto de los chopos).
+- **Otros nombres**. Chopo blanco, álamo plateado, *àlber* o *polltre blanc* (en catalán y valenciano), *lamigueiro branco* o *chopo branco* (en gallego) y *zurzuria* (en euskera).
 
-De acuerdo con las fichas botánicas de Arbolapp (CSIC) y los inventarios forestales del MITECO, presenta características morfológicas inconfundibles:
-• Porte y corteza. Es un árbol de crecimiento rápido y gran envergadura que alcanza habitualmente entre 15 y 30 metros de altura (superando ocasionalmente los 35 m), con tronco recto o ligeramente sinuoso y copa ancha e irregular. Su corteza joven es lisa, de color blanco verdoso o gris plateado y salpicada de características marcas horizontales oscuras en forma de rombo o cruz (lenticelas); en la base de los ejemplares centenarios se torna oscura y profundamente agrietada.
-• Hojas dimórficas y bicolores. Sus hojas caducas son alternas, simples y presentan un marcado contraste cromático: el haz es de color verde oscuro brillante y lampiño, mientras que el envés está cubierto por un denso fieltro algodonoso blanco puro (tomentoso) que refleja la luz cuando sopla el viento. Además, muestra dimorfismo foliar: las hojas de los brotes largos y jóvenes tienen entre 3 y 5 lóbulos marcados (recordando a las hojas de arce o vid), mientras que las de las ramillas adultas son más pequeñas, redondeadas u ovaladas y con el borde irregularmente dentado. En otoño tornan a un tono amarillo dorado antes de caer.
-• Flores y semillas algodonosas. Es una especie dioica (existen árboles macho y árboles hembra separados). Florece a finales del invierno (febrero-abril), antes de que broten las hojas, mediante inflorescencias colgantes llamadas amentos (los masculinos son rojizos y más gruesos; los femeninos verde amarillentos). En primavera (abril-mayo), los árboles femeninos liberan diminutas semillas envueltas en una pelusa blanca algodonosa que flota en el aire como «nieve primaveral» para dispersarse con el viento (anemocoria).
-• Sistema radicular vigoroso. Desarrolla raíces profundas y extendidas capaces de emitir abundantes brotes de raíz (renuevos), formando bosquetes clonales densos en las riberas.
+#### Descripción Botánica y Morfología
 
-2. Ecología, Hábitat y Distribución en España
+Es un árbol robusto y vigoroso de crecimiento rápido que suele alcanzar entre 15 y 30 metros de altura (pudiendo superar los 35 metros en ejemplares monumentales), con un tronco grueso, recto o ligeramente inclinado, y una copa ancha, redondeada y algo abierta. Su sistema radicular es extenso, superficial y muy potente, con una extraordinaria capacidad para emitir abundantes brotes o renuevos de raíz (sierpes) a varios metros alrededor del tronco principal.
 
-• Especie de ribera (freatófita). Es un árbol hidrófilo que requiere humedad constante en el subsuelo, creciendo de forma natural en vegas, sotos fluviales, ramblas con nivel freático alto y bordes de lagunas (como las alamedas de las Tablas de Daimiel o las riberas del Ebro, Tajo, Guadiana, Guadalquivir, Júcar y Turia), desde el nivel del mar hasta unos 1.100-1.200 metros de altitud.
-• Resistencia ambiental. A diferencia de otros chopos más exigentes, el álamo blanco soporta muy bien los veranos calurosos mediterráneos (siempre que sus raíces alcancen agua subterránea), tolera suelos calizos, arcillosos, ligeramente salinos y los vientos marinos costeros, resistiendo temperaturas extremas desde -25 °C hasta +40 °C.
-• Distribución en España y Comunitat Valenciana. Se extiende de forma natural por casi toda la España peninsular e Illes Balears (siendo especialmente abundante en el centro, sur y este peninsular, y más escaso en la franja húmeda galaico-cantábrica donde domina el aliso). En la Comunitat Valenciana es el árbol protagonista de los bosques de galería de los ríos Turia, Júcar, Segura y Palancia, constituyendo un Hábitat de Interés Comunitario (92A0: Bosques galería de Salix alba y Populus alba) protegido por la Directiva Hábitats europea.
+La corteza en los ejemplares jóvenes y en las ramas altas es lisa, de color blanco grisáceo o verdoso pálido, marcada por numerosas cicatrices oscuras en forma de rombo o lentejuela horizontal (lenticelas suberosas). Con el paso de los años, la corteza de la base del tronco se vuelve muy gruesa, oscura (gris negruzca) y profundamente agrietada longitudinalmente.
 
-3. Diferencias Clave frente a Otros Chopos Ibéricos
+Las hojas son caducas, alternas, simples y con pecíolo largo y redondeado (o ligeramente comprimido). Presentan un marcado heteromorfismo foliar (hojas de distinta forma según la rama en la que nacen): las hojas de los brotes jóvenes vigorosos y de las ramas largas (macroblastos) son grandes (de 6 a 12 centímetros) y palmeado-lobuladas con tres a cinco lóbulos bien marcados (recordando a las hojas del arce o de la vid), mientras que las hojas de las ramas cortas adultas (braquiblastos) son más pequeñas, ovaladas o redondeadas y con el margen sinuado o irregularmente dentado. En todos los casos muestran un color verde oscuro lustroso por el haz y un denso tomento blanco afieltrado en el envés y en las ramillas jóvenes. En otoño el follaje adquiere tonos amarillo dorado antes de caer.
 
-En las riberas españolas conviven tres especies autóctonas principales del género Populus que conviene distinguir:
+Es una especie dioica (existen árboles masculinos y árboles femeninos separados). Florece muy temprano, a finales del invierno o principios de la primavera (febrero-abril), antes de que broten las hojas. Las flores carecen de pétalos y se agrupan en inflorescencias colgantes llamadas amentos: los amentos masculinos son más gruesos, cilíndricos y de tono rojizo por las anteras, liberando polen transportado por el viento (polinización anemófila), mientras que los femeninos son más delgados y verdosos.
 
+El fruto es una pequeña cápsula bivalva verdosa que madura entre abril y mayo y se abre en dos valvas para liberar numerosas semillas diminutas envueltas en un abundante vilano de pelos blancos y sedosos (la conocida «pelusa» o «algodón» primaveral de los chopos), que permite su dispersión a largas distancias por el viento y sobre la superficie del agua.
 
-|**Especie**|**Nombre científico**|**Rasgos diagnósticos principales**|
-|---|---|---|
-|**Álamo blanco**|_Populus alba_|Corteza joven **blanca lisa** con rombos oscuros; hojas **blanco-algodonosas en el envés** y a menudo lobuladas en brotes jóvenes.|
-|**Álamo negro o chopo común**|_Populus nigra_|Corteza oscura y agrietada desde joven; hojas **verdes por ambas caras**, triangulares o romboidales con punta larga y pecíolo aplanado.|
-|**Álamo temblón**|_Populus tremula_|Propio de bosques frescos de montaña; hojas redondeadas con dientes gruesos y pecíolo muy largo y comprimido que las hace **temblar con la mínima brisa**|
+#### Diferencias frente a Otros Chopos y Álamos Ibéricos
 
+En los bosques de ribera de la península ibérica conviven tres especies autóctonas del género *Populus* claramente diferenciables por sus hojas, corteza y porte:
 
-(Nota: Del cruce natural entre el álamo blanco y el álamo temblón surge el álamo grisáceo o Populus × canescens, frecuente también en sotos ibéricos).
+|Característica|Álamo blanco (*Populus alba*)|Chopo negro (*Populus nigra*)|Álamo temblón (*Populus tremula*)|
+|---|---|---|---|
+|**Envés de la hoja**|Cubierto de borra densa de color blanco puro.|Verde claro y completamente lampiño (sin pelos).|Verde pálido o glauco y lampiño en hojas adultas.|
+|**Forma de la hoja**|Palmeado-lobulada en brotes jóvenes; ovalada-sinuada en ramas viejas.|Romboidal o triangular con ápice alargado y borde finamente aserrado.|Casi circular (orbicular), con dientes gruesos y redondeados.|
+|**Pecíolo**|Redondeado o poco comprimido, tomentoso.|Aplanado lateralmente.|Muy largo y fuertemente aplastado, hace vibrar la hoja con la brisa.|
+|**Corteza joven**|Lisa y blanquecina con marcas negras en forma de rombo.|Pardo grisácea, pronto se agrieta formando costillas oscuras.|Lisa, gris verdosa o amarillenta con lenticelas romboidales.|
+|**Hábitat preferente**|Riberas mediterráneas cálidas y suelos frescos.|Riberas fluviales de casi toda la península.|Bosques húmedos de montaña y norte peninsular.|
 
-4. Usos Forestales, Tradicionales y Paisajísticos
+#### Hábitat, Ecología y Distribución
 
-• Madera ligera y versátil. Su madera es blanquecina, blanda, ligera, homogénea y muy resistente a la abrasión y al impacto (no se astilla fácilmente). Se emplea tradicionalmente para fabricar cajas de embalaje hortofrutícola, palés, tableros contrachapados, pasta de papel, cerillas y carpintería interior.
-• Propiedades medicinales. Al igual que los sauces (de la misma familia), su corteza y yemas contienen salicina (precursor natural del ácido salicílico), por lo que en medicina popular se empleaban como antipirético, analgésico y antiinflamatorio.
-• Jardinería urbana y precauciones. Se ha plantado ampliamente en paseos, parques y alineaciones viarias por su porte majestuoso, su rápida sombra y su resistencia a la contaminación. Sin embargo, en entornos urbanos presenta dos inconvenientes técnicos importantes:
-	1. Sus raíces agresivas y superficiales pueden levantar pavimentos y obstruir tuberías o alcantarillado si se planta cerca de edificaciones.
-	2. La pelusa blanca primaveral de los pies femeninos suele generar molestias respiratorias y de limpieza (aunque la alergia real la provoca el polen invisible de los pies masculinos semanas antes), por lo que hoy se priorizan clones masculinos sin pelusa en jardinería urbana y se reserva la especie para parques amplios y restauración de riberas.
+El álamo blanco es nativo del centro y sur de Europa, el norte de África y Asia occidental y central. En España se distribuye de forma natural por casi toda la península ibérica (siendo especialmente abundante en los grandes valles fluviales de la mitad sur, el valle del Ebro, la meseta y toda la vertiente mediterránea, incluida la Comunitat Valenciana) y en las Islas Baleares, escaseando únicamente en las zonas más frías y elevadas de montaña y en puntos del extremo noroeste atlántico.
+
+Habita desde el nivel del mar hasta los 1.100-1.200 metros de altitud. Es una especie estrictamente ligada a suelos húmedos y profundos con nivel freático accesible (freatófita), como riberas de ríos, arroyos, ramblas con agua subálvea, vegas aluviales, bordes de lagunas y acequias. Tolera bien los suelos calcáreos, ligeramente salinos y las inundaciones periódicas, así como los veranos calurosos mediterráneos siempre que sus raíces alcancen humedad subterránea.
+
+En los bosques de galería o sotos fluviales forma parte de las alamedas, ocupando generalmente la segunda banda de vegetación ribereña (por detrás de los sauces y tarayes que están en contacto directo con la corriente, y antes de los fresnos y olmos). Sus densos bosquetes estabilizan los márgenes de los ríos frente a la erosión, filtran nutrientes agrícolas, proporcionan sombra que regula la temperatura del agua y ofrecen refugio y alimento a una riquísima fauna: sus oquedades sirven de nido a pícidos (pito real, pico picapinos), rapaces nocturnas (autillo, cárabo), murciélagos forestales y páridos, mientras que sus hojas alimentan a las orugas de numerosas mariposas (como la mariposa tornasolada *Apatura ilia*, el pavón nocturno o la esfinge del chopo).
+
+#### Usos, Importancia Cultural y Problemática
+
+La madera del álamo blanco es de color blanco cremoso con el duramen ligeramente rosado o parduzco, muy ligera, blanda, homogénea, elástica y resistente a la abrasión por golpes, aunque poco durable a la intemperie si no se trata. Tradicionalmente se ha utilizado para fabricar cajas y embalajes ligeros, palés, tableros contrachapados, pasta de papel, cerillas, zuecos, mobiliario rústico interior y vigas ligeras en arquitectura rural.
+
+Por su porte majestuoso, su rápido crecimiento y el efecto ornamental del contraste plateado de sus hojas con el viento, se ha empleado desde la Antigüedad (ya citado por Homero y Plinio el Viejo, y consagrado a Hércules en la mitología clásica) como árbol de sombra en paseos, parques, alamedas urbanas y lindes de caminos. Sin embargo, su plantación en entornos urbanos y jardines requiere precaución debido a la agresividad de sus raíces superficiales (capaces de levantar pavimentos y obstruir tuberías buscando agua), la fragilidad de sus ramas ante vientos fuertes y las molestias respiratorias mecánicas provocadas por el «algodón» de sus semillas femeninas en primavera.
+
+En el plano ecológico y de conservación forestal, uno de los principales problemas que afectan a las alamedas autóctonas ibéricas es la hibridación y sustitución por clones comerciales híbridos de crecimiento ultrarrápido (como el álamo gris, *Populus × canescens*, híbrido natural entre el álamo blanco y el álamo temblón, o los chopos híbridos euroamericanos destinados a choperas de producción maderera), además de la alteración de los caudales fluviales y la invasión de especies exóticas de ribera como la caña común (*Arundo donax*) o el ailanto (*Ailanthus altissima*).

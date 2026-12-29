@@ -40,7 +40,7 @@ Las estepas manchegas sostienen uno de los núcleos de avifauna esteparia más r
 
 - **Rapaces esteparias**. El [[Aguilucho cenizo]] (*Circus pygargus*) nidifica directamente en el suelo entre los cultivos de cereal; en invierno se suma el [[Aguilucho pálido]] (*Circus cyaneus*), mientras que el [[Cernícalo primilla]] (*Falco naumanni*) cría en colonias en construcciones rurales (quinterías y palomares).
 
-- **Aláudidos y fauna asociada**. Abundan la [[Alondra ricotí]] (*Chersophilus duponti*) en páramos y tomillares, la [[Calandria común]], la [[Terrera común]] y la [[Cogujada montesina]], además de mamíferos como la [[liebre ibérica]] (*Lepus granatensis*), el [[Conejo de monte]] y el [[Topillo campesino]].
+- **Aláudidos y fauna asociada**. Abundan la [[Alondra ricotí]] (*Chersophilus duponti*) en páramos y tomillares, la [[Calandria común]], la [[Terrera común]] y la [[Cogujada montesina]], además de mamíferos como la [[Liebre ibérica]] (*Lepus granatensis*), el [[Conejo de monte]] y el [[Topillo campesino]].
 
 #### Espacios Protegidos y Conservación
 

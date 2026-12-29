@@ -1,0 +1,51 @@
+
+El quejigo (*Quercus faginea*) es un árbol autóctono de porte mediano a grande perteneciente a la familia de las fagáceas, emblemático de los bosques submediterráneos de transición de la península ibérica y el noroeste de África. Especie **marcescente** por excelencia —conserva sus hojas secas de color pardo dorado adheridas a las ramas durante todo el otoño y el invierno hasta que nacen los nuevos brotes primaverales—, ocupa el nicho ecológico intermedio entre los bosques perennifolios xerófilos de encina y los bosques caducifolios húmedos de roble o haya, además de ser famoso por las características agallas esféricas («gállaras» o «manzanitas de roble») que decoran sus ramas.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Quercus faginea* Lam. (el epíteto específico *faginea* alude al parecido superficial de sus hojas con las del haya, *Fagus sylvatica*). En España se reconocen dos subespecies principales: la subespecie nominal (*Quercus faginea* subsp. *faginea*, más extendida por el centro, norte y este peninsular) y el quejigo andaluz o bético (*Quercus faginea* subsp. *broteroi*, de hojas más grandes, anchas y densamente pelosas por el envés, propio del cuadrante suroccidental más húmedo y térmico). Asimismo, en el extremo sur peninsular (Cádiz y Málaga) y norte de Marruecos habita su pariente cercano el quejigo moruno o roble andaluz (*Quercus canariensis*).
+- **Familia**. Fagaceae (orden Fagales, la misma familia que la encina *Quercus ilex*, el alcornoque *Quercus suber*, el roble melojo *Quercus pyrenaica*, la coscoja *Quercus coccifera*, el haya y el castaño).
+- **Otros nombres**. Roble carrasqueño, roble enciniego, *roure valencià* o *roure de fulla petita* (en catalán y valenciano), *cerquiño* (en gallego) y *erkamez* (en euskera).
+
+#### Descripción Botánica y Morfología
+
+Es un árbol de talla mediana a grande que alcanza habitualmente entre 10 y 20 metros de altura (pudiendo superar los 25 metros en ejemplares monumentales crecientes en vaguadas frescas y profundas), con una copa amplia, redondeada, densa y bien ramificada, y un tronco recto y robusto de corteza pardo grisácea o parduzca, relativamente fina al principio pero profundamente agrietada longitudinal y transversalmente en placas escamosas con la edad.
+
+Las hojas son **marcescentes** (mueren y se secan en otoño adquiriendo un tono pardo dorado o pajizo, pero permanecen sujetas a las ramillas durante todo el invierno sin desprenderse hasta el empuje de las yemas nuevas en abril o mayo, estrategia adaptativa que protege las yemas invernales del frío y recicla lentamente los nutrientes en primavera). Son simples, alternas, pecioladas (pecíolo de 4 a 15 milímetros), de consistencia semicoriácea y forma obovada, elíptica u oblonga (de 3 a 9 centímetros de longitud por 1,5 a 5 centímetros de ancho). Presentan el margen regular o irregularmente festoneado con **dientes poco profundos, triangulares y subagudos** (nunca punzantes como los del acebo ni profundamente lobulados como los del roble melojo), con el haz de color verde medio o verde oscuro algo brillante y glabro, y el envés de tono verde grisáceo o blanquecino cubierto por un fino tomento de pelos estrellados cortos (especialmente denso en la subespecie *broteroi*).
+
+La floración tiene lugar a mediados de la primavera, entre abril y mayo, simultáneamente con la brotación de las hojas nuevas. Es una especie **monoica** y anemófila (polinizada por el viento): las flores masculinas son diminutas y amarillentas, agrupadas en largos amentos colgantes muy numerosos en la base de los brotes jóvenes, mientras que las flores femeninas nacen solitarias o en pequeños grupos de dos o tres en las axilas de las hojas superiores rodeadas por una pequeña cúpula escamosa.
+
+El fruto es una **bellota** (glande) oblonga o cilíndrico-ovoide (de 1,5 a 3,5 centímetros de longitud), rodeada en su tercio basal por una cúpula hemisférica recubierta de escamas ovadas, gruesas, tomentosas y fuertemente apretadas (imbricadas). Las bellotas maduran de forma anual entre septiembre y octubre —más temprano que las de la encina— y son notablemente más dulces y menos ricas en taninos amargos que las bellotas de encina o alcornoque, siendo devoradas con avidez por la fauna silvestre y el ganado.
+
+Un rasgo diagnóstico muy característico en el campo es la presencia frecuente en sus ramillas jóvenes de unas **agallas esféricas y leñosas** de 1,5 a 3 centímetros de diámetro, de color pardo rojizo o pajizo y coronadas por pequeños cuernos o protuberancias («gállaras» o «manzanitas de roble»), provocadas por la puesta de huevos de pequeñas avispas cinípedas del género *Cynips* (como *Cynips quercusfolii* o *Andricus kollari*) para proteger el desarrollo de sus larvas.
+
+#### Diferencias frente a Otras Quercíneas Ibéricas Afines
+
+En los bosques mediterráneos y submediterráneos de España convive e incluso hibrida con frecuencia con la encina (*Quercus ilex*) y el roble melojo (*Quercus pyrenaica*), de los que se distingue por la textura, el borde y la pilosidad de sus hojas:
+
+|Característica|Quejigo (*Quercus faginea*)|Encina / Carrasca (*Quercus ilex*)|Roble melojo / Rebollo (*Quercus pyrenaica*)|
+|---|---|---|---|
+|**Persistencia foliar**|Marcescente (hojas secas pardas en invierno hasta primavera).|Perennifolia (hojas verdes duras todo el año).|Marcescente (hojas secas en invierno; brota muy tarde en mayo-junio).|
+|**Forma y borde de la hoja**|Obovada u oblonga, con dientes triangulares regulares poco profundos.|Ovada o lanceolada, de borde entero o con dientes espinosos en brotes bajos.|Muy profundamente dividida en lóbulos estrechos que casi llegan al nervio central.|
+|**Textura y envés**|Semicoriácea; envés grisáceo con pelos cortos estrellados.|Muy dura y coriácea; envés blanquecino o gris muy fieltrado.|Blanda y aterciopelada por ambas caras (densamente pelosa).|
+|**Suelo preferente**|Indiferente edáfico, con claro óptimo en suelos calizos y margosos frescos.|Indiferente edáfico (calizos y silíceos), soporta gran sequía.|Estrictamente silicícola (granitos, cuarcitas, pizarras y areniscas).|
+
+#### Hábitat, Ecología y Distribución
+
+El quejigo es una especie íbero-magrebí cuya distribución mundial se restringe exclusivamente a la península ibérica (España y Portugal), las Islas Baleares (donde es muy escaso y relíctico en Mallorca) y el noroeste de África (Marruecos, Argelia y Túnez).
+
+En España está ampliamente distribuido por casi toda la península ibérica —siendo especialmente abundante en los sistemas montañosos y parameras frescas del interior y este peninsular: Sistema Ibérico (Teruel, Cuenca, Guadalajara, Soria, Burgos, Zaragoza y el interior de la **Comunitat Valenciana**, donde el *roure valencià* forma valiosos bosques y bosquetes relícticos en comarcas como Els Ports, Alt Maestrat, Alcalatén, Alto Palancia, Serranía del Turia, Utiel-Requena y las umbrías de las sierras de Mariola, Aitana y Font Roja en Alicante), Prepirineos, País Vasco, Navarra, Castilla y León, Castilla-La Mancha, Extremadura y Andalucía—, faltando únicamente en las zonas más frías y húmedas de Galicia y la costa cantábrica y en las llanuras semiáridas del sureste.
+
+Habita desde cerca del nivel del mar en enclaves frescos hasta los 1.500-1.700 metros de altitud. Ecológicamente representa el bosque clímax submediterráneo de transición entre el clima mediterráneo seco y el clima templado húmedo: requiere mayores precipitaciones anuales (generalmente por encima de los 550-650 mm) o suelos más profundos y frescos (vaguadas, umbrías y fondos de valle) que la encina, pero tolera mucho mejor la sequía estival que el roble albar o el haya. Es indiferente a la naturaleza química del suelo, aunque alcanza su máximo desarrollo sobre suelos calizos, margosos o arcillosos profundos.
+
+Los **quejigares** albergan una extraordinaria biodiversidad forestal: proporcionan bellotas dulces tempranas esenciales en otoño para jabalíes, ciervos, corzos, ardillas, lirones, arrendajos y palomas torcaces; sus troncos rugosos y copas sirven de refugio y cría a aves forestales (trepador azul, agateador europeo, pico picapinos, pito real, herrerillos, carboneros, cárabo común y azor) y murciélagos arborícolas; y sus raíces establecen simbiosis ectomicorrícicas con una riquísima variedad de hongos comestibles y ecológicos (como boletos, níscalos, trufas negras *Tuber melanosporum* y colmenillas).
+
+#### Usos Tradicionales, Silvicultura y Conservación
+
+Históricamente el quejigo fue intensamente aprovechado en la economía forestal y ganadera tradicional ibérica:
+
+- **Madera y carboneo**. Su madera es pesada, dura, tenaz y muy resistente a la humedad y la pudrición, empleándose tradicionalmente para vigas de construcción, traviesas de ferrocarril, duelas de tonelería, ejes de carros, aperos agrícolas, leña de altísimo poder calorífico y carbón vegetal de excelente calidad.
+- **Montanera y ramoneo ganadero**. Sus bellotas tempranas y dulces fueron muy apreciadas para el engorde del ganado porcino y ovino en dehesas de quejigo, mientras que sus ramas podadas («ramón») servían de forraje invernal para cabras y ovejas.
+- **Tintorería y curtiduría**. Las **agallas o gállaras** provocadas por las avispas cinípedas en sus ramas poseen una altísima concentración de ácido tánico y ácido gálico (hasta un 50-60 % de su peso), siendo recolectadas durante siglos como materia prima insustituible para fabricar tintas ferrogálicas permanentes de escritura, teñir tejidos de negro y curtir pieles finas.
+
+En la Unión Europea los bosques de _Quercus faginea_ están protegidos como **Hábitat de Interés Comunitario** (_Robledales ibéricos de Quercus faginea y Quercus canariensis_), y en España numerosos ejemplares centenarios y quejigares bien conservados gozan de figuras de protección como Árboles Monumentales o Microrreservas de Flora (especialmente en la Comunitat Valenciana, donde constituyen reliquias biogeográficas de gran valor). Sus principales amenazas actuales son la fragmentación forestal histórica por roturación agrícola, los grandes incendios forestales, el decaimiento forestal provocado por las sequías extremas del cambio climático y los hongos patógenos radiculares (como _Phytophthora cinnamomi_ en el suroeste peninsular).

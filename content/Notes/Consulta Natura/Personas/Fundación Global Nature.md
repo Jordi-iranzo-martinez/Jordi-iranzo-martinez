@@ -28,4 +28,4 @@ Según el catálogo de proyectos de Fundación Global Nature, su actividad se es
 
 - **Presencia clave en la Comunitat Valenciana**. Lleva más de 15 años trabajando activamente en los humedales valencianos (con una inversión superior a los seis millones de euros). Ha sido entidad gestora de los humedales artificiales del [[Tancat de Milia]] y [[Tancat de L'Illa]] dentro del proyecto [[LIFE Albufera]] (mejorando la calidad del agua y el hábitat de aves acuáticas), y desarrolla actuaciones continuas de restauración en la [[Marjal dels Moros]], la [[Marjal de Pego-Oliva]] y el [[Prat de Cabanes-Torreblanca]].
 
-- **Recuperación de lagunas interiores**. Es referente europeo por la restauración de la [[Laguna de La Nava]] (Palencia), un humedal desecado en el siglo XX que volvió a convertirse en un enclave Ramsar de primer orden para miles de aves acuáticas.
+- **Recuperación de lagunas interiores**. Es referente europeo por la restauración de la [[Laguna de la Nava]] (Palencia), un humedal desecado en el siglo XX que volvió a convertirse en un enclave Ramsar de primer orden para miles de aves acuáticas.

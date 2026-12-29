@@ -38,7 +38,7 @@ Tipos de bosque según la orientación y humedad:
 
 - **Laurisilva de ladera**	Zonas intermedias con buena incidencia del mar de nubes. [[Laurel canario]] o loro (Laurus novocanariensis), [[Acebiño]] (Ilex canariensis), [[Palo blanco]] y [[Sanguino]].
 
-- **Fayal-brezal** (Cumbres más expuestas al viento, suelos más pobres o zonas en regeneración): [[Faya]] (*Morella faya*) y [[Brezo]] (*Erica arborea*), cubiertos de líquenes colgantes (*Usnea* o «barbas de viejo»).
+- **Fayal-brezal** (Cumbres más expuestas al viento, suelos más pobres o zonas en regeneración): [[Faya]] (*Morella faya*) y [[Brezales]] (*Erica arborea*), cubiertos de líquenes colgantes (*Usnea* o «barbas de viejo»).
 
 - **Vegetación rupícola** (Paredes verticales y roques expuestos): Bejeques (Aeonium), tajinastes y magarzas endémicas.
 
