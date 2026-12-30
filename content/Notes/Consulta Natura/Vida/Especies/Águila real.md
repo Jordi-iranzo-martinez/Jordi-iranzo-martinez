@@ -6,7 +6,9 @@ Destaca por su imponente envergadura, su extraordinaria capacidad de vuelo y man
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Aquila chrysaetos* (Linnaeus, 1758). En la península ibérica y el norte de África habita la subespecie *Aquila chrysaetos homeyeri*, ligeramente más pequeña y oscura que la nominal europea (*Aquila chrysaetos chrysaetos*).
+
 - **Familia**. Accipitridae (orden Accipitriformes, estrechamente emparentada con el águila imperial ibérica y el águila perdicera).
+
 - **Otros nombres**. Águila caudal, *àguila daurada* o *àguila reial* (en catalán y valenciano), *aguia real* (en gallego) y *arrano beltza* (en euskera).
 
 #### Descripción Física e Identificación
@@ -23,7 +25,7 @@ En vuelo muestra unas alas muy largas y anchas, con los bordes anterior y poster
 
 El águila real posee una vasta distribución holártica que abarca gran parte de Norteamérica, Europa, el norte de África y Asia hasta Japón. En Europa sus principales núcleos poblacionales se concentran en Escandinavia, los Alpes, los Balcanes y la península ibérica, donde España alberga una de las mayores y mejor conservadas poblaciones del continente (estimada en más de 1.500-1.700 parejas reproductoras).
 
-En España se distribuye de forma amplia por prácticamente todos los sistemas montañosos y grandes sierras interiores: Pirineos, Cordillera Cantábrica, Sistema Ibérico, Sistema Central, Montes de Toledo, Sierra Morena, cordilleras Béticas y las sierras interiores mediterráneas (incluidas las montañas de Alicante, Valencia y Castellón). Únicamente falta como reproductora en las Islas Baleares, las Islas Canarias y en las grandes llanuras agrícolas desarboladas del centro de ambas mesetas y el valle del Guadalquivir.
+En España se distribuye de forma amplia por prácticamente todos los sistemas montañosos y grandes sierras interiores: Pirineos, Cordillera Cantábrica, Sistema Ibérico, Sistema Central, Montes de Toledo, Sierra Morena, cordilleras Béticas y las sierras interiores mediterráneas. Únicamente falta como reproductora en las Islas Baleares, las Islas Canarias y en las grandes llanuras agrícolas desarboladas del centro de ambas mesetas y el valle del Guadalquivir.
 
 Habita zonas montañosas abruptas, cañones fluviales, parameras, bosques mediterráneos bien conservados y dehesas extensas, desde el nivel del mar hasta superar los 2.500 metros de altitud. Requiere dos elementos esenciales en su territorio: zonas despejadas (matorral bajo, pastizales alpinos, claros forestales o cultivos extensivos) donde localizar y capturar sus presas con facilidad, y cortados rocosos o grandes árboles maduros donde ubicar sus nidos a salvo de depredadores terrestres y molestias humanas.
 

@@ -1,5 +1,7 @@
 
-El alca común (*Alca torda*) es un ave marina pelágica perteneciente a la familia de los álcidos, considerada la pariente viviente más cercana del extinto alca gigante (*Pinguinus impennis*). Con su plumaje bicolor blanco y negro, su cabeza robusta y su característico pico alto y comprimido lateralmente, ocupa en el hemisferio norte un nicho ecológico equivalente al de los pingüinos del hemisferio sur, aunque a diferencia de ellos conserva plenamente la capacidad de volar.
+El alca común (*Alca torda*) es un ave marina pelágica perteneciente a la familia de los álcidos, considerada la pariente viviente más cercana del extinto alca gigante (*Pinguinus impennis*). 
+
+Con su plumaje bicolor blanco y negro, su cabeza robusta y su característico pico alto y comprimido lateralmente, ocupa en el hemisferio norte un nicho ecológico equivalente al de los pingüinos del hemisferio sur, aunque a diferencia de ellos conserva plenamente la capacidad de volar.
 
 #### Taxonomía y Nombres Comunes
 
@@ -18,19 +20,21 @@ Su rasgo morfológico más distintivo es su pico robusto, negro, alto y fuerteme
 El plumaje muestra un contraste bicolor muy marcado que varía según la estación y la edad:
 
 - **Plumaje nupcial (estival)**. Toda la cabeza, el cuello, el dorso, las alas y la cola son de color negro intenso uniforme, mientras que el pecho, el vientre y la parte inferior de las alas son de color blanco puro. Destaca una fina y nítida línea blanca que parte de la base superior del pico y llega hasta el ojo, así como un estrecho borde blanco en el extremo posterior de las plumas secundarias del ala visible en vuelo.
+
 - **Plumaje invernal (no reproductor)**. El negro de las mejillas, los lados del cuello y la garganta se vuelve blanco limpio, quedando la zona oscura reducida al píleo (parte superior de la cabeza) y a una banda oscura detrás del ojo, y desapareciendo o difuminándose la línea blanca entre el pico y el ojo.
+
 - **Ejemplares juveniles**. Se asemejan a los adultos en plumaje invernal, pero poseen un pico notablemente más pequeño, delgado, puntiagudo y completamente negro, sin las ranuras laterales ni la línea blanca vertical.
 
 #### Diferencias frente al Arao Común (*Uria aalge*)
 
 En aguas ibéricas durante el invierno suelen coincidir ambas especies de álcidos, a menudo mezcladas en los mismos bandos, pero pueden diferenciarse con claridad observando su cabeza, pico y postura en el agua:
 
-|Característica|Alca común (*Alca torda*)|Arao común (*Uria aalge*)|
-|---|---|---|
-|**Forma del pico**|Muy alto, grueso, comprimido lateralmente y con punta roma y línea blanca.|Largo, fino, recto y puntiagudo como una daga.|
-|**Coloración dorsal**|Negro intenso uniforme (con línea blanca entre pico y ojo en verano).|Pardo chocolate oscuro (con fina línea oscura tras el ojo en invierno).|
-|**Cola**|Relativamente larga y puntiaguda, a menudo levantada al nadar.|Muy corta y redondeada, apenas visible sobre el agua.|
-|**Silueta y cuello**|Cuello muy corto y grueso; cabeza grande y redondeada.|Cuello más largo y esbelto; cabeza más estrecha y alargada.|
+| Característica        | Alca común (*Alca torda*)                                                  | **[[Arao común]]** (*Uria aalge*)                                       |
+| --------------------- | -------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Forma del pico**    | Muy alto, grueso, comprimido lateralmente y con punta roma y línea blanca. | Largo, fino, recto y puntiagudo como una daga.                          |
+| **Coloración dorsal** | Negro intenso uniforme (con línea blanca entre pico y ojo en verano).      | Pardo chocolate oscuro (con fina línea oscura tras el ojo en invierno). |
+| **Cola**              | Relativamente larga y puntiaguda, a menudo levantada al nadar.             | Muy corta y redondeada, apenas visible sobre el agua.                   |
+| **Silueta y cuello**  | Cuello muy corto y grueso; cabeza grande y redondeada.                     | Cuello más largo y esbelto; cabeza más estrecha y alargada.             |
 
 #### Hábitat, Distribución y Migración
 

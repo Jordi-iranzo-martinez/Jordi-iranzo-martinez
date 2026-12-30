@@ -1,71 +1,61 @@
 
-El aguilucho cenizo (*Circus pygargus*) es una rapaz diurna de porte muy estilizado y vuelo ágil, estrechamente ligada a los paisajes agrarios abiertos y las estepas cerealistas. Es un migrador transahariano que llega cada primavera a la península ibérica para reproducirse, habiéndose adaptado a nidificar en el suelo en medio de los cultivos de cereal de invierno, lo que lo convierte en una de las aves más emblemáticas y vulnerables de la agricultura extensiva.
+El **aguilucho cenizo** (*Circus pygargus*) es una rapaz diurna estilizada y migratoria perteneciente a la familia Accipitridae, inconfundible por su **silueta grácil de alas muy largas y estrechas**, su **acusado dimorfismo sexual en el plumaje** (gris azulado con franja negra alar en los machos adultos y pardo estriado con obispillo blanco en las hembras), su **vuelo bajo y boyante sobre campos abiertos** y su **hábito de anidar directamente en el suelo, principalmente entre cultivos de cereal de secano**.
+
+En España —donde cría una de las poblaciones más importantes de Europa occidental— es una especie estival que llega a partir de marzo procedente del África subsahariana para ocupar llanuras cerealistas, estepas y matorrales abiertos, actuando como un eficaz controlador natural de topillos, langostas y otros invertebrados agrícolas.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Circus pygargus* (Linnaeus, 1758).
-- **Familia**. Accipitridae (orden Accipitriformes, dentro del género *Circus* junto al aguilucho lagunero y el aguilucho pálido).
-- **Otros nombres**. Aguilucho ceniciento, *arpella cendrosa* (en catalán y valenciano), *tartaraña cincenta* (en gallego) y *mirotz urdina* (en euskera).
 
-#### Descripción Física e Identificación
+- **Familia**. Accipitridae (orden Accipitriformes, subfamilia Circinae, junto al aguilucho lagunero y el aguilucho pálido).
 
-Es la especie más pequeña, ligera y grácil de los aguiluchos europeos, con una longitud de entre 40 y 45 centímetros, una envergadura alar de 1,05 a 1,20 metros y un peso muy reducido de apenas 230 a 450 gramos (siendo las hembras notablemente más pesadas que los machos). Posee unas alas muy largas y estrechas, una cola larga y fina, y tarsos largos y delgados.
+- **Otros nombres**. *Esparver cendrós* (en Cataluña, Comunitat Valenciana e Illes Balears), *gatafornela* o *tartaraña cincenta* (en Galicia) y *mirotz urdina* (en el País Vasco).
 
-Presenta un marcado dimorfismo sexual tanto en tamaño como en coloración del plumaje:
+#### Descripción Física y Morfología
 
-- **Macho adulto**. Muestra un elegante plumaje general de color gris azulado o gris ceniza en la cabeza, el pecho, el dorso y la parte superior de las alas. Sobre este fondo gris destacan las puntas de las alas (plumas primarias exteriores) de color negro intenso y una estrecha barra alar negra longitudinal que cruza las plumas secundarias (doble barra oscura vista desde abajo). El vientre y los flancos son blancos con un fino listado vertical de color castaño rojizo o herrumbre, muy diagnóstico a corta distancia.
-- **Hembra adulta**. Presenta un plumaje críptico de tonos pardos estriados en el dorso y color crema o ante pálido con estrías pardas en el pecho y el vientre. Posee una pequeña mancha blanca en la base de la cola (obispillo blanco estrecho), un diseño facial marcado por mejillas oscuras rodeadas de un borde blanco y una cola larga con bandas transversales oscuras y claras.
-- **Ejemplares juveniles**. Se asemejan a las hembras adultas, pero muestran el pecho, el vientre y la parte inferior de las alas de un intenso y uniforme tono rojizo o canela liso, sin apenas estriado oscuro.
+Es el más esbelto y ligero de los aguiluchos ibéricos, con una longitud de entre **43 y 47 centímetros**, una envergadura alar notablemente amplia para su peso de **105 a 120 centímetros** y una masa corporal de apenas **225 a 445 gramos** (siendo las hembras claramente mayores y más pesadas que los machos).
 
-Existe además una forma melánica relativamente frecuente en las poblaciones ibéricas (especialmente en el suroeste), en la que tanto machos como hembras presentan un plumaje completamente pardo negruzco uniforme, conservando únicamente el contraste más claro en la base inferior de las plumas de vuelo.
+Sus rasgos morfológicos y de plumaje más diagnósticos son:
 
-#### Diferencias frente al Aguilucho Pálido (*Circus cyaneus*)
+- **Marcado dimorfismo sexual y etario**. Los **machos adultos** exhiben un plumaje gris ceniza uniforme en cabeza, dorso y pecho, con las puntas de las alas negras, una **estrecha barra negra longitudinal en el centro del ala** (visible por encima y por debajo) y flancos y calzones blancos con finas estrías rojizas. Las **hembras adultas** son pardo-ocráceas en el dorso y cremosas muy listadas de pardo en el vientre, con disco facial marcado y una mancha blanca pequeña y estrecha en el obispillo. Los **juveniles** se asemejan a las hembras pero presentan partes inferiores de color teja o canela uniforme sin apenas estriado.
 
-Ambas especies comparten morfología y hábitats abiertos, pero pueden distinguirse por varios rasgos clave en el campo:
+- **Silueta alar y vuelo característico**. Posee alas muy largas, estrechas y apuntadas (con cuatro «dedos» visibles en la punta) y una cola larga y fina. Patrulla a escasa altura sobre el suelo con aleteos profundos y elásticos alternados con planeos en los que mantiene las alas levantadas en forma de «V» abierta.
 
-|Característica|Aguilucho cenizo (*Circus pygargus*)|Aguilucho pálido (*Circus cyaneus*)|
-|---|---|---|
-|**Silueta y proporciones**|Más pequeño y esbelto, con alas muy estrechas y apuntadas (4 «dedos» visibles en la punta).|Más corpulento y ancho de alas, con punta alar más redondeada (5 «dedos» visibles).|
-|**Macho adulto**|Gris ceniza más oscuro, con barra alar negra y flancos listados de rojizo.|Gris perlado muy claro, sin barra negra en el ala y con el vientre blanco puro.|
-|**Obispillo (mancha blanca en cola)**|Poco marcado o grisáceo en el macho; estrecho en la hembra.|Muy ancho, llamativo y de color blanco puro en ambos sexos.|
-|**Fenología en España**|Estival estricta (presente de marzo/abril a septiembre; inverna en África).|Residente en el norte peninsular e invernante abundante en toda España.|
+- **Disco facial auditivo**. Al igual que otros aguiluchos, presenta un collar de plumas rígidas alrededor del rostro que concentra el sonido hacia los oídos, permitiéndole localizar micromamíferos ocultos entre la vegetación densa.
 
-#### Hábitat, Distribución y Migración
+#### Diferencias frente a Otros Aguiluchos Similares en España
 
-El aguilucho cenizo se distribuye por gran parte de Europa templada y meridional, el norte de África (Marruecos y Argelia) y Asia occidental y central. En España se reproduce de forma amplia en las grandes regiones cerealistas y esteparias del interior y sur peninsular: Castilla y León, Extremadura, Castilla-La Mancha, Andalucía, Aragón, Madrid y puntos localizados de Cataluña, Comunitat Valenciana (principalmente en zonas interiores como el Alt Maestrat y Plana Alta en Castellón, o el Valle de Ayora y Utiel-Requena en Valencia) y Galicia.
+En estepas, campiñas y humedales de la península ibérica conviene distinguirlo de sus congéneres más próximos, especialmente del aguilucho pálido:
 
-Originalmente habitaba estepas naturales, matorrales bajos abiertos, brezales, pastizales y bordes de humedales, pero a lo largo de los últimos siglos ha trasladado la mayor parte de su población reproductora a las llanuras agrícolas dedicadas al cultivo de cereales de invierno (cebada, trigo y avena), que imitan la estructura de los pastizales altos naturales.
+| Característica | Aguilucho cenizo (*Circus pygargus*) | Aguilucho pálido (*Circus cyaneus*) | Aguilucho lagunero occidental (*Circus aeruginosus*) |
+| :--- | :--- | :--- | :--- |
+| **Silueta y proporción** | Muy **esbelto y ligero**; alas muy estrechas y apuntadas (4 «dedos»). | Más **compacto y robusto**; alas más anchas y redondeadas (5 «dedos»). | Grande y pesado (**115-130 cm**); alas anchas con puntas digitadas. |
+| **Macho adulto** | Gris ceniza con **barra negra en el ala** y flancos rayados de rojizo; obispillo grisáceo. | Gris claro limpio sin barra negra en el ala, vientre blanco liso y **obispillo blanco puro** muy llamativo. | Plumaje tricolor: dorso castaño, alas grises con puntas negras y cabeza crema estriada. |
+| **Hembra y juvenil** | Obispillo blanco **estrecho y poco visible**; collar facial poco contrastado; juvenil con vientre liso color teja. | Obispillo blanco **ancho y muy patente**; collar facial bien definido; juvenil con vientre estriado. | Pardo oscuro uniforme con **píleo y garganta amarillentos** (sin obispillo blanco). |
+| **Fenología y hábitat en España** | **Estival** (marzo-septiembre); campiñas cerealistas de secano y matorrales bajos. | **Invernante** en casi toda España y reproductor escaso en el tercio norte; brezales y cultivos. | **Residente** e invernante; ligado a carrizales, marismas y lagunas. |
 
-Es un migrador transahariano estricto. Llega a la península ibérica entre finales de marzo y abril, permaneciendo hasta agosto o septiembre, momento en que emprende el viaje hacia sus cuarteles de invernada en las sabanas secas del Sahel (África subsahariana, desde Senegal y Mauritania hasta Mali y Níger), donde se concentra en grandes dormideros comunales.
+#### Hábitat, Ecología y Distribución
 
-#### Alimentación y Técnica de Caza
+Tiene una distribución euroasiática discontinua que abarca desde la península ibérica y el noroeste de África hasta Asia central. Es un migrador transahariano de larga distancia que pasa el invierno en las sabanas y zonas abiertas del África subsahariana (principalmente en el Sahel occidental y oriental).
 
-Es un depredador de espacios abiertos que caza patrullando incansablemente a muy baja altura (entre 1 y 5 metros sobre el suelo), con un vuelo boyante, silencioso y elegante en el que alterna unos pocos aleteos elásticos con largos planeos manteniendo las alas levantadas en una marcada forma de «V» (diedro).
+En España cría en gran parte del territorio peninsular, con una población estimada en torno a las **4.300-5.500 parejas** según los censos coordinados por [SEO/BirdLife](https://seo.org/ave/aguilucho-cenizo/ "Aguilucho cenizo SEO BirdLife"). Sus núcleos principales se concentran en las grandes llanuras cerealistas de ambas mesetas, el valle del Guadalquivir, Extremadura y el valle del Ebro, mientras que es muy escaso o ausente en las áreas de alta montaña (por encima de los 1.200 metros), la cornisa cantábrica y gran parte de la franja costera mediterránea. No cría de forma habitual en Baleares ni en Canarias.
 
-Durante este vuelo rasante utiliza tanto la vista como su desarrollado sentido del oído (favorecido por el disco facial de plumas que rodea su cara, similar al de las rapaces nocturnas) para detectar presas ocultas entre la vegetación antes de dejarse caer bruscamente sobre ellas.
+Ocupa originalmente estepas naturales, coscojares bajos, brezales y pastizales abiertos, aunque en la península ibérica más del 80 % de la población se ha adaptado a nidificar en **cultivos herbáceos de secano** (principalmente trigo y cebada).
 
-Su dieta es muy variada y se adapta a la disponibilidad estacional: consume pequeños roedores (topillos campesinos, ratones de campo), aves terrestres y sus pollos (alondras, cogujadas, trigueros, codornices), reptiles (lagartijas, pequeñas culebras) y grandes insectos como saltamontes y langostas (especialmente importantes durante el verano y en sus cuarteles de invernada africanos).
+#### Alimentación, Reproducción y Conservación
 
-#### Reproducción y Ciclo Vital
+Su dieta es **carnívora, variada y estacional**, basada en presas pequeñas capturadas por sorpresa mientras rastrea a baja altura: **micromamíferos** (sobre todo topillos campesinos y ratones de campo), **aves paseriformes** que crían en el suelo (cogujadas, alondras, trigueros), **reptiles** (lagartijas) y abundantes **insectos grandes** (saltamontes, langostas y escarabajos), que cobran especial importancia en verano.
 
-A diferencia de la mayoría de las rapaces, el aguilucho cenizo construye su nido directamente en el suelo, oculto entre la vegetación herbácea densa o en el interior de los campos de cereal, acumulando una plataforma sencilla de tallos secos y hierbas. Suele formar pequeñas colonias laxas de varias parejas próximas entre sí, lo que facilita la defensa colectiva frente a depredadores.
+A su llegada en primavera realiza espectaculares **vuelos nupciales acrobáticos** a gran altura y entregas de presa en el aire del macho a la hembra. A menudo forma pequeñas colonias laxas de cría. La hembra construye un nido sencillo directamente en el suelo entre el cereal alto o el matorral y realiza entre abril y mayo una puesta de **3 a 5 huevos blancos**, que incuba en solitario durante unos **28-30 días** mientras el macho caza para ambos. Los pollos abandonan el nido a pie entre la vegetación a las tres semanas y emprenden el vuelo con unos 35-40 días de vida.
 
-La puesta tiene lugar entre finales de abril y mayo y consta habitualmente de 3 a 5 huevos de color blanco azulado pálido sin manchas. La incubación dura entre 27 y 30 días y la realiza exclusivamente la hembra, mientras el macho se encarga de cazar y entregarle las presas en el aire mediante espectaculares pases aéreos (la hembra sale del nido, vuela boca arriba bajo el macho y recoge la presa con sus garras en pleno vuelo).
+En España figura catalogado como **«Vulnerable» (VU)** tanto en el Catálogo Español de Especies Amenazadas como en el [Libro Rojo de las Aves de España](https://digital.csic.es/handle/10261/264675 "Aguilucho cenizo Libro Rojo de las Aves de España") tras haber sufrido un declive poblacional superior al 20 % en la última década. Sus principales factores de amenaza son:
 
-Los pollos nacen cubiertos de plumón blanco crema y permanecen en el nido entre 30 y 35 días antes de empezar a volar en julio, aunque comienzan a desplazarse caminando entre el cereal a partir de las tres semanas de vida.
+- **Mecanización y adelanto de las cosechas**. El uso de variedades de cereal de ciclo corto y cosechadoras cada vez más tempranas provoca la destrucción directa de nidos y la muerte de pollos aún incapaces de volar si no se aplican campañas de localización y salvamento (rodales sin cosechar, vallados o traslado de nidadas).
 
-#### Amenazas y Conservación
+- **Intensificación agrícola y fitosanitarios**. El uso de herbicidas, insecticidas y rodenticidas reduce la disponibilidad de presas y vegetación de refugio, mientras que la pérdida de barbechos y linderos empobrece su hábitat de caza.
 
-El aguilucho cenizo está catalogado como «Vulnerable» en el Catálogo Español de Especies Amenazadas y «En Peligro» en el Libro Rojo de las Aves de España tras haber sufrido un preocupante descenso poblacional en las últimas décadas.
+- **Depredación natural y alteración de hábitats esteparios**. Aumento de depredadores oportunistas (zorros, jabalíes, córvidos o perros asilvestrados) en paisajes agrícolas simplificados y transformación de secanos en regadíos intensivos o instalaciones energéticas a gran escala.
 
-Su principal amenaza deriva directamente de su dependencia del medio agrícola y del adelanto de las cosechas:
-
-- **Destrucción de nidos por las cosechadoras**. La mecanización agrícola, el uso de variedades de cereal de ciclo corto y el cambio climático han adelantado la siega a finales de mayo y junio, coincidiendo exactamente con el momento en que los pollos aún están en el nido o no saben volar, provocando una mortalidad masiva si no se actúa a tiempo.
-- **Intensificación agraria y plaguicidas**. El uso masivo de herbicidas, insecticidas y rodenticidas reduce drásticamente las poblaciones de insectos, topillos y aves esteparias de las que depende, además de provocar intoxicaciones secundarias.
-- **Transformación de cultivos**. La sustitución del cereal de secano tradicional por cultivos leñosos intensivos (olivar en seto, almendral, viñedo en espaldera) o grandes plantas solares fotovoltaicas destruye de forma irreversible su hábitat de cría.
-- **Depredación natural**. Los nidos en el suelo son vulnerables a zorros, jabalíes, perros asilvestrados y aguiluchos laguneros, riesgo que aumenta cuando las cosechadoras dejan pequeños «rodales» aislados alrededor del nido sin vigilancia.
-
-Para evitar su desaparición, cada primavera se desarrollan en toda España intensas campañas de salvamento en colaboración con agricultores, voluntariado y administraciones, localizando los nidos antes de la cosecha para balizarlos, dejar rodales sin segar o trasladar temporalmente los pollos a lugares seguros hasta que pueden volar.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6NOdvBqA62k?si=00VG2eyuFXhaI3jH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

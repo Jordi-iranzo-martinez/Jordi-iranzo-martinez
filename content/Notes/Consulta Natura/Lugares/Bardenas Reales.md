@@ -38,9 +38,9 @@ Aunque a primera vista parece un territorio desnudo, la flora de las Bardenas su
 
 La combinación de cortados rocosos, estepas abiertas y balsas de agua convierte a las Bardenas Reales en un enclave ornitológico de primer orden europeo (declarado Zona de Especial Protección para las Aves - ZEPA), con más de un centenar de especies de aves catalogadas:
 
-- Aves esteparias amenazadas. Sus llanuras abiertas son refugio vital para aves en declive en toda Europa como la [[Ganga ibérica]] (*Pterocles alchata*), la [[Web/content/Notes/Just One Humankind/Ganga ortega]] (Pterocles orientalis), el [[Sisón común]], el [[Alcaraván]], la [[Alondra ricotí]] y ejemplares ocasionales de [[Avutarda]] (*Otis tarda*).
+- Aves esteparias amenazadas. Sus llanuras abiertas son refugio vital para aves en declive en toda Europa como la [[Ganga ibérica]] (*Pterocles alchata*), la [[Web/content/Notes/Just One Humankind/Ganga ortega]] (Pterocles orientalis), el [[Sisón común]], el [[Alcaraván común]], la [[Alondra ricotí]] y ejemplares ocasionales de [[Avutarda común]] (*Otis tarda*).
 
-- **Aves rapaces de cortado**. Se han registrado 24 especies de rapaces. En los cantiles nidifican importantes poblaciones de [[Buitre leonado]], [[Alimoche]] (especie migratoria amenazada), [[Águila real]], [[Halcón peregrino]] y [[Búho real]].
+- **Aves rapaces de cortado**. Se han registrado 24 especies de rapaces. En los cantiles nidifican importantes poblaciones de [[Buitre leonado]], [[Alimoche común]] (especie migratoria amenazada), [[Águila real]], [[Halcón peregrino]] y [[Búho real]].
 
 - **Mamíferos, reptiles y anfibios**. Entre los mamíferos destacan el gato montés, el zorro, el tejón, la jineta y varias especies de murciélagos. En los ambientes secos habitan la víbora hocicuda, el lagarto ocelado y el eslizón ibérico, mientras que las balsas temporales sostienen poblaciones de sapo corredor, sapo de espuelas y galápago europeo.
 
@@ -60,7 +60,7 @@ Las Bardenas Reales presentan una estructura jurídica y una historia ambiental 
 
 Para compatibilizar el turismo con la conservación de un suelo extremadamente frágil y la reproducción de las aves rapaces, el parque aplica una normativa estricta gestionada por la Comunidad de Bardenas Reales y el portal de Espacios Naturales de Navarra:
 
-- **Cierres temporales por nidificación** (ZEPA). Entre finales de enero / febrero y septiembre, queda prohibido el acceso a los parajes de La Ralla, El Rallón, Pisquerra, La Gorra y la Balsa de Zapata para garantizar la tranquilidad de especies sensibles como el [[Alimoche]] y el [[Águila real]] durante su época de cría.
+- **Cierres temporales por nidificación** (ZEPA). Entre finales de enero / febrero y septiembre, queda prohibido el acceso a los parajes de La Ralla, El Rallón, Pisquerra, La Gorra y la Balsa de Zapata para garantizar la tranquilidad de especies sensibles como el [[Alimoche común]] y el [[Águila real]] durante su época de cría.
 
 - **Circulación y rutas**. El acceso es gratuito, pero los vehículos a motor y bicicletas solo pueden circular por las pistas perimetrales autorizadas (como el circuito clásico de 25–34 km alrededor de la Bardena Blanca) a una velocidad máxima de 40 km/h. Está terminantemente prohibido salirse de los caminos o caminar sobre los cabezos.
 

@@ -37,7 +37,7 @@ El aislamiento geográfico y la variedad de pisos ecológicos sostienen una rica
 
 - **Mamíferos emblemáticos**. El rey de las cumbres es la [[Cabra montés]] (Capra pyrenaica hispanica), que cuenta aquí con una de sus poblaciones más numerosas y fáciles de observar en España. En los bosques habitan el [[Jabalí]], el [[Zorro]], el [[Tejón]], la [[Garduña]], el [[Gato montés]], la [[Gineta]] y el [[Topillo nival]] (*Chionomys nivalis*), relicto de la época glaciar.
 
-- **Aves de cumbre y bosque**. En las zonas más altas nidifican el [[Acentor alpino]], la [[Chova piquirroja]], la [[Chova piquigualda]], el [[Roquero rojo]] y la [[Collalba gris]]. En los cortados y bosques campean grandes rapaces como el [[Águila real]], el [[Águila perdicera]], el [[Azor]], el [[Búho real]] y el [[Buitre leonado]].
+- **Aves de cumbre y bosque**. En las zonas más altas nidifican el [[Acentor alpino]], la [[Chova piquirroja]], la [[Chova piquigualda]], el [[Roquero rojo]] y la [[Collalba gris]]. En los cortados y bosques campean grandes rapaces como el [[Águila real]], el [[Águila perdicera]], el [[Azor común]], el [[Búho real]] y el [[Buitre leonado]].
 
 - **Anfibios, reptiles y mariposas**. En los arroyos limpios habita la [[Trucha común]] (con poblaciones genéticamente puras en cabeceras aisladas), el [[Sapo partero bético]] y la [[Víbora hocicuda]]. Destaca especialmente la [[Niña de Sierra Nevada]] (*Polyommatus golgus*), una mariposa endémica considerada una de las más amenazadas de Europa.
 

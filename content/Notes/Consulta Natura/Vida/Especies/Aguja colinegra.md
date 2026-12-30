@@ -18,20 +18,22 @@ Su rasgo más característico es su largo pico recto (o muy ligeramente curvado 
 El plumaje experimenta un notable cambio estacional entre el invierno y la época reproductora:
 
 - **Plumaje invernal (no reproductor)**. Es sobrio y discreto, de color gris parduzco uniforme en la cabeza, el cuello, el pecho y el dorso, con el vientre blanquecino y una ceja blanca bien definida sobre el ojo.
+
 - **Plumaje nupcial (estival)**. Entre marzo y julio adquiere una coloración muy vistosa en la que la cabeza, el cuello y la parte superior del pecho se tiñen de un intenso tono castaño rojizo o anaranjado ladrillo, mientras que el dorso muestra un mosaico abigarrado de plumas negras, rojizas y pardas, y los flancos presentan un marcado barreado transversal negro sobre fondo blanco. La subespecie islandesa (*L. l. islandica*) muestra un tono rojizo aún más intenso y extendido por el vientre que la subespecie continental.
+
 - **Diseño en vuelo**. En cualquier época del año es inconfundible en vuelo gracias a tres rasgos diagnósticos: una ancha y brillante franja alar blanca longitudinal que recorre casi toda el ala oscura, una mancha blanca cuadrada en la base de la cola (obispillo blanco) y una ancha banda terminal de color negro intenso en el extremo de la cola (rasgo que da origen a su nombre común).
 
 #### Diferencias frente a la Aguja Colipinta (*Limosa lapponica*)
 
 En estuarios y costas suelen coincidir ambas especies de agujas, pero pueden distinguirse fácilmente observando su silueta, su pico y su diseño en vuelo:
 
-|Característica|Aguja colinegra (*Limosa limosa*)|Aguja colipinta (*Limosa lapponica*)|
-|---|---|---|
-|**Forma del pico**|Largo y prácticamente recto.|Largo y claramente curvado hacia arriba.|
-|**Longitud de patas**|Muy largas; en vuelo los pies sobresalen mucho más allá de la cola.|Más cortas; en vuelo apenas asoman los dedos por detrás de la cola.|
-|**Franja alar en vuelo**|Ancha banda blanca muy contrastada en la cara superior del ala.|Sin franja blanca; alas uniformemente pardas o grisáceas.|
-|**Cola y obispillo**|Obispillo blanco cuadrado y cola con ancha banda negra terminal.|Obispillo blanco en forma de cuña hacia el dorso y cola finamente barrada.|
-|**Hábitat preferente**|Humedales de agua dulce o salobre, arrozales, marismas interiores y lagunas.|Estuarios marinos, playas intermareales fangosas y bahías costeras.|
+| Característica           | Aguja colinegra (*Limosa limosa*)                                            | **[[Aguja colipinta]]** (*Limosa lapponica*)                               |
+| ------------------------ | ---------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| **Forma del pico**       | Largo y prácticamente recto.                                                 | Largo y claramente curvado hacia arriba.                                   |
+| **Longitud de patas**    | Muy largas; en vuelo los pies sobresalen mucho más allá de la cola.          | Más cortas; en vuelo apenas asoman los dedos por detrás de la cola.        |
+| **Franja alar en vuelo** | Ancha banda blanca muy contrastada en la cara superior del ala.              | Sin franja blanca; alas uniformemente pardas o grisáceas.                  |
+| **Cola y obispillo**     | Obispillo blanco cuadrado y cola con ancha banda negra terminal.             | Obispillo blanco en forma de cuña hacia el dorso y cola finamente barrada. |
+| **Hábitat preferente**   | Humedales de agua dulce o salobre, arrozales, marismas interiores y lagunas. | Estuarios marinos, playas intermareales fangosas y bahías costeras.        |
 
 #### Hábitat, Distribución y Migración
 

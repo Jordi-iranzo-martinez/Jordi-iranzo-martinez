@@ -20,7 +20,7 @@ La Fundación Trenca gestiona y coordina algunos de los programas de recuperaci�
 
 - **Reintroducción de la [[Tortuga mediterránea]]** (*Testudo hermanni*) y fauna asociada. Ejecutado en los mosaicos agroforestales de la Vall Major de Bovera (Les Garrigues), recuperando poblaciones de este reptil amenazado junto con la restauración de balsas y puntos de agua para anfibios (como el [[Sapo corredor]] y el [[Tritón jaspeado]]) y reptiles.
 
-- **Red PAS** (Puntos de Alimentación Suplementaria) y Vessants de la Noguera. Creación y gestión de una red de muladares controlados en el Prepirineo para garantizar alimento seguro (libre de fármacos veterinarios tóxicos como el diclofenaco) a las cuatro especies de buitres europeos ([[Quebrantahuesos]], [[Buitre negro]], [[Buitre leonado]] y [[Alimoche]]), así como la restauración ecológica de laderas degradadas en la comarca de la Noguera.
+- **Red PAS** (Puntos de Alimentación Suplementaria) y Vessants de la Noguera. Creación y gestión de una red de muladares controlados en el Prepirineo para garantizar alimento seguro (libre de fármacos veterinarios tóxicos como el diclofenaco) a las cuatro especies de buitres europeos ([[Quebrantahuesos]], [[Buitre negro]], [[Buitre leonado]] y [[Alimoche común]]), así como la restauración ecológica de laderas degradadas en la comarca de la Noguera.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aYiyDtoRUuY?si=0T4y9zGnWP4AtEwT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

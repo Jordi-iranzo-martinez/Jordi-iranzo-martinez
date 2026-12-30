@@ -54,6 +54,9 @@ En España el aguilucho pálido figura incluido en el Listado de Especies Silves
 No obstante, enfrenta amenazas importantes tanto en sus áreas de reproducción como en sus cuarteles de invernada:
 
 - **Alteración del matorral y gestión forestal**. Los incendios forestales repetidos, los desbroces mecánicos indiscriminados en época de cría (primavera-verano) y las repoblaciones forestales densas sobre brezales y pastizales destruyen su hábitat reproductor.
+
 - **Intensificación agrícola y rodenticidas**. En las zonas cerealistas de invernada y cría, el uso masivo de plaguicidas y anticoagulantes para combatir plagas de topillos provoca intoxicaciones secundarias mortales, además de reducir su base alimenticia.
+
 - **Colisión con aerogeneradores**. La instalación de parques eólicos en cordales montañosos y brezales del norte peninsular coincide directamente con sus zonas de caza y cría, causando mortalidad por impacto.
+
 - **Caza ilegal y molestias en dormideros**. Durante el invierno los dormideros comunales en el suelo son vulnerables a las molestias por maquinaria agrícola, caza nocturna o depredadores oportunistas.

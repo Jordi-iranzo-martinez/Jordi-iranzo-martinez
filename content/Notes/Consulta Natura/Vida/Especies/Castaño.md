@@ -46,10 +46,15 @@ Los castañares viejos (*soutos*) constituyen ecosistemas de altísima biodivers
 
 Durante siglos el castaño fue conocido como el «árbol del pan» en las regiones montañosas húmedas de España: antes de la llegada de la patata y el maíz desde América, la castaña —consumida fresca, asada, cocida, seca (*pilonga*) o molida en harina— constituyó la base alimentaria invernal de las poblaciones rurales y del ganado.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/i4TKhzjwKRI?si=KmRi6RHI8FuLQYTA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Su madera es de color pardo dorado cálido, semidura, elástica, fácil de hender y extraordinariamente resistente a la humedad y la pudrición gracias a su alto contenido en taninos, por lo que se ha empleado tradicionalmente en tonelería (duelas de barricas), vigas de construcción, carpintería exterior, muebles rústicos, postes y cestería (tiras de madera joven de *castañar* manejado en monte bajo).
 
 En la actualidad, los castañares europeos se enfrentan a graves problemas fitosanitarios que amenazan su supervivencia:
+
 - **La tinta del castaño**. Causada por oomicetos del género *Phytophthora* (*P. cinnamomi* y *P. cambivora*), que pudren las raíces provocando la muerte rápida del árbol.
+
 - **El chancro del castaño**. Provocado por el hongo invasor *Cryphonectria parasitica*, que necrosa la corteza y seca las ramas y troncos.
+
 - **La avispilla del castaño** (*Dryocosmus kuriphilus*). Insecto cinípido invasor de origen asiático que induce agallas en las yemas reduciendo drásticamente la floración y la producción de castañas, combatido hoy mediante control biológico con el parasitoide *Torymus sinensis*.
 

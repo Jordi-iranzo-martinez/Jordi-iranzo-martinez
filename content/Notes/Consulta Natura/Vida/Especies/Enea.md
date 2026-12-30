@@ -4,7 +4,9 @@ La **enea** o **espadaña** (género *Typha*) es una planta herbácea perenne pa
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. Género *Typha* L. En España crecen de forma autóctona principalmente dos especies: *Typha latifolia* L. (espadaña o enea mayor) y *Typha angustifolia* L. (enea de hoja estrecha o anea), además de su híbrido natural muy frecuente *Typha* × *glauca* Godr. y la especie más termófila *Typha domingensis* Pers. en el sur y litoral mediterráneo.
+
 - **Familia**. Typhaceae (orden Poales, familia estrechamente emparentada con las platanarias del género *Sparganium*).
+
 - **Otros nombres**. Espadaña, anea, bayón, totora (en Sudamérica), *bova* o *boga* (en catalán, valenciano y baleárico), *espadana* o *tábua* (en gallego) y *ezpata-belarra* o *lezkadia* (en euskera).
 
 #### Descripción Botánica y Morfología
@@ -18,6 +20,7 @@ Los tallos aéreos (escapos) son erectos, cilíndricos, lisos, macizos y rígido
 La floración tiene lugar durante el verano (de junio a agosto). Es una especie **monoica** cuyas diminutas flores unisexuales, carentes de pétalos, se agrupan de forma extraordinariamente densa en una característica inflorescencia terminal en forma de espiga cilíndrica doble en el extremo del tallo:
 
 - **Espiga masculina (superior)**. Más delgada, estrecha y de color amarillo dorado pálido cuando libera abundante polen transportado por el viento (anemofilia); tras la polinización se seca y cae dejando el eje superior desnudo.
+
 - **Espiga femenina (inferior)**. Muy gruesa, compacta y cilíndrica (de 10 a 25 centímetros de longitud por 1,5 a 3 centímetros de diámetro), de textura aterciopelada y color pardo oscuro o castaño chocolate intenso (similar a un puro habano), formada por cientos de miles de flores femeninas diminutas entremezcladas con pelos finos.
 
 Al madurar en otoño e invierno, la espiga femenina se deshace y esponja liberando una nube masiva de diminutos frutos secos (aquenios) provistos cada uno de un penacho de pelos blancos sedosos (vilano) que actúan como paracaídas para dispersarse a largas distancias por el viento (anemocoria) y flotar sobre el agua.
@@ -42,6 +45,7 @@ Habita desde el nivel del mar hasta los 1.400-1.500 metros de altitud. Es una es
 En los ecosistemas acuáticos desempeña funciones ecológicas de extraordinario valor:
 
 - **Depuración natural de aguas (fitodepuración)**. Su denso sistema radicular y sus microorganismos asociados absorben grandes cantidades de nitratos, fosfatos, materia orgánica y metales pesados del agua, razón por la cual es la especie vegetal más utilizada a nivel mundial en **humedales artificiales y filtros verdes** para la depuración ecológica de aguas residuales.
+
 - **Refugio y cría de avifauna palustre**. Los eneales densos constituyen un hábitat insustituible de refugio, alimentación y nidificación para aves acuáticas emblemáticas como el calamón común (que devora con avidez sus brotes tiernos y rizomas), el avetorillo común, el avetoro, el aguilucho lagunero, la garza imperial, el carricero tordal, la gallineta común y el rascón europeo, además de servir de soporte sumergido para la puesta de peces, anfibios y larvas de libélulas.
 
 #### Usos Tradicionales y Etnobotánica
@@ -49,6 +53,11 @@ En los ecosistemas acuáticos desempeña funciones ecológicas de extraordinario
 La enea ha sido durante siglos una de las plantas útiles más aprovechadas por las comunidades rurales y ribereñas de España y del Mediterráneo:
 
 - **Cestería y sillería artesanal (asientos de enea)**. Sus largas hojas cortadas en verano, secadas al sol y humedecidas antes de trabajarse son flexibles, resistentes y aislantes, constituyendo la materia prima tradicional insustituible para tejer los asientos y respaldos de las clásicas **sillas de enea**, así como esteras, alfombras, capachos, cestos, sombreros y techumbres de chozos y barracas.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/na8btlrMrew?si=6Zgo5rXtlWUC6aIc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 - **Tonelería**. Las hojas secas de enea se introducían entre las duelas de madera y en los fondos de los toneles y cubas de vino para hincharse con la humedad y sellar herméticamente las juntas evitando fugas.
+
 - **Alimentación tradicional y de supervivencia**. Prácticamente todas las partes de la planta son comestibles en distintas épocas del año: en primavera los brotes tiernos blancos sumergidos en la base del tallo se consumen crudos o cocidos como espárragos («espárragos de enea»); a principios de verano las espigas masculinas verdes inmaduras se comen hervidas como mazorcas de maíz y su abundante polen amarillo dorado se recolecta como harina proteica para repostería y panes; y en otoño e invierno los gruesos rizomas subterráneos, muy ricos en almidón (hasta un 30-45 %), se cuecen, asan o muelen para obtener harina nutritiva.
+
 - **Material aislante y yesca**. La borra algodonosa blanca de las espigas maduras en invierno se empleaba tradicionalmente para rellenar almohadas, colchones y prendas de abrigo (por su excelente capacidad de aislamiento térmico y flotabilidad), así como de yesca muy inflamable para encender fuego con pedernal.

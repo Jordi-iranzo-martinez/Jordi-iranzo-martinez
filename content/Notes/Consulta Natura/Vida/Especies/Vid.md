@@ -47,6 +47,8 @@ En la ecología de los bosques de ribera, las lianas de vid silvestre aportan co
 
 Domesticada hace más de 6.000-8.000 años en el Cáucaso y Oriente Próximo, la vid es uno de los pilares fundamentales de la agricultura, la gastronomía y la cultura mediterránea, aprovechada para la elaboración de vino, consumo en fresco (uva de mesa), pasificación (uvas pasas), obtención de mosto, vinagre y aceite de pepita de uva. En España se conservan más de un centenar de variedades autóctonas tradicionales (como tempranillo, garnacha, monastrell, bobal, verdejo, albariño, palomino o listán).
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9ukU-bGzMM4?si=w11UOzH8RlCmClbC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 A finales del siglo XIX la viticultura europea sufrió una crisis catastrófica provocada por la llegada desde Norteamérica de la **filoxera** (*Daktulosphaira vitifoliae*), un diminuto insecto hemíptero parásito que destruye las raíces de la vid europea, junto con hongos invasores como el mildiu (*Plasmopara viticola*) y el oídio (*Erysiphe necator*). La solución definitiva consistió en injertar las variedades europeas sobre patrones o portainjertos de vides americanas resistentes a la filoxera.
 
 Mientras la vid cultivada goza de una enorme extensión agrícola, la **vid silvestre** (*Vitis vinifera* subsp. *sylvestris*) es una planta amenazada y protegida en varias comunidades autónomas españolas. Sus principales factores de amenaza son:

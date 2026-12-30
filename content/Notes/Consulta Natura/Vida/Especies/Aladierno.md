@@ -23,14 +23,14 @@ El fruto es una drupa globosa y carnosa del tamaño de un guisante (de 4 a 6 mil
 
 #### Diferencias frente a Especies Mediterráneas Parecidas
 
-En el matorral mediterráneo conviven varios arbustos perennifolios de hojas duras y oscuras que a menudo se confunden entre sí cuando no tienen flores ni frutos, especialmente el labiérnago (*Phillyrea angustifolia* / *Phillyrea latifolia*), la coscoja (*Quercus coccifera*) y el lentisco (*Pistacia lentiscus*):
+En el matorral mediterráneo conviven varios arbustos perennifolios de hojas duras y oscuras que a menudo se confunden entre sí cuando no tienen flores ni frutos, especialmente el [[labiérnago|labiérnago]] (*Phillyrea angustifolia* / *Phillyrea latifolia*), la [[coscoja|coscoja]] (*Quercus coccifera*) y el [[lentisco|lentisco]] (*Pistacia lentiscus*):
 
-|Característica|Aladierno (*Rhamnus alaternus*)|Labiérnago (*Phillyrea* spp.)|Coscoja (*Quercus coccifera*)|
-|---|---|---|---|
-|**Disposición de hojas**|Alternas a lo largo del tallo.|Opuestas (nacen de dos en dos frente a frente).|Alternas a lo largo del tallo.|
-|**Borde de la hoja**|Liso o con dientes pequeños y no punzantes.|Liso o finamente aserrado, sin espinas.|Ondulado y con dientes fuertemente espinosos y punzantes.|
-|**Nerviación**|Nervios secundarios arqueados hacia el ápice.|Nervios secundarios poco marcados o muy oblicuos.|Nervios secundarios rectos que terminan en las espinas del borde.|
-|**Fruto**|Drupa redondeada que pasa de rojo a negro brillante.|Drupa globosa de color azul negruzco o negro azulado.|Bellota con cúpula cubierta de escamas rígidas y punzantes.|
+| Característica           | Aladierno (*Rhamnus alaternus*)                      | **[[Labiérnago]]** (*Phillyrea* spp.)                 | **[[Coscoja]]** (*Quercus coccifera*)                             |
+| ------------------------ | ---------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
+| **Disposición de hojas** | Alternas a lo largo del tallo.                       | Opuestas (nacen de dos en dos frente a frente).       | Alternas a lo largo del tallo.                                    |
+| **Borde de la hoja**     | Liso o con dientes pequeños y no punzantes.          | Liso o finamente aserrado, sin espinas.               | Ondulado y con dientes fuertemente espinosos y punzantes.         |
+| **Nerviación**           | Nervios secundarios arqueados hacia el ápice.        | Nervios secundarios poco marcados o muy oblicuos.     | Nervios secundarios rectos que terminan en las espinas del borde. |
+| **Fruto**                | Drupa redondeada que pasa de rojo a negro brillante. | Drupa globosa de color azul negruzco o negro azulado. | Bellota con cúpula cubierta de escamas rígidas y punzantes.       |
 
 #### Hábitat, Ecología y Distribución
 

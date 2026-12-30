@@ -1,51 +1,54 @@
 
-Los **enebros** (género *Juniperus*, sección *Juniperus*) son un grupo de arbustos y árboles perennifolios pertenecientes a la familia de las cupresáceas, característicos de los bosques mediterráneos, páramos continentales, dunas costeras y altas montañas de España. Inconfundibles frente a las sabinas por conservar durante toda su vida **hojas aciculares (en forma de aguja rígida y muy punzante) dispuestas en verticilos de tres**, y por sus falsos frutos carnosos denominados **gálbulos** («nebrinas» o «arcéstidas»), constituyen piezas clave de la flora leñosa ibérica por su extraordinaria resistencia a la sequía, las heladas extremas y los suelos pobres.
+Los **enebros** (*Juniperus* spp., sección *Juniperus* / *Oxycedrus* y *Caryocedrus*) constituyen un grupo de arbustos y arbolillos perennifolios pertenecientes a la familia Cupressaceae, inconfundibles por sus **hojas aciculares (en forma de aguja) rígidas, punzantes y dispuestas en verticilos de tres sobre las ramillas**, sus **bandas estomáticas blanquecinas bien visibles en el haz de las hojas** y sus **conos femeninos carnosos e indehiscentes (gálbulos o «enebrinas»)** que tardan entre dos y tres años en madurar.
 
-#### Taxonomía y Especies Autóctonas de Enebros en España
+En España —donde habitan de forma natural cinco especies autóctonas repartidas desde dunas litorales y matorrales mediterráneos hasta la alta montaña pirenaica y las cumbres volcánicas de las islas Canarias— desempeñan un papel ecológico fundamental como **especies pioneras rústicas en matorrales seriales, sabinares, pinares y piornales de montaña**, fijando suelos pedregosos y aportando alimento invernal clave para aves frugívoras como zorzales y mirlos.
 
-- **Nombre científico**. Género *Juniperus* L. (sección *Juniperus*, grupo de los enebros aciculares verdaderos). En la flora autóctona de la península ibérica e Islas Baleares habitan **tres especies principales** (varias de ellas subdivididas en subespecies ecológicas muy bien diferenciadas):
-  - **Enebro de la miera o cada** (*Juniperus oxycedrus* L.), el más termófilo, mediterráneo y abundante en gran parte de España, de gálbulos pardo rojizos o cobrizos.
-  - **Enebro marítimo o de las dunas** (*Juniperus macrocarpa* Sm., sinónimo *Juniperus oxycedrus* subsp. *macrocarpa*), propio de arenales y dunas costeras del sur y este peninsular y Baleares, con gálbulos muy gruesos y hojas anchas.
-  - **Enebro común** (*Juniperus communis* L.), de distribución más fresca, continental o montana y gálbulos de color negro azulado pruinoso, que presenta en España tres subespecies principales: el **enebro común típico** (*subsp. communis*), el **enebro rastrero** (*subsp. alpina*, de alta montaña) y el **enebro hemisférico** (*subsp. hemisphaerica*, de crestas montanas mediterráneas).
-  - **Enebro canario o cedro canario** (*Juniperus cedrus* Webb & Berthel.), endemismo macaronésico amenazado exclusivo de las altas montañas de las Islas Canarias (Tenerife, La Palma, Gran Canaria y La Gomera), con porte arbóreo monumental y gálbulos cobrizos grandes.
-- **Familia**. Cupressaceae (orden Pinales, familia de coníferas que incluye también a las sabinas *Juniperus* sect. *Sabina*, los cipreses *Cupressus* y la araar *Tetraclinis articulata*).
-- **Otros nombres**. *Ginebre*, *ginebró* o *càdec* (en catalán, valenciano y baleárico), *cimbro* o *xenebreiro* (en gallego) y *ipurua* (en euskera).
+#### Taxonomía y Especies Autóctonas en España
 
-#### Morfología e Identificación de Campo
+- **Género y familia**. Género *Juniperus* L. (familia **Cupressaceae**, orden Pinales; comparte género con las **[[Sabinas|sabinas]]**, diferenciándose de ellas por conservar hojas aciculares punzantes durante toda su vida en lugar de hojas escamosas).
 
-Son arbustos densos o pequeños árboles perennifolios de crecimiento lento y gran longevidad (entre **0,5 y 10 metros de altura**, pudiendo superar los 12-15 metros en ejemplares monumentales de *J. oxycedrus* y *J. cedrus*), con corteza fibrosa de color pardo grisáceo o pardo rojizo que se desprende en tiras longitudinales.
+- **Especies autóctonas en territorio español** (5 especies):
 
-En el campo se identifican con total seguridad observando tres claves morfológicas diagnósticas:
+	- **[[Enebro común|Enebro común]]** (*Juniperus communis*): el más ampliamente distribuido, reconocible por tener **una sola banda blanca** en el haz de cada hoja y gálbulos maduros de color **negro azulado pruinoso** (incluye la subespecie arbustiva o arbórea *J. c. communis* y la subespecie rastrera de alta montaña **[[Enebro rastrero|enebro rastrero]]**, *J. c. alpina* / *nana*).
 
-1. **Hojas aciculares en verticilos de tres**. Todas las hojas adultas tienen forma de aguja rígida, estrecha y muy punzante (de 0,5 a 2,5 centímetros de longitud), dispuestas en grupos de tres alrededor de las ramillas. El **número de bandas blancas estomáticas en la cara superior (haz)** separa de inmediato los dos grandes grupos: **una única banda blanca** en el enebro común (*J. communis*) frente a **dos bandas blancas paralelas** separadas por un nervio verde en el enebro de la miera (*J. oxycedrus*), el marítimo (*J. macrocarpa*) y el canario (*J. cedrus*).
-2. **Floración dioica**. La inmensa mayoría de los ejemplares son **dioicos** (existen pies masculinos que producen diminutos conos amarillentos ricos en polen y pies femeninos que desarrollan los gálbulos, floreciendo entre finales del invierno y primavera).
-3. **Gálbulos carnosos («nebrinas»)**. Sus frutos funcionales no son piñas leñosas abiertas, sino conos globosos carnosos formados por la soldadura de tres brácteas que tardan **dos años en madurar**, adquiriendo un color **negro azulado con pruina blanquecina** en el enebro común o un tono **pardo rojizo, cobrizo o anaranjado** en el enebro de la miera, marítimo y canario.
+	- **[[Enebro de la miera|Enebro de la miera]]** (*Juniperus oxycedrus*, en sentido amplio *J. oxycedrus* subsp. *oxycedrus* / *deltoides*): el más abundante en los matorrales mediterráneos españoles, inconfundible por presentar **dos bandas blancas** paralelas en el haz de cada acícula y gálbulos grandes de color **pardo rojizo o cobrizo** al madurar.
 
-#### Comparativa de los Principales Enebros Autóctonos en España
+	- **[[Enebro marítimo|Enebro marítimo]]** (*Juniperus macrocarpa*, anteriormente clasificado como *Juniperus oxycedrus* subsp. *macrocarpa*): especie estrictamente costera propia de dunas litorales y acantilados marinos del Mediterráneo y el golfo de Cádiz, de acículas más anchas con **dos bandas blancas** y **gálbulos muy grandes (12-18 mm)** de color pardo rojizo o purpúreo.
 
-|Característica|Enebro de la miera (*Juniperus oxycedrus*)|Enebro marítimo (*Juniperus macrocarpa*)|Enebro común (*Juniperus communis*)|Enebro canario (*Juniperus cedrus*)|
-|---|---|---|---|---|
-|**Bandas blancas en el haz de la hoja**|**Dos bandas blancas** paralelas.|Dos bandas blancas paralelas (hojas muy anchas).|**Una única banda blanca** ancha en el centro.|Dos bandas blancas paralelas.|
-|**Color y tamaño del gálbulo maduro**|Pardo rojizo o cobrizo brillante (8-12 mm).|Pardo rojizo o violáceo pruinoso **muy grande** (12-18 mm).|Negro azulado con pruina blanquecina (6-9 mm).|Pardo rojizo o cobrizo grande (10-15 mm).|
-|**Porte habitual**|Arbusto grande o arbolillo (1 a 8 m).|Arbusto denso achaparrado o erguido (1 a 4 m).|Arbusto erguido (1-6 m) o postrado en alta montaña.|Árbol monumental de tronco grueso (5 a 20 m).|
-|**Hábitat y distribución**|Montes mediterráneos secos de casi toda España y Baleares.|Dunas y arenales costeros del Mediterráneo y suroeste.|Montañas, páramos frescos y bosques del norte y centro.|Alta montaña y riscos volcánicos de las Islas Canarias.|
+	- **[[Enebro cade|Enebro cade]]** o **[[Enebro de miera de fruto grande|enebro de miera de fruto grande]]** (*Juniperus navicularis*, anteriormente *J. oxycedrus* subsp. *transtagana*): endemismo ibero-atlántico muy localizado en arenales costeros y subcosteros del suroeste peninsular (Portugal y enclaves puntuales de Huelva y Cádiz), con hojas cortas de **dos bandas blancas** y gálbulos pequeños rojizos.
 
-#### Hábitat y Ecología
+	- **[[Cedro de Canarias|Cedro de Canarias]]** (*Juniperus cedrus*): endemismo macaronésico (islas Canarias y Madeira) de porte arbóreo (hasta 15-25 m en ejemplares monumentales), con acículas provistas de **dos bandas blancas** y gálbulos globosos de color pardo anaranjado o cobrizo al madurar.
 
-Los enebros muestran una extraordinaria amplitud ecológica y edáfica (prosperando indiferentemente sobre suelos calizos, margosos, yesíferos, silíceos o arenosos), repartiéndose en España según el clima y la altitud:
+- **Otros nombres**. *Ginebres* o *càdecs* (en ámbitos catalanohablantes), *cimbros* o *xenebreiros* (en Galicia), *ipurua* o *orrea* (en el País Vasco) y **cedro canario** (en las islas Canarias).
 
-- **Enebro de la miera (*J. oxycedrus*)**. Es el enebro mediterráneo por excelencia, omnipresente desde el nivel del mar hasta los 1.400 metros en encinares, alcornocales, coscojares, pinares de pino carrasco y rodeno, romerales y laderas pedregosas soleadas de casi toda la península ibérica e Islas Baleares.
-- **Enebro marítimo (*J. macrocarpa*)**. Especialista extremo de los cordones dunares costeros móviles y semifijos (donde soporta la salinidad marina, el viento y el enterramiento parcial por arena), con enclaves muy valiosos y amenazados en Cádiz, Huelva, Baleares y el litoral mediterráneo.
-- **Enebro común (*J. communis*)**. Propio de ambientes más fríos y húmedos: acompaña a pinares albares, hayedos, robledales y sabinares albares en la mitad norte, Sistema Ibérico y Sistema Central, ascendiendo mediante su raza postrada (*subsp. alpina*) hasta las cumbres subalpinas y oromediterráneas (hasta 2.800 metros en Sierra Nevada y Pirineos).
+#### Descripción Botánica y Morfología General
 
-Ecológicamente constituyen especies **pioneras y protectoras del suelo** fundamentales en ambientes degradados o extremos, y sus gálbulos carnosos representan un recurso alimenticio invernal vital para numerosas **aves frugívoras** (zorzales charlos, reales y alirrojos, mirlos comunes y capiblancos, currucas y palomas torcaces) y **mamíferos** (zorros, tejones, garduñas y martas), que dispersan sus semillas a larga distancia tras digerir la pulpa.
+Son plantas leñosas de porte muy variable —desde matas postradas y almohadilladas de apenas 20-50 cm en cumbres ventosas y dunas hasta arbustos erguidos de 2 a 5 metros o árboles que superan los 15-25 metros en condiciones favorables—, con corteza pardo-grisácea o rojiza que se desprende en tiras fibrosas longitudinales:
 
-#### Usos Tradicionales y Conservación
+- **Hojas aciculares en verticilos de tres**. Todas las especies de enebros presentan **hojas en forma de aguja (acículas) rígidas, lineares o lanceoladas y rematadas en una punta aguda y punzante**, dispuestas en verticilos alternos de tres hojas a lo largo de las ramillas. En la cara superior (haz) exhiben **una única banda estomática blanca central** (en *J. communis*) o **dos bandas blancas separadas por un nervio verde central** (en el resto de especies españolas).
 
-Desde la Antigüedad los enebros han tenido múltiples aprovechamiento tradicionales y medicinales:
+- **Plantas dioicas y gálbulos («enebrinas»)**. Son especies casi estrictamente **dioicas** (con ejemplares masculinos productores de polen en pequeños conos amarillentos axilares y ejemplares femeninos productores de fruto). Sus conos femeninos están formados por tres escamas carnosas soldadas entre sí que originan un falso fruto esférico indehiscente llamado **gálbulo o arcéstida**, inicialmente verde y recubierto de pruina cérea, que tarda **dos o tres años** en madurar adquiriendo tonos negro-azulados o pardo-rojizos y encerrando habitualmente tres semillas duras.
 
-- **Gastronomía y destilación**. Las nebrinas maduras del **enebro común** (*J. communis*) son el botánico esencial utilizado para aromatizar la **ginebra**, además de emplearse como especia en carnes de caza, estofados y chucrut.
-- **Aceite de miera y madera**. De la destilación seca de la madera del **enebro de la miera** (*J. oxycedrus*) se obtenía tradicionalmente la **miera o aceite de cada**, un alquitrán vegetal oscuro de intenso olor ahumado empleado históricamente en veterinaria rural para curar la sarna del ganado y en dermatología para tratar afecciones cutáneas como la psoriasis y los eccemas. Su madera —muy dura, compacta, imputrescible y aromática— se ha valorado en ebanistería, tornería, postes y talla.
+#### Comparativa de los Enebros Autóctonos de España
 
-En la Unión Europea y en España las formaciones naturales de enebros —especialmente los **Enebrales costeros de *Juniperus* spp.** (código 2250, Hábitat Prioritario), los **Matorrales arborescentes de *Juniperus*** (código 5210) y los **Bosques endémicos de *Juniperus*** (código 9560, Hábitat Prioritario)— gozan de alta protección legal bajo la Directiva Hábitats, estando estrictamente protegidos el **enebro marítimo** (*J. macrocarpa*) y el **enebro canario** (*J. cedrus*) por la degradación urbanística de los sistemas dunares costeros, los incendios forestales recurrentes, el sobrepastoreo y el cambio climático.
+Para identificar con precisión las cinco especies presentes en los montes, costas y montañas de España conviene observar el número de bandas blancas en las hojas, el tamaño y color del gálbulo maduro y el hábitat:
 
+| Especie | Bandas blancas en las hojas | Tamaño y color del gálbulo maduro | Porte habitual | Hábitat y distribución en España |
+| :--- | :--- | :--- | :--- | :--- |
+| **Enebro común** (*Juniperus communis*) | **1 sola banda blanca** ancha en el haz. | Pequeño (6-9 mm), **negro azulado pruinoso**. | Arbusto erguido (1-5 m) o **mata rastrera** (*subsp. alpina*). | Bosques claros, parameras y **alta montaña** (Pirineos, Cantábrica, Ibérico, Central y Sierra Nevada). |
+| **Enebro de la miera** (*Juniperus oxycedrus*) | **2 bandas blancas** paralelas en el haz. | Mediano-grande (8-12 mm), **pardo rojizo o cobrizo brillante**. | Arbusto grande o arbolillo (1,5-6 m). | **Matorrales mediterráneos, encinares, quejigares y pinares** de **casi toda la península y Baleares**. |
+| **Enebro marítimo** (*Juniperus macrocarpa*) | **2 bandas blancas**; acículas más anchas (2-2,5 mm) y gruesas. | **Muy grande (12-18 mm)**, pardo rojizo oscuro o purpúreo pruinoso. | Arbusto denso o arbolillo (1-4 m). | **Dunas litorales fijas y acantilados marinos** del **Mediterráneo, Baleares y golfo de Cádiz**. |
+| **Enebro cade** (*Juniperus navicularis*) | **2 bandas blancas**; acículas muy cortas (4-12 mm) y romas. | Pequeño (7-10 mm), amarillento-anaranjado o rojizo brillante. | Arbusto ramoso (1-2 m). | **Arenales costeros y subcosteros** muy localizados del **suroeste peninsular** (Huelva y Cádiz). |
+| **Cedro de Canarias** (*Juniperus cedrus*) | **2 bandas blancas**; acículas estrechas y algo colgantes. | Mediano (8-12 mm), **pardo anaranjado o cobrizo pruinoso**. | **Árbol** (5-20 m) de copa irregular y ramillas colgantes. | **Endemismo de las islas Canarias** (alta montaña y roquedos de Tenerife, La Palma, Gran Canaria y La Gomera). |
+
+#### Usos Tradicionales, Etnobotánica y Conservación
+
+Los enebros han tenido una enorme relevancia etnobotánica, medicinal y artesanal en la cultura rural española:
+
+- **Destilación de la miera o aceite de cada**. Por destilación seca (combustión lenta en hornos cerrados) de la madera y raíces del **enebro de la miera** (*Juniperus oxycedrus*) se obtiene un alquitrán vegetal espeso y aromático llamado **miera o aceite de cada**, empleado tradicionalmente por los pastores como poderoso antiséptico y antiparasitario para curar heridas y sarna en el ganado, así como en dermatología y jabonería tradicional.
+
+- **Enebrinas en gastronomía y destilados**. Los gálbulos maduros del **enebro común** (*Juniperus communis*) se recolectan como especia aromática para adobar carnes de caza y constituyen el ingrediente botánico esencial para aromatizar la **ginebra** (cuyo nombre deriva precisamente del francés *genièvre* / neerlandés *jenever*, «enebro»).
+
+- **Madera imputrescible**. Al igual que las sabinas, su madera rojiza de grano fino es sumamente dura, aromática e imputrescible, utilizándose históricamente en ebanistería, tornería, talla artesanal y postes.
+
+Desde el punto de vista de la conservación, mientras que el enebro común y el enebro de la miera son muy abundantes en la península, las especies más especializadas se encuentran **amenazadas y estrictamente protegidas por ley**: los **enebrales costeros de *Juniperus macrocarpa*** y ***Juniperus navicularis*** constituyen **hábitats prioritarios de interés comunitario** gravemente afectados por la urbanización litoral, la presión turística sobre los sistemas dunares y la erosión costera, mientras que el **cedro de Canarias** (*Juniperus cedrus*) está catalogado como **«En Peligro» (EN)** en la Lista Roja de la [UICN](https://iucnredlist.org "Lista Roja UICN Juniperus cedrus") y protegido en el Catálogo Canario de Especies Protegidas tras haber sido diezmado históricamente por la tala maderera y el pastoreo en alta montaña.

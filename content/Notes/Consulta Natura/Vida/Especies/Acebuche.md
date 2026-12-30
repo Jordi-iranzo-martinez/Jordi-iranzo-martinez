@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El acebuche (*Olea europaea* var. *sylvestris*) es la variedad silvestre del olivo y el ancestro genético directo de todas las variedades cultivadas de olivo en la cuenca mediterránea.
 
@@ -49,10 +53,14 @@ Forma parte esencial del bosque y matorral mediterráneo (encinares, alcornocale
 
 Históricamente, muchos olivares mediterráneos se crearon injertando variedades productivas directamente sobre acebuches silvestres ya arraigados en el monte, aprovechando su sistema radicular profundo y su resistencia a enfermedades y sequía.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tMPvPswWVVM?si=u3wrh-XzR5LYprsO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Aunque el rendimiento graso es muy bajo (se necesitan unos 20 kg de acebuchinas para obtener 1 litro de aceite frente a los 4-5 kg de aceituna convencional), el aceite resultante es muy apreciado en gastronomía y cosmética por su altísima concentración de polifenoles, antioxidantes y vitamina E.
 
 La madera es extremadamente dura, densa, pesada y de veteado muy vistoso, utilizada tradicionalmente para ebanistería fina, tornería, mangos de herramientas y varas.
 
 Sus ramas tiernas sirven de alimento al ganado (ramoneo) y su leña tiene un altísimo poder calorífico.
 
-En la actualidad, investigaciones científicas (como las del CSIC y el INIA) estudian el genoma del acebuche para mejorar la resistencia de los olivares modernos frente al cambio climático, la escasez hídrica y plagas como Xylella fastidiosa.
+En la actualidad, investigaciones científicas (como las del CSIC y el INIA) estudian el genoma del acebuche para mejorar la resistencia de los olivares modernos frente al cambio climático, la escasez hídrica y plagas como *Xylella fastidiosa*.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2jlJsoLGCXI?si=UQHrxNrSeZO3TBPb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

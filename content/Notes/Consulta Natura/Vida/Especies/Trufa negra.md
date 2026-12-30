@@ -1,7 +1,3 @@
----
-tags:
-  - Consulta_Natura
----
 
 La trufa negra (*Tuber melanosporum*) es un hongo ascomiceto subterráneo (hipogeo) ectomicorrícico emblemático de los bosques mediterráneos calizos del sur de Europa, célebre mundialmente por su aroma extraordinariamente complejo e intenso y su altísimo valor gastronómico.
 
@@ -63,7 +59,7 @@ Sus principales factores de amenaza son:
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/c00LVjzG1As?si=DacyTsywXShG4Alg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mb6L_RxqRgo?si=1ZsOw6cQUNRT-edc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/eAMJohQt9IA?si=-Tcyn9dPeiUP7UMh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

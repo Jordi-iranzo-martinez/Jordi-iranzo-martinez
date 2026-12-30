@@ -1,62 +1,62 @@
 
-El águila pescadora (*Pandion haliaetus*) es una rapaz diurna de distribución prácticamente cosmopolita, altamente especializada en la captura de peces vivos tanto en aguas dulces como marinas. Única representante viviente de su familia, destaca por su silueta estrecha y angulosa en vuelo, su plumaje fuertemente contrastado en blanco y pardo oscuro, y sus extraordinarias adaptaciones anatómicas para zambullirse en el agua y sujetar presas resbaladizas.
+El **águila pescadora** (*Pandion haliaetus*) es una rapaz diurna cosmopolita de tamaño grande perteneciente a la familia monotípica Pandionidae, inconfundible por su **contraste entre el dorso pardo oscuro y las partes inferiores de color blanco puro**, su **cabeza blanca atravesada por un ancho antifaz negro desde el ojo hasta el cuello**, sus **alas muy largas, estrechas y claramente acodadas en vuelo** y su **especialización absoluta en la captura de peces vivos mediante espectaculares zambullidas en picado**.
+
+En España —donde combina una pequeña y recuperada población reproductora en Baleares, Canarias y determinados enclaves costeros e interiores de la península con una numerosa presencia de ejemplares migradores e invernantes procedentes del norte de Europa— desempeña un papel ecológico singular como superdepredador piscívoro en estuarios, marismas, costas acantiladas, ríos y embalses.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Pandion haliaetus* (Linnaeus, 1758). Algunas clasificaciones taxonómicas reconocen como especie independiente al águila pescadora oriental (*Pandion cristatus*), distribuida por Australasia.
-- **Familia**. Pandionidae (único género y especie de esta familia dentro del orden Accipitriformes).
-- **Otros nombres**. Guincho (en las Islas Canarias), *àguila pescadora* (en catalán y valenciano), *aguia pescadora* (en gallego) y *arrano arrantzalea* (en euskera).
+- **Nombre científico**. *Pandion haliaetus* (Linnaeus, 1758) (en Europa y la península ibérica está presente la subespecie nominal *Pandion haliaetus haliaetus*).
 
-#### Descripción Física e Identificación
+- **Familia**. Pandionidae (orden Accipitriformes; única especie viva de su familia, altamente divergente del resto de rapaces diurnas por sus adaptaciones anatómicas a la vida acuática).
 
-Es una rapaz de tamaño mediano a grande, con una longitud de entre 52 y 60 centímetros, una notable envergadura alar de 1,45 a 1,70 metros y un peso que oscila entre 1,2 y 2 kilogramos (siendo las hembras ligeramente mayores y más corpulentas que los machos).
+- **Otros nombres**. Guincho (denominación tradicional en Canarias), *àguila pescadora* (en ámbitos catalanohablantes), *aguia pescadora* (en Galicia) y *arrano arrantzalea* (en el País Vasco).
 
-Su plumaje presenta un contraste bicolor muy marcado que facilita su identificación a gran distancia. Toda la parte dorsal (manto, obispillo y cara superior de las alas) es de color pardo oscuro uniforme, mientras que las partes inferiores (pecho, vientre y calzones) son de color blanco puro, atravesadas únicamente por un collar o banda pectoral de plumas pardas moteadas más evidente en las hembras.
+#### Descripción Física y Morfología
 
-La cabeza es mayoritariamente blanca con una pequeña cresta nucal de plumas eréctiles y una ancha banda o antifaz de color pardo negruzco que parte de la base del pico, atraviesa los ojos de iris amarillo intenso y desciende por los lados del cuello hasta unirse con el dorso. En vuelo vista desde abajo, muestra las alas largas, estrechas y claramente acodadas en el carpo (recordando a la silueta de una gran gaviota), con una característica mancha carpal negra muy definida y las puntas de las plumas primarias oscuras y digitadas.
+Es una rapaz de porte grande y aspecto esbelto, con una longitud de entre **52 y 60 centímetros**, una envergadura alar muy amplia de **145 a 170 centímetros** y un peso que oscila entre **1,2 y 2 kilogramos** (siendo las hembras apreciablemente mayores y más pesadas que los machos).
 
-Los ejemplares juveniles son muy similares a los adultos, pero se distinguen durante su primer año por tener los bordes de las plumas del dorso y de las alas ribeteados de color crema o ante claro (lo que les da un aspecto escamado), un collar pectoral más difuso y los ojos de tono anaranjado.
+Sus rasgos morfológicos y de plumaje más diagnósticos son:
 
-#### Adaptaciones Especializadas para la Pesca
+- **Diseño blanco y pardo muy contrastado**. Presenta las partes superiores de color pardo chocolate oscuro uniforme (en los jóvenes las plumas dorsales tienen bordes claros que crean un aspecto escamado), mientras que el pecho, el vientre y las infracoberteras alares son de un **blanco brillante muy limpio**, interrumpido únicamente por un **collar pectoral pardo moteado** (más marcado en las hembras que en los machos) y por **dos manchas carpales negras** muy visibles en el ángulo de las alas.
 
-El águila pescadora posee un conjunto único de adaptaciones morfológicas y fisiológicas diseñadas exclusivamente para la caza acuática:
+- **Cabeza blanca con antifaz negro y cresta eréctil**. La cabeza es blanca con las plumas de la nuca ligeramente alargadas (que eriza con frecuencia formando una pequeña cresta), atravesada lateralmente por una **ancha banda negra** que parte del pico, rodea el ojo de iris amarillo dorado intenso y desciende por los lados del cuello.
 
-- **Dedo exterior reversible**. A diferencia de casi todas las demás rapaces diurnas (excepto los búhos), puede girar hacia atrás su dedo exterior (zigodactilia facultativa), permitiendo agarrar los peces con dos dedos por delante y dos por detrás para asegurar una sujeción equilibrada.
-- **Espículas plantares**. La planta de sus dedos está recubierta de pequeñas escamas puntiagudas y ásperas (espículas) que actúan como papel de lija para impedir que los peces viscosos se escapen.
-- **Uñas muy curvadas y largas**. Sus garras son cilíndricas, de sección redondeada y extraordinariamente curvadas, funcionando como auténticos garfios.
-- **Válvulas nasales**. Sus fosas nasales poseen membranas que se cierran herméticamente en el momento del impacto contra el agua, evitando su entrada en las vías respiratorias.
-- **Plumaje denso e impermeable**. Su plumaje es muy compacto y aceitoso, lo que evita que se empape durante la inmersión y le permite remontar el vuelo directamente desde la superficie del agua.
+- **Silueta alar en forma de «M» o gaviota gigante**. Sus alas son extraordinariamente largas, estrechas y angulosas, con cuatro «dedos» en la punta. En vuelo planeado las mantiene ligeramente arqueadas y adelantadas en el carpo, recordando a una gaviota de gran tamaño.
 
-#### Hábitat y Distribución
+- **Adaptaciones anatómicas extremas para la pesca**. Posee un pico negro muy ganchudo, narinas que puede cerrar herméticamente al sumergirse, plumaje denso e impermeable y unas patas largas, desnudas y muy musculosas. Las plantas de los dedos están cubiertas de pequeñas púas córneas (**espículas**) y el **dedo externo es reversible**, lo que le permite agarrar peces resbaladizos colocando dos dedos hacia delante y dos hacia atrás.
 
-Es una de las aves con mayor distribución mundial, presente en todos los continentes excepto la Antártida. En Europa cría principalmente en Escandinavia, Escocia, los países bálticos, Europa central y puntos concretos de la cuenca mediterránea.
+#### Diferencias frente a Otras Rapaces y Aves Marinas Similares en España
 
-En España presenta dos situaciones poblacionales bien diferenciadas: por un lado, existe una pequeña población reproductora sedentaria en las Islas Baleares (Menorca, Mallorca y Cabrera), las Islas Canarias (donde recibe el nombre local de guincho y cría en acantilados marinos) y en Andalucía (Cádiz, Huelva, Sevilla y Málaga, donde la especie se extinguió en la península a finales del siglo XX y fue recuperada con éxito mediante proyectos de reintroducción a partir de 2003, expandiéndose también hacia embalses de Extremadura y zonas costeras de Urdaibai en el País Vasco y el Parque Natural de la Marjal de Pego-Oliva en la Comunitat Valenciana).
+En costas, embalses y humedales de la península ibérica puede confundirse a distancia con otras rapaces de vientre claro o grandes aves marinas:
 
-Por otro lado, durante los pasos migratorios (primavera y otoño) y la invernada, España recibe numerosos ejemplares procedentes del norte y centro de Europa. En esta época es relativamente frecuente observarla en humedales costeros, albuferas (como L'Albufera de València o el Delta del Ebro), marismas, estuarios, bahías tranquilas y grandes embalses del interior peninsular.
+| Característica | Águila pescadora (*Pandion haliaetus*) | Águila culebrera (*Circaetus gallicus*) | Águila calzada morfo claro (*Hieraaetus pennatus*) | Gavión atlántico / Gaviotas grandes (*Larus* spp.) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Silueta alar** | Muy largas, **estrechas y acodadas** (aspecto de «M» abierta). | Muy largas, **anchas y rectangulares**. | Medianas, más cortas y compactas. | Largas y estrechas, pero sin dedos marcados ni garras. |
+| **Cabeza y pecho** | **Cabeza blanca con antifaz negro** y fino collar pectoral pardo. | **Capuchón pardo oscuro** entero en cabeza y pecho. | Cabeza pálida leonada sin antifaz negro. | Cabeza totalmente blanca (en adultos) sin antifaz ni capuchón. |
+| **Partes inferiores** | **Blanco puro** con manchas carpales negras y rémiges barreadas. | Blancas con barras pardas irregulares; sin manchas carpales negras. | Cuerpo blanco liso en fuerte contraste con rémiges negras. | Cuerpo blanco y alas grises o negras sin barreado inferior. |
+| **Hábitat y conducta** | **Zambullidas espectaculares** con las garras por delante en aguas abiertas. | Terrenos secos y montes; se cierne y caza reptiles en tierra. | Bosques y campiñas; caza aves y conejos en tierra o entre copas. | Se posan flotando en el agua; recogen alimento con el pico. |
 
-#### Alimentación y Técnica de Caza
+#### Hábitat, Ecología y Distribución
 
-Su dieta está compuesta casi en un 99 % por peces vivos capturados cerca de la superficie del agua (generalmente a menos de un metro de profundidad), con pesos habituales de entre 150 y 500 gramos. En aguas dulces consume carpas, barbos, bogas, lucios, percas y truchas, mientras que en ambientes costeros y marismas captura mújoles (lisas), doradas, lubinas, salpas y peces planos.
+Tiene una distribución casi cosmopolita (ausente únicamente en la Antártida y en el extremo sur de Sudamérica), nidificando cerca de masas de agua dulce, salobre o marina en todos los continentes excepto Sudamérica, donde solo inverna. Las poblaciones europeas son mayoritariamente migradoras transaharianas que pasan el invierno en los humedales y costas de África occidental, aunque una fracción relevante inverna en la cuenca mediterránea.
 
-Localiza a sus presas patrullando en vuelo a alturas de entre 15 y 40 metros sobre el agua, alternando batidos pausados con planeos y breves cernidos en el aire (vuelo estacionario) cuando detecta un pez cerca de la superficie. Una vez fijado el objetivo, pliega las alas y se lanza en un picado rápido y oblicuo, extendiendo las patas hacia adelante justo antes de chocar con el agua con un gran salpicón.
+En España cría de forma natural en las **islas Baleares** (Mallorca, Menorca, Cabrera y Formentera) y en las **islas Canarias** (donde es muy escasa y localizada en acantilados costeros), mientras que en la península ibérica —tras extinguirse como reproductora a finales del siglo XX— ha vuelto a establecerse como nidificante gracias a exitosos **proyectos de reintroducción** en embalses y marismas de **Andalucía** (Cádiz y Huelva), **Extremadura** y las **marismas de Urdaibai (País Vasco)**. Además, España acoge cientos de ejemplares en paso migratorio (marzo-abril y agosto-octubre) y una nutrida población invernante en estuarios, marismas, rías, deltas y grandes embalses peninsulares.
 
-Tras sumergirse total o parcialmente durante apenas uno o dos segundos, emerge batiendo con fuerza sus largas alas para despegar. Una vez en el aire, sacude vigorosamente el cuerpo para desprenderse del agua y coloca el pez alineado longitudinalmente bajo su cuerpo con la cabeza apuntando hacia adelante para reducir la resistencia aerodinámica durante el traslado hacia un posadero elevado o el nido.
+Está estrictamente vinculada a **masas de agua tranquilas y relativamente transparentes** con abundante disponibilidad de peces cerca de la superficie —estuarios, bahías someras, lagunas litorales, tramos medios y bajos de grandes ríos y embalses—, necesitando además posaderos despejados (árboles secos, postes o rocas) y lugares tranquilos e inaccesibles para nidificar.
 
-#### Reproducción y Ciclo Vital
+#### Alimentación, Reproducción y Conservación
 
-Es una especie monógama con una fuerte fidelidad tanto a la pareja como al lugar de nidificación, reutilizando y ampliando el mismo nido año tras año hasta formar enormes estructuras de ramas, palos, algas secas y restos diversos que pueden superar los 1,5 metros de diámetro y altura.
+Su dieta es **exclusivamente piscívora** (más del 99 % de sus presas son peces de entre 150 y 400 gramos, como [[Lisas|lisas]], carpas, [[Barbo común|barbos]], [[lucio|lucios]], [[boga|bogas]], lubinas o [[Dorada|doradas]], capturando solo de forma excepcional pequeños anfibios, aves o crustáceos). Localiza los peces patrullando a entre 10 y 40 metros sobre el agua y cerniéndose brevemente; una vez fijado el objetivo, pliega las alas y se lanza en un **picado vertical proyectando las garras hacia delante** en el último instante, sumergiéndose por completo o parcialmente. Tras emerger con una sacudida vigorosa para expulsar el agua del plumaje, orienta el pez con la cabeza hacia delante en sentido aerodinámico para transportarlo hasta un posadero.
 
-En los ambientes costeros mediterráneos y macaronésicos (Baleares y Canarias) sitúa sus nidos en pináculos rocosos, islotes o repisas de acantilados marinos inaccesibles, mientras que en el interior peninsular y el norte de Europa prefiere las copas despejadas de grandes árboles (pinos, alcornoques o árboles secos junto al agua) o plataformas artificiales instaladas para favorecer su cría.
+Es una especie monógama con una fuerte fidelidad tanto a la pareja como al nido, que reutiliza y amplía año tras año hasta formar plataformas enormes de ramas, palos, algas y restos diversos (que pueden superar los 1,5 metros de diámetro) situadas en la cima de árboles altos, cortados rocosos, acantilados marinos o plataformas artificiales instaladas para su conservación. La puesta tiene lugar entre marzo y abril y consta habitualmente de **2 a 3 huevos blancos con grandes manchas pardo-rojizas**, incubados durante unos **35-40 días** (principalmente por la hembra mientras el macho aporta todo el pescado). Los pollos vuelan a los 50-55 días de edad.
 
-La puesta tiene lugar entre marzo y abril en las poblaciones mediterráneas (abril-mayo en el norte) y consta de 2 a 3 huevos de color blanco cremoso intensamente manchados de pardo rojizo. La incubación dura unos 35-38 días y corre a cargo principalmente de la hembra, mientras el macho se ocupa de pescar y aportar alimento tanto a su pareja como a los pollos tras la eclosión. Los jóvenes abandonan el nido alrededor de los 50-55 días de vida, permaneciendo unas semanas más bajo el cuidado parental mientras aprenden a pescar por sí mismos.
+En España figura catalogada como **«Vulnerable» (VU)** en el Catálogo Español de Especies Amenazadas y como **«En Peligro Crítico» (CR)** para su población reproductora en el [Libro Rojo de las Aves de España](https://csic.es "Aguila pescadora Libro Rojo de las Aves de España"). Sus principales factores de amenaza son:
 
-#### Amenazas y Conservación
+- **Molestias humanas en áreas de nidificación**. El tránsito de embarcaciones recreativas, deportes náuticos (piragüismo, motos de agua), pesca deportiva y senderismo en las proximidades de los nidos provoca el abandono de puestas o la muerte de pollos por enfriamiento o insolación.
 
-Durante los siglos XIX y XX el águila pescadora sufrió una drástica regresión en toda Europa y llegó a extinguirse como reproductora en España peninsular en la década de 1980 debido a la persecución directa por disparos, el expolio de nidos, la transformación de los humedales y el envenenamiento por pesticidas organoclorados (como el DDT), que provocaban el adelgazamiento de la cáscara de los huevos y el fracaso reproductor.
+- **Mortalidad en infraestructuras y artes de pesca**. La electrocución y colisión con tendidos eléctricos cercanos a humedales y embalses, así como el enredo accidental en redes, sedales y nasas abandonadas.
 
-Actualmente está catalogada como «Vulnerable» en el Catálogo Español de Especies Amenazadas (con las poblaciones de Canarias y Baleares sometidas a planes específicos de recuperación). Aunque las poblaciones europeas muestran una tendencia general positiva gracias a la prohibición de pesticidas persistentes y a los programas de reintroducción mediante cría campestre (*hacking*), la especie sigue enfrentándose a amenazas importantes como la electrocución y colisión con tendidos eléctricos cercanos a masas de agua, las molestias humanas (embarcaciones recreativas, deportes acuáticos o senderismo) cerca de los nidos durante la época de cría, el enredo con sedales y artes de pesca abandonados y la degradación de los ecosistemas acuáticos.
-
+- **Degradación de humedales y contaminación acuática**. La pérdida de calidad de las aguas, los vertidos químicos y la acumulación de contaminantes bioacumulables (como metales pesados y compuestos organoclorados) en los peces de los que se alimenta.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1thYBV0G7cU?si=NXHZBJESL12V5rpJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -20,7 +20,7 @@ El documental (100 minutos, apto para todos los públicos) está disponible en p
 #### Referencias
 ##### Especies
 
-- **Aves**: [[Águila real]], [[Quebrantahuesos]], [[Urogallo cantábrico]], [[Sisón común]], [[Avutarda]], [[Buitre leonado]], [[Buitre negro]], [[Alimoche]], [[Águila imperial ibérica]], [[Web/content/Notes/Consulta Natura/Vida/Especies/Flamenco]], [[Cigüeña blanca]]
+- **Aves**: [[Águila real]], [[Quebrantahuesos]], [[Urogallo cantábrico]], [[Sisón común]], [[Avutarda común]], [[Buitre leonado]], [[Buitre negro]], [[Alimoche común]], [[Águila imperial ibérica]], [[Web/content/Notes/Consulta Natura/Vida/Especies/Flamenco]], [[Cigüeña blanca]]
 
 - **Mamíferos**: [[Oso pardo]], [[Visón europeo]], [[Lince ibérico]], [[Lobo ibérico]], [[Ciervo]], [[Cabra montés]], [[Rebeco cantábrico]], [[Jabalí]], [[Zorro]], [[Nutria]], [[Conejo]]
 

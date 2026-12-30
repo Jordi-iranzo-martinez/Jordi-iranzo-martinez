@@ -10,7 +10,9 @@ A lo largo de la historia de la cuenca mediterránea y de la península ibérica
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Equus africanus asinus* Linnaeus, 1758 (en ocasiones citado como especie independiente *Equus asinus* L.). Desciende directamente del asno salvaje africano (*Equus africanus*), concretamente de las subespecies nubia (*E. a. africanus*) y somalí (*E. a. somaliensis*).
+
 - **Familia**. Equidae (orden Perissodactyla, la misma familia que los caballos *Equus ferus caballus* y las cebras).
+
 - **Otros nombres**. Asno, borrico, pollino (ejemplar joven), jumento, *ruc* o *ase* (en catalán, valenciano y baleárico), *burro* o *asno* (en gallego) y *astoa* (en euskera).
 
 #### Descripción Física y Morfología
@@ -52,10 +54,18 @@ El burro fue domesticado hace unos 5.000-6.000 años en el valle del Nilo y el C
 España llegó a contar a mediados del siglo XX con más de un millón de burros y seis razas autóctonas históricamente reconocidas, todas ellas catalogadas actualmente como **Razas Autóctonas en Peligro de Extinción** por el Ministerio de Agricultura debido a la mecanización del campo:
 
 - **Asno zamorano-leonés**. De gran talla (1,35-1,55 m), robusto y de pelaje negro o castaño muy oscuro con pelo largo y lanoso («rastrero») en cuerpo, orejas y extremidades; muy apreciado históricamente para la producción de grandes mulas.
+
 - **Asno catalán (*ase català*)**. De gran alzada (hasta 1,50-1,60 m), esbelto, elegante y de capa negra brillante con hocico, vientre y contorno ocular blancos; raza fundadora de muchas líneas americanas de burros de gran talla.
+
 - **Asno andaluz o cordobés**. De gran tamaño (1,45-1,55 m), porte noble y característico pelaje blanco tordo o ruano muy claro.
+
 - **Asno de las Encartaciones**. De talla pequeña (menos de 1,20 m), rústico y ágil, originario del País Vasco y Cantabria.
+
 - **Asno mallorquín (*ase mallorquí*)**. De alzada media-alta, capa negra o parda oscura con marcas blancas faciales y ventrales, propio de las Islas Baleares.
+
 - **Burro majorero**. De talla pequeña-media (1,00-1,25 m), extremidades muy finas y pelaje gris claro con raya de mulo y cruz de San Andrés muy marcadas; única raza equina autóctona de las Islas Canarias (Fuerteventura y Lanzarote).
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Bwjog6WUMto?si=hFxVKEwaP-Lc2EHQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 En la actualidad, tras haber estado al borde de la desaparición por el abandono rural, el burro vive una etapa de revalorización ecológica y social gracias a nuevos aprovechamientos sostenibles: se emplea eficazmente en **silvicultura preventiva y control de incendios forestales** (ramoneando matorral en cortafuegos y bosques mediterráneos donde no entra la maquinaria), en ganadería extensiva como **animal guardián** de rebaños de ovejas frente a perros asilvestrados o lobos (debido a su fuerte instinto territorial frente a cánidos), en **asinoterapia** (terapias asistidas con animales para personas con diversidad funcional), en ecoturismo rural y en la producción artesanal de cosméticos elaborados con leche de burra.
+

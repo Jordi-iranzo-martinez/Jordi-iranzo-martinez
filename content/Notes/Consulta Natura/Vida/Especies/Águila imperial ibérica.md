@@ -2,7 +2,9 @@
 tags:
   - Alba
 ---
-El águila imperial ibérica (*Aquila adalberti*) es una de las rapaces más emblemáticas, escasas y amenazadas del mundo, siendo la única ave rapaz estrictamente endémica de la península ibérica. Considerada tradicionalmente una subespecie del águila imperial oriental (*Aquila heliaca*), los estudios morfológicos, ecológicos y genéticos demostraron su estatus como especie independiente, convirtiéndola en el máximo símbolo de la conservación de la fauna mediterránea.
+El águila imperial ibérica (*Aquila adalberti*) es una de las rapaces más emblemáticas, escasas y amenazadas del mundo, siendo la única ave rapaz estrictamente endémica de la península ibérica. 
+
+Considerada tradicionalmente una subespecie del águila imperial oriental (*Aquila heliaca*), los estudios morfológicos, ecológicos y genéticos demostraron su estatus como especie independiente, convirtiéndola en el máximo símbolo de la conservación de la fauna mediterránea.
 
 #### Taxonomía y Nombres Comunes
 

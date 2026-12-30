@@ -34,7 +34,7 @@ La brusca transición altitudinal —desde los 300 metros en los fondos de valle
 
 En las solanas y zonas bajas predominan encinares ([[Encina]]), quejigares ([[Quejigo]]) y matorral mediterráneo; en las umbrías y cotas medias aparecen hayedos ([[Hayas]]) y pinares de [[Pino rojo]] y [[Pino negro]], coronados por prados alpinos en el norte. Destaca flora rupícola endémica adaptada a los cantiles calizos del Montsec.
 
-Es uno de los mejores refugios europeos para las cuatro especies de buitres europeos ([[Quebrantahuesos]], [[Alimoche]], [[Buitre leonado]] y [[Buitre negro]], reintroducido con éxito en Boumort). También alberga ejemplares de [[Ciervo]], [[Rebeco cantábrico]], [[Nutria]] en los ríos pirenaicos y una extraordinaria diversidad de mariposas diurnas.
+Es uno de los mejores refugios europeos para las cuatro especies de buitres europeos ([[Quebrantahuesos]], [[Alimoche común]], [[Buitre leonado]] y [[Buitre negro]], reintroducido con éxito en Boumort). También alberga ejemplares de [[Ciervo]], [[Rebeco cantábrico]], [[Nutria]] en los ríos pirenaicos y una extraordinaria diversidad de mariposas diurnas.
 
 #### Retos Ambientales y Gestión Sostenible
 

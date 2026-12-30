@@ -2,78 +2,107 @@
 tags:
   - Pokémon
 ---
+Los **murciélagos** (*Chiroptera*) constituyen el segundo orden más diverso de mamíferos del planeta y el único capaz de desarrollar un **vuelo activo sostenido**, inconfundibles por sus **extremidades anteriores transformadas en alas mediante una fina membrana cutánea elástica (patagio) extendida entre los dedos muy alargados, los flancos del cuerpo y las patas traseras**, sus **hábitos crepusculares y nocturnos** y su **sofisticado sistema de ecolocalización ultrasónica (biosónar)** con el que navegan y cazan en total oscuridad.
 
+En España —uno de los países con mayor riqueza quiróptera de Europa, al albergar más de una treintena de especies repartidas entre bosques, cuevas, roquedos, humedales, zonas agrícolas y entornos urbanos, incluidos notables endemismos macaronésicos en Canarias— desempeñan un papel ecológico y económico insustituible como **principales depredadores nocturnos de insectos voladores**, regulando de forma natural poblaciones de mosquitos, polillas y plagas forestales y agrícolas.
 
+#### Taxonomía y Diversidad en España
 
+- **Orden**. Chiroptera Blumenbach, 1779 (del griego *kheir*, «mano», y *pteron*, «ala»; incluye más de 1.450 especies en todo el mundo).
 
-[[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]
+- **Familias presentes en España**. La fauna quiróptera española comprende alrededor de **34-35 especies autóctonas** (todas ellas estrictamente insectívoras, salvo el nóctulo grande que captura también pequeñas aves en migración) agrupadas en **cuatro familias**:
 
-Afectados por la contaminación lumínica.
+	- **Vespertilionidae** (vespertiliónidos): la familia más numerosa, con más de 25 especies en España pertenecientes a los géneros *Myotis* (murciélagos ratoneros y ribereños), *Pipistrellus* (murciélagos enanos y de Cabrera), *Hypsugo* (murciélago montañero), *Eptesicus* (murciélagos hortelanos), *Nyctalus* (nóctulos), *Barbastella* (murciélago de bosque), *Plecotus* (murciélagos orejudos) y *Miniopterus* (murciélago de cueva, clasificado actualmente en su propia familia **Miniopteridae**).
+	
+	- **Rhinolophidae** (rinolófidos): murciélagos de herradura, con cuatro especies ibéricas (*Rhinolophus ferrumequinum*, *R. hipposideros*, *R. euryale* y *R. mehelyi*).
+	
+	- **Molossidae** (molósidos): representada en Europa únicamente por el **murciélago rabudo** (*Tadarida teniotis*).
+
+- **Endemismos y singularidades insulares**. Destacan el **[[orejudo canario]]** (*Plecotus teneriffae*), endémico de las islas Canarias occidentales (Tenerife, La Palma, El Hierro y La Gomera), y el **[[Murciélago de Madeira|murciélago de Madeira]]** (*Pipistrellus maderensis*), endemismo macaronésico presente en Canarias.
+
+#### Descripción Física y Adaptaciones Morfológicas
+
+Son mamíferos de tamaño pequeño a mediano (en España oscilan desde el diminuto murciélago de Cabrera o el enano, de apenas **3,5 a 5 gramos** y unos 20 cm de envergadura, hasta el nóctulo grande o el murciélago rabudo, que superan los **40-70 gramos** y alcanzan los **40-46 cm de envergadura alar**):
+
+- **Alas membranosas (patagio) y extremidades adaptadas**. Los huesos del antebrazo y de los cuatro dedos externos de la mano son extraordinariamente largos y delgados, sosteniendo una doble membrana de piel elástica, vascularizada e inervada (**quiropatagio**, **plagiopatagio** y **uropatagio** entre las patas y la cola). Únicamente el primer dedo (pulgar) queda libre en el borde anterior del ala y conserva una uña curvada para trepar. Las patas traseras son cortas y giradas hacia fuera, con garras curvadas dotadas de un mecanismo tendinoso de bloqueo que les permite colgarse cabeza abajo en reposo sin gasto muscular.
+
+- **Ecolocalización y estructuras sensoriales faciales**. Para orientarse y detectar presas en vuelo emiten impulsos de alta frecuencia (ultrasonidos entre 10 y 120 kHz, generalmente inaudibles para el oído humano salvo en especies de baja frecuencia como *Tadarida teniotis*) a través de la boca (vespertiliónidos y molósidos) o de las fosas nasales (rinolófidos). Para optimizar la emisión y recepción del eco presentan **orejas muy desarrolladas** provistas de un lóbulo interno llamado **trago** (o **antitrago** en rinolófidos) y, en los murciélagos de herradura, complejas **excrecencias cutáneas alrededor de la nariz (hoja nasal en forma de herradura)** que focalizan el haz ultrasónico.
+
+- **Fisiología térmica y heterotermia**. Presentan un metabolismo muy elevado durante el vuelo activo, pero son capaces de reducir drásticamente su temperatura corporal y ritmo cardíaco entrando en **letargo diario (torpor)** o en **hibernación invernal prolongada** cuando descienden las temperaturas y escasean los insectos.
+
+#### Principales Grupos Morfológicos y Ecológicos de Murciélagos en España
+
+Para orientarse en la diversidad de quirópteros españoles resulta útil agruparlos según su anatomía facial, tipo de vuelo y uso de refugios:
+
+| Grupo / Familia | Rasgos morfológicos clave | Tipo de vuelo y caza | Refugios habituales |
+| :--- | :--- | :--- | :--- |
+| **Murciélagos de herradura** (*Rhinolophus* spp.) | **Hoja nasal compleja en forma de herradura**; orejas sin trago; al reposar **se envuelven por completo en sus alas**. | Vuelo lento, bajo y muy maniobrable entre vegetación densa; cazan al acecho o en bosque. | **Cavernícolas**: cuevas, minas abandonadas, túneles y desvanes tranquilos. |
+| **Murciélagos orejudos** (*Plecotus* spp.) | **Orejas gigantescas** (casi tan largas como el cuerpo) unidas en la frente, que pliegan bajo las alas al dormir. | Vuelo lento y cernido; espigan insectos directamente sobre hojas y cortezas. | **Fisurícolas y forestales**: huecos de árboles, cajas refugio, grietas y desvanes. |
+| **Murciélagos ratoneros y ribereños** (*Myotis* spp.) | Hocico cónico sin hoja nasal; orejas medianas con **trago largo y puntiagudo**. | Variable: vuelo rasante sobre el agua (*M. daubentonii*), en bosque o sobre suelo. | **Cavernícolas o forestales** según la especie (cuevas, puentes, árboles viejos). |
+| **Murciélagos enanos y hortelanos** (*Pipistrellus*, *Eptesicus*, *Hypsugo*) | Tamaño pequeño a mediano; hocico corto y ancho; **trago corto y redondeado**. | Vuelo rápido y ágil en bordes de bosque, sotos, campos, farolas y pueblos. | **Fisurícolas y antropófilos**: grietas de edificios, persianas, tejas y cortezas. |
+| **Nóctulos y murciélago rabudo** (*Nyctalus* spp., *Tadarida teniotis*) | Alas **muy largas y estrechas**; en *Tadarida*, **cola gruesa libre** que sobresale de la membrana y gritos audibles. | Vuelo muy rápido, directo y a gran altura en espacios abiertos. | **Forestales** (oquedades de árboles maduros en *Nyctalus*) o **fisuras de acantilados y edificios altos** (*Tadarida*). |
+
+#### Ciclo Biológico, Ecología y Servicios Ecosistémicos
+
+Los murciélagos españoles tienen un ciclo vital lento y una **longevidad extraordinaria** para mamíferos tan pequeños (muchos ejemplares superan los 15-20 años, habiéndose registrado individuos de más de 30 años en libertad):
+
+- **Reproducción lenta y colonias de cría**. El apareamiento ocurre principalmente en otoño, pero las hembras almacenan el esperma en su tracto reproductor durante toda la hibernación invernal, produciéndose la fecundación en primavera. Entre mayo y junio las hembras se congregan en **colonias de maternidad** (a menudo de decenas o cientos de individuos para mantener el calor) y paren generalmente **una sola cría al año** (excepcionalmente dos en algunas especies), que nace desnuda, ciega y con un peso cercano al 25-30 % del de la madre, volando de forma independiente a las 3-6 semanas.
+
+- **Control biológico natural de plagas**. Un solo murciélago insectívoro puede consumir en una noche el equivalente al **30-50 % de su propio peso corporal en insectos** (varios cientos o miles de mosquitos, polillas procesionarias, barrenadores del arroz, escarabajos y dípteros), aportando un enorme beneficio gratuito a la agricultura, la silvicultura y la salud pública.
+
+#### Amenazas y Conservación en España
+
+En España **todas las especies de murciélagos están estrictamente protegidas por la legislación nacional y europea** (incluidas en el Listado de Especies Silvestres en Régimen de Protección Especial —LESRPE— y en la Directiva Hábitats), figurando varias de ellas como **«Vulnerables» (VU)** o **«En Peligro de Extinción» (EN)** en el Catálogo Español de Especies Amenazadas (como el murciélago patudo *Myotis capaccinii*, el murciélago mediano de herradura *Rhinolophus mehelyi*, el murciélago ratonero forestal *Myotis bechsteinii* o el nóctulo grande *Nyctalus lasiopterus*). Debido a su baja tasa reproductiva (una sola cría anual), sus poblaciones son extremadamente sensibles a cualquier incremento de la mortalidad adulta. Sus principales amenazas son:
+
+- **Pérdida y alteración de refugios**. El cerramiento indebido de cuevas y minas con rejas inadecuadas (que impiden el paso en vuelo), las molestias espeleológicas o turísticas durante la hibernación o la cría, la tala de arbolado maduro con oquedades y las obras de rehabilitación de edificios antiguos y puentes sin medidas de compatibilidad.
+
+- **Uso masivo de plaguicidas e insecticidas**. La fumigación agrícola y forestal reduce drásticamente su base alimenticia y provoca intoxicaciones por bioacumulación de compuestos químicos persistentes.
+
+- **Mortalidad en parques eólicos y transformación del paisaje**. La colisión y el barotrauma provocados por las palas de los aerogeneradores causan miles de muertes anuales (afectando especialmente a especies de vuelo alto como los nóctulos, los murciélagos enanos y el murciélago rabudo), sumándose a la pérdida de setos vivos, bosques de ribera y charcas donde beben y cazan.
+
+### Especies
+
+- **Familia Rhinolophidae** (Murciélagos de herradura — 4 especies)
+	- **[[Murciélago mediterráneo de herradura]]**
+	- **[[Murciélago grande de herradura]]**
+	- **[[Murciélago pequeño de herradura]]**
+	- **[[Murciélago mediano de herradura]]**
+
+- **Familia Miniopteridae** (Murciélagos de cueva — 1 especie)
+	- **[[Murciélago de cueva]]**
+
+- **Familia Molossidae** (Murciélagos rabudos — 1 especie)
+	- **[[Murciélago rabudo]]**
+
+- **Familia Vespertilionidae** (Vespertiliónidos — 29 especies)
+	- **[[Murciélago de bosque]]**
+	- **[[Murciélago hortelano mediterráneo]]**
+	- **[[Murciélago hortelano]]**
+	- **[[Murciélago montañero]]**
+	- **[[Murciélago ratonero bigotudo pequeño]]**
+	- **[[Murciélago ratonero forestal]]**
+	- **[[Murciélago ratonero pardo]]**
+	- **[[Murciélago ratonero patudo]]**
+	- **[[Murciélago ratonero gris]]**
+	- **[[Murciélago ribereño]]**
+	- **[[Murciélago de Geoffroy]]**
+	- **[[Murciélago ratonero ibérico]]**
+	- **[[Murciélago ratonero grande]]**
+	- **[[Murciélago bigotudo]]**
+	- **[[Murciélago de Natterer]]**
+	- **[[Murciélago ratonero moruno]]**
+	- **[[Nóctulo grande]]**
+	- **[[Nóctulo pequeño]]**
+	- **[[Nóctulo mediano]]**
+	- **[[Murciélago de borde claro]]**
+	- **[[Murciélago de Madeira]]**
+	- **[[Murciélago de Nathusius]]**
+	- **[[Murciélago común]]**
+	- **[[Murciélago de Cabrera]]**
+	- **[[Murciélago orejudo septentrional]]**
+	- **[[Murciélago orejudo meridional]]**
+	- **[[Murciélago orejudo alpino]]**
+	- **[[Orejudo canario]]**
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QLFi0HkH_8E?si=2C_FCexUTd3pdPHB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-
-
-
-España ratificó el [Acuerdo para la protección de las poblaciones de murciélagos europeos](https://www.cms.int/en/legalinstrument/eurobats) (EUROBATS) del Convenio de Bonn el 11 de mayo del 2023. 
-
-Algunos aparecen en el [Listado Español de Especies en Régimen de Protección Especial](https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582&p=20250512&tn=1#an) (LESPRE) y algunos de ellos en el [Catálogo Español de Especies Amenazadas](https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582&p=20250512&tn=1#an) (CEEA) en la categoría de "vulnerable":
-
-- Murciélago hortelano (_[Eptesicus serotinus](https://www.eurobats.org/node/151?mode=lightframe)_)
-- Murciélago ratonero bigotudo pequeño (_[Myotis alcathoe](https://www.eurobats.org/node/625?mode=lightframe)_)
-- Murciélago ratonero forestal (_[Myotis bechsteinii](https://www.eurobats.org/node/95?mode=lightframe)) -vulnerable-
-- Murciélago de Geoffroy o de oreja partida (_[Myotis emarginatus](https://www.eurobats.org/node/158?mode=lightframe)_) -vulnerable-
-- Murciélago ratonero grande (_[Myotis myotis](https://www.eurobats.org/node/152?mode=lightframe)_) -vulnerable-
-- Murciélago bigotudo (_[Myotis mystacinus](https://www.eurobats.org/node/632?mode=lightframe)_) -vulnerable-
-- Murciélago de Natterer (_[Myotis nattereri](https://www.eurobats.org/node/633?mode=lightframe)_)
-- Murciélago ratonero moruno (_[Myotis punicus](https://www.eurobats.org/node/635?mode=lightframe)_)
-- Nóctulo grande (_[Nyctalus lasiopterus](https://www.eurobats.org/node/638?mode=lightframe)_) -vulnerable-
-- Nóctulo pequeño (_[Nyctalus leisleri](https://www.eurobats.org/node/639?mode=lightframe)_)
-- Nóctulo mediano (_[Nyctalus noctula](https://www.eurobats.org/node/96?mode=lightframe)_) -vulnerable-
-- Murciálago de Madeira (_[Pipistrellus maderensis](https://www.eurobats.org/node/643?mode=lightframe)_)
-- Murciélago común (_[Pipistrellus pipistrellus](https://www.eurobats.org/node/646?mode=lightframe)_)
-- Murciélago de Cabrera (_[Pipistrellus pygmaeus](https://www.eurobats.org/node/156?mode=lightframe)_) 
-- Murciélago orejudo septentrional (_[Plecotus auritus](https://www.eurobats.org/node/153?mode=lightframe)_) 
-- Murciélago orejudo meridional (_[Plecotus austriacus](https://www.eurobats.org/node/647?mode=lightframe)_)
-- Orejudo canario (_[Plecotus teneriffae](https://www.eurobats.org/node/651?mode=lightframe)_)
-
-
-La [Asociación Española para la Conservación y el Estudio de los Murciélagos](https://secemu.org/) (SECEMU) con un [mapa de distribucción](https://secemu.org/murcielagos/mapas-de-distribucion/) interactivo
-
-Las cajas-refugio para murciélagos constituyen una medida dirigida a aportar refugios artificiales para murciélagos arborícolas y fisurícolas, cuando una zona carece de refugios naturales. Estas cajas no son útiles para las especies cavernícolas.
-
-En cualquier caso, se trata de una medida puntual y debería considerarse como temporal. Las cajas no deberían sustituir a los refugios naturales, sino tan sólo proporcionar una alternativa rápida y eficaz, mientras se ofrecen condiciones naturales para que los murciélagos dispongan de árboles con orificios y grietas; si se talan árboles-refugio, no debemos esperar 200 años para que otros árboles se hagan viejos y puedan guarecer murciélagos en su interior. Por ello, se recomienda tratar de conservar y fomentar la presencia de árboles viejos y secos en pie, dado que éstos constituyen los abrigos ideales para especies arborícolas y ofrecen mayor variedad de refugios que la disponible por las cajas artificiales.
-
-Estos refugios son muy adecuados en determinadas circunstancias, y favorecen la presencia de murciélagos en zonas alteradas donde se han eliminado los abrigos naturales previamente; sin embargo, no siempre funcionan, ya que en ocasiones no hay demanda de estos refugios. Ello puede deberse a la presencia de numerosos huecos y grietas naturales o bien a la escasez de murciélagos en la zona, por otros motivos (hábitat deteriorado, escasez de presas, etc).
-
-«Es preferible que un experto en murciélagos valore previamente si es necesaria la colocación de estos refugios, así como la cantidad, modelos y lugares donde instalarlos.»
-
-![[Pasted image 20250627182827.png]]
-
-### Ocupación de las cajas-refugio
-
-Existen diferentes factores que pueden influir en la ocupación de las cajas para murciélagos:
-
-- Diferencias por especies: cada especie de murciélago tiene unos requerimientos particulares, de forma que distintas especies prefieren utilizar diferentes modelos de cajas.
-- Diferencias por sexos: generalmente, los machos son solitarios la mayor parte del año; en invierno son gregarios. Las hembras suelen ser gregarias, especialmente en verano e invierno; en otoño confluyen machos y hembras para formar harenes y aparearse.
-- Diferencias por estaciones: cada especie tiene diferentes preferencias por los refugios en función de la época del año: primavera=etapa de transición o formación de colonias; verano=cría; invierno=hibernación; otoño=apareamientos. En este último período, los machos son territoriales y por tanto, cada macho ocupa una caja diferente. A ello hay que sumar la llegada a la Península Ibérica de numerosos ejemplares migradores de algunas especies arborícolas (Nyctalus noctula, Nyctalus leisleri, Pipistrellus nathusii), procedentes de Centro Europa. Éstos pasan el otoño e invierno en la Península, y retornan a sus zonas de cría al comienzo de la primavera.
-
-![](https://secemu.org/wp-content/uploads/2022/05/Foto4_.jpg "Foto4_")
-
-Estas diferencias pueden ser la causa de que unas cajas tengan éxito en determinada fecha del año o en determinada zona, mientras que en otras fechas o lugares, esas mismas cajas no sean ocupadas.
-
-«Antes de colocar cajas en un lugar, se recomienda conocer la zona y las especies de murciélagos que habitan en ella (y su fenología), de forma que podamos prever el modelo o modelos de caja más apropiados y las fechas en las que puedan tener más éxito.«
-
-![](https://secemu.org/wp-content/uploads/2022/05/2_.jpg "2_")
-
-Si estás valorando la posibilidad de colocar cajas refugio para murciélagos, te interesarán los siguientes enlaces:
-
-- [Planos para construir tu propia caja refugio.](https://secemu.org/wp-content/uploads/2022/05/Planos-de-cajas-de-dos-camaras-para-murcielagos-e-instrucciones.pdf)
-- [Vídeo tutorial](https://www.youtube.com/watch?v=QLFi0HkH_8E) de cómo hacer una caja refugio, realizado por ANSE.
-- Consejos para la colocación de cajas refugio.
-- Experiencias realizadas y resultados.
-- [Cajas refugio para murciélagos](https://secemu.org/wp-content/uploads/2022/05/JBRC_13_special_issue_compressed.pdf): recomendaciones para su correcta colocación y revisión. Experiencias realizadas.
-- [Recomendaciones para la Protección de la Biodiversidad](https://secemu.org/wp-content/uploads/2022/05/Recomendaciones-biodiversidad-en-edificios-SEOBirdLife.pdf) que Utiliza los Edificios como Lugar de Refugio o de Nidificación, por [SEO/BirdLife](https://seo.org/) y SECEMU.
-
-- [Asociación Española para la Conservación y el Estudio de los Murciélagos](https://secemu.org/) (SECEMU)

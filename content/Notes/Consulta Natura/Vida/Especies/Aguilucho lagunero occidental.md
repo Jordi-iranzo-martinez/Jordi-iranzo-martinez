@@ -1,37 +1,60 @@
 
-El aguilucho lagunero occidental (Circus aeruginosus) es una rapaz diurna de tamaño medio perteneciente a la familia Accipitridae, estrictamente vinculada a humedales, carrizales y zonas palustres de Europa y Asia. 
+El **aguilucho lagunero occidental** (*Circus aeruginosus*) es una rapaz diurna de tamaño medio-grande perteneciente a la familia Accipitridae, inconfundible por su **silueta esbelta de alas largas y anchas que mantiene levantadas en forma de «V» abierta al planear**, su **marcado dimorfismo sexual y etario en el plumaje** y su **estrecha vinculación a carrizales, marismas, lagunas y otros humedales con densa vegetación palustre**.
+
+En España —donde existen tanto poblaciones residentes como abundantes contingentes invernantes procedentes del centro y norte de Europa— ocupa los principales humedales y cuencas fluviales peninsulares, desempeñando un papel ecológico destacado como depredador generalista de aves acuáticas, micromamíferos, anfibios y reptiles en los ecosistemas palustres.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Circus aeruginosus* (Linnaeus, 1758) (en la península ibérica y Europa está presente la subespecie nominal *Circus aeruginosus aeruginosus*).
+
+- **Familia**. Accipitridae (orden Accipitriformes, subfamilia Circinae, junto al aguilucho cenizo y el aguilucho pálido).
+
+- **Otros nombres**. Aguilucho lagunero, *arpella vulgar* (en Cataluña, Comunitat Valenciana e Illes Balears), *tartaraña das xunqueiras* (en Galicia) y *zingira-mirotza* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es el más grande, robusto y pesado de los aguiluchos europeos, con una longitud de entre **43 y 55 centímetros**, una envergadura alar de **115 a 140 centímetros** y un peso que oscila entre los **400 y los 800 gramos** (siendo las hembras notablemente mayores y más corpulenta que los machos).
+
+Sus rasgos morfológicos y de plumaje más diagnósticos son:
+
+- **Macho adulto tricolor**. Presenta un plumaje muy vistoso en el que contrasta el dorso y los hombros de color pardo castaño oscuro, las alas de tono gris ceniza con las puntas negras, la cola gris pálido uniforme y la cabeza, el cuello y el pecho de color crema o amarillento finamente estriados de oscuro, con el vientre rojizo.
+
+- **Hembra adulta y juveniles oscuros**. Las hembras adultas muestran un plumaje pardo chocolate intenso y casi uniforme en todo el cuerpo y las alas, del que destacan claramente el **píleo (coronilla), la garganta y el borde anterior de las alas de color blanco cremoso o amarillo pajizo**. Los ejemplares juveniles son aún más oscuros y uniformes, con la cabeza de tonos leonados o dorados más limitados y sin el contraste crema en los hombros.
+
+- **Silueta alar y vuelo boyante**. Posee alas largas y relativamente anchas con cinco «dedos» bien visibles en la punta, cola larga y estrecha y tarsos largos y finos adaptados para atrapar presas entre la vegetación alta. Prospecta los carrizales volando a muy baja altura con aleteos pausados y profundos seguidos de largos deslizamientos con las alas en diedro positivo («V» abierta).
+
+#### Diferencias frente a Otros Aguiluchos y Rapaces Similares en España
+
+En humedales y campiñas inundables de la península ibérica conviene separarlo de sus congéneres más próximos y de otras rapaces que frecuentan zonas húmedas:
+
+| Característica | Aguilucho lagunero occidental (*Circus aeruginosus*) | Aguilucho cenizo (*Circus pygargus*) | Aguilucho pálido (*Circus cyaneus*) | Milano negro (*Milvus migrans*) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tamaño y complexión** | Grande y corpulento (**115-140 cm**); alas anchas. | Muy esbelto y ligero (105-120 cm); alas muy estrechas y apuntadas. | Mediano y compacto (100-120 cm); alas moderadamente anchas. | Grande (130-155 cm); alas largas y acodadas con **cola ahorquillada**. |
+| **Obispillo** | **Sin obispillo blanco** en ningún plumaje. | Obispillo blanco estrecho en hembras y jóvenes. | **Obispillo blanco puro y ancho** muy visible en ambos sexos. | Sin obispillo blanco; plumaje pardo oscuro uniforme. |
+| **Macho adulto** | Tricolor: dorso castaño, alas grises con puntas negras y cabeza crema. | Gris ceniza con barra negra en el ala y flancos rayados de rojizo. | Gris azulado claro uniforme con vientre blanco liso. | Igual que la hembra (sin dimorfismo sexual en plumaje). |
+| **Hembra y juvenil** | Pardo chocolate oscuro con **coronilla y garganta amarillentas**. | Pardo ocráceo muy estriado por debajo; juvenil con vientre liso teja. | Pardo estriado por debajo con disco facial muy marcado. | Pardo oscuro con cabeza algo más grisácea y paneles claros en alas. |
+
+#### Hábitat, Ecología y Distribución
+
+Tiene una amplia distribución paleártica que abarca gran parte de Europa, el noroeste de África y Asia central hasta Mongolia y el norte de China. Las poblaciones del norte y este de Europa son migradoras que invernan en el entorno mediterráneo y el África subsahariana, mientras que las poblaciones mediterráneas son mayoritariamente sedentarias.
+
+En España cría en casi toda la península (faltando únicamente en Asturias y en áreas de montaña) y en Mallorca, con sus principales núcleos reproductores en las **cuencas del Duero, Tajo, Guadiana, Guadalquivir y Ebro, así como en los humedales de La Mancha y del litoral mediterráneo**. En Canarias aparece únicamente de forma escasa durante los pasos migratorios y la invernada. Tras décadas de declive en el siglo XX, sus poblaciones reproductoras e invernantes han experimentado una notable recuperación y expansión geográfica en las últimas décadas.
+
+Está estrictamente ligado durante la época de cría a **humedales interiores y costeros con extensas masas de vegetación palustre emergente** —carrizales (*Phragmites*), espadañales (*Typha*) y juncales—, aunque campea habitualmente sobre cultivos cercanos, arrozales, pastizales húmedos y estepas cerealistas en busca de alimento.
+
+#### Alimentación, Reproducción y Conservación
+
+Su dieta es **muy variada y oportunista**, adaptándose a la disponibilidad estacional del humedal: captura **aves acuáticas** (fochas, gallinetas, polluelos de anátidas y limícolas), **paseriformes palustres**, **micromamíferos** (ratas de agua, topillos, ratones), **anfibios** (ranas), **reptiles** (culebras de agua), peces y grandes insectos, además de consumir carroña con frecuencia en invierno. Caza sorprendiendo a sus presas desde baja altura y dejándose caer repentinamente entre la vegetación con las garras abiertas.
+
+En época reproductora es territorial (aunque puede formar grupos laxos en grandes carrizales), mientras que en invierno es muy gregario y se concentra al atardecer en **dormideros comunales** entre el carrizo. El macho realiza llamativos vuelos nupciales ondulados y entregas de presa en el aire. La hembra construye una plataforma voluminosa de tallos secos de carrizo y espadaña oculta en el interior del carrizal inundado y realiza entre marzo y junio una puesta de **3 a 6 huevos blanco-azulados**, que incuba durante unos **33-38 días**. Los pollos abandonan el nido con unos 35-40 días de vida.
+
+En España está incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE)** y catalogado como de **«Preocupación Menor» (LC)** en el Libro Rojo de las Aves de España (aunque mantiene figuras de protección más estrictas en algunos catálogos autonómicos). Entre sus principales amenazas y factores de riesgo destacan:
+
+- **Alteración y pérdida de humedales**. La desecación de zonas húmedas, la extracción abusiva de acuíferos, los incendios o quemas incontroladas de carrizales y las fluctuaciones bruscas del nivel del agua durante la primavera (que inundan nidos o facilitan el acceso de depredadores terrestres).
+
+- **Contaminación y plaguicidas**. El vertido de aguas residuales, la eutrofización y el uso intensivo de productos fitosanitarios y rodenticidas en los entornos agrícolas adyacentes, que reducen sus presas y provocan intoxicaciones secundarias.
+
+- **Persecución directa y plumbismo**. Casos puntuales de disparos ilegales y envenenamiento por ingestión de perdigones de plomo presentes en presas heridas o carroña en zonas de caza acuática.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1n4i_B2XuiY?si=wtG2qFqEKcav_l7i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-En España es el mayor y más corpulento de los aguiluchos ibéricos, actuando como depredador regulador clave en lagunas, marismas y arrozales, con poblaciones residentes reforzadas cada invierno por miles de ejemplares procedentes del centro y norte de Europa.
-
-1. Taxonomía e Identificación: Marcado Dimorfismo Sexual
-
-En el ámbito euroasiático se reconocen dos subespecies principales: la nominal (Circus aeruginosus aeruginosus), distribuida por Europa y Asia occidental hasta Mongolia, y la norteafricana (C. a. harterti), residente en el Magreb (en el pasado se consideraba conespecífico del aguilucho lagunero oriental, Circus spilonotus, hoy clasificado como especie independiente).
-De acuerdo con las fichas ornitológicas de SEO/BirdLife y la Enciclopedia Virtual de los Vertebrados Españoles (CSIC), mide entre 48 y 56 cm de longitud y alcanza una envergadura alar de 115 a 130 cm. En vuelo resulta inconfundible por sus alas largas y anchas mantenidas en forma de «V» abierta (diedro) mientras planea a baja altura sobre la vegetación palustre, su cola larga de color uniforme (carece del obispillo blanco diagnóstico de los aguiluchos pálido y cenizo) y sus patas largas y amarillas. Presenta uno de los dimorfismos sexuales más acusados entre las rapaces europeas:
-
-|**Edad / Sexo**|**Peso y proporciones**|**Rasgos diagnósticos del plumaje**|
-|---|---|---|
-|**Macho adulto**|Más ligero y estilizado (500–600 g).|Plumaje tricolor muy contrastado: cabeza y pecho crema densamente estriados de oscuro, dorso y hombros **castaño rojizo intenso**, **cola y centro de las alas gris plateado** y **puntas de las alas (primarias) negras**.|
-|**Hembra adulta**|Más grande y pesada (650–800 g).|Plumaje **pardo chocolate oscuro uniforme** en todo el cuerpo y alas, con un contraste muy nítido de color **crema o blanco amarillento en la coronilla, la garganta y el borde anterior de las alas (hombros)**.|
-|**Juveniles (**1.er **año)**|Tamaño similar al adulto según sexo.|Muy parecidos a la hembra, pero de tono pardo más oscuro y uniforme, con la mancha crema limitada a la parte superior de la cabeza y la garganta (carecen de las manchas claras en los hombros).|
-
-
-2. Hábitat, Alimentación y Estrategia de Caza
-
-• Especialista de zonas palustres. Cría casi exclusivamente en humedales con extensas masas de vegetación emergente densa (carrizales de Phragmites australis, espadañales, juncales y masiega), tanto en lagunas interiores como en marismas costeras, deltas y colas de embalses. Fuera de la época reproductora (especialmente en otoño e invierno) campea también sobre arrozales inundados, cultivos de regadío y herbazales próximos.
-• Caza rasante y disco facial. Patrulla lentamente a pocos metros por encima del carrizal, alternando aleteos pausados con largos planeos en «V» para sorprender a sus presas por velocidad o caer verticalmente sobre ellas entre la maleza, ayudándose de un disco facial ligeramente desarrollado que concentra los sonidos.
-• Dieta oportunista y variada. Se alimenta principalmente de aves acuáticas (pollos y adultos de fochas, gallinetas, ánades, rálidos y paseriformes de carrizal), pequeños mamíferos (topillos, ratas de agua, ratones y conejos jóvenes), anfibios, peces (como carpas en aguas someras), reptiles, grandes insectos e incluso carroña durante el invierno.
-
-3. Reproducción y Dinámica Poblacional en España
-
-• Cortejo aéreo y nido sobre el agua. Entre marzo y abril los machos ejecutan espectaculares vuelos acrobáticos en picado a gran altura («montaña rusa») acompañados de reclamos agudos. Construyen una plataforma voluminosa de tallos de carrizo, espadaña y ramas oculta en el interior de carrizales densos e inundados (el agua actúa como barrera natural frente a depredadores terrestres como zorros o jabalíes).
-• Cría y poliginia. La hembra pone entre 4 y 5 huevos blanco-azulados que incuba sola durante unos 33–36 días, mientras el macho caza y le entrega las presas a menudo en pleno vuelo. Los pollos abandonan el nido a los 35–40 días y se independizan unas semanas después. En territorios muy ricos en alimento, los machos pueden practicar la poliginia (emparejándose simultáneamente con dos hembras).
-• Distribución en España y relevancia en la Comunitat Valenciana. En la península ibérica conviven una población reproductora mayoritariamente sedentaria —concentrada en las grandes cuencas interiores de la Mancha Húmeda, valle del Ebro, cuenca del Duero, Guadalquivir y Extremadura— con miles de ejemplares invernantes procedentes del norte y centro de Europa. En la Comunitat Valenciana, tras haber estado al borde de la extinción como reproductor a finales del siglo XX, ha experimentado una notable recuperación en enclaves como el Parque Natural de l'Albufera de València, el Marjal de Pego-Oliva, el Prat de Cabanes-Torreblanca y el Fondo d'Elx, siendo además muy abundante en invierno gracias a la formación de dormideros comunales en los carrizales al atardecer.
-
-4. Estado de Conservación y Amenazas
-
-Tras sufrir un drástico declive histórico en el siglo XX por la desecación masiva de humedales y el uso de pesticidas organoclorados (como el DDT), la protección legal de las zonas húmedas y el abandono de ciertos plaguicidas permitieron su recuperación en Europa y España, figurando actualmente en el Listado de Especies Silvestres en Régimen de Protección Especial. No obstante, persisten amenazas críticas:
-• Desecación y sobreexplotación hídrica. Las sequías prolongadas y la extracción excesiva de aguas subterráneas (casos graves en Doñana o las Tablas de Daimiel) dejan los carrizales en seco en primavera, permitiendo el acceso de depredadores terrestres a los nidos y provocando fracasos reproductores masivos.
-• Quemas y siegas de carrizales. Las quemas incontroladas o desbroces de vegetación palustre entre abril y julio destruyen directamente puestas y pollos no volanderos.
-• Plumbismo y persecución ilegal. El envenenamiento por ingestión de perdigones de plomo presentes en presas heridas o en el fango de los humedales, junto con la contaminación agrícola y los disparos ilegales durante la media veda o caza de acuáticas, siguen provocando mortalidad no natural.

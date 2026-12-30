@@ -29,7 +29,7 @@ La película documental (101 minutos, apta para todos los públicos) puede verse
 
 - **Aves forestales y de montaña:** [[Urogallo cantábrico]] (_Tetrao urogallus cantabricus_, en grave peligro), [[Pito negro]], [[Treparriscos]] (en los cortados calizos), [[Mirlo acuático]] (buceando en los torrentes) y [[Arrendajo]].
 
-- **Aves rapaces y carroñeras:** [[Águila real]], [[Buitre leonado]], [[Quebrantahuesos]], [[Alimoche]] y [[Cárabo]].
+- **Aves rapaces y carroñeras:** [[Águila real]], [[Buitre leonado]], [[Quebrantahuesos]], [[Alimoche común]] y [[Cárabo común]].
 
 - **Aves marinas y de humedal:** [[Cormorán moñudo]], [[Gaviota patiamarilla]], [[Alcatraz atlántico]], [[Espátula|espátula común]] y [[Zarapito real]] (en las marismas y acantilados costeros).
 

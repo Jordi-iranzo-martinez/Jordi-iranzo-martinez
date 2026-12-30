@@ -28,10 +28,10 @@ Todos los episodios restaurados de la serie están disponibles de forma gratuita
 
 - **Carnívoros emblemáticos**. El [[Lobo ibérico]] fue el gran protagonista absoluto de la serie (con episodios míticos como El lobo o El hombre y el lobo, filmados en gran parte con ejemplares troquelados como Sibila o Rúkar), seguido del [[Lince ibérico]], el [[Oso pardo]], el [[Zorro]] (Operación zorro), el [[Tejón]], la [[Gineta]], el [[Gato montés]], el [[Turón]], el [[Armiño]] y la [[Nutria]].
 
-- **Grandes rapaces y carroñeras**. El [[Águila real]] (cuya caza sobre cabras monteses y zorros dio la vuelta al mundo), el [[Águila imperial ibérica]], el [[Águila perdicera]], el [[Águila culebrera]], el [[Azor]] (El proyectil viviente), el [[Halcón peregrino]], el [[Búho real]], el [[Buitre leonado]], el [[Buitre negro]], el [[Quebrantahuesos]] y el [[Alimoche]].
+- **Grandes rapaces y carroñeras**. El [[Águila real]] (cuya caza sobre cabras monteses y zorros dio la vuelta al mundo), el [[Águila imperial ibérica]], el [[Águila perdicera]], el [[Águila culebrera europea]], el [[Azor común]] (El proyectil viviente), el [[Halcón peregrino]], el [[Búho real]], el [[Buitre leonado]], el [[Buitre negro]], el [[Quebrantahuesos]] y el [[Alimoche común]].
 
 - **Herbívoros y ungulados**. La [[Cabra montés]], el [[Ciervo]], el [[Gamo]], el [[Corzo]], el [[Rebeco cantábrico]] (sarrio) y el [[Jabalí]].
 
-- **Aves forestales, acuáticas y esteparias**. El [[Urogallo cantábrico]], la [[Avutarda]], la [[Cigüeña blanca]] y [[Cigüeña negra]], el [[Web/content/Notes/Memorias Hispanas/Cultura/Música y danza/Géneros/Flamenco]], la [[Espátula]], el [[Martín pescador]], el [[Mirlo acuático]], el [[Abejaruco]], la [[Abubilla]] y los pájaros carpinteros.
+- **Aves forestales, acuáticas y esteparias**. El [[Urogallo cantábrico]], la [[Avutarda común]], la [[Cigüeña blanca]] y [[Cigüeña negra]], el [[Web/content/Notes/Memorias Hispanas/Cultura/Música y danza/Géneros/Flamenco]], la [[Espátula]], el [[Martín pescador]], el [[Mirlo acuático]], el [[Abejaruco]], la [[Abubilla]] y los pájaros carpinteros.
 
 - **Pequeños mamíferos y reptiles**. El [[Desmán ibérico]], el [[Lirón careto]], la [[Ardilla roja]], el [[Conejo]], el [[Lagarto ocelado]] y la [[Víbora hocicuda]].

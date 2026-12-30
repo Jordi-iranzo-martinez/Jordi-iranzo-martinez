@@ -27,11 +27,11 @@ Sus rasgos morfológicos más diagnósticos son:
 
 En dehesas, cultivos leñosos, matorrales y bordes de camino de España conviene separarlo de otras especies del género *Lanius*:
 
-|Característica|Alcaudón común (_Lanius senator_)|Alcaudón real / meridional (_Lanius meridionalis_)|Alcaudón dorsirrojo (_Lanius collurio_)|Alcaudón chico (_Lanius minor_)|
-|---|---|---|---|---|
-|**Cabeza del adulto**|**Capirote castaño rojizo** + antifaz negro.|Gris pizarra uniforme + antifaz negro.|Gris azulado (macho) o parda (hembra).|Gris pálido con **frente negra muy ancha**.|
-|**Dorso y hombros**|Negro con **grandes escapulares blancas**.|Gris uniforme; franja blanca en ala.|Castaño rojizo liso (macho); barrado (hembra).|Gris uniforme con mancha blanca en ala.|
-|**Fenología en España**|Migrador estival (**abril-septiembre**) en casi toda España.|Residente todo el año (en declive acusado).|Migrador estival restringido al **tercio norte**.|Migrador estival muy escaso/en riesgo crítico en NE.|
+| Característica          | Alcaudón común (_Lanius senator_)                            | **[[Alcaudón real]]** / meridional (_Lanius meridionalis_) | **[[Alcaudón dorsirrojo]]** (_Lanius collurio_)   | **[[Alcaudón chico]]** (_Lanius minor_)              |
+| ----------------------- | ------------------------------------------------------------ | ---------------------------------------------------------- | ------------------------------------------------- | ---------------------------------------------------- |
+| **Cabeza del adulto**   | **Capirote castaño rojizo** + antifaz negro.                 | Gris pizarra uniforme + antifaz negro.                     | Gris azulado (macho) o parda (hembra).            | Gris pálido con **frente negra muy ancha**.          |
+| **Dorso y hombros**     | Negro con **grandes escapulares blancas**.                   | Gris uniforme; franja blanca en ala.                       | Castaño rojizo liso (macho); barrado (hembra).    | Gris uniforme con mancha blanca en ala.              |
+| **Fenología en España** | Migrador estival (**abril-septiembre**) en casi toda España. | Residente todo el año (en declive acusado).                | Migrador estival restringido al **tercio norte**. | Migrador estival muy escaso/en riesgo crítico en NE. |
 
 #### Hábitat, Ecología y Distribución
 

@@ -28,7 +28,7 @@ El dimorfismo sexual es muy sutil. Los machos adultos suelen mostrar colores lig
 
 El abejaruco europeo tiene una amplia distribución paleártica meridional. Cría en todo el sur y centro de Europa (con especial abundancia en la península ibérica), el norte de África y gran parte de Asia occidental y central hasta Kazajistán y Cachemira.
 
-En España está ampliamente distribuido por casi toda la península, siendo muy abundante en la mitad sur, el valle del Ebro, la meseta y el litoral mediterráneo (incluida la Comunitat Valenciana), mientras que resulta mucho más escaso o ausente en las zonas más húmedas y frías de la cornisa cantábrica, Galicia y las áreas de alta montaña. También cría de forma localizada en Baleares y aparece en paso migratorio en Canarias.
+En España está ampliamente distribuido por casi toda la península, siendo muy abundante en la mitad sur, el valle del Ebro, la meseta y el litoral mediterráneo, mientras que resulta mucho más escaso o ausente en las zonas más húmedas y frías de la cornisa cantábrica, Galicia y las áreas de alta montaña. También cría de forma localizada en Baleares y aparece en paso migratorio en Canarias.
 
 Selecciona espacios abiertos, soleados y cálidos con abundante oferta de insectos voladores, como dehesas, cultivos de secano y regadío, estepas cerealistas, claros de bosque mediterráneo, ramblas y sotos fluviales. Un elemento imprescindible en su hábitat de cría es la presencia de taludes terrosos o arenosos verticales (cortados fluviales, barrancos, canteras o desmontes de caminos) donde poder excavar sus nidos, así como posaderos elevados (árboles secos, arbustos altos o tendidos eléctricos) desde los que otear el horizonte.
 

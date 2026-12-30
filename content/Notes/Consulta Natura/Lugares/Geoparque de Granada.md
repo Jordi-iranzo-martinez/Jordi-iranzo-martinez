@@ -40,7 +40,7 @@ El contraste entre el altiplano semiárido, los sustratos salinos y yesíferos, 
 
 - **Ecosistemas forestales de borde**. En las zonas montañosas periféricas (piedemontes de Sierra Nevada, Baza y Castril) aparecen encinares mediterráneos, pinares de [[Pino carrasco]] y [[Pino laricio]].
 
-- **Fauna**. Los cortados arcillosos y cantiles calizos albergan aves rupícolas ([[Búho real]], [[Halcón peregrino]], [[Cernícalo vulgar]], [[Chova piquirroja]] y [[Abejaruco]], que excava sus nidos en los taludes terrosos). Las zonas esteparias sostienen aves de espacios abiertos ([[Alcaraván]], [[Web/content/Notes/Just One Humankind/Ganga ortega]], cogujadas), mientras que las riberas refugian ejemplares de [[Nutria]], [[Galápago leproso]] y numerosos anfibios.
+- **Fauna**. Los cortados arcillosos y cantiles calizos albergan aves rupícolas ([[Búho real]], [[Halcón peregrino]], [[Cernícalo vulgar]], [[Chova piquirroja]] y [[Abejaruco]], que excava sus nidos en los taludes terrosos). Las zonas esteparias sostienen aves de espacios abiertos ([[Alcaraván común]], [[Web/content/Notes/Just One Humankind/Ganga ortega]], cogujadas), mientras que las riberas refugian ejemplares de [[Nutria]], [[Galápago leproso]] y numerosos anfibios.
 
 #### Retos Ambientales y Gestión Sostenible
 

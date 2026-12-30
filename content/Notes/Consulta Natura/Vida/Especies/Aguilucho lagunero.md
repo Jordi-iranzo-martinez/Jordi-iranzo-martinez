@@ -30,7 +30,9 @@ Presenta un marcado dimorfismo sexual y una notable variación de plumaje según
 
 El aguilucho lagunero occidental tiene una amplia distribución paleártica que abarca gran parte de Europa, el noroeste de África y Asia central y occidental.
 
-En España está presente de forma amplia como reproductor en los principales humedales, marismas, deltas, albuferas, lagunas interiores y grandes embalses con cinturones bien desarrollados de vegetación palustre (carrizo, enea, masiega o juncos). Sus núcleos reproductores más importantes se encuentran en las marismas del Guadalquivir (Doñana), el Delta del Ebro, las lagunas de Castilla-La Mancha (Tablas de Daimiel, lagunas de La Mancha húmeda), los humedales de Castilla y León (Villafáfila, Laguna de la Nava), Extremadura, Aragón (Laguna de Gallocanta) y los humedales litorales mediterráneos (como L'Albufera de València, el Marjal de Pego-Oliva, el Parque Natural de El Hondo o S'Albufera de Mallorca).
+En España está presente de forma amplia como reproductor en los principales humedales, marismas, deltas, albuferas, lagunas interiores y grandes embalses con cinturones bien desarrollados de vegetación palustre (carrizo, enea, masiega o juncos). 
+
+Sus núcleos reproductores más importantes se encuentran en las marismas del [[Guadalquivir]] (Doñana), el [[Delta del Ebro]], las lagunas de Castilla-La Mancha ([[Tablas de Daimiel]], lagunas de La Mancha húmeda), los humedales de Castilla y León ([[Complejo lagunar de Villafáfila|Villafáfila]], [[Laguna de la Nava]]), Extremadura, Aragón ([[Laguna de Gallocanta]]) y los humedales litorales mediterráneos (como L'Albufera de València, el [[Marjal de Pego-Oliva]], el Parque Natural de [[El Hondo]] o [[S'Albufera de Mallorca]]).
 
 En cuanto a sus movimientos, las poblaciones reproductoras ibéricas son mayoritariamente sedentarias o realizan desplazamientos dispersivos cortos, aunque durante el otoño e invierno la población española aumenta de forma espectacular con la llegada de miles de ejemplares invernantes procedentes del norte y centro de Europa, concentrándose en grandes dormideros comunales dentro de los carrizales y arrozales inundados.
 
@@ -44,7 +46,7 @@ Caza patrullando sistemáticamente a muy baja altura (entre 1 y 4 metros) por en
 
 El celo comienza a finales del invierno (febrero-marzo), momento en que los machos ejecutan espectaculares vuelos nupciales acrobáticos a gran altura con ascensos verticales, picados en espiral, volteretas y sonoros reclamos aflautados. Aunque suele ser monógamo, en hábitats con muy alta densidad de presas se dan con cierta frecuencia casos de poliginia en los que un mismo macho atiende a dos o tres hembras simultáneamente.
 
-Construye un nido voluminoso (de 70 a 100 centímetros de diámetro y hasta 50-80 centímetros de altura sobre el nivel del agua) oculto en el interior de masas densas e inundadas de carrizo (*Phragmites australis*) o enea (*Typha* spp.), acumulando tallos secos de vegetación palustre y ramas.
+Construye un nido voluminoso (de 70 a 100 centímetros de diámetro y hasta 50-80 centímetros de altura sobre el nivel del agua) oculto en el interior de masas densas e inundadas de [[carrizo|carrizo]] (*Phragmites australis*) o [[enea|enea]] (*Typha* spp.), acumulando tallos secos de vegetación palustre y ramas.
 
 La puesta tiene lugar entre finales de marzo y mayo y consta habitualmente de 4 a 5 huevos (a veces entre 3 y 7) de color blanco azulado pálido sin manchas. La incubación dura entre 31 y 36 días y la realiza casi exclusivamente la hembra, siendo alimentada por el macho mediante entregas de presas en el aire sobre el carrizal. Los pollos nacen cubiertos de plumón blanco crema y permanecen en el nido entre 35 y 40 días antes de realizar sus primeros vuelos en junio o julio.
 
@@ -55,6 +57,9 @@ El aguilucho lagunero sufrió un severo declive en España y en toda Europa entr
 No obstante, en varias regiones españolas la especie vuelve a mostrar síntomas de estancamiento o regresión local debido a diversas amenazas:
 
 - **Degradación y desecación de humedales**. La sobreexplotación de acuíferos, las sequías prolongadas agravadas por el cambio climático y la pérdida de calidad del agua reducen la extensión y vitalidad de los carrizales donde nidifica.
+
 - **Gestión inadecuada de la vegetación palustre**. La siega, quema o limpieza mecánica de carrizales y acequias durante la primavera y el inicio del verano destruye directamente las puestas y los pollos en el nido.
+
 - **Intoxicación por plomo (plumbismo)**. Al depredar sobre aves acuáticas heridas durante la caza o carroñear en humedales cinegéticos, ingiere perdigones de plomo acumulados en las presas o en el sedimento, sufriendo graves envenenamientos crónicos o agudos.
+
 - **Uso ilegal de venenos y molestias humanas**. Los cebos envenenados en cotos colindantes a zonas húmedas y el tránsito no regulado de embarcaciones o senderistas cerca de las áreas de cría provocan el abandono de nidos.

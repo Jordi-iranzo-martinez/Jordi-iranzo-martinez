@@ -26,7 +26,7 @@ Actuó en cuatro Zonas de Especial Protección para las Aves de la Red Natura 20
 
 El proyecto centró sus esfuerzos de conservación y seguimiento científico en las aves más vulnerables de la pseudo-estepa ibérica:
 
-- **[[Avutarda]] euroasiática** (*Otis tarda)* (Vulnerable / Especie paraguas): Necesita grandes extensiones abiertas y tranquilas con mosaico de cereal, leguminosas y barbecho para sus paradas nupciales (leks) y cría.
+- **[[Avutarda común]] euroasiática** (*Otis tarda)* (Vulnerable / Especie paraguas): Necesita grandes extensiones abiertas y tranquilas con mosaico de cereal, leguminosas y barbecho para sus paradas nupciales (leks) y cría.
 
 - **[[Sisón común]]** (*Tetrax tetrax*) (En peligro de extinción): Uno de los declives más rápidos de la avifauna ibérica; depende estrechamente de barbechos con cubierta herbácea y pastizales.
 

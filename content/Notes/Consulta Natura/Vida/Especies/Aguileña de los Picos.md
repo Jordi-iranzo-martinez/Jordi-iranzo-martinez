@@ -1,12 +1,15 @@
 
 
+La aguileña de los Picos (*Aquilegia pyrenaica* subsp. *discolor*) es una delicada planta herbácea perenne de alta montaña, endémica exclusiva de los [[Picos de Europa]] y áreas limítrofes de la [[Cordillera Cantábrica]]. 
 
-La aguileña de los Picos (*Aquilegia pyrenaica* subsp. *discolor*) es una delicada planta herbácea perenne de alta montaña, endémica exclusiva de los Picos de Europa y áreas limítrofes de la Cordillera Cantábrica. Destaca por sus llamativas flores bicolores colgantes de tonos azul violáceo y blanco con largos espolones curvados, adaptadas a sobrevivir en los pedregales y fisuras calizas de las cumbres cantábricas.
+Destaca por sus llamativas flores bicolores colgantes de tonos azul violáceo y blanco con largos espolones curvados, adaptadas a sobrevivir en los pedregales y fisuras calizas de las cumbres cantábricas.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Aquilegia pyrenaica* subsp. *discolor* (Levier & Leresche) Pereda & M. Laínz (sinónimo *Aquilegia discolor* Levier & Leresche).
+
 - **Familia**. Ranunculaceae (la misma familia que los ranúnculos, las anémonas o el acónito).
+
 - **Otros nombres**. Aguileña bicolor, aguileña cantábrica, frailecillos o pendientes de la reina.
 
 #### Descripción Botánica y Morfología
@@ -25,13 +28,13 @@ El fruto es un conjunto de cinco folículos erectos, pelosos y terminados en un 
 
 En la península ibérica habitan varias especies y subespecies de *Aquilegia* que pueden diferenciarse por el color de sus flores, la forma de sus espolones y su ecología:
 
-|Característica|Aguileña de los Picos (*A. pyrenaica* subsp. *discolor*)|Aguileña pirenaica (*A. pyrenaica* subsp. *pyrenaica*)|Aguileña común (*Aquilegia vulgaris*)|
-|---|---|---|---|
-|**Distribución**|Endemismo exclusivo de los Picos de Europa y Cordillera Cantábrica oriental.|Pirineos y montañas del norte peninsular.|Amplia distribución por toda Europa y gran parte de la península ibérica.|
-|**Porte y altura**|Pequeña (10-25 cm).|Pequeña a mediana (15-35 cm).|Robusta y elevada (40-80 cm).|
-|**Color de la flor**|Bicolor: sépalos azul violáceo y pétalos interiores blancos.|Uniformemente azul vivo o violeta intenso.|Azul violáceo oscuro, púrpura o raramente rosado.|
-|**Espolones**|Delgados, largos (10-15 mm) y ligeramente curvados.|Delgados y casi rectos o poco curvados.|Gruesos y fuertemente enrollados en gancho en el ápice.|
-|**Hábitat**|Pedregales calizos móviles y fisuras rocosas de alta montaña.|Pedregales, gleras y pastos pedregosos subalpinos y alpinos.|Prados húmedos, bosques frescos, riberas y claros forestales.|
+| Característica       | Aguileña de los Picos (*A. pyrenaica* subsp. *discolor*)                     | **[[Aguileña pirenaica]]** (*A. pyrenaica* subsp. *pyrenaica*) | [[Aguileña común]] (*Aquilegia vulgaris*)                                 |
+| -------------------- | ---------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| **Distribución**     | Endemismo exclusivo de los Picos de Europa y Cordillera Cantábrica oriental. | Pirineos y montañas del norte peninsular.                      | Amplia distribución por toda Europa y gran parte de la península ibérica. |
+| **Porte y altura**   | Pequeña (10-25 cm).                                                          | Pequeña a mediana (15-35 cm).                                  | Robusta y elevada (40-80 cm).                                             |
+| **Color de la flor** | Bicolor: sépalos azul violáceo y pétalos interiores blancos.                 | Uniformemente azul vivo o violeta intenso.                     | Azul violáceo oscuro, púrpura o raramente rosado.                         |
+| **Espolones**        | Delgados, largos (10-15 mm) y ligeramente curvados.                          | Delgados y casi rectos o poco curvados.                        | Gruesos y fuertemente enrollados en gancho en el ápice.                   |
+| **Hábitat**          | Pedregales calizos móviles y fisuras rocosas de alta montaña.                | Pedregales, gleras y pastos pedregosos subalpinos y alpinos.   | Prados húmedos, bosques frescos, riberas y claros forestales.             |
 
 #### Hábitat, Ecología y Distribución
 

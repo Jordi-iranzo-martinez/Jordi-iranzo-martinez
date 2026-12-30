@@ -54,6 +54,8 @@ La explotación tradicional de los alcornocales constituye un modelo ejemplar de
 
 - **Dehesas y aprovechamientos complementarios**. En el oeste y suroeste peninsular los alcornocales aclarados forman parte de las **dehesas**, donde sus bellotas alimentan al ganado porcino ibérico en régimen de montanera, mientras que su madera (muy dura, pesada y compacta) se empleó históricamente en construcción naval, aperos agrícolas y carbón vegetal de altísimo poder calorífico.
 
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UkzfkmzuLm0?si=6xx3a85afiC-HKPW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### Amenazas y Conservación
 
 En la Unión Europea y en España los bosques naturales de _Quercus suber_ están protegidos como **Hábitat Natural de Interés Comunitario** por la Directiva Hábitats (_Alcornocales de Quercus suber_, código 9330), y en comunidades como la Comunitat Valenciana gozan de protección integral dentro de parques naturales y microrreservas de flora, figurando catalogado como **«En Peligro»** a nivel mundial en la Lista Roja de la UICN debido a la degradación global de los alcornocales mediterráneos.

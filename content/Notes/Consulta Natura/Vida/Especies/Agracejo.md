@@ -27,12 +27,12 @@ El fruto es una baya alargada y elipsoidal (de aproximadamente 1 cm) de sabor in
 
 En la península ibérica crecen de forma silvestre dos especies principales de agracejo que ocupan ámbitos geográficos distintos, aunque comparten porte y ecología similares:
 
-|Característica|Agracejo común (_Berberis vulgaris_)|Agracejo andaluz (_Berberis hispanica_)|
-|---|---|---|
-|**Frutos**|Bayas de color rojo vivo brillante, sin pruina cérea.|Bayas de color negro azulado oscuro, cubiertas de pruina blanquecina.|
-|**Hojas**|Borde generalmente muy aserrado, con dientes espinulosos bien marcados.|Borde entero o con pocos dientes marginales, de aspecto más coriáceo.|
-|**Racimos florales**|Alargados y multifloros (de 10 a 25 flores por racimo).|Más cortos y compactos (habitualmente de 3 a 10 flores).|
-|**Distribución ibérica**|Mitad norte peninsular (Pirineos, cordillera Cantábrica y Sistema Ibérico).|Montañas del centro, este y sur peninsular (sistemas Béticos y norte de África).|
+| Característica           | Agracejo común (*Berberis vulgaris*)                                        | **[[Agracejo andaluz]]** (*Berberis hispanica*)                                  |
+| ------------------------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| **Frutos**               | Bayas de color rojo vivo brillante, sin pruina cérea.                       | Bayas de color negro azulado oscuro, cubiertas de pruina blanquecina.            |
+| **Hojas**                | Borde generalmente muy aserrado, con dientes espinulosos bien marcados.     | Borde entero o con pocos dientes marginales, de aspecto más coriáceo.            |
+| **Racimos florales**     | Alargados y multifloros (de 10 a 25 flores por racimo).                     | Más cortos y compactos (habitualmente de 3 a 10 flores).                         |
+| **Distribución ibérica** | Mitad norte peninsular (Pirineos, cordillera Cantábrica y Sistema Ibérico). | Montañas del centro, este y sur peninsular (sistemas Béticos y norte de África). |
 
 #### Hábitat, Ecología y Distribución
 

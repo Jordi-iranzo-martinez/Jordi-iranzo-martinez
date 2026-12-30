@@ -22,7 +22,7 @@ La Agencia Europea de Medio Ambiente y el MITECO dividen el territorio terrestre
 
 - **Macaronésica** (Archipiélago de las Islas Canarias): Subtropical oceánico con influencia de los vientos alisios y relieve volcánico.
 
-	[[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Laurisilva]], [[Fayal-brezal]], [[Pinar de pino canario]] y [[Tabaibal-cardonal]]. Drago, pinzón azul, lagarto gigante.
+	[[Web/content/Notes/Consulta Natura/Vida/Ecosistemas/Terrestres/Laurisilva]], [[Fayal-brezal]], [[Pinar de pino canario]] y [[Tabaibal-cardonal]]. Drago, pinzón azul, lagarto gigante.
 
 
 #### Riqueza de especies y endemismos

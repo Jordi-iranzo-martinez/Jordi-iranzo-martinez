@@ -54,3 +54,5 @@ En las evaluaciones de conservación su situación varía según la región y el
 - **Riesgo laboral y alteración del litoral**. Los temporales extremos condicionan tanto el reclutamiento como la seguridad de los mariscadores; obras costeras o vertidos degradan los frentes expuestos.
 
 - **Variabilidad oceanográfica**. Cambios en corrientes, temperatura y productividad planctónica que afectan a la fase larvaria.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ppogcFNq05c?si=RWuZC6flU8czieGg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

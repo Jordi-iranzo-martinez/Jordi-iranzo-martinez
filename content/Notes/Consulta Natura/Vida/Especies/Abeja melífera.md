@@ -54,3 +54,5 @@ En las evaluaciones de conservación *Apis mellifera* no suele figurar como amen
 - **Plaguicidas y simplificación del paisaje**. Exposición a fitosanitarios, pérdida de flores silvestres continuas y monocultivos.
 
 - **Especies exóticas y clima**. Depredación por avispa asiática (*Vespa velutina*) en el norte y noroeste, sequías extremas y olas de calor que alteran floraciones.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/NgJH7_FbCeI?si=fQwRLifv7cO3ya1h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

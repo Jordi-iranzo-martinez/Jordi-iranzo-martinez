@@ -23,3 +23,4 @@ Los embutidos más delicados, como la morcilla de Burgos y el relleno, se añade
 
 Como ocurre con los grandes guisos de legumbres, gana mucho sabor y densidad si se deja reposar unas horas antes de servir.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/3RN4Uz1Gszc?si=JjoYeUIos3GUEP46" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/V3rCFoNkqlI?si=0Dqz0j7TFaKLxfiO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -16,6 +16,7 @@ Es una de las aves marinas más grandes del hemisferio norte, con una longitud c
 El plumaje experimenta una lenta y progresiva transformación a lo largo de los primeros cinco años de vida hasta alcanzar la librea definitiva de adulto:
 
 - **Adulto (a partir del quinto año)**. Exhibe un plumaje general de color blanco puro brillante en todo el cuerpo, el dorso, la cola y la mayor parte de las alas, sobre el que destacan de forma muy nítida las puntas de las alas (plumas primarias) de color negro intenso. La cabeza y la parte posterior del cuello están teñidas de un llamativo color amarillo dorado o crema anaranjado cálido (más intenso durante la época reproductora). El pico es de color gris azulado pálido con finas líneas negras longitudinales, la piel desnuda alrededor de la base del pico y los ojos es negra, y el iris ocular es de color azul hielo muy claro. Sus patas son negruzcas con finas líneas longitudinales de color verde azulado o amarillento que recorren los dedos totalmente palmeados (totipalmeados).
+
 - **Juveniles e inmaduros (de 1 a 4 años)**. Los jóvenes de primer año presentan un plumaje completamente pardo negruzco o gris pizarra oscuro finamente salpicado de pequeñas motas blancas en el dorso y las alas. A lo largo del segundo, tercer y cuarto año van adquiriendo progresivamente manchas blancas en la cabeza, el vientre, el obispillo y las coberteras alares (aspecto de «tablero de ajedrez» o «piano») hasta completar el plumaje blanco adulto.
 
 #### Adaptaciones Anatómicas para la Zambullida
@@ -23,8 +24,11 @@ El plumaje experimenta una lenta y progresiva transformación a lo largo de los 
 El alcatraz atlántico está equipado con notables adaptaciones evolutivas que le permiten impactar contra la superficie del mar a velocidades cercanas a los 100 kilómetros por hora sin sufrir lesiones:
 
 - **Cráneo reforzado y sin fosas nasales externas**. Posee un cráneo grueso y esponjoso que absorbe el impacto, y carece de narinas externas abiertas (respira a través de unas hendiduras secundarias situadas en la comisura del pico cubiertas por una membrana móvil), evitando la entrada violenta de agua a presión.
+
 - **Sacos aéreos subcutáneos**. Bajo la piel del pecho, el cuello y los hombros dispone de una red de sacos aéreos conectados al sistema respiratorio que actúan como un auténtico airbag amortiguador en el momento del choque contra el agua.
+
 - **Visión binocular frontal**. A diferencia de la mayoría de las aves, sus ojos están orientados hacia adelante, proporcionándole una visión estereoscópica muy precisa para calcular la profundidad y velocidad de los peces sumergidos.
+
 - **Membrana nictitante**. Cuenta con un tercer párpado transparente muy resistente que protege los ojos durante la inmersión.
 
 #### Hábitat, Distribución y Migración
@@ -52,6 +56,9 @@ La puesta consta de un único huevo de color blanco azulado pálido cubierto de 
 En España el alcatraz atlántico figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE). Aunque sus poblaciones globales mostraron una notable recuperación a lo largo del siglo XX tras cesar la recolección humana de huevos y pollos en las colonias del norte de Europa, actualmente enfrenta graves amenazas marinas y sanitarias:
 
 - **Enfermedades epidémicas (gripe aviar altamente patógena)**. En los últimos años los brotes de influenza aviar (H5N1) han causado mortalidades masivas en las principales colonias reproductoras europeas y en las costas ibéricas, diezmanando decenas de miles de ejemplares adultos.
+
 - **Basuras marinas y enredos con plásticos**. Los adultos recogen con frecuencia restos de redes fantasma, cabos sintéticos y plásticos flotantes para construir sus nidos, provocando el estrangulamiento o atrapamiento mortal tanto de los adultos como de los pollos en la colonia.
+
 - **Captura accidental en artes de pesca (bycatch)**. Queda atrapado en palangres de superficie, redes de enmalle y aparejos de pesca cuando bucea tras los cebos o los peces capturados.
+
 - **Vertidos de hidrocarburos, sobrepesca y parques eólicos marinos**. Los derrames de petróleo en rutas marítimas, la sobreexplotación de peces pelágicos (sardina, boquerón, caballa) y la colisión o desplazamiento por infraestructuras eólicas *offshore* en sus corredores migratorios constituyen riesgos crecientes para la especie.
