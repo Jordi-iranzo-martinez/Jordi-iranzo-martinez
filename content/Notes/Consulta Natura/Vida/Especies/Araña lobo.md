@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La **araña lobo** es el nombre común de las arañas pertenecientes a la familia **Lycosidae** (en la península ibérica destaca con frecuencia la **tarántula o araña lobo radiada**, *Hogna radiata*, y especies del género *Lycosa*), depredadoras terrestres ágiles que cazan al acecho o en persecución corta sin construir telas geométricas de captura. 
 

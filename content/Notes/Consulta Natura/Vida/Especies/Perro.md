@@ -1,13 +1,16 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El perro doméstico (*Canis lupus familiaris*) es un mamífero carnívoro perteneciente a la familia de los cánidos, descendiente directo de poblaciones ancestrales ya extintas del lobo gris euroasiático (*Canis lupus*). Constituye la primera especie animal domesticada por el ser humano —hace entre 15.000 y más de 30.000 años, en pleno Paleolítico superior antes del surgimiento de la agricultura—, habiendo evolucionado desde entonces en estrecha simbiosis cultural, ecológica y laboral con las sociedades humanas hasta convertirse en el mamífero terrestre con mayor variabilidad morfológica y funcional del planeta.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Canis lupus familiaris* Linnaeus, 1758 (en ocasiones citado también como especie independiente *Canis familiaris* L.).
+
 - **Familia**. Canidae (orden Carnivora, subfamilia Caninae, dentro del género *Canis* junto al lobo gris *Canis lupus*, el coyote *Canis latrans* y el chacal dorado *Canis aureus*).
+
 - **Otros nombres**. Can, chucho (coloquial), *gos* o *ca* (en catalán, valenciano y baleárico), *can* (en gallego) y *txakurra* (en euskera).
 
 #### Descripción Física y Variabilidad Morfológica
@@ -15,21 +18,24 @@ El perro doméstico (*Canis lupus familiaris*) es un mamífero carnívoro perten
 Debido a miles de años de selección natural inicial y posterior selección artificial dirigida por el ser humano hacia múltiples aptitudes (pastoreo, guarda, caza, tiro, compañía), el perro doméstico presenta el rango más extremo de tamaños, proporciones, pelajes y conformaciones craneales de cualquier especie de mamífero:
 
 - **Tamaño y peso**. Oscila desde razas miniatura que apenas alcanzan los 15-20 centímetros de altura a la cruz y 1-2 kilogramos de peso (como el chihuahua o el ratonero) hasta razas gigantes que superan los 85-95 centímetros de alzada y los 80-100 kilogramos de peso (como el mastín español, el mastín del Pirineo o el gran danés).
+
 - **Esqueleto y locomoción**. Es un mamífero **digitígrado** (camina apoyándose sobre los dedos, provistos de almohadillas plantares elásticas y uñas romas no retráctiles), con cinco dedos en las extremidades anteriores (el primero atrofiado como espolón) y cuatro en las posteriores (algunas razas tradicionales de montaña presentan doble espolón trasero). Su esqueleto y musculatura están adaptados tanto a la carrera de resistencia al trote como al esprint veloz (alcanzando los lebreles como el galgo español velocidades punta superiores a los 65-70 km/h).
+
 - **Sentidos especializados**. Posee un **sentido del olfato** extraordinariamente desarrollado (con entre 125 y más de 300 millones de receptores olfativos frente a los 5 millones del ser humano, y un bulbo olfativo proporcionalmente 40 veces mayor), capaz de detectar concentraciones infinitesimales de compuestos volátiles y rastros químicos de horas o días de antigüedad. Su oído capta frecuencias ultrasónicas de hasta 45-60 kHz y dispone de pabellones auriculares móviles para localizar con precisión el origen del sonido. Su visión es dicromática (percibe principalmente tonos azules y amarillos, con menor agudeza para detalles estáticos pero altísima sensibilidad al movimiento y excelente visión crepuscular gracias al *tapetum lucidum*).
+
 - **Dentición y fisiología digestiva**. Cuenta con 42 dientes permanentes (fórmula dental propia de los cánidos, con grandes caninos cónicos para sujetar y muelas carniceras para desgarrar, además de molares trituradores más desarrollados que en los félidos). A diferencia del lobo salvaje, el perro doméstico ha desarrollado a lo largo de la domesticación múltiples copias adicionales del gen *AMY2B* (amilasa pancreática), adaptación genética que le permite digerir eficientemente el almidón y los hidratos de carbono procedentes de la alimentación humana.
 
 #### Diferencias frente al Lobo Ibérico (*Canis lupus signatus*)
 
 En áreas rurales y montañosas del noroeste y centro de la península ibérica ciertas razas de perros (especialmente perros lobo, pastores alemanes, mastines jóvenes o mestizos grandes) pueden confundirse con el lobo ibérico, con el que además pueden hibridar:
 
-|Característica|Perro doméstico (*Canis lupus familiaris*)|Lobo ibérico (*Canis lupus signatus*)|
-|---|---|---|
-|**Cabeza y orejas**|Proporciones muy variables; orejas a menudo caídas, grandes o muy próximas.|Cabeza ancha y maciza; orejas triangulares relativamente pequeñas, separadas y siempre erguidas.|
-|**Ojos**|Redondeados, de iris pardo oscuro, miel o azulado.|Oblicuos (almendrados), de iris amarillo ámbar dorado intenso.|
-|**Porte de la cola**|Larga o corta; a menudo llevada arqueada o enroscada hacia arriba.|Recta, poblada, de longitud media (no llega al suelo) y llevada colgando hacia abajo.|
-|**Pelaje y marcas**|Enorme variedad de colores y texturas.|Pardo grisáceo o ocráceo uniforme con silla oscura dorsal y líneas negras en patas delanteras.|
-|**Huella y rastro**|Huella redondeada con dedos abiertos; rastro errático y sinuoso.|Huella más alargada y estrecha; rastro muy rectilíneo («trote lobero»).|
+| Característica       | Perro doméstico (*Canis lupus familiaris*)                                  | **[[Lobo ibérico]]** (*Canis lupus signatus*)                                                    |
+| -------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **Cabeza y orejas**  | Proporciones muy variables; orejas a menudo caídas, grandes o muy próximas. | Cabeza ancha y maciza; orejas triangulares relativamente pequeñas, separadas y siempre erguidas. |
+| **Ojos**             | Redondeados, de iris pardo oscuro, miel o azulado.                          | Oblicuos (almendrados), de iris amarillo ámbar dorado intenso.                                   |
+| **Porte de la cola** | Larga o corta; a menudo llevada arqueada o enroscada hacia arriba.          | Recta, poblada, de longitud media (no llega al suelo) y llevada colgando hacia abajo.            |
+| **Pelaje y marcas**  | Enorme variedad de colores y texturas.                                      | Pardo grisáceo o ocráceo uniforme con silla oscura dorsal y líneas negras en patas delanteras.   |
+| **Huella y rastro**  | Huella redondeada con dedos abiertos; rastro errático y sinuoso.            | Huella más alargada y estrecha; rastro muy rectilíneo («trote lobero»).                          |
 
 #### Comportamiento Social, Comunicación y Reproducción
 

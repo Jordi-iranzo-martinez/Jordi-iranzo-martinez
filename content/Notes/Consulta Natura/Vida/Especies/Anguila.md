@@ -1,6 +1,7 @@
 ---
 tags:
   - Situación_crítica
+  - Pokémon
 ---
 La anguila europea (*Anguilla anguilla*) es un pez óseo migrador **catádromo** de cuerpo alargado y serpentiforme perteneciente a la familia de los anguílidos, protagonista de uno de los ciclos vitales más asombrosos de la naturaleza. 
 

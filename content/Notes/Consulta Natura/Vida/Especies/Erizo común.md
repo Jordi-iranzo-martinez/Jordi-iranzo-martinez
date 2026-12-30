@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El **erizo común** (*Erinaceus europaeus*), conocido también como erizo europeo u occidental, es un pequeño mamífero placentario de hábitos nocturnos perteneciente a la familia de los erinaceidos (orden Eulipotyphla, antiguamente clasificados en los insectívoros). Inconfundible por su **cuerpo compacto y redondeado recubierto en todo el dorso por miles de púas rígidas y puntiagudas**, su capacidad defensiva única de **enrollarse por completo formando una bola espinosa impenetrable** gracias a un potente músculo circular cutáneo, y sus ruidosos resoplidos y gruñidos mientras patrulla huertos, bosques y jardines durante la noche, constituye uno de los aliados naturales más eficaces y queridos del medio rural y periurbano europeo al devorar cada noche grandes cantidades de babosas, caracoles, escarabajos y orugas.
 

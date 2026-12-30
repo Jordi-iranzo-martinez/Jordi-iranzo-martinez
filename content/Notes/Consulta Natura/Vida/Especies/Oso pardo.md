@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El oso pardo ibérico (*Ursus arctos pyrenaicus*) es el mamífero terrestre más grande de la fauna ibérica (ademá de una de las subepecie de oso pardo más pequeñas)
 

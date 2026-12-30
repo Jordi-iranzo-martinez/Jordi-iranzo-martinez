@@ -6,6 +6,7 @@ Con su llamativo contraste de capirote negro azabache, dorso pardo rosado, alas 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Cyanopica cooki* Bonaparte, 1850 (el epíteto específico honra al naturalista y marino británico Samuel Edward Cook, quien recolectó los primeros ejemplares científicos en España en 1831). Considerado durante décadas conespecífico con el rabilargo asiático (*Cyanopica cyanus*), los estudios genéticos, morfológicos y vocales confirmaron que constituyen dos especies independientes separadas desde las glaciaciones del Pleistoceno.
+
 - **Familia**. Corvidae (orden Passeriformes, familia que agrupa a los rabilargos, urracas, arrendajos, chovas, grajillas, cornejas y cuervos).
 - **Otros nombres**. Rabilargo común, *garsa blava* (en catalán y valenciano), *pega azul* (en gallego) y *mika urdina* (en euskera).
 

@@ -1,63 +1,71 @@
 
-El chorlitejo patinegro (Charadrius alexandrinus, también clasificado como Anarhynchus alexandrinus) es una pequeña ave limícola de la familia Charadriidae, emblemática de los arenales costeros, cordones dunares y saladares de la península ibérica
+.El **chorlitejo patinegro** (*Anarhynchus alexandrinus*, citado tradicionalmente como *Charadrius alexandrinus*) es una pequeña ave limícola costera y esteparia de la familia de los carádridos, inconfundible por su **plumaje dorsal pardo arenoso claro**, su **vientre blanco puro**, su **collar pectoral incompleto** (reducido a dos manchas oscuras a los lados del pecho) y sus **patas y pico de color negro**.
 
+En la península ibérica e islas Baleares es el limícola reproductor más emblemático y amenazado de las playas naturales, cordones dunares y salinas costeras —con núcleos de cría muy vigilados en el litoral de la **Comunitat Valenciana** (como las playas y dunas de L'Albufera de València, Pego-Oliva, Guardamar o Santa Pola), el Delta del Ebro, Doñana y lagunas salobres interiores—, actuando como un bioindicador clave de la salud ecológica del litoral.
 
-#### Taxonomía y nombres comunes
+#### Taxonomía y Nombres Comunes
 
-• Nombre científico. Charadrius alexandrinus (reubicado en el género Anarhynchus en revisiones taxonómicas recientes), descrito por Carlos Linneo en 1758.
-• Clasificación. Orden Charadriiformes, familia Charadriidae.
-• Subespecies. La subespecie nominal (C. a. alexandrinus) es la que habita y nidifica en Eurasia y el norte de África, incluida España.
-• Nombres vernáculos. Corriol camanegre (catalán y valenciano), píllara das dunas (gallego), txirritxo hankabeltza (euskera) y Kentish Plover (inglés).
+- **Nombre científico**. *Anarhynchus alexandrinus* (Linnaeus, 1758) (reclasificado recientemente en el género *Anarhynchus* desde su ubicación tradicional como *Charadrius alexandrinus* tras estudios filogenéticos moleculares). En Europa, el norte de África y España habita la subespecie nominal *Anarhynchus alexandrinus alexandrinus*.
+- **Familia**. Charadriidae (orden Charadriiformes, la misma familia que el chorlitejo grande, el chorlitejo chico, el chorlito dorado y la avefría europea).
+- **Otros nombres**. Frailecillo blanco, chorlitejo alejandrino, *corriol camanegre* (en Cataluña, Comunitat Valenciana e Illes Balears), *píllara das dunas* (en Galicia), *mazaricu patinegru* (en Asturias) y *txirritxo hankabeltza* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es un limícola pequeño, compacto y cabezón (apenas mayor que un gorrión robusto), con una longitud corporal de entre **15 y 17 centímetros**, una envergadura alar de **42 a 45 centímetros** y un peso comprendido entre **35 y 55 gramos**.
+
+Presenta un claro **dimorfismo sexual en época nupcial** (primavera y verano):
+- **Macho adulto (plumaje nupcial)**. Muestra un diseño facial y pectoral muy limpio y contrastado: frente blanca delimitada por encima por una **barra frontal negra**, lista ocular (brida) negra, píleo (coronilla) y nuca de un vivo tono **castaño rojizo o canela**, un nítido **collar nucal blanco** y **dos manchas laterales negras** bien marcadas a ambos lados del pecho que nunca llegan a unirse en el centro (collar abierto).
+- **Hembra adulta (y ejemplares en plumaje invernal)**. Carece de negro y de castaño rojizo en la cabeza: la frente y la ceja son blancas, el píleo y el dorso son de un tono **pardo arenoso o gris parduzco pálido uniforme**, y las dos manchas laterales del pecho son de color pardo grisáceo difuso.
+
+En ambos sexos y durante todo el año conserva sus tres rasgos diagnósticos fundamentales: partes inferiores de color **blanco puro brillante**, un **pico corto, recto y fino completamente negro**, y **patas largas y finas de color negro o gris pizarra muy oscuro**. En vuelo muestra una **estrecha franja alar blanca** bien definida y una cola oscura con los bordes laterales blancos.
+
+#### Diferencias con Otros Chorlitejos Ibéricos Similares
+
+En las playas, marismas y lagunas salobres españolas el chorlitejo patinegro convive con el chorlitejo grande (*Charadrius hiaticula*) y el chorlitejo chico (*Thinornis dubius* / *Charadrius dubius*), distinguiéndose fácilmente por sus patas negras y su collar pectoral abierto:
+
+|Característica|Chorlitejo patinegro (_Anarhynchus alexandrinus_)|Chorlitejo grande (_Charadrius hiaticula_)|Chorlitejo chico (_Thinornis dubius_)|
+|---|---|---|---|
+|**Color de las patas**|**Negras** o gris negruzco oscuro.|Naranja brillante (adultos) o amarillentas.|Rosado apagado o amarillo ocre pálido.|
+|**Color del pico**|Completamente **negro** y fino.|Naranja vivo con punta negra (adultos).|Negro con base amarillenta muy pequeña.|
+|**Collar del pecho**|**Incompleto** (dos manchas laterales separadas en el centro).|**Completo y muy ancho** (banda negra continua en el pecho).|**Completo y estrecho** (banda negra continua).|
+|**Anillo ocular y franja alar**|Sin anillo ocular amarillo; con **franja alar blanca** en vuelo.|Sin anillo ocular amarillo; con **ancha franja alar blanca**.|Con **nítido anillo ocular amarillo dorado**; ala lisa sin franja blanca.|
+|**Estatus en España**|Reproductor amenazado en playas/salinas e invernante común.|Migrante e invernante muy abundante en costas y humedales.|Estival común en riberas fluviales de grava y graveras interiores.|
+
+#### Hábitat, Ecología y Distribución
+
+El chorlitejo patinegro posee una amplísima distribución paleártica y oriental que abarca las costas y estepas salinas de Europa occidental y meridional (desde el sur de Escandinavia y la península ibérica hasta el mar Negro y Caspio), el norte de África, Asia central y oriental hasta Japón y el sudeste asiático (las poblaciones americanas se consideran hoy una especie distinta, *Anarhynchus nivosus*).
+
+En España es una especie **residente y parcialmente migratoria** distribuida por todo el perímetro costero peninsular, las islas Baleares y determinados humedales interiores:
+- **Vertiente mediterránea y sur atlántico**. Alberga la mayor parte de la población española, concentrada en playas naturales con cordones dunares, albuferas, deltas y salinas de **Andalucía** (Doñana, bahía de Cádiz, Cabo de Gata, Odiel), **Cataluña** (Delta del Ebro y Aiguamolls de l'Empordà), **Comunitat Valenciana** (playas y dunas de L'Albufera de València —El Saler, La Devesa, Mareny—, marjal de Pego-Oliva, El Hondo, Salinas de Santa Pola y dunas de Guardamar), **Región de Murcia** (San Pedro del Pinatar y Mar Menor) e **islas Baleares** (Mallorca, Menorca, Ibiza y Formentera).
+- **Litoral atlántico norte**. Cuenta con una pequeña y muy amenazada población relíctica en playas arenosas de **Galicia** (donde se denomina *píllara das dunas*).
+- **Humedales interiores**. Cría de forma localizada en lagunas endorreicas salobres de **Castilla-La Mancha** (La Mancha húmeda), **Aragón** (Gallocanta y saladas de Monegros) y **Andalucía interior** (Fuente de Piedra).
+
+Habita exclusivamente en espacios abiertos llanos con escasa vegetación: **playas arenosas naturales con dunas embrionarias y restos de arribazones de algas o *Posidonia***, salinas costeras, marismas desecadas, bordes fangosos de albuferas y playas de lagunas salinas interiores.
+
+Su alimentación es estrictamente **insectívora e invertebrada**: se desplaza por la orilla mediante rápidas carreras cortas seguidas de pausas bruscas en las que picotea en la arena húmeda y entre los arribazones de algas para capturar **pequeños crustáceos** (pulgas de mar o anfípodos, isópodos), **poliquetos (gusanos marinos)**, **insectos adultos y larvas** (escarabajos, moscas de las algas, hormigas), **arañas** y diminutos moluscos.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave muy activa, inquieta y discreta cuyo plumaje mimético la hace prácticamente invisible cuando permanece inmóvil sobre la arena seca junto a conchas y guijarros. Ante el acercamiento de un depredador o persona a su nido despliega una llamativa estrategia de distracción llamada **«simulación de ala rota»**: se aleja arrastrándose por la arena con una o ambas alas caídas y emitiendo reclamos lastimeros para atraer al intruso lejos de los huevos o pollos.
+
+Cría entre **marzo y julio** (con posibilidad de realizar dos puestas anuales si fracasa la primera). No construye un nido elevado, sino que excava una **somera depresión en la arena seca o el fango agrietado** (a menudo junto a una mata baja de vegetación dunar, una concha o un trozo de madera), tapizándola con pequeños fragmentos de conchas y piedrecillas. La puesta consta habitualmente de **3 huevos de color crema grisáceo o arenoso densamente moteados de negro y pardo** (prácticamente indistinguibles del entorno), que ambos progenitores incuban por turnos durante 24-27 días. Los pollos son **nidífugos y precoces**: abandonan el nido a las pocas horas de nacer, buscan alimento por sí mismos bajo la vigilancia de ambos padres y adquieren capacidad de vuelo alrededor de las 4 semanas.
+
+Debido al acusado declive de sus efectivos reproductores (estimados en torno a 4.000-5.000 parejas en toda España, con caídas superiores al 50-70 % en muchos tramos costeros), el chorlitejo patinegro fue elevado recientemente a la categoría de especie **«Vulnerable»** en el **Catálogo Español de Especies Amenazadas** (y figura como «En Peligro» en el Libro Rojo de las Aves de España y en catálogos autonómicos como el de Galicia y la Comunitat Valenciana), contándose con amplios programas de balizamiento de playas y voluntariado ambiental para proteger sus nidos.
+
+Sus principales factores de amenaza son:
+
+- **Masificación turística y pisoteo en playas durante la primavera y el verano**. Su periodo de nidificación coincide exactamente con el inicio de la temporada de baño; el tránsito de personas, toallas y sombrillas fuera de pasarelas provoca el aplastamiento involuntario de puestas casi invisibles y el abandono de nidos por molestias continuas.
+
+- **Limpieza mecánica mecanizada de playas y retirada de arribazones**. El paso de tractores cribadores y máquinas limpiaplayas destruye directamente los nidos en la arena y elimina los arribazones naturales de *Posidonia* y algas donde se crían los invertebrados de los que dependen los pollos.
+
+- **Presencia de perros sueltos y depredadores oportunistas**. Los perros sin correa en playas naturales persiguen a los pollos incapaces de volar y depredan sobre nidadas, sumándose a la presión de gaviotas patiamarillas, córvidos, zorros y gatos asilvestrados en entornos periurbanos.
+
+- **Urbanización litoral y regresión de playas por el cambio climático**. La construcción sobre cordones dunares y la erosión costera asociada a temporales marinos y subida del nivel del mar reducen progresivamente la anchura de playa seca disponible para nidificar.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FkHVBzDmRe8?si=M5aZkg9qCP6ZYaP0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
-#### Descripción e identificación
-
-• Dimensiones. Mide entre 15 y 17,5 cm de longitud, alcanza una envergadura alar de 42 a 45 cm y pesa unos 42 gramos de media.
-• Plumaje adulto (nupcial). Muestra el dorso pardo arenoso muy pálido y las partes inferiores blancas. En la cabeza luce frente blanca, una ceja blanca bien definida y, en los machos, una barra frontal negra, brida negra tras el ojo y píleo de tono castaño rojizo.
-• Rasgos diagnósticos. Carece de collar completo: presenta únicamente dos manchas oscuras laterales en los hombros (abiertas en el centro del pecho). Sus patas son largas y de color gris oscuro o negruzco, y el pico es fino, recto y totalmente negro.
-• Dimorfismo sexual y edades. Presenta un marcado dimorfismo estacional. En época de cría, la hembra sustituye el negro y el castaño rojizo del macho por tonos pardos apagados. En invierno (plumaje no reproductor) y en los ejemplares juveniles, ambos sexos adquieren un aspecto pardo uniforme y pálido similar al de la hembra.
-• Diferencias con especies similares. Se distingue del chorlitejo chico (Charadrius dubius) y del grande (Charadrius hiaticula) por tener el collar abierto en el pecho, las patas oscuras (no rosáceas ni naranjas) y ausencia de anillo ocular amarillo; además, en vuelo muestra una franja alar blanca más estrecha que el chorlitejo grande.
-
-#### Hábitat y distribución
-
-• Hábitat. Es un especialista de ambientes abiertos y despejados con escasa vegetación. Cría principalmente en playas arenosas naturales, sistemas dunares, marismas, salinas y estuarios litorales, además de lagunas salobres o endorreicas de interior y bordes de arrozales tranquilos.
-• Distribución y fenología. En España se distribuye como reproductor por todo el litoral mediterráneo (con núcleos destacados en humedales como L'Albufera de València, las salinas de Santa Pola, El Hondo o el Delta del Ebro), la costa atlántica andaluza, puntos del litoral gallego, Baleares, las islas orientales de Canarias y humedales interiores de Andalucía, Castilla-La Mancha, Aragón y Extremadura. Es un migrador parcial: muchas poblaciones españolas son sedentarias o dispersivas, mientras que en invierno las costas peninsulares reciben numerosos ejemplares invernantes del norte y centro de Europa.
-
-#### Comportamiento y alimentación
-
-• Conducta. Se desplaza por la orilla mediante carreras rápidas y cortas, deteniéndose bruscamente para picotear presas en la arena húmeda o el fango. Fuera de la época de cría suele formar bandos mixtos junto a correlimos y otros chorlitejos.
-• Vocalizaciones. Emite reclamos breves, suaves y repetitivos tipo «uit» o «pit-pit», además de un trino rápido durante los vuelos nupciales y de alarma.
-• Dieta. Se alimenta fundamentalmente de pequeños invertebrados terrestres y acuáticos: escarabajos, dípteros y sus larvas, pequeños crustáceos (como anfípodos), poliquetos y moluscos diminutos que captura en la línea de marea o en los limos salinos.
-
-#### Reproducción
-
-• Nidificación. La temporada de cría transcurre entre marzo y agosto. Construye el nido directamente en el suelo, excavando una ligera depresión en la arena o entre conchas y restos vegetales de la playa o la duna embrionaria, donde los huevos quedan camuflados.
-• Puesta e incubación. La puesta habitual consta de 3 huevos (raramente 2 o 4) de color arena o crema con abundantes motas y líneas oscuras. Ambos miembros de la pareja incuban durante unos 24 a 27 días, protegiendo los huevos tanto del frío como de la insolación excesiva.
-• Cuidado parental. Ante la presencia de depredadores o bañistas cerca del nido, los adultos realizan maniobras de distracción simulando estar heridos (fingen un ala rota) para atraer la atención lejos de la puesta o los pollos. Los polluelos son nidífugos, abandonan el nido al poco de nacer y son capaces de alimentarse por sí mismos hasta que emprenden el vuelo hacia las 4 semanas de vida.
-
-#### Estado de conservación y amenazas
-
-• Estatus legal. Aunque a escala global figura como Preocupación Menor (LC) por su amplia área mundial, en España atraviesa un fuerte declive: está catalogado como «En Peligro de Extinción» en el Libro Rojo de las Aves de España y como «Vulnerable» en catálogos autonómicos como el de la Comunitat Valenciana, donde su población reproductora ha caído más de un 50 % en 15 años. Fue elegido Ave del Año en 2019 por SEO/BirdLife para visibilizar su delicada situación.
-• Principales amenazas. La urbanización litoral, la destrucción de los cordones dunares y la limpieza mecánica de playas con maquinaria pesada (que destruye nidos y elimina las algas y restos orgánicos donde busca alimento). También le afectan gravemente las molestias humanas por masificación turística en primavera y verano, los perros sueltos en las playas y el aumento de depredadores oportunistas (gaviotas, córvidos, zorros o gatos asilvestrados).
-• Medidas de gestión. En muchas reservas naturales y playas litorales se aplican balizamientos temporales con estacas y cuerdas entre marzo y agosto, instalación de jaulas de exclusión para proteger los nidos frente a depredadores y campañas de sensibilización ciudadana.
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Bi0lsw9eCEo?si=3Z1Jgty7zmYgNK3J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
-El chorlitejo patinegro (*Anarhynchus alexandrinus*) es una pequeña ave limícola de la familia de los carádridos (Charadriidae) característica de las playas arenosas, cordones dunares, saladares y lagunas costeras.
-
-Catalogado en España como especie «En Peligro» en el Libro Rojo de las Aves, es un bioindicador clave de la salud de los ecosistemas litorales.
-
- Mide entre 15 y 17 cm de longitud, pesa apenas 40–45 gramos y tiene el dorso pardo arenoso y el vientre blanco, lo que le otorga un camuflaje perfecto sobre la arena.
- 
-Presenta patas largas de color negro o gris oscuro y un collar negro incompleto (reducido a dos manchas laterales a los lados del pecho). En época nupcial, el macho luce además un píleo (coronilla) rojizo o acanelado y una lista ocular negra.
-
-Recorre la orilla con rápidas carreras cortas y paradas bruscas para capturar pequeños invertebrados, insectos, crustáceos, moluscos y gusanos entre las algas y el fango.
-
-Entre abril y agosto (con pico entre abril y junio), deposita de 2 a 3 huevos moteados directamente en una pequeña depresión en la arena, sin construir nido. Los pollos son nidífugos (abandonan el nido a las pocas horas de nacer y se alimentan solos bajo la vigilancia de los padres).
-
-Si un depredador o persona se acerca demasiado al nido o a los pollos, los adultos fingen tener un ala rota, arrastrándose por la arena para alejar al intruso de su prole.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/R0igaGqz3eY?si=vMg_gE_AkJLIMl2L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

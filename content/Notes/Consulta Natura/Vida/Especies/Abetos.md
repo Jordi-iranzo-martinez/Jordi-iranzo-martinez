@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 Los abetos (*Abies* spp.) constituyen un género de árboles perennifolios de gran porte pertenecientes a la familia de las pináceas, caracterizados por su porte piramidal regular, sus hojas aciculares planas dispuestas en forma de peine y sus piñas erectas que se deshacen en el propio árbol al madurar. 
 

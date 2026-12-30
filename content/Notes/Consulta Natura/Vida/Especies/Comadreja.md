@@ -1,40 +1,52 @@
+---
+tags:
+  - Pokémon
+---
+La **comadreja** (*Mustela nivalis*) es el mamífero carnívoro más pequeño de Europa y de la península ibérica, inconfundible por su **cuerpo extremadamente largo, cilíndrico y flexible**, su **cuello largo**, su **cola corta sin punta negra** y el **contraste limpio entre su dorso pardo acanelado y su vientre blanco**.
 
-La comadreja común (Mustela nivalis) es el mamífero carnívoro más pequeño del mundo y el representante de menor tamaño de la familia Mustelidae, un depredador extraordinariamente ágil, audaz y especializado en la caza de roedores en gran parte de la península ibérica y Baleares.
+En España —incluidas las huertas, campos de cultivo, márgenes de acequias, matorrales y bordes de bosque de la **Comunitat Valenciana**— es un depredador discreto y sumamente eficaz que regula poblaciones de topillos, ratones y otros micromamíferos.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Mustela nivalis* Linnaeus, 1766.
+- **Familia**. Mustelidae (orden Carnivora, la misma familia que el armiño, el turón, el visón, la garduña y el tejón).
+- **Otros nombres**. *Mostela* (en Cataluña y Comunitat Valenciana), *didelk* / *doniña* (en Galicia), *mustadiella* (en Asturias) y *erbinudea* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es un mustélido diminuto y ágil, con un marcado dimorfismo sexual en talla a favor de los machos: los adultos suelen medir entre **15 y 26 cm** de longitud de cabeza y cuerpo (con una cola corta de unos **3 a 7 cm**) y pesar entre **40 y 150 gramos** según sexo y población.
+
+Sus rasgos diagnósticos más evidentes son:
+- **Silueta y proporción**. Cuerpo tubular y muy estrecho, adaptado a perseguir presas dentro de galerías subterráneas y muros de piedra seca; cabeza pequeña y aplanada con orejas cortas y redondeadas.
+- **Coloración**. Dorso y flancos de color **pardo castaño, rojizo o canela** (en la península ibérica no suele adoptar el pelaje invernal blanco completo habitual en latitudes frías), con **vientre blanco o crema** de límite frecuentemente recto o algo irregular; en ocasiones presenta pequeñas manchas oscuras en las comisuras bucales.
+- **Cola**. Relativamente corta y uniforme, **sin el pincel negro terminal** característico del armiño.
+
+#### Diferencias con Otros Mustélidos Pequeños en España
+
+En campos, pedregales y zonas de ribera suele compararse con el armiño o el turón:
+
+|Característica|Comadreja (_Mustela nivalis_)|Armiño (_Mustela erminea_)|Turón (_Mustela putorius_)|
+|---|---|---|---|
+|**Tamaño y peso**|Muy pequeña (**40-150 g**; cola corta).|Pequeño-mediano (**120-350 g**; cola más larga).|Mediano (**500-1.500 g**; mucho más robusto).|
+|**Punta de la cola**|Sin punta negra (color homogéneo).|**Punta negra** bien marcada todo el año.|Cola oscura uniforme, más larga y peluda.|
+|**Máscara facial**|Sin antifaz oscuro marcado.|Sin antifaz oscuro marcado.|**Antifaz facial oscuro** y hocico blanquecino.|
+
+#### Hábitat, Ecología y Distribución
+
+Ocupa gran parte de Europa, Asia y norte de África (con introducciones puntuales en otras regiones). En España está ampliamente repartida por casi toda la península ibérica —desde el nivel del mar hasta cotas montanas—, evitando únicamente las zonas más áridas o desprovistas de cobertura.
+
+Prefiere **paisajes en mosaico con refugio abundante**: muros de piedra seca, ribazos, setos, huertas, olivares, prados, lindes forestales y riberas. Su dieta está dominada por **micromamíferos** (ratones de campo, topillos, musarañas), complementada según disponibilidad con gazapos jóvenes, aves pequeñas, huevos, reptiles e insectos.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es activa tanto de día como al crepúsculo o de noche, con desplazamientos rápidos y erguidos ocasionales (*«velas»*) para otear el entorno. En la península ibérica la reproducción suele concentrarse entre primavera y verano (con posibilidad de más de una camada en años favorables), tras gestaciones relativamente cortas en comparación con otros mustélidos que presentan implantación diferida.
+
+En el plano conservacionista, conviene verificar los listados vigentes de la **Lista Roja de la UICN** y la normativa autonómica/estatal correspondiente (en general no figura entre las especies más amenazadas a gran escala, aunque las poblaciones locales dependen de la conectividad del paisaje). Sus principales amenazas son:
+
+- **Atropellos en carreteras y pistas rurales**. Especialmente durante la dispersión juvenil y el cruce de vías agrícolas.
+- **Uso de rodenticidas anticoagulantes y plaguicidas**. La intoxicación secundaria al consumir roedores envenenados y la reducción de presas empobrecen las poblaciones.
+- **Homogeneización agrícola y persecución**. La eliminación de márgenes, setos y majanos reduce refugios, y persiste ocasionalmente el rechazo o captura injustificada en entornos rurales.
+
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UUjNLuHA_kc?si=caqzcpUhJRtMvTii" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-Taxonomía y etimología
-
-- **Nombre científico**. Mustela nivalis, descrita originalmente por Carlos Linneo en 1766.
-
-- **Clasificación**. Orden Carnivora, familia Mustelidae, subfamilia Mustelinae.
-- **Etimología**. El nombre genérico Mustela es la palabra latina clásica para designar a la comadreja o marta (derivada de mus, «ratón», por su especialización en cazar roedores); el epíteto específico nivalis («de las nieves» o «nívea») hace referencia al pelaje completamente blanco que adquieren las poblaciones septentrionales en invierno. Su nombre común castellano «comadreja» deriva afectivamente de «comadre».
-- **Subespecies**. Es una especie politípica con numerosas subespecies descritas en Eurasia y Norteamérica. En la península ibérica habita la subespecie Mustela nivalis iberica (caracterizada por una talla relativamente grande dentro de la especie y la ausencia de muda invernal blanca), mientras que en Mallorca y Menorca se encuentra la población introducida históricamente Mustela nivalis numidica.
-- **Nombres vernáculos**. Mostela (catalán y valenciano), donicela (gallego), erbinude arrunta (euskera), Least Weasel (inglés), Belette d'Europe (francés) y nombres populares castellanos como mostolilla o mona.
-
-Descripción e identificación
-
-- **Dimensiones y dimorfismo sexual**. Posee un cuerpo extraordinariamente alargado, tubular y flexible, con cuello largo, cabeza pequeña y estrecha apenas diferenciada del cuello, orejas cortas y redondeadas, ojos negros brillantes y patas muy cortas. Presenta un acusado dimorfismo sexual en tamaño (los machos pesan alrededor del doble que las hembras) y una marcada variación geográfica: en España, los machos miden entre 19 y 26 cm de longitud cabeza-cuerpo (más 5 a 8 cm de cola) y pesan entre 90 y 180 gramos, mientras que las hembras miden entre 16 y 21 cm y pesan entre 45 y 90 gramos.
-- **Pelaje y coloración**. Luce un pelaje corto, denso y suave de color pardo rojizo o castaño canela uniforme en el dorso, flancos, cabeza, extremidades y cola, que contrasta nítidamente con el blanco puro de la garganta, pecho y vientre. A diferencia de las poblaciones del norte de Europa y de montaña alta (que mudan a blanco puro en invierno), las comadrejas ibéricas conservan el pelaje pardo todo el año.
-- **Línea de demarcación y manchas**. La línea que separa el dorso pardo del vientre blanco suele ser irregular u ondulada, y con frecuencia presenta una o dos pequeñas manchas pardas aisladas en las comisuras de la boca o el pecho.
-- **Diferencias con el armiño (Mustela erminea)**. Aunque ambos tienen una silueta muy similar, el armiño es notablemente más grande y robusto, tiene la cola mucho más larga (más de un tercio de la longitud corporal) y rematada siempre en un inconfundible pincel terminal de pelo negro azabache (en la comadreja la cola es corta y del mismo color pardo que el dorso), y presenta una línea recta y limpia entre el dorso pardo y el vientre blanco amarillento.
-
-Hábitat y distribución
-
-- **Hábitat**. Es una especie extraordinariamente adaptable y generalista que ocupa todo tipo de hábitats desde el nivel del mar hasta superar los 2.500 metros de altitud en los Pirineos y Sierra Nevada, siempre que disponga de abundantes micromamíferos y refugios: prados, campiñas agrícolas con setos y linderos, muros de piedra seca, majanos, dehesas, matorrales mediterráneos, bosques aclarados, marismas, sotos fluviales, huertas, granjas y entornos periurbanos, evitando únicamente los bosques muy cerrados y húmedos sin sotobosque o los desiertos extremos sin agua ni presas.
-- **Distribución en España**. Posee una amplísima distribución holártica por Europa, Asia y Norteamérica. En España está presente de forma continua en toda la península ibérica (siendo más abundante en el norte, mesetas y vegas agrícolas, y más escasa o fluctuante en el sureste árido), así como en las islas de Mallorca y Menorca (donde fue introducida desde la Antigüedad), faltando de forma natural en Ibiza, Formentera, Canarias, Ceuta y Melilla.
-
-Comportamiento y alimentación
-
-- **Conducta y metabolismo extremo**. Es un depredador solitario, territorial y activo tanto de día como de noche (con alternancia de breves periodos de caza y descanso cada pocas horas). Debido a su cuerpo alargado y pequeño tamaño, tiene una elevada relación superficie/volumen que le hace perder calor corporal con rapidez, lo que le exige un metabolismo acelerado y consumir diariamente entre el 30 % y el 50 % de su propio peso en alimento (sin poder sobrevivir más de 24 a 36 horas sin comer).
-- **Técnica de caza**. Su cuerpo estrecho y flexible le permite introducirse directamente en las galerías subterráneas de topillos y ratones para perseguirlos en su propio refugio. Mata a sus presas mediante un certero mordisco en la nuca o la base del cráneo que secciona la médula espinal, siendo capaz de abatir animales mucho mayores que ella, como ratas o conejos jóvenes.
-- **Dieta**. Es un carnívoro estricto altamente especializado en micromamíferos (que suponen más del 80-90 % de su dieta), principalmente topillos (género Microtus), ratones de campo (Apodemus sylvaticus), ratones caseros y morunos, y musarañas. Complementa su alimentación con gazapos de conejo, pequeñas aves y sus huevos, lagartijas, ranas e insectos grandes cuando escasean los roedores.
-
-Reproducción
-
-- **Estrategia reproductora oportunista**. La temporada de cría se extiende de marzo a septiembre, pero está estrechamente ligada a la abundancia de roedores: en años de explosión demográfica de topillos puede reproducirse incluso en invierno y sacar adelante dos o tres camadas anuales.
-- **Gestación y cría**. No presenta implantación diferida (a diferencia del armiño o la marta). Tras una gestación de unos 34 a 37 días, la hembra pare en una madriguera subterránea o hueco de muro tapizado con pelo de sus presas entre 4 y 8 crías (raramente hasta 10) que nacen ciegas, desnudas y pesando apenas 1,5 a 3 gramos. Abren los ojos hacia las 4 semanas, son destetadas a las 5 o 6 semanas y alcanzan la madurez sexual con apenas 3 a 4 meses de edad (pudiendo reproducirse las hembras nacidas en primavera ese mismo verano). Su esperanza de vida en libertad es muy corta, raramente superando los 1 o 2 años debido a la depredación por rapaces nocturnas, zorros, gatos y culebras.
-
-Estado de conservación y relación con el ser humano
-
-- **Estatus legal**. Catalogada como Preocupación Menor (LC) tanto a escala global por la UICN como en el Atlas y Libro Rojo de los Mamíferos Terrestres de España, debido a su amplia distribución y capacidad de adaptación. En España está incluida en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE), aunque algunas administraciones autonómicas han contemplado excepcionalmente medidas de control cinegético muy reguladas.
-- **Papel ecológico y amenazas**. Presta un servicio ecosistémico fundamental en la agricultura como reguladora natural de plagas de topillos y ratones. Sus principales amenazas son el uso indiscriminado de rodenticidas anticoagulantes (que provocan envenenamiento secundario mortal al ingerir roedores intoxicados), la intensificación agrícola con eliminación de linderos, setos y muros de piedra seca, los atropellos en carreteras y la depredación por gatos domésticos y asilvestrados.

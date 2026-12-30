@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La marmota alpina (*Marmota marmota*) es un roedor terrestre de gran tamaño perteneciente a la familia de los esciúridos (ardillas y perritos de las praderas), emblemático de los pastizales alpinos y canchales de las grandes cordilleras europeas. Aunque se extinguió en la península ibérica al finalizar la última glaciación hace unos 10.000 años, fue reintroducida con éxito en los Pirineos a mediados del siglo XX, consolidando una próspera población en ambas vertientes pirenaicas donde resulta inconfundible por su cuerpo rechoncho, sus agudos silbidos de alarma que resuenan entre las rocas y su prolongada hibernación subterránea de casi medio año.
 

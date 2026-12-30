@@ -1,4 +1,7 @@
-
+---
+tags:
+  - Pokémon
+---
 La salamandra común (*Salamandra salamandra*) es un anfibio urodelo de la familia Salamandridae, inconfundible por su piel negra brillante salpicada de manchas o bandas de color amarillo intenso (y ocasionalmente rojizas). 
 
 Es uno de los anfibios más emblemáticos de los bosques húmedos de Europa y cuenta en la península ibérica con una extraordinaria diversidad evolutiva.
@@ -50,7 +53,7 @@ Está estrechamente asociada a bosques caducifolios y mixtos húmedos (hayedos, 
 
 Según el Atlas y Libro Rojo de los Anfibios y Reptiles de España (MITECO) y la Enciclopedia Virtual de los Vertebrados Españoles (MNCN-CSIC), ocupa de forma continua toda la franja norte (Galicia, cornisa cantábrica y Pirineos) y de manera más fragmentada los sistemas montañosos del interior y sur: Sistema Central, Montes de Toledo, Sierra Morena y las sierras Béticas (Cazorla, Segura, serranía de Ronda y sierras de Cádiz y Málaga). Falta en las grandes llanuras áridas de ambas mesetas, el valle del Ebro, la mayor parte del litoral mediterráneo y los archipiélagos balear y canario.
 
-La península ibérica es el gran centro de diversificación de la especie (alberga 9 subespecies). Destacan endemismos ibéricos muy diferenciados como la salamandra penibética (S. s. longirostris, exclusiva de Cádiz y Málaga, sin tonos rojizos y con hocico puntiagudo), la salamandra de Gredos (S. s. almanzoris, de menor tamaño y ligada a lagunas glaciares) o las formas rayadas del norte (S. s. bernardezi y S. s. fastuosa), que suelen presentar dos franjas amarillas longitudinales en lugar de manchas dispersas.
+La península ibérica es el gran centro de diversificación de la especie (alberga 9 subespecies). Destacan endemismos ibéricos muy diferenciados como la [[Salamandra penibética|salamandra penibética]] (*S. s. longirostris*, exclusiva de Cádiz y Málaga, sin tonos rojizos y con hocico puntiagudo), la salamandra de Gredos (S. s. almanzoris, de menor tamaño y ligada a lagunas glaciares) o las formas rayadas del norte (S. s. bernardezi y S. s. fastuosa), que suelen presentar dos franjas amarillas longitudinales en lugar de manchas dispersas.
 
 #### Estado de conservación y amenazas
 

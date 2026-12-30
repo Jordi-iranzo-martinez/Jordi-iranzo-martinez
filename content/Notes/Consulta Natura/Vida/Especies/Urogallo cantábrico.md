@@ -3,61 +3,71 @@ tags:
   - Situación_crítica
 ---
 
-El [urogallo cantábrico](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/tetraourogalluscantabricus_tcm30-483585.pdf) (*Tetrao urogallus cantabricus*) es una subespecie endémica de la Cordillera Cantábrica catalogada En Peligro de Extinción y declarada oficialmente En Situación Crítica en España, considerada una de las joyas de la fauna forestal europea y un bioindicador excepcional del estado de conservación de los bosques maduros atlánticos.
+El urogallo pirenaico (*Tetrao urogallus aquitanicus*) es un ave galliforme forestal de gran tamaño y porte imponente, considerada una reliquia glaciar emblemática de los bosques subalpinos de coníferas de los Pirineos.
 
+En la península ibérica constituye una de las dos subespecies autóctonas de urogallo —junto al urogallo cantábrico—, sobreviviendo en los bosques maduros de pino negro y abeto de la cordillera pirenaica, donde se encuentra catalogada en **«Peligro de Extinción»** y actúa como especie paraguas de los ecosistemas forestales de alta montaña.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Tetrao urogallus aquitanicus* Ingram, 1915 (subespecie endémica de la cordillera pirenaica dentro de *Tetrao urogallus* Linnaeus, 1758).
+
+- **Familia**. Phasianidae (orden Galliformes, subfamilia Tetraoninae —tetraónidas—, que agrupa a aves adaptadas a climas fríos y boreales como la perdiz pardilla, el lagópodo alpino o el gallo lira).
+
+- **Otros nombres**. Urogallo común de los Pirineos, gallo de monte, *gall fer* o *gall de bosc* (en Cataluña y Andorra), *faisán* o *gallo de bosque* (en Aragón) y *basoilarra* (en Navarra y País Vasco).
+
+#### Descripción Física y Morfología
+
+Es la mayor de todas las aves galliformes silvestres de Europa y presenta uno de los **dimorfismos sexuales** más acusados entre las aves ibéricas, tanto en tamaño como en coloración:
+
+- **Macho adulto (gallo)**. Mide entre 80 y 95 centímetros de longitud corporal, alcanza de 110 a 125 centímetros de envergadura alar y pesa habitualmente entre 3,5 y 4,5 kilogramos. Luce un plumaje oscuro y majestuoso: cabeza, cuello y garganta de color gris pizarra muy oscuro con una característica «barba» de plumas eréctiles bajo el pico, dorso y alas de tono pardo oscuro finamente vermiculado con una mancha blanca en el hombro, pecho de color **verde esmeralda o azul verdoso metálico brillante**, vientre negruzco salpicado de blanco y una gran cola negra redondeada que despliega en abanico durante el celo. Sobre cada ojo destaca una conspicua carúncula de piel desnuda de color **rojo escarlata vivo** (ceja roja) y posee un pico grande, robusto y fuertemente curvado de color blanco marfil o amarillento.
+- **Hembra adulta (gallina)**. Es notablemente más pequeña y ligera (mide unos 55-65 cm y pesa entre 1,5 y 2,2 kg), con un plumaje extraordinariamente críptico de tonos pardo rojizos, ocres y negros intensamente barreados, una amplia mancha de color **anaranjado o rojizo uniforme en el pecho** (sin listado), cola corta redondeada de tono castaño barreado y pico córneo oscuro.
+
+Como adaptación a la vida invernal en bosques nevados, ambos sexos presentan los tarsos densamente emplumados hasta la base de los dedos y desarrollan en otoño e invierno una hilera de escamas córneas laterales en los dedos que actúan a modo de **raquetas de nieve** naturales para caminar sin hundirse sobre la nieve blanda.
+
+#### Diferencias frente al Urogallo Cantábrico (*Tetrao urogallus cantabricus*)
+
+En la península ibérica sobreviven dos subespecies autóctonas aisladas geográficamente desde hace milenios, con rasgos morfológicos y ecológicos claramente diferenciados:
+
+|Característica|Urogallo pirenaico (_Tetrao urogallus aquitanicus_)|Urogallo cantábrico (_Tetrao urogallus cantabricus_)|
+|---|---|---|
+|**Distribución en España**|Cordillera pirenaica (Navarra, Huesca, Lleida, Girona y Andorra).|Cordillera Cantábrica (Asturias, León, Cantabria y Palencia).|
+|**Hábitat forestal principal**|Bosques subalpinos de coníferas (**pino negro** y **abeto blanco**) con sotobosque de rododendro y arándano.|Bosques caducifolios atlánticos (**hayedos**, **robledales** y **abedulares**) con arándano y acebo.|
+|**Tamaño y coloración**|Ligeramente mayor y algo más claro o grisáceo en el dorso de los machos.|Algo más pequeño y oscuro, con menor proporción de blanco en el vientre.|
+|**Estado de conservación**|Catalogado **«En Peligro de Extinción»** en España (población más numerosa que la cantábrica pero en declive).|Declarado oficialmente en **«Situación Crítica»** (menos de 200-300 ejemplares silvestres).|
+
+#### Hábitat, Ecología y Distribución
+
+El urogallo pirenaico es un endemismo estricto de los **Pirineos**, distribuyéndose a lo largo de ambas vertientes de la cordillera: en España ocupa de forma discontinua desde el extremo oriental de Navarra (valle de Larra-Belagua) y los valles oscenses (Ansó, Hecho, Tena, Ordesa, Chistau y Benasque) hasta el Pirineo leridano (Valle de Arán, Pallars Sobirà, Alta Ribagorça, Alt Urgell y Cerdanya) y el Pirineo gerundense (Ripollès), además de Andorra y la vertiente norte francesa.
+
+Habita en el piso montano superior y subalpino entre los 1.200 y los 2.200 metros de altitud, seleccionando bosques maduros, tranquilos y bien estructurados (con claros naturales y árboles viejos de copas amplias), dominados principalmente por **pino negro** (*Pinus uncinata*), **abeto blanco** (*Abies alba*) y **pino silvestre** (*Pinus sylvestris*), con un rico estrato arbustivo de rododendro (*Rhododendron ferrugineum*), arándano (*Vaccinium myrtillus*), enebro rastrero y gayuba.
+
+Su alimentación varía drásticamente según la estación del año:
+- **Invierno**. Lleva una vida eminentemente arborícola y se alimenta casi exclusivamente de **acículas de pino negro, pino silvestre y abeto**, que digiere gracias a unos ciegos intestinales muy largos con flora bacteriana especializada.
+- **Primavera y verano**. Desciende al suelo para consumir brotes tiernos, yemas, flores, hojas de herbáceas y abundantes **insectos y larvas** (hormigas, escarabajos y orugas), indispensables durante las primeras semanas de vida de los pollos.
+- **Otoño**. Basa su dieta en frutos y bayas forestales, especialmente **arándanos**, frambuesas, gayubas, serbales y enebrinas.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave sedentaria, esquiva y extremadamente sensible a las molestias humanas. Durante gran parte del año lleva una vida solitaria o en pequeños grupos segregados por sexos, pero en primavera (entre finales de marzo y mayo) los machos se reúnen al amanecer en áreas tradicionales del bosque llamadas **cantaderos** para exhibirse ante las hembras. Durante el celo el macho despliega su cola en abanico, eriza las plumas del cuello, baja las alas arrastrándolas por el suelo y emite una secuencia vocal inconfundible compuesta por cuatro fases: un chasquido creciente (*redoble*), un sonido seco similar al descorche de una botella (*taponazo*), un breve silencio seguido de un sonido sibilante y raspante (*esmeril* o *siega*), momento en el que el ave queda momentáneamente sorda por la anatomía de su oído.
+
+Tras la cópula, la hembra se ocupa en solitario de la crianza: excava una somera depresión en el suelo al abrigo de matas de rododendro, enebro o troncos caídos y pone entre 5 y 9 huevos de color crema amarillento moteados de pardo. La incubación dura unos 26-28 días y los pollos son nidífugos, abandonando el nido nada más nacer y siendo capaces de realizar pequeños vuelos a las dos semanas.
+
+El urogallo pirenaico está catalogado como **«En Peligro de Extinción»** en el **Catálogo Español de Especies Amenazadas** (incluido también en el Anexo I de la Directiva Aves de la Unión Europea), contando con una población española estimada en torno a los 500-600 machos adultos que ha sufrido un importante retroceso en las últimas décadas.
+
+Sus principales factores de amenaza son:
+
+- **Alteración y fragmentación del hábitat forestal**. La apertura de pistas forestales, las cortas silvícolas inadecuadas que eliminan arbolado maduro o el sotobosque de arándano, y la pérdida de calidad estructural de los bosques subalpinos.
+
+- **Masificación turística e infraestructuras de montaña**. El desarrollo y ampliación de estaciones de esquí, el esquí de travesía y raquetas fuera de pista en invierno, y el senderismo masivo fuera de caminos durante la época de celo y cría provocan el abandono de cantaderos y nidadas.
+
+- **Colisión con cercados ganaderos y tendidos eléctricos**. El choque en vuelo rasante contra alambres de espino, vallas cinegéticas o cables aéreos en claros forestales constituye una causa relevante de mortalidad adulta.
+
+- **Cambio climático y depredación**. El aumento de las temperaturas primaverales, las lluvias frías tardías durante la eclosión de los pollos y el incremento de depredadores generalistas (como el jabalí, el zorro o la marta) reducen el éxito reproductor anual.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BpLavZwltk0?si=kBTvrTArOnkHp34_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Morfología y Dimorfismo Sexual
-
-El urogallo cantábrico es ligeramente más pequeño y presenta tonalidades más oscuras y grisáceas que el urogallo pirenaico (Tetrao urogallus aquitanicus) y las subespecies centroeuropeas, adaptadas a los bosques caducifolios oceánicos:
-
-- **Macho adulto**. Posee un plumaje espectacular dominado por tonos gris pizarra oscuro, pardo negruzco y reflejos verde metálico azulado en el pecho. Destaca su pico robusto y curvo de color marfil claro, una carúncula o ceja carnosa de color rojo intenso sobre cada ojo, una mancha blanca en el hombro y una larga cola redondeada negra con motas blancas que despliega en forma de abanico durante el celo. Sus patas están emplumadas hasta los dedos (con flecos córneos laterales en invierno que actúan como raquetas para caminar sobre la nieve).
-
-- **Hembra y pollos**. La hembra presenta un plumaje extraordinariamente críptico pardo rojizo barrado de negro y crema, con una mancha anaranjada en el pecho y cola redondeada castaña listada de negro, diseñado para camuflarse completamente entre la hojarasca y el sotobosque mientras incuba.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QLxmYWSxlJ0?si=LGD2XvP1DZesVniA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-#### Ecología, Hábitat Singular y Comportamiento
-
-A diferencia del resto de subespecies europeas y del urogallo pirenaico —que habitan casi exclusivamente en bosques de coníferas boreales o subalpinos (pinos negros, abetos y píceas)—, el urogallo cantábrico es el único representante de su especie en el mundo adaptado a vivir durante todo el año en bosques caducifolios templados sin coníferas autóctonas:
-
-- **Hábitat forestal maduro con sotobosque de arándano**. Selecciona bosques maduros y bien estructurados de [[Haya]] (*Fagus sylvatica*), [[Roble albar]] (*Quercus petraea*), [[Rebollo]] (*Quercus pyrenaica*) y [[Abedul]] (*Betula pubescens*), entre los 800 y los 1.800 metros de altitud. Es imprescindible que el bosque tenga claros naturales que permitan la entrada de luz para el desarrollo de un estrato arbustivo denso dominado por el [[Arándano]] (*Vaccinium myrtillus*), acompañado de brezos y de [[Acebo]] (*Ilex aquifolium*).
-
-- **Alimentación estacional**. Su dieta cambia radicalmente según la estación: en primavera consume brotes tiernos de haya, abedul y hierbas; en verano y otoño se alimenta intensamente de bayas de arándano, hojas y flores; y durante el crudo invierno cantábrico sobrevive a base de yemas de árboles caducifolios y hojas y frutos de acebo (especie perennifolia clave en su supervivencia invernal). Los pollos durante sus primeras semanas dependen de una dieta rica en invertebrados (hormigas, orugas y escarabajos) presentes en los arandaneros.
-
-- **El celo y los «cantaderos»** (*Lek*). Entre marzo y mayo tiene lugar la exhibición nupcial en áreas tradicionales del bosque conocidas como cantaderos (leks), donde los machos emiten su complejo canto (compuesto por chasquidos, redobles, taponazos y sonidos de esmerilado durante los cuales pierden momentáneamente la audición) con la cola desplegada en abanico y el cuello erguido para atraer a las hembras.
-
-- **Reproducción**. Es una especie polígama en la que solo unos pocos machos dominantes copulan con las hembras. Tras la cópula, la hembra se aleja para construir un nido somero en el suelo al pie de un árbol o mata de brezo, donde pone de 5 a 8 huevos que incuba en solitario durante unos 26–28 días. Los pollos son nidífugos y capaces de realizar pequeños vuelos a las dos semanas de nacer.
-
-#### Evolución Histórica y Distribución Actual
-
-Aislado geográficamente del núcleo pirenaico desde hace miles de años tras el retroceso de las glaciaciones, el urogallo cantábrico ocupaba todavía a mediados del siglo XX una franja continua de más de 5.000 km² desde los Ancares (Lugo y León) hasta el oeste de Cantabria y el norte de Palencia.
-
-Desde finales de la década de 1970 sufrió una regresión drástica y continua, perdiendo más del 70 % de su área de ocupación y quedando extinguido en Galicia y Palencia.
-
-Hoy sobrevive dividido en dos sectores principales cada vez más aislados entre sí: el sector occidental (que concentra la inmensa mayoría de la población, repartida entre el Parque Natural de Fuentes del Narcea, Degaña e Ibias y Somiedo en Asturias, y los valles leoneses de Laciana, Alto Sil y Omaña) y un sector oriental extremadamente reducido y crítico en el entorno de Redes, Ponga, Riaño y Liébana (Cantabria).
-
-#### Amenazas
-
-El acusado declive poblacional registrado en las últimas décadas responde a una combinación de alteraciones estructurales del hábitat forestal, presiones antrópicas y factores climáticos:
-
-- **Degradación y fragmentación del bosque maduro**. La simplificación de los bosques (pérdida de claros naturales con arandaneros por abandono de aprovechamientos tradicionales o talas inadecuadas), el sobrepastoreo de ganado doméstico y ungulados silvestres ([[Ciervo]]s y [[Corzo]]s) que ramonean el arándano y el acebo, y la apertura de pistas forestales han deteriorado la calidad de sus áreas de cría y alimentación.
-
-- **Colisiones con infraestructuras y molestias humanas**. El choque contra vallados cinegéticos o ganaderos y tendidos eléctricos en zonas de niebla o vuelos crepusculares constituye una causa directa de mortalidad adulta. Asimismo, el senderismo fuera de pista, los deportes de montaña y la recolección intensiva de setas o frutos en zonas sensibles provocan molestias graves durante la época de celo y cría.
-
-- **Cambio climático y baja productividad reproductora**. El aumento de las temperaturas primaverales, las primaveras lluviosas y frías durante la eclosión de los pollos (que mueren por hipotermia) y el desfase fenológico entre el nacimiento de los pollos y el pico de abundancia de insectos en los arandaneros reducen drásticamente el éxito reproductor anual.
-
-- **Depredación y cuello de botella genético**. En poblaciones tan pequeñas y aisladas, la presión de depredadores generalistas ([[Marta]], [[Zorro]], [[Jabalí]], [[Azor]]) sobre puestas y pollos, junto con la pérdida de variabilidad genética por consanguinidad, compromete la viabilidad demográfica a corto plazo.
-
-#### Conservación
-
-Declarado especie En Situación Crítica en España en 2018 (Orden TEC/1078/2018) e incluido En Peligro de Extinción, cuenta con la Estrategia para la Conservación del Urogallo Cantábrico aprobada por el MITECO y planes específicos de recuperación en Asturias, Castilla y León y Cantabria.
-
-España desarrolla un complejo programa de conservación ex situ liderado por el MITECO y las comunidades autónomas en el Centro de Cría de Valsemana (La Ercina, León) y el centro de Sobrescobio (Asturias), trabajando en el mantenimiento de un reservorio genético, la cría de pollos con mínimo contacto humano y su liberación controlada en hábitats óptimos mediante técnicas de aclimatación campestre y seguimiento por radioemisor.
-
-Las actuaciones sobre el terreno incluyen tratamientos silvícolas para abrir claros en hayedos y robledales y favorecer el crecimiento del arándano, plantaciones de acebo, señalización y retirada de vallados peligrosos, regulación estricta del acceso público a zonas críticas durante el celo y la cría, y acuerdos de custodia forestal con juntas vecinales y propietarios locales.
-
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/zLswYchdOGg?si=zW-JOFvX4aXvugbE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

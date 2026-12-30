@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 
 

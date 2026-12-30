@@ -36,7 +36,7 @@ Además de su labor coordinadora, el OAPN ejerce la gestión directa sobre una r
 
 - **Finca de [[Quintos de Mora]]** (Los Yébenes (Toledo)): Finca mediterránea de casi 7.000 hectáreas en los Montes de Toledo; laboratorio vivo de gestión cinegética, seguimiento de fauna, cría de especies amenazadas (como el águila imperial) y escuela de prácticas forestales.
 
-- **Refugio Nacional de Caza de las [[Islas Chafarinas]]** (Mar de Alborán (Norte de África)): Archipiélago de soberanía española protegido integralmente; alberga colonias críticas de [[Gaviota de Audouin]], [[Pardela cenicienta]], [[Águila pescadora]], praderas de *[[Posidonia oceanica]] oceanica* y [[Lapa ferrugínea]] (Patella ferruginea).
+- **Refugio Nacional de Caza de las [[Islas Chafarinas]]** (Mar de Alborán (Norte de África)): Archipiélago de soberanía española protegido integralmente; alberga colonias críticas de [[Gaviota de Audouin]], [[Pardela cenicienta]], [[Águila pescadora]], praderas de *[[Posidonia]] oceanica* y [[Lapa ferrugínea]] (Patella ferruginea).
 
 - **Finca Lugar Nuevo y Selladores-Contadero** (Andújar (Jaén)): Más de 18.000 hectáreas en el corazón del Parque Natural de la Sierra de Andújar (Sierra Morena), hábitat crítico para la conservación del [[Lince ibérico]] (*Lynx pardinus*), el [[Águila imperial ibérica]] y el [[Lobo ibérico]].
 

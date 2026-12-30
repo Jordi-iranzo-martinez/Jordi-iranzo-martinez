@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El ciervo común (*Cervus elaphus*) es el mayor de los cérvidos nativos de la península ibérica y una de las especies más emblemáticas de la fauna forestal europea, inconfundible por su porte majestuoso, su pelaje pardo rojizo y las grandes cuernas ramificadas que portan los machos.
 

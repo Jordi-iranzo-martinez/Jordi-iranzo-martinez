@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El alcornoque (*Quercus suber*) es un árbol perennifolio de tamaño mediano a grande perteneciente a la familia de las fagáceas, emblemático del Mediterráneo occidental y célebre por su **gruesa corteza suberosa, esponjosa, aislante e ignífuga (el corcho)**. Esta extraordinaria adaptación evolutiva lo convierte en uno de los pocos árboles mediterráneos capaces de sobrevivir intactos a los incendios forestales —rebrotando con vigor desde las yemas latentes protegidas bajo su corcho— y sostiene tanto bosques naturales de altísima biodiversidad (alcornocales) como sistemas agrosilvopastorales milenarios (las dehesas), contando en la **Comunitat Valenciana** con uno de sus enclaves mediterráneos más singulares y valiosos en la **Sierra de Espadán**.
 

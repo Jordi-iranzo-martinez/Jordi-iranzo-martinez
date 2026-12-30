@@ -1,10 +1,14 @@
 
-El pinzón azul del Teide (*Fringilla teydea*) es un ave paseriforme forestal perteneciente a la familia de los fringílidos, endémica exclusiva de la isla de Tenerife (Islas Canarias) y considerada una de las joyas ornitológicas más emblemáticas de la avifauna española y europea. Estrictamente adaptado a los bosques maduros de pino canario (*Pinus canariensis*) y a los retamares de alta montaña de las faldas del Teide, destaca en los machos adultos por su inconfundible plumaje de color azul pizarra intenso y por su pico cónico robusto especializado en extraer los piñones de las piñas del pino canario.
+El pinzón azul del Teide (*Fringilla teydea*) es un ave paseriforme forestal perteneciente a la familia de los fringílidos, endémica exclusiva de la isla de Tenerife (Islas Canarias) y considerada una de las joyas ornitológicas más emblemáticas de la avifauna española y europea.
+
+Estrictamente adaptado a los bosques maduros de pino canario (*Pinus canariensis*) y a los retamares de alta montaña de las faldas del Teide, destaca en los machos adultos por su inconfundible plumaje de color azul pizarra intenso y por su pico cónico robusto especializado en extraer los piñones de las piñas del pino canario.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Fringilla teydea* Webb, Berthelot & Moquin-Tandon, 1836 (el epíteto específico *teydea* hace referencia al volcán del Teide, en Tenerife). Tras los estudios genéticos, morfológicos y vocales publicados en 2016, las poblaciones de la vecina isla de Gran Canaria fueron elevadas a especie independiente bajo el nombre de **pinzón azul de Gran Canaria** (*Fringilla polatzeki*), quedando *Fringilla teydea* como endemismo estricto de Tenerife.
+
 - **Familia**. Fringillidae (orden Passeriformes, dentro del género *Fringilla* junto al pinzón vulgar *Fringilla coelebs*, el pinzón canario *Fringilla canariensis*, el pinzón azul de Gran Canaria *Fringilla polatzeki* y el pinzón real *Fringilla montifringilla*).
+
 - **Otros nombres**. Pinzón azul de Tenerife, pájaro azul del Teide, *pinsà blau del Teide* (en catalán y valenciano), *pimpín azul do Teide* (en gallego) y *teideko txonta urdina* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,6 +18,7 @@ Es un fringílido de tamaño mediano y constitución robusta y compacta, notable
 Presenta un marcado dimorfismo sexual en la coloración del plumaje adulto:
 
 - **Macho adulto**. Exhibe un plumaje extraordinariamente elegante y uniforme de color **azul pizarra intenso o azul grisáceo acero** que cubre prácticamente toda la cabeza, la nuca, el dorso, la garganta, el pecho y los flancos, aclarándose hacia un tono blanco azulado o gris pálido en el bajo vientre y las plumas infracoberteras caudales (debajo de la cola). En el ojo destaca un fino anillo ocular incompleto formado por dos pequeñas medialunas blancas por encima y por debajo del párpado, y en las alas negras muestra dos estrechas franjas alares de color gris azulado claro (mucho menos llamativas que las anchas bandas blancas del pinzón vulgar). Su pico es grande, cónico, puntiagudo y robusto, de color gris plomo o azulado oscuro (más pálido en la base de la mandíbula inferior), y sus patas son fuertes y de tono pardo rosado oscuro.
+
 - **Hembra adulta y ejemplares juveniles**. Presentan un plumaje mucho más discreto y críptico de color **pardo grisáceo o gris oliváceo uniforme** en las partes superiores, con la garganta, el pecho y los flancos de tono gris parduzco claro, el bajo vientre blanquecino, un tenue anillo ocular claro alrededor del ojo oscuro y dos estrechas franjas alares de color blanco sucio o crema pálido.
 
 #### Diferencias frente a Otros Pinzones Presentes en Tenerife y Gran Canaria

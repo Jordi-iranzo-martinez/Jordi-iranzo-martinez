@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 Los erizos de mar (clase Echinoidea) son invertebrados marinos bentónicos pertenecientes al filo de los equinodermos (Echinodermata), estrechamente emparentados con las estrellas, ofiuras, holoturias y crinoideos, reconocibles por su caparazón calcáreo globoso o aplanado cubierto de púas móviles. 
 

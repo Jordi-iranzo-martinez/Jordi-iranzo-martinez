@@ -1,69 +1,63 @@
 
-La lagartija roquera (*Podarcis muralis*) es un pequeño reptil escamoso perteneciente a la familia de los lacértidos, ampliamente distribuido por Europa central y meridional y presente en la mitad norte y sistemas montañosos húmedos de la península ibérica. 
+La **lagartija roquera** (*Podarcis muralis*) es un pequeño reptil escamoso rupícola de la familia de los lacértidos, muy reconocible por su cuerpo esbelto y moderadamente aplanado, su diseño dorsal pardo reticulado con una franja oscura lateral bien marcada y su vientre habitualmente blanco, amarillento o anaranjado salpicado de manchas oscuras.
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/PDBkdigiqZI?si=AE7LqmOW-B933ZNV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-Ágil, trepadora y estrechamente ligada a paredes rocosas, taludes pedregosos, claros forestales frescos y muros rurales, destaca por su silueta esbelta y algo aplanada, su dorso reticulado en tonos pardos o grisáceos y su vientre liso y a menudo intensamente coloreado de naranja o rojizo en época de celo.
+En la península ibérica aparece principalmente en la mitad norte y los principales sistemas montañosos del centro y este —alcanzando enclaves frescos y elevados de la **Comunitat Valenciana** como Els Ports y Penyagolosa, además de los Pirineos, la cordillera Cantábrica, el Sistema Ibérico y el Sistema Central—, donde desempeña un papel ecológico relevante como depredadora diurna de artrópodos.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Podarcis muralis* (Laurenti, 1768) (en la península ibérica se han reconocido tradicionalmente poblaciones adscritas a la subespecie nominal *Podarcis muralis muralis* y formas locales del norte y montaña como *P. m. brongniardii* o *P. m. rasquinetii* en islotes cantábricos, dentro de un complejo evolutivo con notable diversidad genética).
+- **Nombre científico**. *Podarcis muralis* (Laurenti, 1768). En la península ibérica se reconocen diversas subespecies geográficas con diferenciación morfológica y genética, entre ellas *P. m. brongniardii* (mitad norte y Pirineos), *P. m. rasquinetii* (islotes cantábricos) y poblaciones montanas del Sistema Central e Ibérico tratadas tradicionalmente bajo *P. m. muralis* o *P. m. nigriventris* / formas locales según revisión taxonómica.
 
-- **Familia**. Lacertidae (orden Squamata, suborden Sauria, dentro del género *Podarcis*, que agrupa a las lagartijas de pared europeas y mediterráneas).
+- **Familia**. Lacertidae (orden Squamata, género *Podarcis*, al que pertenecen también la lagartija parda o ibérica, la lagartija balear, la lagartija de las Pitiusas y la lagartija serrana).
 
-- **Otros nombres**. *Sargantana roquera* o *sargantana de paret* (en catalán y valenciano), *lagartixa dos muros* (en gallego) y *horma-sugandila* (en euskera).
+- **Otros nombres**. Lagartija común de muros, *sargantana roquera* (en Cataluña y Comunitat Valenciana), *lagarta dos muros* (en Galicia), *llagartesa roquera* (en Asturias) y *horma-sugandila* (en el País Vasco).
 
-#### Descripción Física e Identificación
+#### Descripción Física y Morfología
 
-Es una lagartija de tamaño pequeño a mediano, cuerpo esbelto, cabeza relativamente larga y algo puntiaguda, y cola larga y afilada (que supera casi el doble de la longitud cabeza-cuerpo cuando no ha sufrido autotomía). Los adultos alcanzan entre **5 y 7,5 centímetros** de longitud cabeza-cuerpo (y entre **15 y 21 centímetros** de longitud total), con un peso reducido de apenas **4 a 10 gramos**.
+Es un lacértido de tamaño pequeño a mediano y constitución ágil y estilizada, con una longitud hocico-cloaca de entre **5,5 y 7,5 centímetros** (alcanzando con su larga y fina cola entre **16 y 21 centímetros** de longitud total), siendo los machos adultos ligeramente mayores, más robustos y de cabeza más ancha que las hembras.
 
-Presenta un claro **dimorfismo sexual** en proporciones y coloración:
+Su cuerpo y cabeza son moderadamente aplanados —adaptación morfológica que le permite deslizarse con facilidad por grietas estrechas y trepar por paredes verticales—, presentando escamas dorsales pequeñas, granulares y lisas (o muy débilmente aquilladas) y un collar gular liso y bien marcado bajo el cuello.
 
-- **Machos adultos**. Poseen cabeza más ancha y robusta, extremidades posteriores más largas, poros femorales muy marcados y un diseño dorsal contrastado sobre fondo **pardo grisáceo, bronceado o verdoso apagado**, intensamente reticulado y vermiculado de negro o pardo oscuro, con flancos oscuros moteados de claro y a menudo pequeños puntos azulados en las escamas ventrales externas.
+Su coloración y diseño muestran una notable variabilidad individual y geográfica:
+- **Dorso y flancos**. El dorso es de color **pardo grisáceo, pardo rojizo o oliváceo**, recorrido habitualmente por un reticulado negro irregular o pequeñas manchas oscuras (a menudo alineadas en el centro de la espalda), mientras que en cada costado destaca una **ancha banda longitudinal pardo oscura o negruzca** delimitada por encima por una línea clara dorada o blanquecina (más nítida en las hembras y juveniles). En los machos adultos suelen aparecer **pequeñas manchas u ocelos de color azul brillante** en las escamas ventrales más externas (bordeando los flancos).
+- **Vientre y garganta**. Las partes inferiores son lisas y presentan un polimorfismo cromático muy característico: pueden ser de color **blanco puro, amarillo pálido o naranja rojizo intenso**, habitualmente salpicadas de **manchas o puntos negros muy contrastados** en la garganta y el vientre (especialmente abundantes en los machos adultos).
 
-- **Hembras adultas**. Muestran cabeza más estrecha, cuerpo más estilizado y un patrón dorsal más rayado y uniforme, con dos bandas dorsolaterales claras bien definidas que delimitan una banda vertebral parda y flancos oscuros lisos o finamente punteados.
+#### Diferencias con Otras Lagartijas del Género *Podarcis* en España
 
-- **Coloración ventral y garganta**. El vientre carece de punteado denso generalizado (o presenta motas negras concentradas sobre todo en la garganta y bordes laterales) y exhibe tonos variables que van del **blanco nacarado y crema amarillento al naranja intenso o rojo ladrillo vivo** (especialmente en machos durante la primavera).
+En las montañas del centro y este peninsular —como el Sistema Ibérico y las sierras interiores de Castellón y Valencia— la lagartija roquera entra en contacto con la lagartija parda o ibérica (*Podarcis liolepis* / *P. hispanicus*) y en alta montaña con las lagartijas serranas (*Iberolacerta* spp.), distinguiéndose por su cabeza menos aplastada y su vientre moteado de negro:
 
-#### Diferencias frente a Otras Lagartijas Ibéricas Afines
-
-En zonas de contacto del norte y centro peninsular suele coincidir con la lagartija ibérica (*Podarcis hispanicus* / complejo *Podarcis* ibérico) y la lagartija bocagei (*Podarcis bocagei*), distinguiéndose por sus escamas dorsales, diseño ventral y hábitat:
-
-|Característica|Lagartija roquera (*Podarcis muralis*)|Lagartija ibérica (*Podarcis* grupo *hispanicus*)|Lagartija de Bocage (*Podarcis bocagei*)|
+|Característica|Lagartija roquera (_Podarcis muralis_)|Lagartija parda / ibérica (_Podarcis liolepis_ / _P. hispanicus_)|Lagartija serrana (_Iberolacerta monticola_ / _I. cyreni_)|
 |---|---|---|---|
-|**Complexión y cabeza**|Esbelta pero algo robusta; cabeza moderadamente alta y afilada.|Muy aplanada dorsoventralmente; cabeza muy chata y afilada.|Más compacta y robusta; hocico más corto y alto.|
-|**Escamas dorsales**|Pequeñas, granulares y ligeramente aquilladas.|Muy pequeñas, lisas y planas.|Granulares y lisas.|
-|**Vientre y garganta**|Blanco, amarillento, naranja o rojo vivo; garganta a menudo reticulada.|Blanquecino o crema nacarado; garganta con puntos oscuros.|Blanco, amarillento o anaranjado; garganta generalmente sin manchas.|
-|**Distribución en España**|Mitad norte, Pirineos, Cordillera Cantábrica, Sistema Ibérico norte y Sistema Central.|Amplia en la mitad sur, este y centro (incluida la Comunitat Valenciana).|Cuadrante noroccidental ibérico (Galicia, Asturias, León, Zamora).|
+|**Forma de la cabeza**|Moderadamente alta y robusta, con hocico algo redondeado.|Muy **estrecha, puntiaguda y fuertemente aplastada**.|Moderadamente aplastada, con escamas grandes.|
+|**Diseño ventral**|Blanco, amarillo o naranja, **con abundantes manchas negras** (sobre todo en machos).|Blanco, crema o anaranjado **liso o casi sin manchas oscuras**.|Blanco, amarillo o verdoso, con puntos oscuros variables.|
+|**Ocelos azules laterales**|Pequeños ocelos azules en el borde externo del vientre en machos.|Generalmente ausentes o muy tenues.|Ocelo azul intenso en el hombro (*axilar*) en muchas poblaciones.|
+|**Hábitat y clima**|Climas frescos, húmedos o de montaña (0-2.400 m); muros, rocas y claros.|Climas mediterráneos cálidos y secos (0-1.800 m); roquedos y matorrales.|Alta montaña húmeda y rocosa (1.400-2.500 m; Cantábrica, Central, Pirineos).|
 
-#### Hábitat y Distribución
+#### Hábitat, Ecología y Distribución
 
-La lagartija roquera posee una amplia distribución europea que abarca desde el norte de España y Francia a través de Europa central, Italia y los Balcanes hasta el noroeste de Anatolia.
+La lagartija roquera posee una amplia distribución europea que abarca desde el norte y centro de la península ibérica, Francia, Bélgica, sur de Alemania y los Alpes hasta Italia, los Balcanes y Asia Menor, habiendo sido introducida también en el sur de Gran Bretaña y América del Norte.
 
-En España su área de distribución se concentra en la **mitad septentrional y sistemas montañosos húmedos o subhúmedos**: Galicia oriental, Cornisa Cantábrica, País Vasco, Navarra, Pirineos, norte de Castilla y León, La Rioja, sector septentrional del Sistema Ibérico y puntos del Sistema Central, desde el nivel del mar en la costa cantábrica hasta superar los **2.000 metros de altitud** en los Pirineos. 
+En España ocupa de forma continua toda la **mitad norte peninsular** (Galicia, Asturias, Cantabria, País Vasco, Navarra, La Rioja, Pirineos y Prepirineo de Aragón y Cataluña, y gran parte de Castilla y León) y desciende hacia el sur siguiendo los principales sistemas montañosos: el **Sistema Central** (sierra de Guadarrama, Ayllón, Gredos y Francia), el **Sistema Ibérico** (Burgos, Soria, Zaragoza, Guadalajara, Cuenca, Teruel y las sierras septentrionales de la **Comunitat Valenciana**, como Els Ports de Morella y el macizo de Penyagolosa en Castellón) y los **Montes de Toledo**, habitando desde el nivel del mar en la costa cantábrica hasta los **2.400 metros de altitud** en los Pirineos.
 
-En la **Comunitat Valenciana** falta de forma natural (siendo sustituida en roquedos, muros y matorrales por especies del complejo de la lagartija ibérica como *Podarcis liolepis* y *Podarcis hispanicus*).
+Es una especie **rupícola y mesófila** que requiere mayor humedad ambiental y temperaturas más frescas que la lagartija ibérica: selecciona muros de piedra seca, tapias rurales, roquedos soleados, pedregales, claros y bordes de bosques caducifolios y montanos (hayedos, robledales, pinares de pino silvestre), riberas fluviales, taludes ferroviarios y construcciones tradicionales en pueblos de montaña.
 
-Selecciona ambientes frescos o moderadamente húmedos con abundante insolación y sustratos estructurados donde trepar y refugiarse: **roquedos, canchales, taludes pedregosos, muros de piedra seca, ruinas, bordes y claros de bosques caducifolios o de montaña** (hayedos, robledales y pinares), así como entornos rurales y urbanos con jardines y tapias.
+Su alimentación es estrictamente **carnívora e insectívora**: caza activamente durante el día todo tipo de pequeños artrópodos terrestres y voladores —arañas, escarabajos, moscas, mosquitos, saltamontes, grillos, hormigas, chinches, orugas y cochinillas—, consumiendo ocasionalmente también frutos silvestres muy maduros o néctar.
 
-#### Comportamiento, Alimentación y Reproducción
+#### Comportamiento, Reproducción y Conservación
 
-Es un reptil estrictamente **diurno y heliófilo** que regula su temperatura corporal soleándose sobre rocas y muros orientados al sol y refugiándose en grietas durante las horas más calurosas o ante cualquier amenaza. 
+Es un reptil estrictamente **diurno, heliófilo y muy territorial**: pasa las primeras horas de la mañana tomando el sol sobre rocas o muros orientados al este hasta alcanzar su temperatura corporal óptima (alrededor de 32-35 °C), momento en que patrulla activamente en busca de presas y defiende su territorio frente a otros machos mediante exhibiciones posturales y persecuciones. Como defensa frente a depredadores (cernícalos, alcaudones, culebras lisas y culebras bastardas) recurre a la **autotomía caudal**, desprendiendo su cola para distraer al atacante y regenerándola posteriormente. En las zonas de montaña hiberna entre noviembre y febrero bajo piedras profundas o grietas rocosas.
 
-Es una excelente trepadora capaz de desplazarse con rapidez por paredes verticales, y cuenta con **autotomía caudal** para desprender la cola si es capturada por aves, culebras o pequeños carnívoros. En zonas frías y de montaña hiberna bajo tierra o en fisuras profundas entre noviembre y febrero-marzo.
+La reproducción tiene lugar entre la primavera y el verano (de marzo a julio). Tras el cortejo, las hembras realizan de **1 a 3 puestas anuales** compuestas habitualmente por **2 a 8 huevos** blancos de cáscara apergaminada, que entierran bajo piedras soleadas, entre raíces o en grietas húmedas, eclosionando al cabo de 6 a 10 semanas.
 
-Su dieta es **insectívora y artrópoda**, capturando activamente arañas, moscas, mosquitos, escarabajos pequeños, saltamontes, orugas, hormigas, cochinillas y pequeños caracoles.
+En España está incluida en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESPRE)** y catalogada como especie de **«Preocupación Menor» (LC)** tanto en la Lista Roja de la UICN como en el Atlas y Libro Rojo de los Anfibios y Reptiles de España, manteniendo poblaciones abundantes y estables en el norte peninsular.
 
-El celo se desarrolla en primavera (abril-mayo), con territorialidad marcada en los machos. Es una especie **ovípara**: entre mayo y julio la hembra deposita una o dos puestas anuales de **3 a 8 huevos** blancos bajo piedras o en grietas terrosas húmedas, que eclosionan tras unos 50 a 75 días dando lugar a crías independientes.
+Sus principales factores de amenaza a escala local son:
 
-#### Amenazas y Conservación
+- **Cambio climático y aridificación en el límite meridional**. El aumento de las temperaturas estivales y las sequías prolongadas provocan la contracción altitudinal y la regresión local de las poblaciones más meridionales y aisladas en el Sistema Central, Montes de Toledo y Sistema Ibérico sur (incluidas las sierras de Castellón).
 
-En España está incluida en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE)** y figura como *Preocupación Menor* en el Libro Rojo de los Anfibios y Reptiles de España y en la Lista Roja de la UICN.
+- **Destrucción de muros tradicionales de piedra seca y uso de biocidas**. La sustitución de tapias rurales por vallas metálicas o muros de hormigón liso sin grietas, junto con el empleo de insecticidas en huertas y entornos rurales, reduce sus refugios y presas.
 
-No obstante, sufre presiones locales relevantes:
+- **Depredación por mascotas domésticas**. Los gatos domésticos y asilvestrados en pueblos y urbanizaciones de montaña ejercen una intensa depredación sobre los ejemplares que habitan en muros y jardines.
 
-- **Intensificación agrícola y urbanística**. La eliminación de muros tradicionales de piedra seca, setos y taludes naturales reduce sus refugios.
 
-- **Uso de plaguicidas**. Los tratamientos insecticidas y herbicidas en entornos rurales y jardines merman sus presas y provocan intoxicaciones.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/PDBkdigiqZI?si=AE7LqmOW-B933ZNV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- **Depredación por mascotas y cambio climático**. Los gatos domésticos sueltos ejercen una fuerte depredación en zonas habitadas, mientras que la aridificación estival limita sus poblaciones más meridionales y montanas.

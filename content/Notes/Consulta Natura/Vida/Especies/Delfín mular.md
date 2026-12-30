@@ -1,5 +1,11 @@
+---
+tags:
+  - Pokémon
+---
 
-El delfín mular (*Tursiops truncatus*) es el cetáceo odontoceto más familiar y emblemático de las costas templadas y tropicales de todo el mundo, protagonista habitual de avistamientos cercanos a tierra y de estudios sobre cognición marina. Dotado de una complexión robusta, un pico corto y bien delimitado y un repertorio acústico muy sofisticado, ocupa un papel clave como depredador apical tanto en aguas costeras de plataforma como en mar abierto, con poblaciones residentes y de paso muy conocidas en el litoral español y en el Mediterráneo.
+El delfín mular (*Tursiops truncatus*) es el cetáceo odontoceto más familiar y emblemático de las costas templadas y tropicales de todo el mundo, protagonista habitual de avistamientos cercanos a tierra y de estudios sobre cognición marina. 
+
+Dotado de una complexión robusta, un pico corto y bien delimitado y un repertorio acústico muy sofisticado, ocupa un papel clave como depredador apical tanto en aguas costeras de plataforma como en mar abierto, con poblaciones residentes y de paso muy conocidas en el litoral español y en el Mediterráneo.
 
 #### Taxonomía y Nombres Comunes
 

@@ -1,10 +1,16 @@
+---
+tags:
+  - Pokémon
+---
 
 El petirrojo europeo (*Erithacus rubecula*) es uno de los pequeños pájaros insectívoros más populares, familiares y queridos de toda Europa y la península ibérica. Inconfundible por su llamativa mancha de color naranja rojizo intenso que cubre su rostro, garganta y pecho, destaca tanto por su carácter confiado y curioso en parques, huertos y bosques húmedos como por su extraordinaria territorialidad invernal —defendida mediante un canto melodioso y cristalino que tanto machos como hembras mantienen incluso en los meses más fríos del año—.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Erithacus rubecula* (Linnaeus, 1758). En España habitan varias poblaciones diferenciadas: la subespecie nominal (*Erithacus rubecula rubecula*) en gran parte de la península ibérica, el archipiélago balear y los contingentes invernantes europeos; la subespecie *Erithacus rubecula melophilus* en el noroeste atlántico y las Islas Británicas; y las subespecies endémicas macaronésicas de las Islas Canarias (*Erithacus rubecula superbus* en Tenerife y *Erithacus rubecula marionae* en Gran Canaria, consideradas en estudios moleculares recientes especies independientes bajo los nombres de petirrojo de Tenerife y petirrojo de Gran Canaria por su pecho rojo anaranjado mucho más intenso, anillo ocular blanco muy marcado y canto diferenciado).
+
 - **Familia**. Muscicapidae (orden Passeriformes, subfamilia Saxicolinae, estrechamente emparentado con el pechiazul *Luscinia svecica*, el ruiseñor común *Luscinia megarhynchos* y los colirrojos).
+
 - **Otros nombres**. Petirrojo común, paporrubio, *pit-roig* (en catalán, valenciano y baleárico), *paporroibo* (en gallego) y *txantxangorria* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,6 +20,7 @@ Es un ave paseriforme de tamaño pequeño y silueta compacta, redondeada y algo 
 No existe dimorfismo sexual apreciable en el plumaje (machos y hembras adultos son completamente idénticos):
 
 - **Plumaje adulto**. Luce un amplio y vistoso babero o escudo de color **naranja rojizo o rojo anaranjado vivo** que abarca la frente, los lados de la cara (alrededor de los ojos), la garganta y todo el pecho, enmarcado lateralmente en el cuello y los hombros por una franja difusa de color gris azulado ceniza. Toda la parte superior (píleo, nuca, dorso, alas y cola) es de color **pardo oliváceo cálido uniforme**, con una fina banda ocrácea poco marcada en las puntas de las coberteras alares mayores, mientras que el vientre es de color blanco puro y los flancos son de tono pardo anteado.
+
 - **Ejemplares juveniles (primer verano)**. Carecen por completo del pecho naranja característico de los adultos: presentan un plumaje críptico de color pardo oliváceo intensamente moteado y escamado de manchas doradas y crema en todo el cuerpo, la cabeza y el pecho (aspecto similar al de un pequeño zorzal), adquiriendo la mancha naranja adulta tras su primera muda parcial a finales del verano o principios del otoño.
 
 #### Diferencias frente a Otras Aves Pequeñas de Pecho Anaranjado o Rojizo
@@ -34,6 +41,7 @@ El petirrojo europeo posee una amplia distribución paleártica occidental que a
 En España muestra una marcada diferencia estacional en su distribución geográfica:
 
 - **Población reproductora (primavera-verano)**. Cría de forma abundante en toda la mitad norte y los sistemas montañosos húmedos o frescos de la península ibérica: Galicia, Cornisa Cantábrica, País Vasco, Navarra, Pirineos, Castilla y León, Sistema Ibérico (incluidas las sierras interiores frescas de Castellón y Valencia como Penyagolosa, Els Ports y la Serranía del Turia), Sistema Central, Montes de Toledo, Extremadura y sierras béticas de Andalucía, además de las Islas Baleares (Mallorca y Menorca) y las Islas Canarias (Tenerife y Gran Canaria). Selecciona bosques caducifolios y mixtos frescos (hayedos, robledales, castañares, abedulares), pinares húmedos, bosques de ribera (sotos fluviales) y parques arbolados sombríos con sotobosque denso de zarzas, helechos, hiedra o acebos, desde el nivel del mar en el norte hasta superar los 1.800-2.000 metros en el sur.
+
 - **Población invernante (octubre-marzo)**. Entre septiembre y noviembre la península ibérica y Baleares reciben millones de petirrojos invernantes procedentes del norte y centro de Europa (Escandinavia, Alemania, Polonia, Francia y países bálticos). Durante el invierno se vuelve extraordinariamente común y ubicuo en prácticamente toda España —descendiendo masivamente hacia todo el litoral mediterráneo, la **Comunitat Valenciana** (omnipresente en L'Horta de València, naranjales, marjales arbolados, matorrales costeros, parques y jardines urbanos), Andalucía, Extremadura y ambas mesetas—, ocupando todo tipo de matorrales mediterráneos, huertas, olivares, setos y jardines.
 
 #### Comportamiento, Canto y Alimentación

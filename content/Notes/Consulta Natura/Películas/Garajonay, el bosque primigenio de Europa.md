@@ -25,12 +25,12 @@ El documental completo puede verse de forma gratuita en el archivo abierto de RT
 
 #### Especies detacadas
 
-- **Aves**: [[Paloma rabiche]], [[Paloma turqué]], [[Pinzón vulgar]], [[Petirrojo]], [[Mirlo común]], [[Herrerillo común]], [[Mosquitero canario]], [[Reyezuelo sencillo]], [[Gavilán común]], [[Búho chico]], [[Chocha perdiz]]
+- **Aves**: [[Paloma rabiche]], [[Paloma turqué]], [[Pinzón vulgar]], [[Petirrojo]], [[Mirlo]], [[Herrerillo común]], [[Mosquitero canario]], [[Reyezuelo sencillo]], [[Gavilán común]], [[Búho chico]], [[Chocha perdiz]]
 
 - **Reptiles y anfibios**: [[Lagarto gigante de La Gomera]], [[Lagarto tizón]], [[Lisa gomera]], [[Perenquén de Boettger]], [[Ranita meridional]]
 
 - **Mamíferos**: [[Murciélago de bosque]], [[Murciélago rabudo]], [[Orejudo canario]]
 
-- **Invertebrados**: [[Mariposa cleopatra canaria]], [[Mantis religiosa]], [[Ciempiés gigante]], [[Caracol]]
+- **Invertebrados**: [[Mariposa cleopatra canaria]], [[Mantis religiosa]], [[Escolopendra mediterránea]], [[Caracol]]
 
 - **Flora** ([[laurisilva]] y [[fayal-brezal]]): [[Viñátigo]], [[Til]], [[Laurel canario]], [[Barbusano]], [[Acebiño]], [[Palo blanco]], [[Faya]], [[Brezales]], [[Cedro canario]], [[Helecho arbóreo]], [[Bicácaro]], [[Geranio de monte]], [[Musgo]], [[Líquenes]]

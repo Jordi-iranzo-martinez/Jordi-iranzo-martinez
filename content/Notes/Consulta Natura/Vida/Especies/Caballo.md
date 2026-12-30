@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El caballo (*Equus ferus caballus*) es un mamífero perisodáctilo domesticado de gran porte, célebre por su velocidad, resistencia y estrecha vinculación histórica con el ser humano como animal de monta, tiro y trabajo.
 

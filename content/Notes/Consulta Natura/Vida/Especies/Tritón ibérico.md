@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El tritón ibérico (Lissotriton boscai) es un pequeño anfibio urodelo de la familia Salamandridae, endémico de la mitad occidental de la península ibérica y muy característico por su diminuto tamaño, su vientre de color naranja vivo y el fino filamento terminal de la cola de los machos en época nupcial.
 

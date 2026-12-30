@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La **drosera** o **rocío del sol** (género *Drosera*) es un género fascinante de plantas herbáceas perennes **carnívoras** (insectívoras) pertenecientes a la familia de las droseráceas, propias de turberas ácidas, tremedales, brezales húmedos y suelos encharcados pobres en nutrientes de todo el mundo. En la península ibérica habitan de forma autóctona tres especies —la **drosera de hoja redonda** (*Drosera rotundifolia*), la **drosera de hoja intermedia** (*Drosera intermedia*) y la **drosera de hoja larga** (*Drosera anglica*)—, todas ellas célebres por sus hojas cubiertas de llamativos tentáculos glandulosos rojizos rematados en una gota de mucílago brillante que parece rocío matinal pero actúa como una trampa adhesiva mortal para pequeños insectos.
 

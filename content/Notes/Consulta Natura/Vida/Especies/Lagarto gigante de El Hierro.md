@@ -6,7 +6,9 @@ Dado por extinguido durante décadas a mediados del siglo XX hasta su redescubri
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Gallotia simonyi* (Steindachner, 1889) (el epíteto específico honra al naturalista y explorador austríaco Oskar Simony, quien recolectó los primeros ejemplares científicos en los Roques de Salmor en 1889). Se reconocieron históricamente dos subespecies insulares: la subespecie nominal extinguida de los Roques de Salmor (*Gallotia simonyi simonyi*) y la subespecie superviviente en los acantilados de El Hierro (*Gallotia simonyi machadoi* López-Jurado, 1989).
+
 - **Familia**. Lacertidae (orden Squamata, suborden Sauria, dentro del género *Gallotia*, radiación evolutiva endémica exclusiva de las Islas Canarias).
+
 - **Otros nombres**. Lagarto de Salmor, *llangardaix gegant d'El Hierro* (en catalán y valenciano), *lagarto xigante de El Hierro* (en gallego) y *Hierroko erraldoi-muskerra* (en euskera).
 
 #### Descripción Física e Identificación
@@ -18,6 +20,7 @@ Presenta un marcado **dimorfismo sexual** en los ejemplares adultos: los machos 
 Su coloración es sobria, oscura y bien adaptada a las rocas volcánicas basálticas:
 
 - **Ejemplares adultos**. El dorso, la cabeza, las extremidades y la cola son de color **pardo muy oscuro, gris pizarra o negro parduzco uniforme**, mostrando en los costados (flancos) **dos hileras longitudinales de llamativas manchas redondeadas o alargadas de color amarillo pálido, crema o anaranjado** (de entre 5 y 10 manchas por fila, especialmente contrastadas y visibles en los machos adultos), mientras que el vientre es de tono gris oscuro o parduzco con tonos crema o amarillentos hacia el centro.
+
 - **Ejemplares juveniles**. Presentan un diseño dorsal más contrastado y críptico de color pardo grisáceo o castaño claro recorrido por bandas longitudinales pálidas y numerosas manchas o puntos amarillentos y oscuros en el dorso y los flancos, que van oscureciéndose progresivamente hasta adquirir la librea negruzca adulta hacia los 4-5 años de edad.
 
 #### Diferencias frente a Otros Lacértidos de El Hierro y Canarias

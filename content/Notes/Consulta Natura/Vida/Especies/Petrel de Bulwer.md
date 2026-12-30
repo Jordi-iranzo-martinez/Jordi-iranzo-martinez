@@ -4,7 +4,9 @@ El petrel de Bulwer (*Bulweria bulwerii*) es un ave marina estrictamente pelági
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Bulweria bulwerii* (Jardine & Selby, 1828) (el nombre del género y el epíteto específico honran al naturalista y clérigo británico James Bulwer, quien recolectó los primeros ejemplares en Madeira a principios del siglo XIX). Es una especie monotípica sin subespecies reconocidas.
+
 - **Familia**. Procellariidae (orden Procellariiformes, familia que agrupa a los petreles, pardelas y fulmares).
+
 - **Otros nombres**. Perrito (nombre popular en las Islas Canarias debido a sus vocalizaciones nocturnas en las colonias similares a ladridos), *petrell de Bulwer* (en catalán y valenciano), *petrel de Bulwer* (en gallego) y *Bulwer-ekaitz-txoria* (en euskera).
 
 #### Descripción Física e Identificación

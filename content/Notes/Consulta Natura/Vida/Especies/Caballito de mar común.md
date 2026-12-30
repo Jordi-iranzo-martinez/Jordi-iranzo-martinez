@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El caballito de mar común (*Hippocampus guttulatus* e *Hippocampus hippocampus*) es un pequeño pez óseo marino de anatomía extraordinariamente singular, célebre por su cabeza equina, su postura vertical, su cola prensil y su inusual biología reproductiva en la que es el macho quien incuba los embriones.
 

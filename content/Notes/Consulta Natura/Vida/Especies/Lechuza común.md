@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 La lechuza común (*Tyto alba*) es un ave rapaz nocturna de tamaño mediano y silueta inconfundible perteneciente a la familia de los titónidos (separada taxonómicamente de los búhos y mochuelos típicos de la familia Strigidae). Célebre por su rostro blanco en forma de corazón, su plumaje claro de tonos blanco sedoso y dorado ocráceo, su vuelo completamente silencioso y sus característicos gritos rasgados y fantasmales en la oscuridad, constituye uno de los aliados más eficaces de la agricultura tradicional española al consumir miles de pequeños roedores cada año.
 

@@ -1,39 +1,46 @@
 
-El combatiente (Calidris pugnax, anteriormente Philomachus pugnax) es un ave limícola de tamaño mediano perteneciente a la familia Scolopacidae, célebre en toda Europa por el extraordinario dimorfismo sexual y polimorfismo del plumaje nupcial de los machos, que desarrollan espectaculares golas y penachos de plumas ornamentales para competir en arenas de cortejo o leks.
+El **combatiente** (*Calidris pugnax*, citado tradicionalmente como *Philomachus pugnax*) es un ave limícola migradora de tamaño mediano de la familia de los escolopácidos, célebre por su **extraordinario dimorfismo sexual y polimorfismo en plumaje nupcial** —con machos que desarrollan gorgueras y penachos cefálicos de colores y patrones enormemente variados para exhibirse en *leks*— y por su **silueta estilizada de cabeza pequeña, cuello relativamente largo y pico fino ligeramente curvado**.
+
+En España es fundamentalmente un **migrante regular y un invernante escaso o local** (sin poblaciones reproductoras estables en el país), con citas destacadas en humedales litorales e interiores —incluidos los arrozales, marjales y salinas de la **Comunitat Valenciana** (como L'Albufera de València, El Hondo o las salinas de Santa Pola), el Delta del Ebro, Doñana y lagunas manchegas—, donde actúa como consumidor de invertebrados acuáticos y de suelo.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Calidris pugnax* (Linnaeus, 1758) (integrada en el género *Calidris* tras estudios filogenéticos que reunieron a *Philomachus* con los correlimos y afines) [1].
+- **Familia**. Scolopacidae (orden Charadriiformes, la misma familia que el correlimos común, el archibebe común, la aguja colinegra y la agachadiza común).
+- **Otros nombres**. Combatiente común, *batallaire* (en Cataluña y Comunitat Valenciana) [2], *combatent* (en Baleares), *combatedor* (en Galicia), *borrokalari* (en el País Vasco) [2].
+
+#### Descripción Física y Morfología
+
+Es un limícola de porte mediano y algo rechoncho en reposo (unos **20 a 32 cm** de longitud total según el sexo, con marcada diferencia de talla: los machos miden alrededor de 26-32 cm y las hembras —llamadas *combatientes* o *revesas* en la tradición ornitológica— unos 20-25 cm).
+
+Sus rasgos diagnósticos varían mucho según la estación y el sexo:
+- **Plumaje de eclipse / invernal y juveniles**. Dorso pardo grisáceo con bordes escamosos claros, pecho lavanda o gris parduzco suave y vientre blanco; los jóvenes suelen mostrar un tono más cálido o anteado en el pecho y las coberteras.
+- **Plumaje nupcial de los machos**. Presenta una enorme variabilidad individual (negro, blanco, castaño, rojizo o barrado) en la **gorguera** y en los **mechones auriculares**, junto con zonas de piel facial desnuda (a menudo anaranjada o rojiza) durante el cortejo; en la mayoría de los individuos el **pico es algo más corto y de aspecto menos fino** que en los archibebes, y las patas varían del naranja/rosado al gris verdoso según época y edad.
+- **Vuelo y cola**. En vuelo muestra una **franja alar estrecha** poco llamativa y **dos manchas ovaladas blancas muy netas a los lados de la base de la cola** (rasgo clave para separarlo de otros limícolas).
+
+#### Diferencias con Otros Limícolas de Humedal en España
+
+En arrozales, marismas y lagunas peninsulares suele confundirse con el archibebe común o el correlimos zarapitín:
+
+|Característica|Combatiente (_Calidris pugnax_)|Archibebe común (_Tringa totanus_)|Correlimos zarapitín (_Calidris ferruginea_)|
+|---|---|---|---|
+|**Base de la cola en vuelo**|**Dos manchas blancas ovaladas** laterales; obispillo oscuro.|Cuña blanca muy ancha y evidente en el dorso inferior.|Obispillo blanco limpio (sin mancha oscura central).|
+|**Pico**|Recto o levemente decurvado, longitud moderada.|Algo más largo y recto, base rojiza/anaranjada.|Largo y claramente curvado hacia abajo.|
+|**Dimorfismo sexual**|Muy acusado (talla y librea nupcial en machos).|Moderado o poco evidente en campo.|Sutil (plumaje rojizo en verano en ambos sexos).|
+
+#### Hábitat, Ecología y Distribución
+
+Cría en latitudes subárticas y boreales de Eurasia y pasa el invierno en el África subsahariana, el Mediterráneo y el sur de Asia. En España destaca sobre todo durante los **pasos migratorios** (primavera y finales de verano/otoño), con concentraciones puntuales en **arrozales inundados, marjales, lagunas someras, salinas y bordes de embalses**, alimentándose de **larvas de insectos, gusanos, pequeños crustáceos, moluscos y, en ocasiones, semillas de arroz o plantas acuáticas**.
+
+#### Comportamiento, Reproducción y Conservación
+
+En sus áreas de cría los machos se reúnen en **arenas de exhibición (*leks*)** con estrategias reproductivas diversas (machos territoriales oscuros, machos satélites de plumaje más claro y morfos femeninos imitadores). Fuera de la época reproductora suele formar bandos laxos, a menudo mixtos con otros limícolas.
+
+En la evaluación global y europea conviene consultar la **Lista Roja de la UICN** y los seguimientos de SEO/BirdLife para el estado actualizado de sus poblaciones y tendencias migratorias. Sus principales factores de presión son:
+
+- **Pérdida y alteración de humedales de paso e invernada**. Desecación, cambios de lámina de agua o contaminación agrícola en marismas y lagunas.
+- **Pérdida de praderas húmedas boreales**. Drenaje y cambios de uso en las áreas de cría del norte de Europa.
+- **Molestias y caza/captura ilegal en rutas migratorias**. Perturbación en dormideros y zonas de alimentación durante los pasos.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/E30uCQf-0TI?si=RmQ_KC7G_4vovgah" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-Taxonomía y etimología
-
-- **Nombre científico**. Calidris pugnax, descrita originalmente por Carlos Linneo en 1758 como Tringa pugnax y clasificada durante décadas como única representante del género monotípico Philomachus (Philomachus pugnax) hasta que los estudios genéticos moleculares confirmaron su integración dentro del género Calidris.
-
-- **Clasificación**. Orden Charadriiformes, familia Scolopacidae.
-- **Etimología**. El nombre genérico Calidris procede del griego antiguo kalídris o skalídris, término empleado por Aristóteles para designar a un ave ribereña de plumaje moteado; el epíteto específico pugnax («belicoso» o «pendenciero») y el antiguo género Philomachus («amante de la lucha») aluden directamente a los rituales de combate territorial que protagonizan los machos en primavera.
-- **Nombres vernáculos**. Batallaire o pigre (catalán y valenciano), combatente (gallego), borrokalari (euskera), Ruff (inglés, para el macho) y Reeve (inglés, para la hembra), y Combattant varié (francés).
-
-Descripción e identificación
-
-- **Dimensiones y acusado dimorfismo sexual de talla**. Es una limícola de cuello relativamente largo, cabeza pequeña, cuerpo algo voluminoso en el pecho y pico corto o medio ligeramente curvado en la punta. Presenta una notable diferencia de tamaño entre sexos: los machos miden entre 29 y 32 cm de longitud total (envergadura de 54 a 60 cm y peso de 130 a 250 gramos), mientras que las hembras son alrededor de un 25 % más pequeñas, midiendo entre 22 y 26 cm (envergadura de 46 a 49 cm y peso de 70 a 130 gramos).
-- **Plumaje nupcial del macho (el más variable de las aves)**. Entre abril y junio, los machos adultos desarrollan unas exuberantes plumas eréctiles alrededor del cuello (gola o collarín) y dos penachos auriculares en la cabeza, junto con verrugas faciales desnudas de color amarillo o anaranjado y el pico anaranjado o rojizo. No existen dos machos idénticos: la coloración de estas golas varía individualmente entre el blanco puro, negro brillante, castaño rojizo, ocre dorado, barrado o combinaciones de todos estos tonos, guardando relación directa con tres estrategias reproductoras genéticamente determinadas (machos territoriales oscuros, machos satélites claros y machos «faeders» o miméticos que carecen de gola y imitan el plumaje de las hembras).
-- **Plumaje invernal (no reproductor) y hembras**. Fuera de la época de cría los machos pierden por completo la gola ornamental y ambos sexos muestran un aspecto muy similar: partes superiores de tono pardo grisáceo con los centros de las plumas oscuros y bordes claros que forman un marcado diseño escamado, pecho gris parduzco difuso y vientre blanco. El pico es oscuro con la base pálida y las patas varían entre el amarillo verdoso, anaranjado o rojizo vivo (especialmente en machos adultos).
-- **Juveniles**. Presentan un elegante diseño escamado muy nítido en el dorso (plumas negras con amplios bordes crema o dorados) y el pecho teñido de un tono ante rosado o canela uniforme sin estrías.
-- **Silueta en vuelo**. En el aire muestra una estrecha y tenue franja alar blanca y un diseño caudal muy característico: cola oscura en el centro flanqueada por dos grandes manchas ovaladas de color blanco puro a ambos lados de la base de la cola (sin llegar a unirse formando una «U» blanca completa).
-- **Diferencias con especies similares**. En plumaje invernal o juvenil puede confundirse con el archibebe común o el archibebe fino, pero se distingue por su cabeza proporcionalmente más pequeña, cuello más largo, postura más encorvada, pico más corto y grueso en la base, diseño escamado en el dorso y las dos manchas ovaladas blancas separadas en el obispillo en vuelo.
-
-Hábitat y distribución
-
-- **Hábitat**. Durante la reproducción ocupa praderas húmedas de siega, turberas, marismas interiores y tundras herbáceas del norte de Eurasia. En paso migratorio e invernada selecciona humedales someros de agua dulce o salobre con orillas fangosas y vegetación herbácea baja: arrozales inundados, marismas, salinas, lagunas endorreicas, prados encharcados y colas de embalses, evitando generalmente las costas rocosas y las playas abiertas batidas por el oleaje.
-- **Distribución mundial y presencia en España**. Cría desde Europa occidental (cada vez más escaso en Francia, Países Bajos y Reino Unido) a través de Escandinavia y Rusia hasta el extremo oriental de Siberia, invernando mayoritariamente en el África subsahariana (Sahel y África oriental y austral) y el sur de Asia. En España no nidifica, pero es un migrante regular y abundante durante los pasos prenupcial (febrero a mayo, cuando ya se observan machos comenzando a lucir sus golas nupciales) y postnupcial (julio a octubre), además de mantener una población invernante reducida pero constante en humedales cálidos como Doñana, las marismas del Guadalquivir, el delta del Ebro, L'Albufera de València y el embalse de Orellana.
-
-Comportamiento y alimentación
-
-- **Conducta social y los «leks» primaverales**. Es un ave extraordinariamente silenciosa durante todo el año (rara vez emite vocalizaciones audibles). En primavera los machos se congregan en pequeñas arenas tradicionales (leks) donde despliegan sus golas, erizan los penachos cefálicos, realizan saltos verticales, carreras y simulacros de pelea silenciosos para impresionar a las hembras, que eligen libremente con qué macho aparearse sin que este participe posteriormente en la incubación ni en el cuidado de los pollos.
-- **Dieta**. Se alimenta caminando lentamente por el fango blando, aguas someras o prados húmedos, picoteando en superficie o sondeando el sustrato con su pico. Su dieta incluye insectos acuáticos y terrestres (escarabajos, larvas de dípteros, saltamontes, chinches de agua), crustáceos, gusanos poliquetos, pequeños moluscos, arañas y, especialmente durante la migración y la invernada en arrozales, gran cantidad de semillas, granos de arroz caídos y materia vegetal.
-
-Reproducción
-
-- **Nidificación y cría**. La temporada reproductora transcurre entre mayo y julio en latitudes boreales y árticas. Tras el apareamiento en el lek, la hembra construye en solitario un nido en el suelo bien oculto entre matas altas de hierba o juncos, formado por una pequeña depresión tapizada con tallos secos. Pone habitualmente 4 huevos piriformes de color verde oliváceo o pardo claro densamente moteados de oscuro, que incuba en solitario durante unos 20 a 23 días. Los polluelos son nidífugos y abandonan el nido al poco de nacer bajo el cuidado exclusivo de la madre hasta emprender el vuelo entre los 25 y 28 días de edad.
-
-Estado de conservación y amenazas
-
-- **Estatus legal**. A escala mundial está catalogado como Preocupación Menor (LC) en la Lista Roja de la UICN debido a la amplitud de sus poblaciones siberianas, aunque en Europa occidental ha sufrido un grave declive como reproductor y figura evaluado como Vulnerable en Europa. En España está incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE).
-- **Principales amenazas**. La transformación y drenaje de praderas húmedas tradicionales y humedales interiores, la intensificación agrícola (siega mecanizada temprana que destruye nidos en Europa), los cambios en el manejo hídrico de los arrozales (que reducen las áreas inundadas disponibles durante la migración prenupcial en España) y las sequías prolongadas en sus cuarteles de invernada del Sahel africano.

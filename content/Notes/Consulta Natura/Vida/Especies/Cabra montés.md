@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La cabra montés o íbice ibérico (Capra pyrenaica) es un mamífero artiodáctilo bóvido endémico de los sistemas montañosos de la península ibérica, célebre por su extraordinaria agilidad en terrenos escarpados y por la imponente cornamenta nudosa de los machos adultos.
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jrckpNAk8A4?si=DD3ZhBexe1J6c9dd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

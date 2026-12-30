@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El zorro rojo (*Vulpes vulpes*) es el carnívoro silvestre más abundante, adaptable y ampliamente distribuido de Europa, inconfundible por su pelaje rojizo, su hocico afilado y su larga y espesa cola rematada en una punta blanca.
 

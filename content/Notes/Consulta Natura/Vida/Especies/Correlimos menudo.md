@@ -1,9 +1,14 @@
-El correlimos menudo (*Calidris minuta*) es el ave limícola más pequeña de Europa y una de las más diminutas del mundo, comparable en tamaño a un gorrión o un mosquitero. Criador estricto de la tundra ártica euroasiática, este extraordinario viajero recorre cada año miles de kilómetros entre el océano Ártico y el África subsahariana, siendo un visitante habitual y muy abundante en los humedales costeros, salinas, marismas, deltas y arrozales de la península ibérica durante los pasos migratorios de primavera y otoño, así como un invernante regular en nuestras costas templadas.
+
+El correlimos menudo (*Calidris minuta*) es el ave limícola más pequeña de Europa y una de las más diminutas del mundo, comparable en tamaño a un gorrión o un mosquitero. 
+
+Criador estricto de la tundra ártica euroasiática, este extraordinario viajero recorre cada año miles de kilómetros entre el océano Ártico y el África subsahariana, siendo un visitante habitual y muy abundante en los humedales costeros, salinas, marismas, deltas y arrozales de la península ibérica durante los pasos migratorios de primavera y otoño, así como un invernante regular en nuestras costas templadas.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Calidris minuta* (Leisler, 1812) (especie monotípica sin subespecies reconocidas).
+
 - **Familia**. Scolopacidae (orden Charadriiformes, familia que agrupa a los correlimos, archibebes, agujas, zarapitos, andarríos y agachadizas).
+
 - **Otros nombres**. Correlimos chico, *territ menut* (en catalán y valenciano), *pilro menudo* (en gallego) y *txirri txikia* (en euskera).
 
 #### Descripción Física e Identificación
@@ -15,8 +20,11 @@ Posee una cabeza pequeña y redondeada, cuello corto, un pico corto, fino, recto
 El plumaje experimenta una notable transformación estacional entre la época de cría, el paso otoñal y el invierno:
 
 - **Plumaje nupcial (primavera-verano, abril-julio)**. Resulta muy vistoso y cálido: la parte superior de la cabeza, las mejillas, los lados del cuello, la parte superior del pecho y los bordes de las plumas del dorso y las escapulares se tiñen de un intenso color **castaño rojizo o anaranjado ladrillo** con centros negros en las plumas dorsales y una característica «V» blanca tenue sobre el manto. La garganta, el centro del pecho y todo el vientre son de color blanco puro.
+
 - **Plumaje juvenil (otoño, agosto-octubre)**. Muy brillante y contrastado: presenta el píleo rojizo oscuro enmarcado por dos cejas blancas divididas (que le dan aspecto de ceja doble), el dorso pardo negruzco escamado de bordes rojizos y crema con una nítida y llamativa **«V» de color blanco puro** dibujada en los laterales del manto, y el pecho lavado de tono crema rosado finamente estriado en los laterales.
+
 - **Plumaje invernal (no reproductor, octubre-marzo)**. Muy sobrio, pálido y discreto: toda la parte superior (cabeza, cuello, dorso y alas) es de color gris parduzco ceniza uniforme con los raquis de las plumas ligeramente oscuros, la frente y la ceja son blanquecinas y todas las partes inferiores son de color blanco puro limpio.
+
 - **Diseño en vuelo**. En cualquier época del año muestra en vuelo una estrecha pero nítida franja alar longitudinal blanca en la cara superior del ala y un obispillo oscuro en el centro rodeado de blanco a ambos lados, con las plumas laterales de la cola de color gris pálido (nunca blanco puro).
 
 #### Diferencias frente a Otros Pequeños Correlimos Ibéricos Afines
@@ -40,6 +48,7 @@ Tras la reproducción realiza una espectacular migración de larga distancia hac
 En España es una especie exclusivamente migradora e invernante muy abundante:
 
 - **Pasos migratorios (primavera: abril-mayo; otoño: agosto-octubre)**. Se observa en grandes concentraciones a lo largo de todo el litoral mediterráneo y atlántico, así como en humedales interiores de ambas mesetas y el valle del Ebro. Es especialmente numeroso en las marismas del Guadalquivir y Doñana, la bahía de Cádiz, el Delta del Ebro, las salinas de Santa Pola y Torrevieja, el Parque Natural de El Hondo, L'Albufera de València (donde aprovecha intensamente los arrozales recién fangueados y con aguas someras), el Marjal del Moro y las rías gallegas y cantábricas.
+
 - **Invernada (noviembre-febrero)**. Mantiene contingentes invernantes regulares y numerosos en los humedales litorales cálidos del sur y este peninsular (bahía de Cádiz, Doñana, salinas del sureste español, Delta del Ebro) y en las Islas Baleares (Formentera, Ibiza y Mallorca) y Canarias (Fuerteventura y Lanzarote).
 
 Durante su estancia en España selecciona orillas fangosas muy someras, planos intermareales de limo y arena fina, salinas tradicionales con láminas de agua de apenas 1 a 5 centímetros de profundidad, bordes de lagunas salobres y campos de arroz inundados con barro descubierto.
@@ -59,5 +68,7 @@ En España el correlimos menudo está incluido en el Listado de Especies Silvest
 No obstante, al depender estrechamente de una red interconectada de humedales costeros e interiores para completar sus migraciones intercontinentales, resulta sensible a diversas amenazas ambientales:
 
 - **Pérdida y degradación de humedales litorales y salinas**. El abandono de las salinas artesanales tradicionales, la desecación de marismas, la urbanización costera y la contaminación química y por microplásticos en estuarios reducen sus áreas críticas de descanso y reabastecimiento energético.
+
 - **Alteración del manejo hídrico en humedales y arrozales**. La falta de láminas de agua somera y orillas fangosas accesibles durante los picos migratorios de abril-mayo y agosto-octubre limita su capacidad para acumular reservas grasas.
+
 - **Cambio climático en el Ártico**. El calentamiento acelerado de la tundra ártica altera los ciclos de emergencia de los insectos de los que dependen los pollos recién nacidos y modifica la estructura vegetal de sus áreas de cría.

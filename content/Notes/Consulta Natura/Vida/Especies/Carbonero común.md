@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El carbonero común (*Parus major*) es el representante más grande, robusto y conspicuo de la familia de los páridos en Europa, inconfundible por su cabeza negro azabache con grandes mejillas blancas y su pecho amarillo limón atravesado por una banda negra vertical.
 

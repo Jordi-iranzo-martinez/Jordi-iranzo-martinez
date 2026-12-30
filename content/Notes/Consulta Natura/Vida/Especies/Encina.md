@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La encina (Quercus ilex) es un árbol perennifolio y esclerófilo de la familia Fagaceae, considerado el árbol emblemático por excelencia del bosque mediterráneo y la especie forestal más extensa y característica de la península ibérica.
 

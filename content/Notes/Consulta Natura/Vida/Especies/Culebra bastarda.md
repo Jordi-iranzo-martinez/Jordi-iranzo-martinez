@@ -6,7 +6,9 @@ Aunque posee glándulas de veneno y dientes inoculadores situados en la parte po
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Malpolon monspessulanus* (Hermann, 1804). Tras las revisiones moleculares y morfológicas que separaron a su pariente oriental (*Malpolon insignitus*, presente desde el este de Argelia y los Balcanes hasta Oriente Próximo), *Malpolon monspessulanus* en sentido estricto agrupa a las poblaciones del Mediterráneo occidental (península ibérica, sur de Francia, extremo noroeste de Italia, Marruecos y oeste de Argelia).
+
 - **Familia**. Psammophiidae (clasificada tradicionalmente dentro de Colubridae o Lamprophiidae; orden Squamata, suborden Serpentes).
+
 - **Otros nombres**. Culebra de Montpellier, serpiente bastarda, *serp verda* o *serp blanca* (en catalán, valenciano y baleárico), *cobra bastarda* (en gallego) y *montpellier sugea* (en euskera).
 
 #### Descripción Física e Identificación

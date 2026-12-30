@@ -14,8 +14,11 @@ Es un paseriforme de tamaño pequeño a mediano y silueta estilizada y erguida, 
 Presenta un marcado dimorfismo sexual durante la época reproductora y un notable cambio de plumaje tras la muda postnupcial de verano:
 
 - **Macho adulto en plumaje nupcial (primavera-verano)**. Exhibe un contraste cromático muy elegante e inconfundible. La frente, la parte superior de la cabeza (píleo), la nuca y todo el dorso (manto) son de un limpio color **gris azulado perla** uniforme, que contrasta vivamente con las alas de color **negro intenso**. En el rostro luce una llamativa **ceja de color blanco puro** muy bien definida sobre un marcado **antifaz negro** que parte de la base del pico, rodea el ojo y se ensancha sobre las mejillas. La garganta y la parte superior del pecho están teñidas de un suave tono crema rosado o ante cálido, mientras que el vientre es blanco limpio.
+
 - **Hembra adulta en plumaje nupcial**. Presenta un diseño más discreto y críptico: las partes superiores son de color pardo grisáceo o pardo terroso cálido (en lugar de gris perla), las alas son pardo oscuras (no negro azabache), carece del antifaz negro marcado (sustituido por mejillas pardas y una ceja crema pálida) y el pecho es de tono ante o naranja pálido uniforme.
+
 - **Plumaje otoñal e invernal y juveniles**. Tras la muda de finales de verano, tanto los machos como las hembras y los jóvenes adquieren un plumaje pardo ocráceo o acanelado muy similar al de las hembras (con bordes claros en las plumas de las alas), manteniendo los machos de primer otoño las plumas de vuelo de las alas más oscuras y negras que las hembras.
+
 - **Diseño diagnóstico de la cola (en ambos sexos y edades)**. En vuelo cualquier ejemplar de collalba gris es inconfundible gracias al llamativo patrón blanco y negro de su parte posterior: presenta el obispillo (base de la cola) de color **blanco puro** y una cola blanca atravesada en su extremo por una ancha banda terminal negra en forma de **«T» invertida** (formada por las plumas centrales negras y la punta negra del resto de rectrices).
 
 #### Diferencias frente a Otras Collalbas Ibéricas Afines

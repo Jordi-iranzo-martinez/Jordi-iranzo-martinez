@@ -1,54 +1,73 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
-El flamenco común (Phoenicopterus roseus) es la especie de mayor tamaño y más ampliamente distribuida de la familia Phoenicopteridae, un ave acuática zancuda de silueta inconfundible y plumaje rosado pálido emblema de los humedales salobres, marismas, lagunas endorreicas y salinas costeras de la península ibérica y el mar Mediterráneo.
+El **flamenco común** o **flamenco rosa** (*Phoenicopterus roseus*) es un ave zancuda de gran tamaño y silueta inconfundible, célebre por sus **larguísimas patas rosadas**, su **cuello largo y sinuoso**, su **plumaje blanco rosado con alas de color rojo carmesí y puntas negras** y su **pico grueso fuertemente curvado hacia abajo** adaptado para filtrar microorganismos del agua.
+
+En España es una de las aves acuáticas más emblemáticas y espectaculares de los humedales costeros e interiores —con grandes concentraciones durante todo el año en **L'Albufera de València**, las **Salinas de Santa Pola**, **El Hondo**, **Doñana**, **Fuente de Piedra** y el **Delta del Ebro**—, cumpliendo un papel ecológico relevante en la dinámica de lagunas salobres y salinas.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Phoenicopterus roseus* Pallas, 1811 (considerada durante décadas subespecie del flamenco americano bajo el nombre *Phoenicopterus ruber roseus*, y reconocida actualmente como especie plena diferenciada).
+
+- **Familia**. Phoenicopteridae (orden Phoenicopteriformes, orden propio emparentado evolutivamente con los somormujos y zampullines, Podicipediformes).
+
+- **Otros nombres**. Flamenco común, flamenco rosa, *flamenc* (en Cataluña, Comunitat Valenciana e Illes Balears), *flamengo* (en Galicia) y *flamenko arrunta* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es la especie de flamenco de mayor tamaño y envergadura del mundo: alcanza entre **120 y 150 centímetros de altura** (llegando los machos grandes a superar los 160 cm), una envergadura alar de **140 a 170 centímetros** y un peso comprendido entre **2,1 y 4,1 kilogramos** (siendo los machos apreciablemente más altos y pesados que las hembras, aunque con idéntico plumaje).
+
+Su anatomía presenta adaptaciones altamente especializadas a los humedales hipersalinos y someros:
+
+- **Pico filtrador curvado**. Posee un pico grueso, robusto y doblado en ángulo brusco hacia abajo en su mitad anterior, de color **rosado pálido con la punta negra**, dotado internamente de hileras de finas laminillas córneas que funcionan como un tamiz hidráulico en combinación con una lengua grande y carnosa que actúa como pistón bombeador.
+
+- **Plumaje rosado de origen dietético**. Los **adultos** lucen un plumaje de color **blanco rosado suave o rosa pálido** en el cuerpo y el cuello, mientras que en vuelo despliegan unas alas extraordinariamente vistosas con las **coberteras alares de un intenso color rojo carmesí o rosa fucsia brillante** contrastando con las **plumas de vuelo (rémiges primarias y secundarias) de color negro azabache**. Esta coloración procede de los pigmentos **carotenoides** (como la cantaxantina) presentes en los crustáceos y microalgas que ingiere.
+
+- **Juveniles e inmaduros**. Durante sus primeros dos o tres años de vida carecen de tonos rosados, presentando un plumaje de color **pardo grisáceo sucio estriado** en el dorso y las alas, vientre blanquecino, pico grisáceo con punta oscura y patas gris plomizo o negruzcas (que se van tornando rosadas gradualmente con la edad).
+
+- **Extremidades y vuelo**. Sus patas son extremadamente largas, finas y de color **rosa vivo**, con tres dedos anteriores unidos por membranas interdigitales para caminar sobre fangos blandos sin hundirse y nadar en aguas profundas. En vuelo mantiene tanto el cuello como las patas completamente estirados en línea recta, formando una silueta cruciforme inconfundible.
+
+#### Diferencias con Otras Grandes Aves Zancudas Blancas o Rosadas en España
+
+En las marismas, salinas y arrozales españoles el flamenco común coincide a menudo con la espátula común (*Platalea leucorodia*), la garceta grande (*Ardea alba*) y la cigüeña blanca (*Ciconia ciconia*), distinguiéndose al instante por su cuello larguísimo y su pico doblado:
+
+|Característica|Flamenco común (_Phoenicopterus roseus_)|Espátula común (_Platalea leucorodia_)|Garceta grande (_Ardea alba_)|
+|---|---|---|---|
+|**Tamaño y porte**|Muy alto (**120-150 cm**); patas y cuello extremadamente largos.|Mediana-grande (80-90 cm); cuello y patas moderados.|Grande (85-100 cm); cuerpo esbelto y cuello muy fino.|
+|**Forma y color del pico**|Grueso, **fuertemente doblado hacia abajo**, rosado con punta negra.|Largo, recto, **aplanado y ensanchado en espátula** (negro con punta amarilla).|Largo, recto y **puntiagudo en puñal** (amarillo en invierno; negro en celo).|
+|**Color del plumaje**|Blanco rosado con **alas rojo carmesí y puntas negras** en vuelo.|Completamente **blanco puro** (con penacho nucal y pecho crema en celo).|Completamente **blanco puro** en todas las edades y estaciones.|
+|**Postura del cuello en vuelo**|Totalmente **estirado hacia delante** en línea recta.|Totalmente **estirado hacia delante**.|**Recogido en forma de «S»** sobre los hombros.|
+
+#### Hábitat, Ecología y Distribución
+
+El flamenco común posee una amplia distribución paleártica meridional, afrotropical y oriental que abarca la cuenca mediterránea (España, sur de Francia, Italia, Cerdeña, Túnez, Argelia, Marruecos, Grecia y Turquía), África oriental y austral, Oriente Próximo y el subcontinente indio. En el Mediterráneo occidental las poblaciones forman una gran metapoblación interconectada cuyos ejemplares se desplazan continuamente entre las colonias de España, Francia (Camarga), Italia y el norte de África.
+
+En España es una especie **residente, dispersiva e invernante muy abundante** (con efectivos que superan los 40.000-60.000 ejemplares en otoño e invierno), concentrada en los grandes humedales costeros y lagunas salinas interiores: **Marismas del Guadalquivir (Doñana)**, **laguna de Fuente de Piedra** (Málaga, principal colonia histórica de cría de la península), **Delta del Ebro** (Tarragona), **Comunitat Valenciana** (muy abundante en el **Parque Natural de l'Albufera de València** —especialmente en los arrozales inundados y el Racó de l'Olla—, **Salinas de Santa Pola**, **Parque Natural de El Hondo** y las lagunas de La Mata-Torrevieja), **Salinas de San Pedro del Pinatar** (Murcia), **lagunas de La Mancha húmeda** (Petrolá, Manjavacas, Alcázar de San Juan) y **salinas de Ibiza y Formentera** en las islas Baleares.
+
+Habita en **humedales extensos, abiertos, someros y de aguas salinas, hipersalinas o salobres**: salinas de explotación salinera, lagunas endorreicas saladas, albuferas litorales, marismas mareales y campos de arroz inundados durante el otoño e invierno.
+
+Su alimentación es **filtradora muy especializada**: camina lentamente por aguas someras (de 10 a 60 cm de profundidad) con la cabeza invertida bajo el agua y el pico orientado hacia atrás, removiendo el fango con sus patas palmeadas y bombeando agua a través de las laminillas del pico para retener pequeños crustáceos halófilos (especialmente la **artemia salina**, *Artemia salina*, base de su dieta en salinas), larvas de dípteros (quironómidos y efídridos), pequeños moluscos, anélidos, algas unicelulares (cianobacterias y diatomeas) y semillas de plantas acuáticas o granos de arroz caídos.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave extraordinariamente **gregaria y social** durante todo el año, formando grandes bandos compactos de cientos o miles de individuos tanto para alimentarse como para descansar (a menudo apoyado sobre una sola pata con la cabeza escondida bajo el ala) o desplazarse en largas filas ondulantes emitiendo constantes reclamos nasales y resonantes similares al graznido de los gansos (*«ka-hank»*).
+
+La reproducción es **colonial y muy irregular** (entre marzo y julio), dependiendo estrictamente de que las lagunas mantengan un nivel de inundación óptimo durante toda la primavera y el verano para evitar que los depredadores terrestres accedan a los nidos. En años favorables se reúnen miles de parejas que realizan sincronizadas exhibiciones nupciales grupales y construyen en islas o bajos fangosos unos característicos **nidos troncocónicos de barro** (de 20 a 40 cm de altura) con una depresión superior donde depositan un **único huevo blanco**. Ambos progenitores incuban por turnos durante 27-31 días y alimentan al pollo (cubierto inicialmente de plumón gris claro y con el pico recto) durante sus primeras semanas mediante una secreción nutritiva rojiza producida en el tracto digestivo superior («leche de buche»), reuniéndose los pollos mayores en grandes **guarderías** vigiladas por algunos adultos hasta que vuelan a los 70-75 días.
+
+En España está incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESPRE)** y protegido en el Anexo I de la Directiva Aves de la Unión Europea, figurando como especie de **«Preocupación Menor» (LC)** a escala global y manteniendo en España poblaciones vigorosas que han colonizado recientemente nuevas localidades de cría como el Delta del Ebro, Santa Pola y L'Albufera de València.
+
+Sus principales factores de amenaza son:
+
+- **Sequías prolongadas y alteración del régimen hídrico de los humedales**. La falta de lluvias primaverales o la sobreexplotación de acuíferos provoca la desecación prematura de las lagunas de cría antes de que los pollos puedan volar, permitiendo el acceso de zorros, jabalíes y perros asilvestrados que provocan el fracaso completo de la colonia.
+
+- **Abandono o transformación de las salinas tradicionales**. El cierre de explotaciones salineras litorales y su urbanización o desecación eliminan refugios clave de alimentación y nidificación.
+
+- **Colisiones con tendidos eléctricos y molestias en colonias de cría**. Debido a su gran envergadura y vuelos nocturnos entre humedales, sufre mortalidad por colisión con líneas eléctricas próximas a lagunas, mientras que el sobrevuelo de aeronaves a baja altura o el acceso no autorizado a las islas de nidificación provoca estampidas y pérdida masiva de huevos.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kMTzGm-ncvE?si=OXZb3xoutZ7Tk7vM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-Taxonomía y etimología
-
-- **Nombre científico**. Phoenicopterus roseus, descrita originalmente por el zoólogo alemán Peter Simon Pallas en 1811. Durante décadas fue considerada una subespecie del flamenco rojo americano (Phoenicopterus ruber roseus), hasta que los análisis morfológicos, etológicos y genéticos confirmaron su estatus como especie plena independiente (quedando Phoenicopterus ruber restringido al Caribe y Galápagos, y Phoenicopterus chilensis a Sudamérica). Es una especie monotípica (sin subespecies reconocidas).
-- **Clasificación**. Orden Phoenicopteriformes, familia Phoenicopteridae. A pesar de su parecido superficial con las garzas, cigüeñas y espátulas, los estudios filogenéticos moleculares han demostrado que los flamencos no están emparentados con ellas, sino que sus parientes evolutivos más cercanos son los somormujos y zampullines (orden Podicipediformes).
-- **Etimología**. El nombre genérico Phoenicopterus procede del griego antiguo phoinikópteros, compuesto por phoînix («rojo púrpura» o «carmesí») y pterón («ala»), que significa literalmente «alas de color púrpura»; el epíteto específico roseus significa «rosado» en latín. Su nombre castellano «flamenco» deriva del provenzal flamenc (de flama, «llama»), en alusión al vivo colorido rojo y rosado de sus alas en vuelo.
-- **Nombres vernáculos**. Flamenco común o flamenco rosa (castellano), flamenc (catalán y valenciano), flamengo (gallego), flamenko arrunta (euskera), Greater Flamingo (inglés) y Flamant rose (francés).
-
-Descripción e identificación
-
-- **Dimensiones y dimorfismo sexual**. Es el flamenco más grande y alto del planeta: los adultos miden entre 110 y 150 cm de altura (de la cabeza a los pies, con una longitud corporal de 120 a 145 cm), alcanzan una envergadura alar de 140 a 170 cm y pesan entre 2,1 y 4,1 kilogramos. Ambos sexos tienen idéntico plumaje (sin dimorfismo sexual cromático), pero los machos son notablemente más altos, corpulentos y de cuello y patas más largos que las hembras.
-- **Plumaje adulto (librea blanco rosada y alas carmesí)**. El cuerpo, el cuello y la cabeza presentan un plumaje de color blanco rosado pálido o rosa pastel suave (más intenso en época nupcial y en ejemplares adultos bien alimentados, y más blanquecino fuera del celo). Al abrir las alas en vuelo despliega una combinación cromática espectacular: las plumas cobertoras alares superiores e inferiores son de un intenso color rojo carmín o rosa coral encendido, que contrasta nítidamente con las plumas remeras primarias y secundarias de color negro azabache.
-- **Pico curvado filtrador, ojos y patas largas**. Posee un pico grande, grueso y fuertemente curvado hacia abajo en su mitad anterior (con la mandíbula superior más estrecha que encaja dentro de la inferior a modo de tapa), de color rosa pálido con la punta negra bien delimitada. Sus ojos son pequeños, de iris amarillo limón brillante, rodeados por una zona de piel facial desnuda de color rosado que une el ojo con la base del pico. Sus patas son extraordinariamente largas, delgadas y de color rosa intenso (con la articulación tibiotarsiana o «falsa rodilla» de tono rosa más vivo y los tres dedos anteriores unidos por una membrana interdigital palmeada).
-- **Plumajes juveniles e inmaduros**. Los pollos recién nacidos están cubiertos de plumón blanco grisáceo denso y tienen el pico recto y rosado y las patas gruesas y grisáceas. Los juveniles volanderos de primer año presentan un plumaje de tono pardo grisáceo terroso estriado de oscuro en el dorso y las alas, con patas y pico gris negruzcos; van aclarando progresivamente hacia el blanco grisáceo en el segundo y tercer año hasta adquirir el plumaje rosado adulto definitivo entre los 3 y 4 años de edad.
-- **Silueta en vuelo**. En vuelo mantiene tanto su larguísimo cuello como sus patas completamente estirados en línea recta formando una silueta cruciforme extraordinariamente estilizada (a diferencia de las garzas, que vuelan con el cuello encogido), desplazándose en bandos alineados en fila o en formaciones en «V» con aleteos rápidos y potentes.
-
-Hábitat y distribución
-
-- **Hábitat**. Es una especie especialista de humedales someros salinos, hipersalinos o salobres de aguas abiertas y fondos fangosos o limosos (generalmente con lámina de agua de entre 10 y 60 cm de profundidad y escasa vegetación emergente): lagunas costeras, salinas industriales en explotación o abandonadas, marismas mareales, albuferas, deltas, lagunas endorreicas interiores y esteparias, y ocasionalmente embalses salobres. Para nidificar requiere imprescindiblemente islas o motas de barro emergidas y rodeadas de agua (que impidan el acceso de depredadores terrestres como zorros, perros o jabalíes) dentro de grandes humedales tranquilos.
-- **Distribución mundial y poblaciones clave en España**. Se distribuye por el sur de Europa (cuenca mediterránea), África (desde el Magreb y África occidental hasta el valle del Rift y Sudáfrica), Oriente Próximo y el sur y suroeste de Asia (hasta la India y Sri Lanka). España constituye el país más importante de Europa occidental para la especie, albergando tanto las mayores colonias de cría como los principales cuarteles de invernada (con efectivos que oscilan según el año hídrico entre 40.000 y más de 80.000 ejemplares):
-    
-    - **Colonias de reproducción en España**. Cría en un número muy reducido de grandes humedales mediterráneos y andaluces (dependiendo estrechamente del nivel de inundación primaveral): la laguna de Fuente de Piedra (Málaga, la mayor colonia de la península ibérica y segunda del Mediterráneo tras la Camarga francesa), las marismas del Guadalquivir y Doñana (Sevilla y Huelva), el delta del Ebro (Tarragona, en la Punta de la Banya), las salinas de Santa Pola y el Parque Natural de El Hondo (Alicante, Comunitat Valenciana), las lagunas manchegas (como Petrola o Manjavacas en años muy lluviosos) y la laguna de Gallocanta (registrada como colonia excepcional en años húmedos).
-    - **Áreas de invernada y alimentación**. Además de las localidades anteriores, es muy abundante durante todo el año en L'Albufera de València, las salinas de San Pedro del Pinatar (Murcia), el Cabo de Gata (Almería), las marismas del Odiel y bahía de Cádiz, y las salinas de Ibiza y Formentera (Ses Salines) y Mallorca (Salobrar de Campos), además de registrarse ejemplares divagantes en puntos de Canarias y costas atlánticas.
-    
-
-Comportamiento, alimentación por filtración y origen del color rosa
-
-- **Conducta gregaria y desplazamientos nocturnos**. Es un ave eminentemente social y gregaria durante todo el año, viviendo en bandos que pueden congregar desde decenas hasta decenas de miles de individuos (tanto en alimentación como en cría e invernada). Realiza con frecuencia desplazamientos nocturnos de largo radio entre humedales (por ejemplo, adultos reproductores de Fuente de Piedra vuelan por la noche más de 150-200 km hasta las marismas del Guadalquivir o el Cabo de Gata para alimentarse y regresar a relevar a su pareja en el nido). Descansa habitualmente de pie sobre una sola pata (para reducir la pérdida de calor corporal en el agua fría) con el cuello doblado sobre el dorso y la cabeza escondida entre las plumas escapulares.
-- **Vocalizaciones**. Las colonias y bandos de flamencos son extraordinariamente ruidosos, produciendo un murmullo grave y constante semejante al graznido de una bandada de gansos («ka-haunk», «gok-gok»), que utilizan para mantener la cohesión del grupo y para que padres y pollos se reconozcan individualmente entre miles de aves en las guarderías.
-- **Alimentación especializada por filtración invertida**. Su pico constituye una obra maestra de ingeniería biológica que funciona como un filtro hidrodinámico invertido: para comer, inclina el cuello hacia abajo sumergiendo la cabeza boca abajo (con la mandíbula superior apuntando hacia el fondo), mueve la cabeza lateralmente removiendo el limo y utiliza su lengua gruesa y carnosa como un pistón hidráulico que bombea agua y fango hacia dentro y hacia fuera de la boca varias veces por segundo a través de hileras de finas laminillas filtradoras (lamelas) que bordean ambas mandíbulas, reteniendo partículas diminutas (de 0,5 a 5 mm). Consume principalmente pequeños crustáceos halófilos (como la artemia Artemia salina y copépodos), larvas de insectos acuáticos (quironómidos, dípteros halófilos), pequeños moluscos (caracoles Hydrobia), gusanos poliquetos, diatomeas, cianobacterias (como Spirulina) y semillas de plantas acuáticas (como Ruppia maritima).
-- **El origen bioquímico de su color rosa**. Los flamencos nacen blancos o grises; su característico plumaje rosado y rojo carmín procede directamente de los pigmentos carotenoides (principalmente cantaxantina, astaxantina y betacaroteno) presentes en las microalgas y cianobacterias que ingieren los pequeños crustáceos (como Artemia salina) de los que se alimentan. El hígado del flamenco metaboliza estos carotenoides y los deposita en las plumas en crecimiento, la piel de las patas y el pico (motivo por el cual las aves que sufren escasez de alimento o enfermedad pierden intensidad cromática y se vuelven blanquecinas).
-
-Reproducción
-
-- **Espectaculares paradas nupciales sincronizadas**. La reproducción está condicionada por las lluvias invernales y primaverales que inundan las lagunas (transcurriendo habitualmente entre marzo y julio). Antes de emparejarse, cientos o miles de machos y hembras ejecutan complejas danzas colectivas sincronizadas en aguas someras: marchan juntos en grupos compactos con el cuello estirado girando bruscamente la cabeza de lado a lado («flagging»), despliegan las alas exhibiendo el contraste carmín y negro («wing salute»), realizan reverencias y acicalamientos rituales hasta formar parejas monógamas estacionales.
-- **Nido troncocónico de barro, puesta y «guarderías» de pollos**. Crían en colonias muy densas (con nidos separados apenas por el alcance de un picotazo). Ambos miembros de la pareja construyen con el pico un nido característico en forma de pequeño volcán o cono truncado de barro (de 20 a 45 cm de altura) con una ligera concavidad en la cima que mantiene el huevo a salvo de subidas del nivel del agua y del calor extremo del suelo. La hembra pone un único huevo grande y blanco recubierto de una capa calcárea pulverulenta. Ambos progenitores comparten la incubación durante unos 27 a 31 días y alimentan conjuntamente al pollo durante sus primeras semanas mediante una secreción nutritiva de color rojo intenso llamada «leche de buche» (rica en proteínas, grasas, glóbulos rojos y carotenoides producida en el tracto digestivo superior de ambos padres). A partir de las 2 o 3 semanas de edad, los pollos abandonan los nidos y se agrupan formando enormes «guarderías» (crèches) de cientos o miles de pollos custodiadas por unos pocos adultos mientras los padres buscan alimento, reconociendo cada pareja a su propio pollo entre la multitud exclusivamente por su voz individual. Emprenden el vuelo entre los 65 y 75 días de edad, alcanzan la madurez sexual entre los 3 y 5 años y son aves extraordinariamente longevas, superando con frecuencia los 30 a 40 años en libertad (con récords superiores a los 60 años).
-
-Estado de conservación y amenazas
-
-- **Estatus legal**. Catalogado como Preocupación Menor (LC) tanto a escala global en la Lista Roja de la UICN como en el Libro Rojo de las Aves de España (2021) tras la notable recuperación demográfica experimentada en el Mediterráneo occidental desde finales del siglo XX gracias a la protección de sus colonias de cría. En España figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE), en el Anexo I de la Directiva Aves europea y en el Apéndice II del Convenio CITES.
-- **Principales amenazas**.
-    
-    - **Cambio climático y sequías prolongadas**. La reducción de las precipitaciones y el aumento de la evaporación impiden con creciente frecuencia la inundación primaveral de lagunas endorreicas clave como Fuente de Piedra, provocando años enteros sin reproducción en el interior peninsular y desplazando a las aves hacia salinas costeras artificiales.
-    - **Degradación de humedales y abandono de salinas tradicionales**. La desecación de marismas, el cese de la actividad salinera artesanal (que deja secar las balsas salineras donde crían y se alimentan) y la contaminación agrícola por fertilizantes y pesticidas.
-    - **Colisiones con tendidos eléctricos y molestias en colonias**. La mortalidad por choque contra líneas eléctricas sin señalizar próximas a humedales (especialmente grave en juveniles recién volanderos durante sus primeros vuelos nocturnos) y las molestias provocadas por el sobrevuelo de aeronaves a baja altura o el acceso humano incontrolado a las islas de cría.
 
 
 

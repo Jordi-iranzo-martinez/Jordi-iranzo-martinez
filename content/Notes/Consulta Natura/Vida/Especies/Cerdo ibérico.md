@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El cerdo ibérico (*Sus scrofa domesticus*) es una raza porcina autóctona exclusiva de la península ibérica (España y Portugal), perteneciente al tronco mediterráneo y descendiente directo del jabalí mediterráneo (*Sus scrofa mediterraneus*). 
 

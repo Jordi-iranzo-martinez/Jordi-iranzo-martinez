@@ -1,6 +1,5 @@
 ---
 tags:
-  - Consulta_Natura
   - Pokémon
 ---
 

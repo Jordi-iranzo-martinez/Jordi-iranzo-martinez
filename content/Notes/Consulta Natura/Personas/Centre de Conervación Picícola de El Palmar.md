@@ -23,7 +23,7 @@ El centro mantiene poblaciones de seguridad separadas por unidades genéticas de
 
 - **Fartet** (*Aphanius iberus*) (En Peligro de Extinción): Cría en cautividad de poblaciones litorales y salobres (Santa Pola, El Hondo, Marjal dels Moros, Prat de Cabanes) para reforzar poblaciones silvestres afectadas por sequías o eutrofización.
 
-- **[[Pez fraile]]** **o Blenio de río** (*Salaria fluviatilis*) (Vulnerable): Reproducción en cautividad y creación de reservorios para ríos mediterráneos (Júcar, Turia, Mijares), siendo además hospedador natural clave para larvas de náyades autóctonas.
+- **[[Angelote]]** **o Blenio de río** (*Salaria fluviatilis*) (Vulnerable): Reproducción en cautividad y creación de reservorios para ríos mediterráneos (Júcar, Turia, Mijares), siendo además hospedador natural clave para larvas de náyades autóctonas.
 
 - **Náyades de río** (Almejas de agua dulce) (*Unio mancus*, *Anodonta anatina*, *Potomida littoralis*) (Protegidas / En Peligro): Rescate de ejemplares ante sequías o limpiezas de acequias, infestación controlada de gloquidios sobre peces hospedadores autóctonos y cría de juveniles en laboratorio.
 

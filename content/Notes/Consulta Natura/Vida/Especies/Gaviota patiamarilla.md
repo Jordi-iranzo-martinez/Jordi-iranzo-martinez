@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 La **gaviota patiamarilla** (*Larus michahellis*) es un ave marina y costera de gran tamaño, complexión robusta y carácter extraordinariamente oportunista perteneciente a la familia de los láridos. Inconfundible en su plumaje adulto por su **cabeza, cuello, partes inferiores y cola de color blanco puro**, su **manto y cara superior de las alas de color gris ceniza medio** con las puntas negras salpicadas de pequeños espejos blancos, su **potente pico amarillo oro con una llamativa mancha roja en el ángulo de la mandíbula inferior** y sus **patas largas y fuertes de color amarillo vivo**, constituye la gaviota grande más abundante y familiar de todo el litoral mediterráneo y atlántico ibérico, habiendo colonizado con éxito tanto acantilados e islotes marinos como humedales, embalses interiores y tejados de ciudades.
 

@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La tortuga mediterránea (Testudo hermanni) es un reptil quelonio terrestre de tamaño pequeño a mediano perteneciente a la familia Testudinidae, una de las dos tortugas terrestres autóctonas de España y una especie catalogada en peligro de extinción cuyas principales poblaciones naturales ibéricas sobreviven en las Islas Baleares y Cataluña.
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El **herrerillo común** (*Cyanistes caeruleus*, conocido anteriormente en la taxonomía clásica como *Parus caeruleus*) es uno de los pequeños pájaros forestales y urbanos más alegres, acrobáticos y coloridos de toda Europa y la península ibérica, perteneciente a la familia de los páridos. Inconfundible por su **luminoso gorro de color azul cobalto brillante rodeado de una aureola blanca**, su rostro blanco atravesado por una **fina lista ocular negra**, su dorso verde musgo, sus alas y cola azul intenso y su pecho y vientre de color **amarillo limón vivo**, constituye un habitante sedentario, confiado y muy beneficioso de bosques frondosos, huertos, parques y jardines, célebre por su agilidad para colgarse boca abajo de las ramillas más finas y por su facilidad para ocupar cajas nido.
 

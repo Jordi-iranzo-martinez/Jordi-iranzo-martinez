@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El escarabajo ciervo volante (Lucanus cervus) es el coleóptero de mayor tamaño de Europa, un insecto saproxílico de la familia Lucanidae ligado a los bosques maduros de frondosas y emblemático por las espectaculares mandíbulas en forma de cornamenta de los machos.
 

@@ -1,6 +1,6 @@
 ---
 tags:
-  - Consulta_Natura
+  - Pokémon
 ---
 
 [[Just One Planet/Biodiversity/Taxonomy/Zoology/Mammals|Mammalia]]

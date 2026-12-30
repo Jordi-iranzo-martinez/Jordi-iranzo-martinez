@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El gato doméstico (*Felis catus*) es un pequeño mamífero carnívoro perteneciente a la familia de los félidos, descendiente directo del gato montés africano (*Felis lybica*) y domesticado hace cerca de 9.000-10.000 años en el Creciente Fértil y el antiguo Egipto para el control de roedores en los primeros graneros agrícolas. Aunque es uno de los animales de compañía más extendidos del planeta, conserva prácticamente intactos la anatomía especializada, los sentidos hiperdesarrollados y el instinto depredador de sus ancestros silvestres, lo que genera un importante impacto ecológico sobre la fauna silvestre cuando deambula sin control o forma colonias asilvestradas en entornos naturales.
 

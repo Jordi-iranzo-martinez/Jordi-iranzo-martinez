@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 La **ardilla roja** (*Sciurus vulgaris*) es un roedor arborícola diurno perteneciente a la familia de los esciúridos, inconfundible por su **larga cola peluda y esponjosa**, sus **pinceles de pelo en las orejas** (especialmente largos y densos en invierno) y su extraordinaria agilidad entre las copas de los árboles. 
 

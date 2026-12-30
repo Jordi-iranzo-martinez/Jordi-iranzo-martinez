@@ -4,7 +4,9 @@ La culebra de cogulla occidental (*Macroprotodon brevis*) es un pequeño ofidio 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Macroprotodon brevis* (Günther, 1862). Considerada durante décadas una subespecie de la culebra de cogulla argelina (*Macroprotodon cucullatus*), los estudios morfológicos y genéticos demostraron su estatus como especie independiente. En la península ibérica y el norte de Marruecos habita la subespecie *Macroprotodon brevis ibericus*, mientras que en el centro y sur de Marruecos se distribuye la subespecie nominal (*Macroprotodon brevis brevis*).
+
 - **Familia**. Colubridae (orden Squamata, suborden Serpentes).
+
 - **Otros nombres**. Culebra de cogulla, culebra cogullera, *serp de caputxó* o *colobra de caputxó* (en catalán y valenciano), *cobra-de-capuz* (en gallego y portugués) y *txano-suge iberiarra* (en euskera).
 
 #### Descripción Física e Identificación

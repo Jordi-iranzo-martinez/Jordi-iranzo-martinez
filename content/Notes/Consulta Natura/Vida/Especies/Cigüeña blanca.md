@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 La cigüeña blanca (*Ciconia ciconia*) es un ave zancuda de gran tamaño, cuello largo y plumaje blanco y negro inconfundible, profundamente arraigada en el paisaje rural y la cultura popular europea por su costumbre de instalar sus voluminosos nidos sobre campanarios, tejados y árboles cercanos al ser humano.
 

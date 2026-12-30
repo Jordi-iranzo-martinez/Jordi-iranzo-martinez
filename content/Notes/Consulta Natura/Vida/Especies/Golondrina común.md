@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 La golondrina común (Hirundo rustica) es un pequeño y grácil ave paseriforme migratoria perteneciente a la familia Hirundinidae, una de las aves más queridas, familiares y emblemáticas de los pueblos, campos de cultivo y humedales de toda España, inconfundible por su dorso azul metálico brillante, su frente y garganta de color rojo castaño, su vientre blanco crema y su larga cola profundamente ahorquillada en forma de tijera.
 

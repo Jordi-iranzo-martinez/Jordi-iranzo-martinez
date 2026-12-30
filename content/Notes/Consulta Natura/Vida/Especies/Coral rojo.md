@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El coral rojo (Corallium rubrum) es un cnidario antozoo colonial sésil de la familia Coralliidae, endémico del mar Mediterráneo y del Atlántico oriental próximo, célebre por su esqueleto calcáreo arborescente de intenso color rojo carmín que ha sido codiciado para joyería desde la Antigüedad.
 

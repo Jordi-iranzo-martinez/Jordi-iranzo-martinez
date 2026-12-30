@@ -1,71 +1,65 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
-El martín pescador común (*Alcedo atthis*) es un ave paseriforme-acorazada (orden Coraciiformes) de pequeño tamaño y colorido extraordinario perteneciente a la familia de los alcedínidos, inconfundible por su dorso azul turquesa metálico brillante, su pecho anaranjado intenso, su enorme pico negro en forma de puñal y su vuelo rasante y veloz sobre el agua. Ligado a ríos limpios, arroyos de ribera arbolada, lagunas y costas abrigadas, constituye uno de los bioindicadores más populares y carismáticos de la salud de los ecosistemas acuáticos de España y Europa.
+El **martinete común** (*Nycticorax nycticorax*) es una garza de tamaño mediano y hábitos eminentemente crepusculares y nocturnos, inconfundible en los adultos por su silueta rechoncha y cabezona, su **píleo y espalda de color negro azulado brillante**, sus alas gris perla y los **dos o tres largos penachos filamentosos blancos** que caen desde su nuca.
+
+En la península ibérica e islas Baleares es una especie principalmente estival y migradora —aunque con pequeños núcleos invernantes en el sur y levante—, muy característica de los sotos fluviales, albuferas y marismas (destacando sus importantes colonias de cría en **L'Albufera de València**, **Doñana**, el **Delta del Ebro** y las vegas fluviales del interior), donde desempeña un papel ecológico clave como depredador nocturno de peces, anfibios e invertebrados acuáticos.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Alcedo atthis* (Linnaeus, 1758) (en la península ibérica, Baleares, Canarias y el resto de Europa occidental predomina la subespecie nominal *Alcedo atthis ispida*, de tonos ligeramente más intensos y saturados, dentro de una especie politípica con varias subespecies euroasiáticas y melanesias).
+- **Nombre científico**. *Nycticorax nycticorax* (Linnaeus, 1758). En Europa, África, Asia y la península ibérica habita la subespecie nominal *Nycticorax nycticorax nycticorax* (mientras que en América habitan otras subespecies).
 
-- **Familia**. Alcedinidae (orden Coraciiformes, la misma familia que los martines cazadores y los martines gigantes de otras regiones del mundo; en la avifauna ibérica es el único representante habitual de su familia).
+- **Familia**. Ardeidae (orden Pelecaniformes, la misma familia que la garza real, la garza imperial, la garceta común, la garcilla bueyera y el avetorillo común).
 
-- **Otros nombres**. Martín pescador europeo, *blauet* o *pescador blau* (en catalán y valenciano), *picapeixe* o *martiño peixeiro* (en gallego) y *martin arrantzalea* (en euskera).
+- **Otros nombres**. Garza nocturna, martinete, *martinet de nit* (en Cataluña, Comunitat Valenciana e Illes Balears), *garza da noite* (en Galicia), *martinete* (en Asturias) y *amiamoko gauekoa* (en el País Vasco).
 
-#### Descripción Física e Identificación
+#### Descripción Física y Morfología
 
-Es un ave compacta y rechoncha de cabeza desproporcionadamente grande, cuello corto, cola diminuta y pico largo, recto y robusto (de unos 3,5 a 4,5 cm), con una longitud corporal total de entre 16 y 18 centímetros, una envergadura alar de 24 a 26 centímetros y un peso modesto de entre 34 y 46 gramos.
+Es una garza de tamaño mediano y constitución muy compacta, robusta y recogida (mide entre 58 y 65 centímetros de longitud corporal, alcanza de 90 a 100 centímetros de envergadura alar y pesa entre 550 y 850 gramos), con el cuello corto y grueso (que mantiene habitualmente encogido entre los hombros), patas relativamente cortas y alas anchas y redondeadas. Machos y hembras presentan un plumaje idéntico, sin dimorfismo sexual apreciable.
 
-Su plumaje combina tonos metálicos saturados con una silueta muy fácil de reconocer incluso a distancia:
+Su coloración cambia drásticamente entre adultos y juveniles:
+- **Adultos**. Exhiben un patrón tricolor muy limpio y elegante: la coronilla (píleo), la nuca y el manto (espalda) son de un intenso color **negro verdoso o negro azulado con brillo metálico**, contrastando con la frente, una fina ceja, las mejillas y todas las partes inferiores (garganta, pecho y vientre) de color **blanco puro o gris muy pálido**, y las alas y la cola de tono **gris ceniciento uniforme**. En época nupcial lucen **dos o tres largas plumas filamentosas de color blanco puro** (de hasta 15-20 cm) que nacen en la nuca y caen sobre la espalda, además de ojos grandes de iris **rojo rubí intenso**, pico grueso y puntiagudo de color negro y patas amarillo verdosas (que se tornan rosadas o rojizas al inicio del celo).
+- **Juveniles e inmaduros (primer año)**. Presentan un plumaje completamente distinto y muy críptico de color **pardo chocolate o pardo grisáceo**, densamente salpicado en el dorso y las alas de **grandes manchas o gotas triangulares de color blanco crema**, con el cuello y el pecho fuertemente estriados longitudinalmente de pardo y crema, ojos de iris amarillo ámbar y pico amarillento con el culmen oscuro.
 
-- **Partes superiores**. El píleo, la nuca, las coberteras alares y la banda dorsal longitudinal son de un **azul cobalto o turquesa eléctrico** salpicado de motas o vermiculaciones más claras; en vuelo, la franja dorsal resplandece como un destello azul intenso.
+#### Diferencias con Otras Garzas de Tamaño Mediano en España
 
-- **Partes inferiores y cara**. Presenta una mancha auricular anaranjada rodeada por una franja blancuzca o crema a los lados del cuello, garganta blanquecina y pecho, vientre y flancos de color **castaño anaranjado o ferruginoso vivo**.
+En los humedales, sotos fluviales y arrozales españoles el martinete común convive en las colonias mixtas de cría (*garceras*) con la garcilla cangrejera, la garcilla bueyera y el avetorillo común, distinguiéndose fácilmente por su silueta cabezona y su patrón bicolor (en adultos) o moteado de blanco (en juveniles):
 
-- **Patas y pico**. Las patas son cortas, sindáctilas (dedos fusionados en parte) y de color **rojo coral o anaranjado rojizo**.
+|Característica|Martinete común (_Nycticorax nycticorax_)|Garcilla cangrejera (_Ardeola ralloides_)|Garcilla bueyera (_Bubulcus ibis_)|Avetorillo común (_Ixobrychus minutus_)|
+|---|---|---|---|---|
+|**Tamaño y porte**|Mediano y muy rechoncho (58-65 cm); cuello corto y grueso.|Pequeña y compacta (44-47 cm); cuello corto.|Mediana-pequeña y esbelta (46-56 cm).|Muy pequeño (33-38 cm, como una paloma).|
+|**Plumaje adulto**|Píleo y espalda **negro brillante**, alas grises y vientre blanco.|Pardo leonado dorado con **alas y cola completamente blancas** en vuelo.|Completamente **blanco puro** (con penachos naranja en cría).|Dorso y píleo negros; **grandes paneles crema pálido** en las alas.|
+|**Plumaje juvenil**|Pardo oscuro con **grandes gotas blancas** en alas y dorso.|Pardo leonado estriado con alas blancas en vuelo.|Blanco puro uniforme desde joven.|Pardo rojizo densamente rayado por arriba y por abajo.|
+|**Actividad principal**|Crepuscular y nocturna (duerme en árboles de día).|Diurna y crepuscular en vegetación palustre.|Diurna (muy ligada a prados, ganado y arrozales).|Crepuscular y diurna discreta entre carrizos.|
 
-- **Dimorfismo sexual**. Muy sutil: el macho adulto tiene el pico completamente negro, mientras que la hembra adulta muestra la base de la mandíbula inferior de color **rojizo o anaranjado** (rasgo útil con buenos prismáticos o fotografía cercana). Los juveniles son algo más apagados, con el pico más corto y oscuro y tonos verdosos o mate en el dorso.
+#### Hábitat, Ecología y Distribución
 
-#### Diferencias frente a Otras Aves Ribereñas y Acuáticas Afines
+El martinete común posee una distribución casi cosmopolita que abarca el centro y sur de Europa, África, gran parte de Asia y América del Norte y del Sur. Las poblaciones europeas son mayoritariamente migradoras transaharianas, invernando en los humedales y grandes ríos del África subsahariana tropical (cuencas del Níger, Senegal y lago Chad), aunque un pequeño porcentaje permanece durante el invierno en el sur y este de la península ibérica.
 
-En ríos, marjales y costas de la península ibérica rara vez se confunde con otra especie, aunque en un vistazo rápido o en entornos mixtos a veces se asocia con el **martín gigante / pescador** en relatos o con aves de ribera de plumaje llamativo:
+En España es un **reproductor estival localmente abundante** (presente principalmente entre marzo y octubre, con una población estimada en torno a 3.000-4.500 parejas) distribuido por los grandes sistemas fluviales y humedales de la península e islas Baleares: **Andalucía** (Marismas del Guadalquivir y valle del Guadalquivir), **Extremadura** (cuenca del Guadiana y Tajo), **Aragón y Navarra** (sotos del río Ebro), **Cataluña** (Delta del Ebro y Aiguamolls de l'Empordà), **Comunitat Valenciana** (destacando las colonias del **Parque Natural de l'Albufera de València**, como el Racó de l'Olla y la Mata del Fang, y el marjal de El Hondo), **Castilla-La Mancha** (Tablas de Daimiel y vegas del Tajo y Guadiana), **Castilla y León** (cuenca del Duero) y la **Albufera de Mallorca**.
 
-|Característica|Martín pescador (*Alcedo atthis*)|Mirlo acuático (*Cinclus cinclus*)|Avetorillo común (*Ixobrychus minutus*)|
-|---|---|---|---|
-|**Silueta y tamaño**|Muy pequeño (16-18 cm), cabeza grande, cola cortísima.|Pequeño-mediano (17-20 cm), rechoncho, de arroyos rápidos.|Garza pequeña (33-38 cm), cuello largo y estilizado.|
-|**Coloración principal**|Dorso azul turquesa brillante; pecho anaranjado.|Pardo chocolate oscuro con babero blanco puro.|Crema, pardo y negro; sin azules metálicos.|
-|**Pico**|Largo, recto, negro (base rojiza en hembra).|Corto, recto y oscuro.|Largo, agudo y amarillento.|
-|**Modo de pesca**|Acecho desde posadero y zambullida vertical.|Camina y bucea bajo el agua en corrientes.|Acecho sigiloso entre carrizos sin zambullirse.|
+Habita desde el nivel del mar hasta unos 800-900 metros de altitud, estrechamente ligado a **humedales con arbolado o vegetación palustre alta**: bosques de ribera (saucedas, alamedas, fresnedas, tarayales), islas arboladas en lagunas y embalses, carrizales densos y campos de arroz inundados (que constituyen un área fundamental de alimentación en L'Albufera de València y el Delta del Ebro).
 
-#### Hábitat y Distribución
+Su alimentación es estrictamente carnívora y oportunista: caza al acecho inmóvil en la orilla o vadeando aguas someras durante el crepúsculo y la noche, capturando todo tipo de presas acuáticas —principalmente **peces** (carpas pequeñas, gambusias, anguilas, pejerreyes, barbos jóvenes), **anfibios** (ranas verdes y renacuajos), **cangrejos de río americanos**, **insectos acuáticos** (escarabajos buceadores, larvas de libélula, grillotopos), pequeños reptiles y ocasionalmente micromamíferos o pollos de aves palustres—.
 
-El martín pescador común ocupa una amplísima franja paleártica e indomalaya, desde Europa occidental y el norte de África hasta Asia oriental y partes de Oceanía.
+#### Comportamiento, Reproducción y Conservación
 
-En España está presente de forma generalizada en la península ibérica —especialmente en cuencas fluviales con aguas transparentes o moderadamente mineralizadas y orillas bien conservadas—, así como de manera más localizada o estacional en las **Islas Baleares** y en pasos migratorios o invernadas en zonas húmedas del litoral. En la **Comunitat Valenciana** se observa tanto en tramos fluviales y azudes del interior (Júcar, Turia, Cabriel, Mijares, Palancia o Vinalopó en puntos favorables) como en humedales litorales y marjales (L'Albufera de València, El Hondo, Salinas de Santa Pola o el Marjal de Pego-Oliva), ganando visibilidad en otoño e invierno cuando se dispersa hacia tramos más tranquilos y costas abrigadas.
+Durante las horas centrales del día permanece descansando silenciosamente escondido en grupos en el interior de árboles frondosos o carrizales espesos cerca del agua; al caer la tarde abandona los dormideros dirigiéndose hacia los arrozales, acequias y lagunas para alimentarse, emitiendo en vuelo su inconfundible reclamo grave, seco y gutural (*«kuok»* o *«cuac»*, muy similar al croar de un cuervo o rana grande).
 
-Requiere dos elementos indispensables: **aguas visibles y con presas pequeñas** (ríos, arroyos, canales, embalses someros, lagunas costeras, salinas o espigones portuarios) y **posaderos bajos** (ramas, cañas, raíces o piedras a 0,5-3 metros sobre el agua) desde los que otear. En tramos demasiado contaminados o enturbiados de forma permanente su presencia cae drásticamente.
+Cría entre abril y julio formando **colonias mixtas de ardeidas** junto a garcillas bueyeras, garcetas comunes y garcillas cangrejeras sobre árboles de ribera, tarayes o carrizos altos. Ambos progenitores construyen una plataforma de ramitas secas (o reutilizan nidos de años anteriores) donde la hembra deposita habitualmente entre 3 y 5 huevos de color azul verdoso pálido. Ambos padres se turnan para incubar durante 21-22 días y alimentan a los pollos mediante regurgitación; los jóvenes abandonan el nido trepando por las ramas a las 3 semanas y comienzan a volar plenamente alrededor de las 6 semanas.
 
-#### Comportamiento, Alimentación y Reproducción
-
-Es un cazador territorial y solitario la mayor parte del año, que suele anunciar su paso con un reclamo agudo, seco y penetrante (*«ti-i»* o *«chii»*). Pesca principalmente al acecho: vigila el agua inmóvil, se lanza en picado con las alas plegadas, captura la presa y regresa al posadero para golpearla y tragarla entera por la cabeza; en ocasiones también realiza breves cernidos sobre el agua.
-
-Su dieta es marcadamente **ictiófaga** (peces pequeños como gobios, alburnos, espinosos, cacho o alevines), complementada con **invertebrados acuáticos** (larvas de libélula, escarabajos de agua, camarones y cangrejos diminutos) y, con menor frecuencia, renacuajos.
-
-La reproducción transcurre entre **marzo y julio** (con frecuencia dos puestas por temporada). Excava un túnel horizontal de entre 40 y 100 centímetros en **taludes terrosos, arcillosos o arenosos verticales** —habitualmente próximos al agua, aunque a veces en cortados algo alejados—, rematado en una cámara de cría donde no suele aportar material vegetal elaborado, sino restos digeridos de pescado y espinas. La puesta habitual es de **5 a 7 huevos** blancos y brillantes, incubados por ambos sexos durante unos 19 a 21 días; los pollos permanecen en el nido unas 3 a 4 semanas y son cebados intensamente hasta independizarse.
-
-#### Amenazas y Conservación
-
-En España está incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE)** y figura como *Preocupación Menor* a escala global en la Lista Roja de la UICN, si bien sus poblaciones son sensibles a cambios bruscos en el medio fluvial.
+En España está incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESPRE)** y protegido en el Anexo I de la Directiva Aves de la Unión Europea, figurando como especie de **«Preocupación Menor» (LC)** a nivel general aunque con fuertes oscilaciones interanuales ligadas al régimen hídrico de los humedales.
 
 Sus principales factores de amenaza son:
 
-- **Canalización y pérdida de taludes de cría**. El encauzamiento con hormigón, escolleras o muros verticales elimina los cortes de tierra donde excava sus nidos.
+- **Degradación y tala de bosques de ribera y sotos fluviales**. La eliminación de saucedas, choperas y tarayales en márgenes de ríos y lagunas destruye las colonias históricas de nidificación y dormideros diurnos.
 
-- **Contaminación, eutrofización y alteración del caudal**. Los vertidos, la turbidez persistente y los estiajes severos reducen la visibilidad para cazar y empobrecen las comunidades de peces pequeños.
+- **Desecación de humedales y cambios en el cultivo del arroz**. La sobreexplotación de acuíferos, las sequías prolongadas y la reducción de la superficie inundada o el uso intensivo de pesticidas en arrozales y acequias merman la disponibilidad de anfibios, peces e invertebrados.
 
-- **Molestias humanas y episodios climáticos extremos**. Las crecidas repentinas inundan las cámaras de cría en primavera y el tránsito intenso en riberas o playas durante la cría reduce el éxito reproductor.
+- **Molestias humanas en las colonias de cría y contaminación**. La presencia de embarcaciones, pescadores o visitantes cerca de las garceras durante la incubación provoca el abandono temporal de los nidos y la depredación de huevos por córvidos o gaviotas, mientras que los vertidos agrícolas e industriales bioacumulan tóxicos en su cadena trófica.
 
-- **Riesgos puntuales en instalaciones acuícolas**. En piscifactorías o balsas artificiales puede sufrir conflictos de gestión o colisiones con mallas y vallados mal diseñados.
 
 
 

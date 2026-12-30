@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El delfín común (Delphinus delphis) es un cetáceo odontoceto pelágico de la familia Delphinidae, uno de los delfines más ágiles, sociables y reconocibles del planeta gracias al inconfundible dibujo en forma de reloj de arena de color ocre dorado y gris claro que adorna sus flancos.
 

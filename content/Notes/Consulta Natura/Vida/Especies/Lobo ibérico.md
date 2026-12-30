@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El lobo ibérico (*Canis lupus signatus*) es una subespecie endémica de lobo gris propia de la península ibérica, constituida como el mayor depredador terrestre de España y uno de los mamíferos más emblemáticos, debatidos y estudiados de la fauna europea. Con su complexión atlética adaptada al trote incansable, sus ojos oblicuos de iris amarillo ámbar dorado, su pelaje pardo grisáceo con marcas oscuras características en el dorso y las patas delanteras y su compleja organización social en manadas familiares, desempeña un papel ecológico irremplazable como regulador de las poblaciones de ungulados silvestres y controlador sanitario de los ecosistemas forestales y montañosos.
 

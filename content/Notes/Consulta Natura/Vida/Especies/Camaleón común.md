@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El camaleón común (*Chamaeleo chamaeleon*) es un reptil escamoso arborícola de anatomía extraordinariamente especializada, inconfundible por su cuerpo comprimido lateralmente, sus ojos grandes de movimiento independiente, su larga lengua proyectable y su capacidad para cambiar de color.
 

@@ -1,5 +1,5 @@
 
-POSIMED es una red de seguimiento y ciencia ciudadana dedicada a evaluar y conservar las praderas submarinas de *[[Posidonia oceanica]]* a lo largo del litoral mediterráneo español mediante la colaboración entre científicos, administraciones públicas y buceadores voluntarios
+POSIMED es una red de seguimiento y ciencia ciudadana dedicada a evaluar y conservar las praderas submarinas de *[[Posidonia]]* a lo largo del litoral mediterráneo español mediante la colaboración entre científicos, administraciones públicas y buceadores voluntarios
 
 Iniciada a comienzos de la década de 2000, esta red permite obtener series temporales de datos a gran escala sobre el estado de salud de uno de los ecosistemas más valiosos y amenazados del mar Mediterráneo, tal y como recoge el [Observatorio de la Ciencia Ciudadana en España](https://ciencia-ciudadana.es/).
 
@@ -7,7 +7,7 @@ Iniciada a comienzos de la década de 2000, esta red permite obtener series temp
 
 #### Por qué es clave proteger la Posidonia oceanica
 
-La *[[Posidonia oceanica]]* no es un alga, sino una planta marina superior (fanerógama) endémica del Mediterráneo que tiene raíces, tallo, hojas, flores y frutos:
+La *[[Posidonia]]* no es un alga, sino una planta marina superior (fanerógama) endémica del Mediterráneo que tiene raíces, tallo, hojas, flores y frutos:
 
 - **Bosque submarino**. Sus extensas praderas albergan cientos de especies de peces, crustáceos y moluscos, actuando como guardería y refugio de biodiversidad.
 

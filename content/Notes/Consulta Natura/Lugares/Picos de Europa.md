@@ -45,7 +45,7 @@ En el parque se han catalogado 212 especies de vertebrados (un tercio de los pre
 -
 - **Aves de bosque y alta montaña**. En los hayedos sobrevive una población relicta y muy amenazada de [[Urogallo cantábrico]], junto al [[Pito negro]] y el [[Pico mediano]]. En los roquedos nidifican grandes rapaces como el [[Águila real]], el [[Buitre leonado]], el [[Alimoche]] y el [[Quebrantahuesos]] (reintroducido con éxito en los últimos años), además de aves alpinas como el [[Treparriscos]], la [[Chova piquigualda]] y el [[Gorrión alpino]].
 
-- **Fauna acuática y anfibios**. Los ríos Sella, Cares y Deva conservan poblaciones de [[Salmón]], [[Trucha común]], [[Nutria]] y el amenazado [[Desmán ibérico]]. Entre los anfibios destacan endemismos como el [[Tritón alpino ibérico]], la [[salamandra rabilarga]] y la [[Rana patilarga]].
+- **Fauna acuática y anfibios**. Los ríos Sella, Cares y Deva conservan poblaciones de [[Salmón]], [[Trucha común]], [[Nutria]] y el amenazado [[Desmán ibérico]]. Entre los anfibios destacan endemismos como el [[Tritón alpino ibérico]], la [[Salamandra rabilarga]] y la [[Rana patilarga]].
 
 
 #### Cultura pastoral, quesos y patrimonio humano

@@ -2,7 +2,6 @@
 tags:
   - Situación_crítica
 ---
-
 La [nacra común](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/pinnanobilis_tcm30-483584.pdf) (*Pinna nobilis*) es el molusco bivalvo endémico más grande del mar Mediterráneo y uno de los mayores del mundo, catalogado En Peligro de Extinción y declarado oficialmente En Situación Crítica en España tras sufrir una mortalidad masiva superior al 99 % desde otoño de 2016.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0saqAraTsaU?si=mxLcIJg1D4movh5V" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -19,7 +18,7 @@ Además, sus grandes conchas emergentes actúan como arrecifes en miniatura en f
 
 #### Ecología, Hábitat y Reproducción
 
-Habita entre los 0,5 y los 60 metros de profundidad en fondos sedimentarios bien iluminados, asociada estrechamente a las praderas submarinas de fanerógamas marinas como *[[Posidonia oceanica]] oceanica* y *Cymodocea nodosa*, así como en lagunas costeras someras.
+Habita entre los 0,5 y los 60 metros de profundidad en fondos sedimentarios bien iluminados, asociada estrechamente a las praderas submarinas de fanerógamas marinas como *[[Posidonia]] oceanica* y *Cymodocea nodosa*, así como en lagunas costeras someras.
 
 Es una especie hermafrodita sucesiva (con liberación alterna de gametos masculinos y femeninos para evitar la autofecundación) cuya reproducción tiene lugar en verano mediante fecundación externa en la columna de agua. Tras una fase larvaria planctónica que dura entre 5 y 10 días dispersándose con las corrientes, las postlarvas se fijan al fondo marino y experimentan un crecimiento muy rápido durante sus primeros años de vida antes de alcanzar la madurez sexual hacia los 2 años.
 

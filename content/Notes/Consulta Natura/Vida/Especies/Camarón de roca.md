@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El camarón de roca (*Palaemon elegans*), también conocido popularmente como quisquilla de roca, gamba de roca o camarón común del Mediterráneo, es un pequeño crustáceo decápodo nadador muy abundante en las aguas costeras someras, charcas intermareales, escolleras y praderas marinas del mar Mediterráneo y del océano Atlántico oriental. 
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 La garza real (*Ardea cinerea*) es la mayor, más robusta y más ampliamente distribuida de todas las garzas europeas, siendo un habitante emblemático y fácilmente observable en prácticamente cualquier ecosistema acuático de la península ibérica y los archipiélagos. Con su inconfundible silueta estilizada de tonos grises, blancos y negros, su largo pico amarillo en forma de daga y su majestuoso vuelo pausado con el cuello recogido en «S», ocupa el puesto de superdepredadora oportunista en ríos, embalses, marismas, arrozales, salinas y costas rocosas.
 

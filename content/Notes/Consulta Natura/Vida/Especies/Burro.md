@@ -1,6 +1,7 @@
 ---
 tags:
   - Alba
+  - Pokémon
 ---
 El burro o asno doméstico (*Equus africanus asinus*) es un mamífero perisodáctilo de la familia de los équidos, domesticado hace más de 5.000 años en el noreste de África a partir del asno salvaje africano (*Equus africanus*). 
 

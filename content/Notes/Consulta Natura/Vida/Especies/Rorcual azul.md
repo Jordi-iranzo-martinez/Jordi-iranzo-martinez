@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El rorcual azul o ballena azul (Balaenoptera musculus) es un cetáceo misticeto pelágico perteneciente a la familia Balaenopteridae, el animal más grande y pesado que jamás haya existido en la historia de la Tierra —superando incluso a los mayores dinosaurios saurópodos del Mesozoico—, con avistamientos documentados de gran relevancia científica en aguas profundas del Atlántico ibérico (especialmente frente a Galicia) y el archipiélago canario.
 

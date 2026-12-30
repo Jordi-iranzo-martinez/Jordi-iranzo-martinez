@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El pulpo común (*Octopus vulgaris*) es un molusco cefalópodo marino de cuerpo blando, sin concha externa y con ocho brazos provistos de dos hileras de ventosas, considerado el invertebrado más célebre y de mayor complejidad cognitiva de las costas mediterráneas y atlánticas. Habitante habitual de fondos rocosos, praderas de *Posidonia oceanica* y zonas de cantos rodados desde el intermareal hasta el talud continental, combina un camuflaje instantáneo de extraordinaria precisión con una dieta carnívora oportunista y un ciclo vital breve pero muy intenso.
 

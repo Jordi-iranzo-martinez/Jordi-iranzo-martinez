@@ -1,5 +1,4 @@
 
-
 El lagarto tizón de La Gomera (*Gallotia caesaris*, subespecie endémica *Gallotia caesaris gomerae*, conocido localmente en la isla simplemente como **lagarto** o **lagarto pequeño**) es un reptil escamoso perteneciente a la familia de los lacértidos, endémico de las islas occidentales de **La Gomera** y **El Hierro** (Islas Canarias). Mucho más pequeño, esbelto y extraordinariamente abundante que el críticamente amenazado lagarto gigante de La Gomera (*Gallotia bravoana*), destaca por la llamativa coloración oscura aterciopelada de los machos adultos —adornada con intensas **manchas y ocelos de color azul cobalto brillante en las mejillas y los flancos**— y por su papel ecológico fundamental como dispersor de semillas de la flora endémica gomera.
 
 #### Taxonomía y Nombres Comunes

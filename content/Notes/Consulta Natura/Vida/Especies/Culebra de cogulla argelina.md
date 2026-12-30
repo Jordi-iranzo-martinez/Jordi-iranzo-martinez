@@ -4,7 +4,9 @@ La culebra de cogulla argelina (*Macroprotodon cucullatus*) es un pequeño ofidi
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Macroprotodon cucullatus* (Geoffroy Saint-Hilaire, 1827). Tras la revisión taxonómica y genética del género *Macroprotodon* a principios del siglo XXI, las poblaciones de la península ibérica y Marruecos fueron separadas como especie independiente bajo el nombre de culebra de cogulla occidental (*Macroprotodon brevis*), quedando *Macroprotodon cucullatus* restringida al norte de África (desde el este de Marruecos y Argelia hasta Egipto e Israel) y a las Islas Baleares.
+
 - **Familia**. Colubridae (orden Squamata, suborden Serpentes).
+
 - **Otros nombres**. Culebra de cogulla norteafricana, *serp de caputxó* o *colobra de caputxó* (en catalán y baleárico) y *txano-sugea* (en euskera).
 
 #### Descripción Física e Identificación

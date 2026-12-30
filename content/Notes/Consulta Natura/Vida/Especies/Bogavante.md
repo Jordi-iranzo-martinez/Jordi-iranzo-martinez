@@ -1,3 +1,7 @@
+---
+tags:
+  - Pokémon
+---
 
 El bogavante europeo (*Homarus gammarus*) es un gran crustáceo decápodo marino de hábitos bentónicos y nocturnos, inconfundible por su caparazón oscuro de tonos azulados y sus dos enormes pinzas asimétricas.
 
