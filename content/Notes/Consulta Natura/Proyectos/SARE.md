@@ -29,7 +29,7 @@ El programa utiliza la cuadrícula UTM de 10 × 10 km como unidad geográfica b�
 
 - **Aplicación móvil [Sare AHE](https://play.google.com/store/apps/details?id=com.rearmachine.sare&hl=en-US)**. La asociación ha modernizado la toma de datos mediante una aplicación móvil específica que permite georreferenciar las estaciones, adjuntar fotografías para validar identificaciones y registrar las condiciones meteorológicas (temperatura, lluvia) y el tipo de hábitat en tiempo real.
 
-- **Coordinación regional y monografías**. Cuenta con coordinadores autonómicos (incluyendo redes activas en entornos mediterráneos, montaña y archipiélagos como Canarias) y ha generado Monografías SARE específicas sobre especies endémicas amenazadas, como la [[Lagartija de Valverde]] (*Algyroides marchi*) o el [[sapo partero bético]] (*Alytes dickhilleni*).
+- **Coordinación regional y monografías**. Cuenta con coordinadores autonómicos (incluyendo redes activas en entornos mediterráneos, montaña y archipiélagos como Canarias) y ha generado Monografías SARE específicas sobre especies endémicas amenazadas, como la [[Lagartija de Valverde]] (*Algyroides marchi*) o el [[Sapo partero bético]] (*Alytes dickhilleni*).
 
 #### Resultados y hallazgos principales
 

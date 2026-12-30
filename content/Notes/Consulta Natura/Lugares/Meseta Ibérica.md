@@ -36,7 +36,7 @@ Al situarse en una zona de transición biogeográfica entre las regiones eurosib
 
 - **Bosques atlánticos y de montaña**. En las zonas húmedas y frescas de Sanabria y Montesinho dominan los robledales de [[Melojo]] (*Quercus pyrenaica*), acompañados de abedulares ([[Abedul]]), acebedas ([[Acebo]]), [[Tejo]]s centenarios (como el Tejedelo de Requejo) y turberas con flora boreoalpina.
 
-- **Monte mediterráneo y cultivos de abrigo**. En los fondos abrigados de los cañones del Duero, donde apenas hiela en invierno, prosperan encinares ([[encina]]), alcornocales ([[Alcornoque]]) y enebrales ([[Enebros]]) junto a cultivos mediterráneos tradicionales como el [[olivo]], el [[Almendro]], la [[Vid]] y los cítricos.
+- **Monte mediterráneo y cultivos de abrigo**. En los fondos abrigados de los cañones del Duero, donde apenas hiela en invierno, prosperan encinares ([[Encina]]), alcornocales ([[Alcornoque]]) y enebrales ([[Enebros]]) junto a cultivos mediterráneos tradicionales como el [[Olivo]], el [[Almendro]], la [[Vid]] y los cítricos.
 
 - **Sotos de castaños y riberas**. Los castañares centenarios ([[Castaño]]) tienen un enorme peso ecológico y paisajístico en el nordeste portugués y en las comarcas zamoranas de Aliste y Sanabria, mientras que las riberas fluviales sostienen alisedas ([[Aliso]]), fresnedas ([[Fresno]]) y saucedas ([[Sauce]]) bien conservadas.
 
@@ -44,7 +44,7 @@ Al situarse en una zona de transición biogeográfica entre las regiones eurosib
 
 La baja densidad de población humana y el aislamiento histórico de La Raya fronteriza han convertido este territorio en uno de los refugios más importantes de Europa occidental para grandes depredadores y aves amenazadas:
 
-- **El santuario del lobo ibérico**. La Sierra de la Culebra y las sierras colindantes de Trás-os-Montes albergan una de las mayores densidades de [[lobo ibérico]] (*Canis lupus signatus*) de toda Europa occidental, conviviendo con importantes poblaciones de [[Ciervo]], [[Corzo]] y [[Jabalí]].
+- **El santuario del lobo ibérico**. La Sierra de la Culebra y las sierras colindantes de Trás-os-Montes albergan una de las mayores densidades de [[Lobo ibérico]] (*Canis lupus signatus*) de toda Europa occidental, conviviendo con importantes poblaciones de [[Ciervo]], [[Corzo]] y [[Jabalí]].
 
 - **Aves rupícolas de los cañones**. Los cortados verticales de los Arribes y el Douro Internacional constituyen una Zona de Especial Protección para las Aves (ZEPA) de primer orden, donde nidifican especies en peligro como la [[Cigüeña negra]] (*Ciconia nigra*), el [[Águila perdicera]] el [[Alimoche]] (*Neophron percnopterus*), el [[Buitre leonado]], el [[Águila real]] y el [[Búho real]].
 

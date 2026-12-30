@@ -18,13 +18,13 @@ La Fundació Limne nació con el objetivo de cubrir un vacío específico en el 
 
 La actividad de la Fundació Limne se articula en cuatro grandes áreas operativas sobre las cuencas mediterráneas:
 
-- **Restauración Ecológica de Riberas y Eliminación de Invasoras**. Ejecuta proyectos de recuperación del bosque de galería mediterráneo mediante la eliminación de especies exóticas invasoras agresivas —especialmente la [[Pruebas de edición/Caña común]] (*Arundo donax*), el [[Ailanto]] o la [[Acacia]]— y la revegetación con especies autóctonas de ribera ([[Sauce]], [[Chopo]], [[álamo blanco]], [[fresno]], [[Adelfa]] y [[taray]] que estabilizan los taludes y mejoran el estado ecológico de las masas de agua.
+- **Restauración Ecológica de Riberas y Eliminación de Invasoras**. Ejecuta proyectos de recuperación del bosque de galería mediterráneo mediante la eliminación de especies exóticas invasoras agresivas —especialmente la [[Pruebas de edición/Caña común]] (*Arundo donax*), el [[Ailanto]] o la [[Acacia]]— y la revegetación con especies autóctonas de ribera ([[Sauce]], [[Chopo]], [[Álamo blanco]], [[Fresno]], [[Adelfa]] y [[Taray]] que estabilizan los taludes y mejoran el estado ecológico de las masas de agua.
 
 - **Ciencia Ciudadana Fluvial y Seguimiento Biológico**. Coordina programas periódicos de muestreo participativo en los que grupos de voluntarios, familias y centros educativos evalúan la calidad ecológica de los ríos mediante indicadores biológicos y fisicoquímicos:
 
 	- **Inspección de ríos y macroinvertebrados**. Análisis del estado de salud del agua utilizando bioindicadores acuáticos (larvas de tricópteros, efemerópteros y plecópteros) y caracterización del bosque de ribera.
 
-	- **Seguimiento de fauna acuática y semiacuática**. Censos y vigilancia de especies clave como el [[galápago europeo]] (*Emys orbicularis*), el [[galápago leproso]] (*Mauremys leprosa*), la [[nutria]] paleártica (*Lutra lutra*), anfibios y aves ligadas a los cursos fluviales, junto a campañas de detección y retirada de especies invasoras como el [[Galápago de Florida]] (Trachemys scripta).
+	- **Seguimiento de fauna acuática y semiacuática**. Censos y vigilancia de especies clave como el [[Galápago europeo]] (*Emys orbicularis*), el [[Galápago leproso]] (*Mauremys leprosa*), la [[Nutria]] paleártica (*Lutra lutra*), anfibios y aves ligadas a los cursos fluviales, junto a campañas de detección y retirada de especies invasoras como el [[Galápago de Florida]] (Trachemys scripta).
 
 	- **Limpiezas de ríos** (Proyecto Libera / Manos al Río). Jornadas anuales de retirada y caracterización de residuos sólidos en cauces y barrancos en colaboración con ayuntamientos y plataformas estatales.
 

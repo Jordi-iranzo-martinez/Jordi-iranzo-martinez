@@ -36,7 +36,7 @@ El aislamiento geográfico, la influencia oceánica y la composición química e
 
 - **Flora especializada** (Serpentinófitos). Los suelos derivados de rocas ultrabásicas son tóxicos para muchas plantas comunes, lo que ha favorecido la evolución de flora adaptada y endémica del noroeste ibérico (como *Armeria marítima* subsp. *miscella* o *Santolina melidensis*), junto a brezales secos atlánticos costeros.
 
-- **Aves marinas y rapaces**. Los cantiles sirven de refugio y zona de cría para colonias importantes de [[cormorán moñudo]] (*Gulosus aristotelis*), [[gaviota patiamarilla]] (*Larus michahellis*), [[halcón peregrino]] (*Falco peregrinus*) y [[chova piquirroja]] (*Pyrrhocorax pyrrhocorax*).
+- **Aves marinas y rapaces**. Los cantiles sirven de refugio y zona de cría para colonias importantes de [[Cormorán moñudo]] (*Gulosus aristotelis*), [[Gaviota patiamarilla]] (*Larus michahellis*), [[Halcón peregrino]] (*Falco peregrinus*) y [[Chova piquirroja]] (*Pyrrhocorax pyrrhocorax*).
 
 - **Fauna terrestre y marina**. Presencia de caballos salvajes en semilibertad (garranos o caballos de pura raza gallega) que mantienen a raya el matorral en las cumbres de *A Capelada*, además de cetáceos (delfines mulares y calderones) visibles desde el cabo.
 

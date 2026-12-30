@@ -1,5 +1,5 @@
 
-El olivo (2016) es una tragicomedia con tintes de road movie dirigida por Icíar Bollaín y escrita por Paul Laverty, protagonizada por Anna Castillo y Javier Gutiérrez, que sigue el viaje de una joven para recuperar un [[olivo]] milenario vendido por su familia y sacar a su abuelo de su mutismo.
+El olivo (2016) es una tragicomedia con tintes de road movie dirigida por Icíar Bollaín y escrita por Paul Laverty, protagonizada por Anna Castillo y Javier Gutiérrez, que sigue el viaje de una joven para recuperar un [[Olivo]] milenario vendido por su familia y sacar a su abuelo de su mutismo.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/KC6qSUFMTEo?si=-AvUX-cdYKO88ozw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

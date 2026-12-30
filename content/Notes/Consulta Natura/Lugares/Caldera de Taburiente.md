@@ -33,7 +33,7 @@ El parque presenta un marcado gradiente altitudinal (desde los 430 metros en el 
 
 #### Fauna y cielos protegidos
 
-La avifauna forestal está representada por el [[Pinzón palmero]] o [[Chiri-chiri]] (*Fringilla canariensis palmae*), la [[Paloma rabiche]], la [[Graja]] (*Pyrrhocorax pyrrhocorax barbarus*, córvido exclusivo de La Palma en Canarias) y el [[cernícalo vulgar]]. Entre los reptiles destaca el [[Lagarto tizón palmero]] (*Gallotia galloti palmae*), mientras que los invertebrados cuentan con docenas de especies únicas adaptadas a los barrancos y cumbres.
+La avifauna forestal está representada por el [[Pinzón palmero]] o [[Chiri-chiri]] (*Fringilla canariensis palmae*), la [[Paloma rabiche]], la [[Graja]] (*Pyrrhocorax pyrrhocorax barbarus*, córvido exclusivo de La Palma en Canarias) y el [[Cernícalo vulgar]]. Entre los reptiles destaca el [[Lagarto tizón palmero]] (*Gallotia galloti palmae*), mientras que los invertebrados cuentan con docenas de especies únicas adaptadas a los barrancos y cumbres.
 
 Gracias a la pureza de su atmósfera y a la estricta protección contra la contaminación lumínica (Ley del Cielo), el parque es Destino Turístico Starlight desde 2012. En su borde norte, junto al Roque de los Muchachos, se ubica uno de los complejos astrofísicos más importantes del hemisferio norte, con telescopios como el Gran Telescopio Canarias (GTC).
 

@@ -1,5 +1,5 @@
 
-El «Proyecto Alzacola» hace referencia a varias iniciativas coordinadas de investigación, custodia del territorio y conservación ambiental en España centradas en el [[alzacola rojizo]] (*Cercotrichas galactotes*), un pequeño ave insectívora migratoria cuya población española se ha reducido más de un 90 % en las últimas décadas.
+El «Proyecto Alzacola» hace referencia a varias iniciativas coordinadas de investigación, custodia del territorio y conservación ambiental en España centradas en el [[Alzacola rojizo]] (*Cercotrichas galactotes*), un pequeño ave insectívora migratoria cuya población española se ha reducido más de un 90 % en las últimas décadas.
 
 Debido a que este pájaro depende estrechamente de cultivos leñosos tradicionales (especialmente viñedos de secano y olivares), las distintas entidades conservacionistas y científicas lo utilizan como especie paraguas y bioindicador para salvar tanto al ave como a la agricultura tradicional mediterránea.
 

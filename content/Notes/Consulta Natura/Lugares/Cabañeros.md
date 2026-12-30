@@ -34,9 +34,9 @@ Cabañeros es uno de los santuarios faunísticos más importantes de la penínsu
 
 - **Grandes herbívoros.** El [[Ciervo]] ibérico es el animal más abundante y visible del parque (especialmente espectacular durante la berrea entre septiembre y octubre), acompañado por el [[Corzo]] y el [[Jabalí]] en las zonas más boscosas.
 
-- **Rapaces amenazadas**. Alberga una de las mayores colonias de cría del mundo de [[Buitre negro]] (con cientos de parejas) y varias parejas reproductoras de [[águila imperial ibérica]], además de [[Águila real]], [[Águila culebrera]], [[Águila calzada]], [[Elanio azul]] y [[Buitre leonado]].
+- **Rapaces amenazadas**. Alberga una de las mayores colonias de cría del mundo de [[Buitre negro]] (con cientos de parejas) y varias parejas reproductoras de [[Águila imperial ibérica]], además de [[Águila real]], [[Águila culebrera]], [[Águila calzada]], [[Elanio azul]] y [[Buitre leonado]].
 
-- **Carnívoros y fauna menor**. En sus zonas de acceso restringido habitan el [[lince ibérico]] (reintroducido y asentado en la comarca), la [[Nutria]], el [[Gato montés]], la [[Gineta]], el [[Meloncillo]] y el [[Tejón]]. En sus charcas y ríos destacan el [[Galápago europeo]], el [[Galápago leproso]] y diversos anfibios endémicos.
+- **Carnívoros y fauna menor**. En sus zonas de acceso restringido habitan el [[Lince ibérico]] (reintroducido y asentado en la comarca), la [[Nutria]], el [[Gato montés]], la [[Gineta]], el [[Meloncillo]] y el [[Tejón]]. En sus charcas y ríos destacan el [[Galápago europeo]], el [[Galápago leproso]] y diversos anfibios endémicos.
 
 #### Historia: De Campo de Tiro a Parque Nacional
 

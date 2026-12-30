@@ -29,7 +29,7 @@ Las condiciones climáticas extremas —fuerte insolación, bajas temperaturas i
 
 - **Joyas botánicas**. Destaca el [[Tajinaste rojo]] (*Echium wildpretii*), una planta endémica cuya inflorescencia cónica alcanza hasta los 3 metros de altura entre mayo y junio, así como la [[Violeta del Teide]], una de las plantas con flor que crece a mayor altitud en España (por encima de los 3.500 metros).
 
-- **Fauna adaptada**. Los vertebrados nativos son escasos y se limitan principalmente a reptiles endémicos (como el lagarto tizón), murciélagos y aves como el [[cernícalo vulgar]], el [[Alcaudón real]], el [[Bisbita caminero]] y el [[Pinzón azul del Teide]] en los pinares periféricos. En contraste, alberga más de 1.400 especies de invertebrados, de las cuales alrededor del 40 % son exclusivas del parque.
+- **Fauna adaptada**. Los vertebrados nativos son escasos y se limitan principalmente a reptiles endémicos (como el lagarto tizón), murciélagos y aves como el [[Cernícalo vulgar]], el [[Alcaudón real]], el [[Bisbita caminero]] y el [[Pinzón azul del Teide]] en los pinares periféricos. En contraste, alberga más de 1.400 especies de invertebrados, de las cuales alrededor del 40 % son exclusivas del parque.
 
 #### Cultura Guanche y Ciencia Astronómica
 

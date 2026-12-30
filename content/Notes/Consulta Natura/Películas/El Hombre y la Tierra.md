@@ -26,12 +26,12 @@ Todos los episodios restaurados de la serie están disponibles de forma gratuita
 
 ### Epecies representada
 
-- **Carnívoros emblemáticos**. El [[lobo ibérico]] fue el gran protagonista absoluto de la serie (con episodios míticos como El lobo o El hombre y el lobo, filmados en gran parte con ejemplares troquelados como Sibila o Rúkar), seguido del [[lince ibérico]], el [[Oso pardo]], el [[zorro]] (Operación zorro), el [[tejón]], la [[gineta]], el [[gato montés]], el [[Turón]], el [[armiño]] y la [[nutria]].
+- **Carnívoros emblemáticos**. El [[Lobo ibérico]] fue el gran protagonista absoluto de la serie (con episodios míticos como El lobo o El hombre y el lobo, filmados en gran parte con ejemplares troquelados como Sibila o Rúkar), seguido del [[Lince ibérico]], el [[Oso pardo]], el [[Zorro]] (Operación zorro), el [[Tejón]], la [[Gineta]], el [[Gato montés]], el [[Turón]], el [[Armiño]] y la [[Nutria]].
 
-- **Grandes rapaces y carroñeras**. El [[águila real]] (cuya caza sobre cabras monteses y zorros dio la vuelta al mundo), el [[águila imperial ibérica]], el [[águila perdicera]], el [[águila culebrera]], el [[azor]] (El proyectil viviente), el [[halcón peregrino]], el [[búho real]], el [[buitre leonado]], el [[buitre negro]], el [[quebrantahuesos]] y el [[alimoche]].
+- **Grandes rapaces y carroñeras**. El [[Águila real]] (cuya caza sobre cabras monteses y zorros dio la vuelta al mundo), el [[Águila imperial ibérica]], el [[Águila perdicera]], el [[Águila culebrera]], el [[Azor]] (El proyectil viviente), el [[Halcón peregrino]], el [[Búho real]], el [[Buitre leonado]], el [[Buitre negro]], el [[Quebrantahuesos]] y el [[Alimoche]].
 
-- **Herbívoros y ungulados**. La [[cabra montés]], el [[ciervo]], el [[gamo]], el [[corzo]], el [[rebeco]] (sarrio) y el [[jabalí]].
+- **Herbívoros y ungulados**. La [[Cabra montés]], el [[Ciervo]], el [[Gamo]], el [[Corzo]], el [[Rebeco]] (sarrio) y el [[Jabalí]].
 
-- **Aves forestales, acuáticas y esteparias**. El [[urogallo cantábrico]], la [[avutarda]], la [[cigüeña blanca]] y [[cigüeña negra]], el [[Web/content/Notes/Memorias Hispanas/Cultura/Música y danza/Flamenco]], la [[espátula]], el [[martín pescador]], el [[mirlo acuático]], el [[Abejaruco]], la [[Abubilla]] y los pájaros carpinteros.
+- **Aves forestales, acuáticas y esteparias**. El [[Urogallo cantábrico]], la [[Avutarda]], la [[Cigüeña blanca]] y [[Cigüeña negra]], el [[Web/content/Notes/Memorias Hispanas/Cultura/Música y danza/Flamenco]], la [[Espátula]], el [[Martín pescador]], el [[Mirlo acuático]], el [[Abejaruco]], la [[Abubilla]] y los pájaros carpinteros.
 
-- **Pequeños mamíferos y reptiles**. El [[Desmán ibérico]], el [[lirón careto]], la [[ardilla roja]], el [[conejo]], el [[lagarto ocelado]] y la [[víbora hocicuda]].
+- **Pequeños mamíferos y reptiles**. El [[Desmán ibérico]], el [[Lirón careto]], la [[Ardilla roja]], el [[Conejo]], el [[Lagarto ocelado]] y la [[Víbora hocicuda]].

@@ -9,11 +9,11 @@ Dehesa: El bosque del lince ibérico (2020) es un largometraje documental de nat
 
 #### Sinopsis y trasfondo ambiental
 
-El documental muestra cómo la [[Web/content/Notes/Consulta Natura/Películas/Dehesa]] —un paisaje aclarado de [[encina|encinas]], [[alcornoque|alcornoques]] y [[quejigo|quejigos]] combinado con pastos y ganadería extensiva— funciona como un refugio ecológico de extraordinaria riqueza biológica en la península.
+El documental muestra cómo la [[Web/content/Notes/Consulta Natura/Películas/Dehesa]] —un paisaje aclarado de [[Encina|encinas]], [[Alcornoque|alcornoques]] y [[Quejigo|quejigos]] combinado con pastos y ganadería extensiva— funciona como un refugio ecológico de extraordinaria riqueza biológica en la península.
 
-A través de filmaciones de alta velocidad y seguimiento estacional, captura escenas íntimas de sus especies más amenazadas y características, encabezadas por el [[lince ibérico]] (*Lynx pardinus*) y el [[águila imperial ibérica]] (*Aquila adalberti*), junto a [[buitre negro]], [[meloncillo]], [[cigüeña negra]], [[Grulla]] invernantes y [[ciervo|ciervos]] en berrea.
+A través de filmaciones de alta velocidad y seguimiento estacional, captura escenas íntimas de sus especies más amenazadas y características, encabezadas por el [[Lince ibérico]] (*Lynx pardinus*) y el [[Águila imperial ibérica]] (*Aquila adalberti*), junto a [[Buitre negro]], [[Meloncillo]], [[Cigüeña negra]], [[Grulla]] invernantes y [[Ciervo|ciervos]] en berrea.
 
-Con sonido directo registrado en el campo por Carlos de Hita, pone en valor la sostenibilidad de los aprovechamientos tradicionales (bellota, corcho, pastoreo) frente a amenazas como la seca de la [[encina]] o la intensificación agraria.
+Con sonido directo registrado en el campo por Carlos de Hita, pone en valor la sostenibilidad de los aprovechamientos tradicionales (bellota, corcho, pastoreo) frente a amenazas como la seca de la [[Encina]] o la intensificación agraria.
 
 #### Reconocimientos y disponibilidad
 

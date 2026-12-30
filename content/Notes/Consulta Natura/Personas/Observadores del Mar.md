@@ -35,7 +35,7 @@ Observadores del Mar articula la recogida de datos en más de 15 proyectos espec
 
 - **Basuras marinas y plásticos**: Registro de residuos acumulados en playas y fondos submarinos (redes fantasma, microplásticos) para identificar focos de contaminación.
 
-- **Aves marinas y cetáceos**: Seguimiento de avistamientos costeros y pelágicos de especies protegidas ([[pardela balear]], delfines, calderones y tortugas marinas).
+- **Aves marinas y cetáceos**: Seguimiento de avistamientos costeros y pelágicos de especies protegidas ([[Pardela balear]], delfines, calderones y tortugas marinas).
 
 #### Impacto Ambiental, Red de Centinelas y Educación
 

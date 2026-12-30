@@ -25,9 +25,9 @@ Durante las glaciaciones actuó como refugio para especies árticas y alpinas qu
 
 - **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[Tomillo]], [[Jara]], [[Retama]]).
 
-- **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[melojo]] (*Quercus pyrenaica*), [[castaño]], [[Arces]], [[Serbal]]es y pinares autóctonos de [[pino silvestre]] nevadense.
+- **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[Melojo]] (*Quercus pyrenaica*), [[Castaño]], [[Arces]], [[Serbal]]es y pinares autóctonos de [[Pino silvestre]] nevadense.
 
-- **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[Piorno azul]], [[enebro rastrero]], [[Sabina rastrera]] y [[Agracejo]].
+- **Oromediterráneo** (1.900 – 2.800 m): Matorral almohadillado adaptado al viento y la nieve: [[Piorno azul]], [[Enebro rastrero]], [[Sabina rastrera]] y [[Agracejo]].
 
 - **Crioromediterráneo** (Más de 2.800 m): Desierto frío de pedregales y borreguiles donde sobreviven joyas endémicas como la [[Estrella de las nieves]] (*Plantago nivalis*), la [[Violeta de Sierra Nevada]] (*Viola crassiuscula*), la [[Manzanilla real]] (*Artemisia granatensis*, en peligro crítico) y el [[Narciso de Sierra Nevada]] (*Narcissus nevadensis*).
 
@@ -35,11 +35,11 @@ Durante las glaciaciones actuó como refugio para especies árticas y alpinas qu
 
 El aislamiento geográfico y la variedad de pisos ecológicos sostienen una rica fauna con cerca de 80 endemismos animales exclusivos, especialmente entre los invertebrados (mariposas diurnas, escarabajos y ortópteros):
 
-- **Mamíferos emblemáticos**. El rey de las cumbres es la [[cabra montés]] (Capra pyrenaica hispanica), que cuenta aquí con una de sus poblaciones más numerosas y fáciles de observar en España. En los bosques habitan el [[jabalí]], el [[Zorro]], el [[tejón]], la [[garduña]], el [[gato montés]], la [[Gineta]] y el [[Topillo nival]] (*Chionomys nivalis*), relicto de la época glaciar.
+- **Mamíferos emblemáticos**. El rey de las cumbres es la [[Cabra montés]] (Capra pyrenaica hispanica), que cuenta aquí con una de sus poblaciones más numerosas y fáciles de observar en España. En los bosques habitan el [[Jabalí]], el [[Zorro]], el [[Tejón]], la [[Garduña]], el [[Gato montés]], la [[Gineta]] y el [[Topillo nival]] (*Chionomys nivalis*), relicto de la época glaciar.
 
-- **Aves de cumbre y bosque**. En las zonas más altas nidifican el [[Acentor alpino]], la [[Chova piquirroja]], la [[chova piquigualda]], el [[Roquero rojo]] y la [[Collalba gris]]. En los cortados y bosques campean grandes rapaces como el [[águila real]], el [[águila perdicera]], el [[Azor]], el [[Búho real]] y el [[buitre leonado]].
+- **Aves de cumbre y bosque**. En las zonas más altas nidifican el [[Acentor alpino]], la [[Chova piquirroja]], la [[Chova piquigualda]], el [[Roquero rojo]] y la [[Collalba gris]]. En los cortados y bosques campean grandes rapaces como el [[Águila real]], el [[Águila perdicera]], el [[Azor]], el [[Búho real]] y el [[Buitre leonado]].
 
-- **Anfibios, reptiles y mariposas**. En los arroyos limpios habita la [[trucha común]] (con poblaciones genéticamente puras en cabeceras aisladas), el [[Sapo partero bético]] y la [[víbora hocicuda]]. Destaca especialmente la [[Niña de Sierra Nevada]] (*Polyommatus golgus*), una mariposa endémica considerada una de las más amenazadas de Europa.
+- **Anfibios, reptiles y mariposas**. En los arroyos limpios habita la [[Trucha común]] (con poblaciones genéticamente puras en cabeceras aisladas), el [[Sapo partero bético]] y la [[Víbora hocicuda]]. Destaca especialmente la [[Niña de Sierra Nevada]] (*Polyommatus golgus*), una mariposa endémica considerada una de las más amenazadas de Europa.
 
 #### Patrimonio cultural y gestión histórica del agua
 

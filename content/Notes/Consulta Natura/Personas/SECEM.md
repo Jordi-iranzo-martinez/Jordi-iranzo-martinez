@@ -19,11 +19,11 @@ Uno de los mayores aportes de la sociedad es la coordinación de programas de se
 
 - **Zonas Importantes para los Mamíferos** (ZIM). Proyecto desarrollado con más de 160 expertos que ha identificado 170 áreas estratégicas (cerca del 40 % del territorio estatal) esenciales para conservar especies amenazadas o endémicas.
 
-- **[[SEMICE]]**. Red de seguimiento de micromamíferos comunes a gran escala basada en estaciones de trampeo en vivo y en el análisis no invasivo de egagrópilas de rapaces nocturnas (como la [[lechuza común]]).
+- **[[SEMICE]]**. Red de seguimiento de micromamíferos comunes a gran escala basada en estaciones de trampeo en vivo y en el análisis no invasivo de egagrópilas de rapaces nocturnas (como la [[Lechuza común]]).
 
 - **[[MOMAT]]**. Iniciativa de monitorización de mamíferos terrestres mediante fototrampeo, análisis de egagrópilas e itinerarios de rastros para cubrir especies que carecían de censos específicos.
 
-- **Sondeos nacionales y [[SAFE]]**. Coordina los sondeos periódicos de especies indicadoras como la [[nutria]] y la [[rata de agua]], y participa junto a SEO/BirdLife y la AHE en el [[SAFE]] (Stop Atropellos de Fauna en España).
+- **Sondeos nacionales y [[SAFE]]**. Coordina los sondeos periódicos de especies indicadoras como la [[Nutria]] y la [[Rata de agua]], y participa junto a SEO/BirdLife y la AHE en el [[SAFE]] (Stop Atropellos de Fauna en España).
 
 - Herramientas abiertas. Pone a disposición pública una Guía virtual de indicios (huellas, excrementos y rastros) y manuales de identificación de cráneos de roedores.
 
@@ -31,15 +31,15 @@ Uno de los mayores aportes de la sociedad es la coordinación de programas de se
 
 Para abordar problemáticas concretas con mayor rigor técnico, la SECEM se estructura en grupos de trabajo temáticos formados por especialistas:
 
-- **Carnívoros terrestres**: Seguimiento y gestión de especies como el [[lince ibérico]], [[lobo ibérico]], [[Oso pardo]], [[nutria]], [[gato montés]], [[garduña]] o [[tejón]].
+- **Carnívoros terrestres**: Seguimiento y gestión de especies como el [[Lince ibérico]], [[Lobo ibérico]], [[Oso pardo]], [[Nutria]], [[Gato montés]], [[Garduña]] o [[Tejón]].
 
-- **Quirópteros** ([[murciélagos]]): Censos de refugios, bioacústica, conservación de colonias y mitigación del impacto de parques eólicos.
+- **Quirópteros** ([[Murciélagos]]): Censos de refugios, bioacústica, conservación de colonias y mitigación del impacto de parques eólicos.
 
 - **Micromamíferos**: Ecología de roedores, musarañas y topos, y su papel como bioindicadores ambientales.
 
-- **Mamíferos marinos**: Estudio de varamientos, conservación de cetáceos (delfines, rorcuales) y pinnípedos ([[foca monje]]).
+- **Mamíferos marinos**: Estudio de varamientos, conservación de cetáceos (delfines, rorcuales) y pinnípedos ([[Foca monje]]).
 
-- **Ungulados y lagomorfos**: Gestión poblacional, sanidad y dinámica ecológica de [[ciervo]], [[corzo]], [[cabra montés]], [[jabalí]], conejos y liebres.
+- **Ungulados y lagomorfos**: Gestión poblacional, sanidad y dinámica ecológica de [[Ciervo]], [[Corzo]], [[Cabra montés]], [[Jabalí]], conejos y liebres.
 
 - **Especies exóticas invasoras**: Diagnóstico y control de mamíferos introducidos como el [[Visón americano]], el [[Web/content/Notes/Consulta Natura/Amenazas/Invasora/Mapache]] o el [[Coipú]].
 

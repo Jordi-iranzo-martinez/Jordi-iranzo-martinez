@@ -5,7 +5,7 @@ direction: Carlos Gómez López
 year: "2014"
 ---
 
-De lobos y hombres (2014) es un reportaje documental español dirigido por Carlos Gómez López y guionizado por Carmen Bonet para el programa Crónicas de Televisión Española (RTVE), que analiza el histórico conflicto de convivencia entre la ganadería extensiva y el [[lobo ibérico]] (*Canis lupus signatus*) en el norte de España, así como el auge del ecoturismo vinculado a su observación
+De lobos y hombres (2014) es un reportaje documental español dirigido por Carlos Gómez López y guionizado por Carmen Bonet para el programa Crónicas de Televisión Española (RTVE), que analiza el histórico conflicto de convivencia entre la ganadería extensiva y el [[Lobo ibérico]] (*Canis lupus signatus*) en el norte de España, así como el auge del ecoturismo vinculado a su observación
 
 
 #### Sinopsis y trasfondo ambiental

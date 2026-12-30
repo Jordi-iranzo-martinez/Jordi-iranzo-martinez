@@ -22,11 +22,11 @@ El rasgo definitorio de este geoparque es la evolución de la Cuenca del Ebro du
 
 El territorio presenta un paisaje en mosaico típico de la Cataluña media, marcado por el contraste entre los fondos de valle agrícolas, los bosques mediterráneos y los roquedos verticales:
 
-- **Vegetación mediterránea y rupícola**. Predominan los encinares ([[encina]]) (*Quercus ilex*), pinares de [[pino carrasco]] (*Pinus halepensis*) y [[Pino piñonero]], junto a bosques de ribera en el Llobregat y el Cardener. En las paredes verticales de Montserrat y Sant Llorenç del Munt crecen endemismos botánicos como la [[Oreja de oso]] (*Ramonda myconi*) y la [[Corona de rey]] (*Saxifraga callosa*).
+- **Vegetación mediterránea y rupícola**. Predominan los encinares ([[Encina]]) (*Quercus ilex*), pinares de [[Pino carrasco]] (*Pinus halepensis*) y [[Pino piñonero]], junto a bosques de ribera en el Llobregat y el Cardener. En las paredes verticales de Montserrat y Sant Llorenç del Munt crecen endemismos botánicos como la [[Oreja de oso]] (*Ramonda myconi*) y la [[Corona de rey]] (*Saxifraga callosa*).
 
 - **Paisaje agroforestal y piedra seca**. Destaca la integración histórica entre agricultura de secano (viñedos de la DO Pla de Bages y olivares) y bosque, conservando una de las mayores concentraciones de construcciones de piedra seca (barracas de viña y tinas) de Europa.
 
-- **Fauna**. En los cantiles nidifican aves rupícolas como el [[águila perdicera]] (Aquila fasciata), el [[halcón peregrino]], el [[Vencejo real]] y el [[treparriscos]] (en invierno). En las zonas boscosas habitan el [[jabalí]], el [[corzo]], la [[Gineta]] y diversas especies de murciélagos cavernícolas protegidos en las cuevas del geoparque.
+- **Fauna**. En los cantiles nidifican aves rupícolas como el [[Águila perdicera]] (Aquila fasciata), el [[Halcón peregrino]], el [[Vencejo real]] y el [[Treparriscos]] (en invierno). En las zonas boscosas habitan el [[Jabalí]], el [[Corzo]], la [[Gineta]] y diversas especies de murciélagos cavernícolas protegidos en las cuevas del geoparque.
 
 #### Retos Ambientales y Gestión Sostenible
 

@@ -28,7 +28,7 @@ Además de validar 39 ZEPA marinas basadas en los trabajos previos sobre [Áreas
 
 - **Atlántico y Cantábrico** ([[Banco de Galicia]], [[Cañón de Avilés]], [[Volcanes de fango del Golfo de Cádiz]] y [[Banco de la Concepción]] (Canarias)): [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Montes submarinos]] profundos, [[Corales blancos de aguas frías]], [[Esponjas silíceas]], [[Chimeneas de metano]] y zonas de paso de grandes cetáceos.
 
-- **Mediterráneo** ([[Canal de Menorca]], [[Cañones de Creus]], [[Web/content/Notes/Consulta Natura/Lugares/Seco de los Olivos]] (Almería), Sur de Almería - Seco de los Olivos, Espacio marino de [[Islas Columbretes]] / [[Delta del Ebro]] y [[Chimeneas de Cádiz]] / [[Alborán]]).: [[Praderas de Posidonia oceanica]], fondos de [[Coralígeno]] y [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Fondos de maërl]], [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Cañones submarinos]], [[tortuga boba]] (*Caretta caretta*) y [[delfín mular]].
+- **Mediterráneo** ([[Canal de Menorca]], [[Cañones de Creus]], [[Web/content/Notes/Consulta Natura/Lugares/Seco de los Olivos]] (Almería), Sur de Almería - Seco de los Olivos, Espacio marino de [[Islas Columbretes]] / [[Delta del Ebro]] y [[Chimeneas de Cádiz]] / [[Alborán]]).: [[Praderas de Posidonia oceanica]], fondos de [[Coralígeno]] y [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Fondos de maërl]], [[Web/content/Notes/Consulta Natura/Ecosistemas/Marinos/Cañones submarinos]], [[Tortuga boba]] (*Caretta caretta*) y [[Delfín mular]].
 
 #### Resultados y legado: el salto a LIFE INTEMARES
 

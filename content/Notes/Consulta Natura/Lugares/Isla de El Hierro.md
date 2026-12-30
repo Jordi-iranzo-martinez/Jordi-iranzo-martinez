@@ -27,9 +27,9 @@ A pesar de su reducido tamaño, su altitud (1.501 m) y la exposición a los vien
 
 - **Bosque termófilo y El Sabinar**. En las zonas de transición destacan los sabinares de [[Sabina canaria]] (*Juniperus turbinata* subsp. *canariensis*). En La Dehesa, el azote constante de los alisios ha moldeado las famosas sabinas retorcidas, inclinadas hasta tocar el suelo.
 
-- **Monteverde** (Laurisilva y fayal-brezal). En las vertientes norte y cumbreras bañadas por el mar de nubes (entre 600 y 1.200 m) prospera el bosque húmedo de laurisilva ([[laurel canario]], [[viñátigo]], [[acebiño]]) y el fayal-brezal, fundamental para la captación de agua por precipitación horizontal (fenómeno históricamente simbolizado por el árbol sagrado Garoé).
+- **Monteverde** (Laurisilva y fayal-brezal). En las vertientes norte y cumbreras bañadas por el mar de nubes (entre 600 y 1.200 m) prospera el bosque húmedo de laurisilva ([[Laurel canario]], [[Viñátigo]], [[Acebiño]]) y el fayal-brezal, fundamental para la captación de agua por precipitación horizontal (fenómeno históricamente simbolizado por el árbol sagrado Garoé).
 
-- **Pinar canario**. En las laderas sur y cumbres altas (El Pinar) domina el [[pino canario]] (*Pinus canariensis*), especie endémica altamente resistente al fuego gracias a su gruesa corteza y capacidad de rebrote.
+- **Pinar canario**. En las laderas sur y cumbres altas (El Pinar) domina el [[Pino canario]] (*Pinus canariensis*), especie endémica altamente resistente al fuego gracias a su gruesa corteza y capacidad de rebrote.
 
 - **Fauna endémica**. Su emblema terrestre es el [[Lagarto gigante de El Hierro]] (Gallotia simonyi), reptil endémico en peligro crítico de extinción que sobrevivió en los riscos de Tibataje y cuenta con un plan oficial de cría en cautividad y reintroducción.
 

@@ -25,7 +25,7 @@ Para combinar el máximo rigor científico con una amplia participación ciudada
 
 	Restringido para colaboradores formados, parques naturales, universidades y asociaciones naturalistas (requiere permisos administrativos de captura y marcado).
 
-3. **Análisis de dieta** (egagrópilas): Recogida periódica de egagrópilas regurgitadas por rapaces nocturnas (especialmente de [[lechuza común]], *Tyto alba*) o excrementos de depredadores. Se disgregan en laboratorio o casa para extraer, identificar y contar los cráneos y mandíbulas de las presas.
+3. **Análisis de dieta** (egagrópilas): Recogida periódica de egagrópilas regurgitadas por rapaces nocturnas (especialmente de [[Lechuza común]], *Tyto alba*) o excrementos de depredadores. Se disgregan en laboratorio o casa para extraer, identificar y contar los cráneos y mandíbulas de las presas.
 
 	Abierto a cualquier voluntario o centro educativo, ya que es un método 100 % no invasivo, sencillo y no requiere permisos de captura.
 

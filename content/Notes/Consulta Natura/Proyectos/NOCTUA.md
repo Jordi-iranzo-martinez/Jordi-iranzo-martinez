@@ -33,9 +33,9 @@ El protocolo está diseñado para que cualquier persona con nociones básicas de
 
 El programa cubre tanto a las rapaces nocturnas (Strigiformes) como a otras aves estrictamente crepusculares o nocturnas:
 
-- **Rapaces nocturnas**: [[Lechuza común]], [[mochuelo europeo]], [[Cárabo]], [[búho real]], [[Búho chico]] y [[autillo europeo]].	[[Búho campestre]], lechuza de Tengmalm ([[mochuelo boreal]]).
+- **Rapaces nocturnas**: [[Lechuza común]], [[Mochuelo europeo]], [[Cárabo]], [[Búho real]], [[Búho chico]] y [[Autillo europeo]].	[[Búho campestre]], lechuza de Tengmalm ([[Mochuelo boreal]]).
 
-- **Caprimúlgidos**: [[Chotacabras europeo]] (gris) y [[chotacabras cuellirrojo]].
+- **Caprimúlgidos**: [[Chotacabras europeo]] (gris) y [[Chotacabras cuellirrojo]].
 
 - **Otras aves nocturnas**: [[Alcaraván]]. [[Chocha perdiz]] (en determinados muestreos).
 
@@ -43,11 +43,11 @@ El programa cubre tanto a las rapaces nocturnas (Strigiformes) como a otras aves
 
 Gracias a casi tres décadas de datos acumulados a través de la plataforma [NOCTUA](https://seo.org/noctua-4/) de [[SEO-BirdLife|SEO/BirdLife]], hoy se conoce con precisión la situación desigual de estas aves:
 
-- **Especies en declive preocupante**. Más de la mitad de las especies evaluadas muestran tendencias negativas. Los descensos más acusados afectan a aves ligadas a paisajes agrícolas y entornos rurales tradicionales, como la [[lechuza común]], el [[mochuelo europeo]], el [[autillo europeo]], el [[Alcaraván]] y el [[chotacabras cuellirrojo]]. 
+- **Especies en declive preocupante**. Más de la mitad de las especies evaluadas muestran tendencias negativas. Los descensos más acusados afectan a aves ligadas a paisajes agrícolas y entornos rurales tradicionales, como la [[Lechuza común]], el [[Mochuelo europeo]], el [[Autillo europeo]], el [[Alcaraván]] y el [[Chotacabras cuellirrojo]]. 
 
 	Las causas principales son la desaparición de linderos y viejos edificios rurales donde nidifican, los atropellos y la reducción de presas por el uso de pesticidas y rodenticidas.
 
-- **Especies en expansión**. El [[búho real]] muestra una tendencia claramente positiva, recuperando antiguos territorios gracias a su protección legal y a su capacidad para adaptarse a distintos entornos.
+- **Especies en expansión**. El [[Búho real]] muestra una tendencia claramente positiva, recuperando antiguos territorios gracias a su protección legal y a su capacidad para adaptarse a distintos entornos.
 - **Especies estables**. El [[Búho chico]], el [[Cárabo]] (muy ligado a masas forestales) y el [[Chotacabras europeo]] mantienen poblaciones relativamente estables a escala nacional.
 
 #### Importancia ecológica y participación

@@ -28,11 +28,11 @@ Según recoge la memoria oficial del [Grupo de Investigación ECOMED](https://ww
 
 El equipo multidisciplinar de biólogos y ecólogos de la Universidad de Murcia combina distintas técnicas no invasivas para cubrir varios grupos faunísticos:
 
-- **Rapaces diurnas y nocturnas**: Seguimiento de distribución, abundancia, áreas de campeo y éxito de nidificación (como el [[búho real]], [[halcón peregrino]] o [[águila perdicera]]) en las sierras que rodean las dársenas.
+- **Rapaces diurnas y nocturnas**: Seguimiento de distribución, abundancia, áreas de campeo y éxito de nidificación (como el [[Búho real]], [[Halcón peregrino]] o [[Águila perdicera]]) en las sierras que rodean las dársenas.
 
-- **Aves marinas y rupícolas**: Monitorización mediante fototrampeo y censos directos de colonias de cría de especies emblemáticas como el [[cormorán moñudo]], la [[pardela cenicienta]] y el [[paíño europeo]] en acantilados e islotes portuarios.
+- **Aves marinas y rupícolas**: Monitorización mediante fototrampeo y censos directos de colonias de cría de especies emblemáticas como el [[Cormorán moñudo]], la [[Pardela cenicienta]] y el [[Paíño europeo]] en acantilados e islotes portuarios.
 
-- **Mamíferos terrestres y conectividad**: Instalación de cámaras de fototrampeo para estudiar el paso de mesocarnívoros ([[tejón]], [[garduña]], [[gineta]], [[zorro]]) y evaluar la permeabilidad de infraestructuras mediante pasos inferiores bajo vías como la autovía CT-34.
+- **Mamíferos terrestres y conectividad**: Instalación de cámaras de fototrampeo para estudiar el paso de mesocarnívoros ([[Tejón]], [[Garduña]], [[Gineta]], [[Zorro]]) y evaluar la permeabilidad de infraestructuras mediante pasos inferiores bajo vías como la autovía CT-34.
 
 - **Otras taxocenosis litorales**: Inventarios y seguimiento de reptiles, anfibios y comunidades terrestres singulares adaptadas a los hábitats semiáridos costeros.
 

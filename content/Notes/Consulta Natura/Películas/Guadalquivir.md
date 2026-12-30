@@ -25,7 +25,7 @@ El largometraje (93 minutos, apto para todos los públicos) está disponible de 
 
 - **Mamíferos**. [[Zorro]], [[Lince ibérico]], [[Lobo ibérico]], [[Ciervo]], [[Cabra montés]], [[Gamo]], [[Jabalí]], [[Nutria]], [[Gineta]], [[Conejo]]
 
-- **Aves**. [[Águila real]], [[Águila imperial ibérica]], [[Águila calzada]], [[Buitre negro]], [[Buitre leonado]], [[Web/content/Notes/Consulta Natura/Vida/Flamenco]], [[Grulla]], [[Espátula]], [[Cigüeña blanca]], [[Garza real]], [[Martín pescador]]
+- **Aves**. [[Águila real]], [[Águila imperial ibérica]], [[Águila calzada]], [[Buitre negro]], [[Buitre leonado]], [[Web/content/Notes/Consulta Natura/Vida/Especies/Flamenco]], [[Grulla]], [[Espátula]], [[Cigüeña blanca]], [[Garza real]], [[Martín pescador]]
 
 - **Reptiles y anfibios**. [[Camaleón común]], [[Víbora hocicuda]], [[Lagarto ocelado]], [[Galápago leproso]], [[Culebra viperina]], [[Rana común]]
 

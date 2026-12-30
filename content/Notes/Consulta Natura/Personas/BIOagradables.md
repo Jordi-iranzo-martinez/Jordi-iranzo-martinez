@@ -37,6 +37,6 @@ La actividad de BIOagradables se estructura en cuatro grandes líneas operativas
 
 A lo largo de más de una década de actividad ininterrumpida, ha llevado a cabo centenares de limpiezas y talleres en los que han participado miles de voluntarios y voluntarias, retirando decenas de toneladas de residuos del litoral valenciano.
 
-Su actuación en playas lindantes con sistemas dunares y humedales mediterráneos contribuye directamente a proteger la fauna litoral (como aves limícolas nidificantes como el [[chorlitejo patinegro]]) y a evitar que los residuos terrestres acaben fragmentándose en el mar.
+Su actuación en playas lindantes con sistemas dunares y humedales mediterráneos contribuye directamente a proteger la fauna litoral (como aves limícolas nidificantes como el [[Chorlitejo patinegro]]) y a evitar que los residuos terrestres acaben fragmentándose en el mar.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/pHUpO8052XQ?si=aVnD5MA1sURO9ZuS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

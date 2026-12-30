@@ -20,13 +20,13 @@ El proyecto nació para dar respuesta a las obligaciones legales de vigilancia a
 
 Para abarcar especies con tamaños, hábitos nocturnos y comportamientos muy diversos, MOMAT combina cuatro protocolos estandarizados y no invasivos:
 
-- **Fototrampeo**: Instalación de cámaras trampa al paso, sin cebo y a la altura de la rodilla, operativas durante un mínimo de 28 días en cuadrículas UTM de 10 × 10 km. Carnívoros medianos ([[gato montés]], [[gineta]], [[tejón]], [[garduña]], [[meloncillo]], [[zorro]]), ungulados ([[ciervo]], [[corzo]], [[jabalí]]) y lagomorfos.
+- **Fototrampeo**: Instalación de cámaras trampa al paso, sin cebo y a la altura de la rodilla, operativas durante un mínimo de 28 días en cuadrículas UTM de 10 × 10 km. Carnívoros medianos ([[Gato montés]], [[Gineta]], [[Tejón]], [[Garduña]], [[Meloncillo]], [[Zorro]]), ungulados ([[Ciervo]], [[Corzo]], [[Jabalí]]) y lagomorfos.
 
-- **Inventarios por indicios**: Rastreo a pie alrededor de un punto determinado durante 30 minutos, fotografiando e identificando huellas, excrementos, rascaderos o avistamientos. Mamíferos medianos y grandes identificables por rastros claros ([[nutria]], [[tejón]], [[Zorro]], [[jabalí]], [[Conejo]], [[Liebre ibérica]]).
+- **Inventarios por indicios**: Rastreo a pie alrededor de un punto determinado durante 30 minutos, fotografiando e identificando huellas, excrementos, rascaderos o avistamientos. Mamíferos medianos y grandes identificables por rastros claros ([[Nutria]], [[Tejón]], [[Zorro]], [[Jabalí]], [[Conejo]], [[Liebre ibérica]]).
 
 - **Análisis de egagrópilas**: Recogida de lotes de unas 30 egagrópilas de lechuza común para extraer, identificar y contar los cráneos de su interior siguiendo el protocolo de SEMICE. Micromamíferos terrestres (ratones de campo, musarañas, topillos, ratas).
 
-- **Sondeos dirigidos**: Muestreos específicos en hábitats concretos (como el II Sondeo nacional de [[rata de agua]], *Arvicola sapidus*). Especies ligadas a cursos fluviales, humedales o pastizales específicos.
+- **Sondeos dirigidos**: Muestreos específicos en hábitats concretos (como el II Sondeo nacional de [[Rata de agua]], *Arvicola sapidus*). Especies ligadas a cursos fluviales, humedales o pastizales específicos.
 
 #### Plataformas digitales y ciencia ciudadana
 

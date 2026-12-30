@@ -32,13 +32,13 @@ El OAPN articula su labor técnica, financiera y patrimonial en torno a cinco gr
 
 Además de su labor coordinadora, el OAPN ejerce la gestión directa sobre una red de espacios y fincas estatales de extraordinario valor ecológico y forestal:
 
-- **Centro Montes y Aserradero de Valsaín** (Real Sitio de San Ildefonso (Segovia)): Más de 10.600 hectáreas de pinares históricos de [[pino silvestre]] (*Pinus sylvestris*) en la [[Sierra de Guadarrama]], referentes mundiales de gestión forestal sostenible certificada.
+- **Centro Montes y Aserradero de Valsaín** (Real Sitio de San Ildefonso (Segovia)): Más de 10.600 hectáreas de pinares históricos de [[Pino silvestre]] (*Pinus sylvestris*) en la [[Sierra de Guadarrama]], referentes mundiales de gestión forestal sostenible certificada.
 
 - **Finca de [[Quintos de Mora]]** (Los Yébenes (Toledo)): Finca mediterránea de casi 7.000 hectáreas en los Montes de Toledo; laboratorio vivo de gestión cinegética, seguimiento de fauna, cría de especies amenazadas (como el águila imperial) y escuela de prácticas forestales.
 
-- **Refugio Nacional de Caza de las [[Islas Chafarinas]]** (Mar de Alborán (Norte de África)): Archipiélago de soberanía española protegido integralmente; alberga colonias críticas de [[gaviota de Audouin]], [[pardela cenicienta]], [[águila pescadora]], praderas de *[[Posidonia oceanica]] oceanica* y [[Lapa ferrugínea]] (Patella ferruginea).
+- **Refugio Nacional de Caza de las [[Islas Chafarinas]]** (Mar de Alborán (Norte de África)): Archipiélago de soberanía española protegido integralmente; alberga colonias críticas de [[Gaviota de Audouin]], [[Pardela cenicienta]], [[Águila pescadora]], praderas de *[[Posidonia oceanica]] oceanica* y [[Lapa ferrugínea]] (Patella ferruginea).
 
-- **Finca Lugar Nuevo y Selladores-Contadero** (Andújar (Jaén)): Más de 18.000 hectáreas en el corazón del Parque Natural de la Sierra de Andújar (Sierra Morena), hábitat crítico para la conservación del [[lince ibérico]] (*Lynx pardinus*), el [[águila imperial ibérica]] y el [[lobo ibérico]].
+- **Finca Lugar Nuevo y Selladores-Contadero** (Andújar (Jaén)): Más de 18.000 hectáreas en el corazón del Parque Natural de la Sierra de Andújar (Sierra Morena), hábitat crítico para la conservación del [[Lince ibérico]] (*Lynx pardinus*), el [[Águila imperial ibérica]] y el [[Lobo ibérico]].
 
 - **Finca de Ribavellosa** (Almarza de Cameros (La Rioja)): Finca forestal de montaña en la Sierra de Cameros dedicada a la educación ambiental, el uso público sostenible y el estudio de bosques atlántico-mediterráneos.
 

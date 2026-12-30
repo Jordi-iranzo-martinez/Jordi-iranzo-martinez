@@ -1,5 +1,5 @@
 
-Iberia, naturaleza infinita (2023) es un largometraje documental de naturaleza español dirigido, escrito y producido por el biólogo y cineasta Arturo Menor (Acajú Comunicación Ambiental), que retrata los ecosistemas y la fauna emblemática de la península ibérica a través del viaje épico de supervivencia de un [[águila real]] (*Aquila chrysaetos*).
+Iberia, naturaleza infinita (2023) es un largometraje documental de naturaleza español dirigido, escrito y producido por el biólogo y cineasta Arturo Menor (Acajú Comunicación Ambiental), que retrata los ecosistemas y la fauna emblemática de la península ibérica a través del viaje épico de supervivencia de un [[Águila real]] (*Aquila chrysaetos*).
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/N6JGyVjuYzE?si=5vCx1_CgWQX92IGn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -20,7 +20,7 @@ El documental (100 minutos, apto para todos los públicos) está disponible en p
 #### Referencias
 ##### Especies
 
-- **Aves**: [[Águila real]], [[Quebrantahuesos]], [[Urogallo cantábrico]], [[Sisón común]], [[Avutarda]], [[Buitre leonado]], [[Buitre negro]], [[Alimoche]], [[Águila imperial ibérica]], [[Web/content/Notes/Consulta Natura/Vida/Flamenco]], [[Cigüeña blanca]]
+- **Aves**: [[Águila real]], [[Quebrantahuesos]], [[Urogallo cantábrico]], [[Sisón común]], [[Avutarda]], [[Buitre leonado]], [[Buitre negro]], [[Alimoche]], [[Águila imperial ibérica]], [[Web/content/Notes/Consulta Natura/Vida/Especies/Flamenco]], [[Cigüeña blanca]]
 
 - **Mamíferos**: [[Oso pardo]], [[Visón europeo]], [[Lince ibérico]], [[Lobo ibérico]], [[Ciervo]], [[Cabra montés]], [[Rebeco]], [[Jabalí]], [[Zorro]], [[Nutria]], [[Conejo]]
 

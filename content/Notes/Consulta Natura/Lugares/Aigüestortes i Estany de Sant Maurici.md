@@ -26,21 +26,21 @@ Aunque el parque abarca cuatro comarcas, sus dos puertas de entrada y paisajes m
 
 El clima es de alta montaña pirenaica, con inviernos largos y fríos (el manto de nieve suele permanecer continuo entre enero y mayo por encima de los 2.000 m), veranos frescos y precipitaciones abundantes. Este gradiente altitudinal organiza los ecosistemas en tres grandes pisos:
 
-- **Bosques caducifolios y mixtos** (1.200 – 1.600 m). En los fondos de valle y riberas prosperan abedules ([[abedul]]), fresnos ([[fresno]]), [[Álamo temblón]], [[Avellano]]s y [[Haya]]s, acompañados de bosques de [[pino silvestre]] en las laderas más soleadas.
+- **Bosques caducifolios y mixtos** (1.200 – 1.600 m). En los fondos de valle y riberas prosperan abedules ([[Abedul]]), fresnos ([[Fresno]]), [[Álamo temblón]], [[Avellano]]s y [[Haya]]s, acompañados de bosques de [[Pino silvestre]] en las laderas más soleadas.
 
 - **Bosque subalpino de coníferas** (1.600 – 2.300 m). En las umbrías húmedas dominan los densos abetales ([[Abetos]]) (*Abies alba*), mientras que en las cotas más altas y frías reina el [[Pino negro]] (*Pinus uncinata*) con sotobosque de [[Rododendro]] (*Rhododendron ferrugineum*) y [[Arándano]].
 
-- **Prados alpinos y turberas** (más de 2.300 m). Por encima del límite del bosque aparecen pastos naturales, pedregales (tarteras) y turberas (molleres) con especies boreoalpinas relícticas de las glaciaciones, como el [[Algodón de pantano]], la [[drosera]] (planta carnívora), gencianas, saxífragas y la [[Azucena de los Pirineos]]. En total se han catalogado más de 1.900 especies de flora.
+- **Prados alpinos y turberas** (más de 2.300 m). Por encima del límite del bosque aparecen pastos naturales, pedregales (tarteras) y turberas (molleres) con especies boreoalpinas relícticas de las glaciaciones, como el [[Algodón de pantano]], la [[Drosera]] (planta carnívora), gencianas, saxífragas y la [[Azucena de los Pirineos]]. En total se han catalogado más de 1.900 especies de flora.
 
 #### Fauna pirenaica y reliquias glaciares
 
 La diversidad de hábitats sostiene alrededor de 340 especies de vertebrados, muchas de ellas supervivientes de climas fríos que quedaron aisladas en estas cumbres tras el retroceso de los glaciares:
 
-- **Aves de bosque y alta montaña**. En los bosques maduros de [[Pino negro]] y [[Abetos]] sobreviven poblaciones muy sensibles de [[Urogallo pirenaico]] pirenaico (*Tetrao urogallus aquitanicus*), [[pito negro]] y el raro [[Mochuelo boreal]] (*Aegolius funereus*). En los roquedos y cumbres habitan el [[quebrantahuesos]], el [[águila real]], el lagópodo alpino ([[Lagópodo alpino]] que cambia su plumaje en invierno), el [[treparriscos]] y la [[chova piquigualda]].
+- **Aves de bosque y alta montaña**. En los bosques maduros de [[Pino negro]] y [[Abetos]] sobreviven poblaciones muy sensibles de [[Urogallo pirenaico]] pirenaico (*Tetrao urogallus aquitanicus*), [[Pito negro]] y el raro [[Mochuelo boreal]] (*Aegolius funereus*). En los roquedos y cumbres habitan el [[Quebrantahuesos]], el [[Águila real]], el lagópodo alpino ([[Lagópodo alpino]] que cambia su plumaje en invierno), el [[Treparriscos]] y la [[Chova piquigualda]].
 
-- **Mamíferos**. En las praderas y crestas es habitual observar al [[sarrio]] (isard, *Rupicapra pyrenaica pyrenaica*) y la [[Marmota]] (reintroducida en los Pirineos en el siglo XX). En los bosques y torrentes habitan el [[corzo]], el [[ciervo]], el [[Armiño]], la [[Marta]] y el amenazado [[Desmán ibérico]] (almesquera).
+- **Mamíferos**. En las praderas y crestas es habitual observar al [[Sarrio]] (isard, *Rupicapra pyrenaica pyrenaica*) y la [[Marmota]] (reintroducida en los Pirineos en el siglo XX). En los bosques y torrentes habitan el [[Corzo]], el [[Ciervo]], el [[Armiño]], la [[Marta]] y el amenazado [[Desmán ibérico]] (almesquera).
 
-- **Fauna acuática y anfibios**. En los arroyos limpios vive el [[tritón pirenaico]] (*Calotriton asper*) y la [[rana bermeja]]. En los lagos habita la [[trucha común]], aunque la introducción histórica de peces exóticos (como el piscardo) en algunos *estanys* supone hoy uno de los principales retos de restauración ecológica del parque.
+- **Fauna acuática y anfibios**. En los arroyos limpios vive el [[Tritón pirenaico]] (*Calotriton asper*) y la [[Rana bermeja]]. En los lagos habita la [[Trucha común]], aunque la introducción histórica de peces exóticos (como el piscardo) en algunos *estanys* supone hoy uno de los principales retos de restauración ecológica del parque.
 
 #### Patrimonio cultural y aprovechamiento histórico
 

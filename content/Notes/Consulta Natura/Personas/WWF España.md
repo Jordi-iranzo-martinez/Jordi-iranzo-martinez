@@ -17,7 +17,7 @@ La historia de WWF en todo el mundo está íntimamente ligada a España:
 
 Según las líneas estratégicas recogidas en la web oficial de WWF España, su trabajo se estructura en seis grandes programas:
 
-- **Especies amenazadas**: Recuperación del lince ibérico (donde ha sido socia clave en [[Programa LIFE|proyectos LIFE]] de reintroducción), defensa del [[lobo ibérico]], el [[Oso pardo]], el [[águila imperial ibérica]], el [[visón europeo]] y lucha contra el veneno ilegal en el campo.
+- **Especies amenazadas**: Recuperación del lince ibérico (donde ha sido socia clave en [[Programa LIFE|proyectos LIFE]] de reintroducción), defensa del [[Lobo ibérico]], el [[Oso pardo]], el [[Águila imperial ibérica]], el [[Visón europeo]] y lucha contra el veneno ilegal en el campo.
 
 - **Bosques e incendios**: Restauración ecológica de masas forestales degradadas (como en el Parque Natural del Alto Tajo o la sierra de San Vicente), prevención de grandes incendios forestales y promoción de la gestión forestal sostenible certificada (FSC).
 

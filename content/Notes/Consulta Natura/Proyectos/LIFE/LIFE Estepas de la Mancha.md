@@ -9,7 +9,7 @@ El proyecto [LIFE Estepas de La Mancha](https://fundacion-biodiversidad.es/life/
 
 #### Contexto, socios y ámbito territorial
 
-Las aves ligadas a medios agrarios (esteparias) representan el grupo de aves más amenazado de Europa debido a la intensificación agrícola, la desaparición de los barbechos tradicionales, el uso masivo de fitosanitarios, el cambio de cultivos herbáceos a leñosos de regadío ([[olivo]] y [[Almendro]] superintensivo) y el adelanto de las cosechas.
+Las aves ligadas a medios agrarios (esteparias) representan el grupo de aves más amenazado de Europa debido a la intensificación agrícola, la desaparición de los barbechos tradicionales, el uso masivo de fitosanitarios, el cambio de cultivos herbáceos a leñosos de regadío ([[Olivo]] y [[Almendro]] superintensivo) y el adelanto de las cosechas.
 
 Coordinado por la [Fundación Global Nature](https://fundacionglobalnature.org/), el proyecto contó con el apoyo de la Junta de Comunidades de Castilla-La Mancha, la [Fundación Biodiversidad ](https://fundacion-biodiversidad.es/)(MITECO) y la cofinanciación del instrumento financiero LIFE de la Unión Europea.
 Actuó en cuatro Zonas de Especial Protección para las Aves de la Red Natura 2000 situadas en las provincias de [Toledo](https://www.google.es/maps/place/Toledo/@39.158807,-3.2123088,10.25z/data=!4m6!3m5!1s0xd6a0bac96ab0c93:0x13b248f7d9270289!8m2!3d39.8628296!4d-4.0273067!16zL20vMDdxM3M?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [Ciudad Real](https://www.google.es/maps/place/Ciudad+Real,+Cdad.+Real/@39.8684625,-4.3263712,10z/data=!4m6!3m5!1s0xd6bdcb33d97174d:0xefaf23e8b1e79c2b!8m2!3d38.9848295!4d-3.9273778!16zL20vMDFyeHhn?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) y [Cuenca](https://www.google.es/maps/place/Cuenca/@38.557033,-4.988218,7z/data=!4m6!3m5!1s0xd5d6741369751c3:0x6e81ab6ed08cd292!8m2!3d40.0703925!4d-2.1374162!16zL20vMDJydmti?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), que suman más de 170.000 hectáreas de llanuras cerealistas y humedales asociados:
@@ -34,7 +34,7 @@ El proyecto centró sus esfuerzos de conservación y seguimiento científico en 
 
 - **[[Cernícalo primilla]]** (*Falco naumanni*) (Protección especial / Colonial): Cría en oquedades de construcciones rurales (chozos, palomares, ermitas) y caza insectos y topillos sobre los campos de secano.
 
-- **[[Aguilucho cenizo]] y [[aguilucho pálido]]** (Protección especial): Construyen sus nidos en el suelo dentro de los campos de cereal, quedando expuestos a morir bajo las cosechadoras si no se localizan a tiempo.
+- **[[Aguilucho cenizo]] y [[Aguilucho pálido]]** (Protección especial): Construyen sus nidos en el suelo dentro de los campos de cereal, quedando expuestos a morir bajo las cosechadoras si no se localizan a tiempo.
 
 
 #### Líneas de acción y medidas aplicadas sobre el terreno
@@ -47,9 +47,9 @@ El eje innovador de LIFE Estepas de La Mancha fue alejarse de las prohibiciones 
 
 - **Gestión del paisaje en mosaico y barbechos**. Se impulsó el mantenimiento de linderos herbáceos sin labrar, ribazos, islas de vegetación natural y barbechos semillados o de larga duración que garantizan alimento e insectos para los pollos durante los meses críticos de cría.
 
-- **Control biológico de plagas** (reducción de químicos). Para sustituir el uso de rodenticidas e insecticidas químicos, se instalaron cientos de cajas nido y primillares (estructuras artificiales de cría) para fomentar poblaciones naturales de [[cernícalo primilla]], [[lechuza común]] y [[Mochuelo europeo]], aliados naturales del agricultor contra plagas de topillos e insectos.
+- **Control biológico de plagas** (reducción de químicos). Para sustituir el uso de rodenticidas e insecticidas químicos, se instalaron cientos de cajas nido y primillares (estructuras artificiales de cría) para fomentar poblaciones naturales de [[Cernícalo primilla]], [[Lechuza común]] y [[Mochuelo europeo]], aliados naturales del agricultor contra plagas de topillos e insectos.
 
-- **Campañas de salvamento de nidos**. En colaboración con agricultores y voluntarios, se localizaron nidos de [[aguilucho cenizo]] en parcelas de cereal antes de la siega para balizar rodales sin cosechar alrededor del nido o trasladar los pollos a zonas seguras.
+- **Campañas de salvamento de nidos**. En colaboración con agricultores y voluntarios, se localizaron nidos de [[Aguilucho cenizo]] en parcelas de cereal antes de la siega para balizar rodales sin cosechar alrededor del nido o trasladar los pollos a zonas seguras.
 
 #### Resultados científicos, herramientas y legado
 

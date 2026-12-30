@@ -30,7 +30,7 @@ El IMEDEA ha protagonizado descubrimientos y avances técnicos de gran impacto i
 
 - **Descubrimiento de clones milenarios y carbono azul en [[Posidonia oceanica]] oceanica**. Sus investigadores secuenciaron el genoma y estimaron la edad de clones gigantes de posidonia entre Ibiza y Formentera (superando los 100.000 años, considerados entre los organismos vivos más longevos de la Tierra) y demostraron su papel crítico como sumideros permanentes de CO₂ atmosférico.
 
-- **Salvamento de la [[pardela balear]]** (*Puffinus mauretanicus*). Lidera desde hace décadas el seguimiento demográfico y por geolocalización de esta ave marina endémica en peligro crítico, identificando las capturas accidentales en artes de pesca (palangre) y la depredación por mamíferos introducidos como sus principales causas de declive.
+- **Salvamento de la [[Pardela balear]]** (*Puffinus mauretanicus*). Lidera desde hace décadas el seguimiento demográfico y por geolocalización de esta ave marina endémica en peligro crítico, identificando las capturas accidentales en artes de pesca (palangre) y la depredación por mamíferos introducidos como sus principales causas de declive.
 
 - **Crisis de la [[Nacra]]** (*Pinna nobilis*) y sanidad marina. Participó desde 2016 en el diagnóstico y seguimiento del episodio de mortalidad masiva provocado por el parásito Haplosporidium pinnae, desarrollando protocolos de detección temprana y conservación en lagunas y bahías refugio.
 

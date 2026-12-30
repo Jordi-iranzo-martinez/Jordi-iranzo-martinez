@@ -34,11 +34,11 @@ El marcado gradiente altitudinal permite observar hasta once ecosistemas distint
 
 Alberga más de 1.280 especies animales (alrededor del 45 % de la fauna española), incluyendo varias especies amenazadas:
 
-- **Mamíferos**. Destaca la abundante población de [[Cabra montés]] (reintroducida con gran éxito en La Pedriza y las cumbres), junto al [[Corzo]], el [[Ciervo]], el [[Jabalí]], el [[Tejón]], el [[Gato montés]] y el [[lobo ibérico]], que ha recolonizado de forma natural estas montañas en las últimas décadas.
+- **Mamíferos**. Destaca la abundante población de [[Cabra montés]] (reintroducida con gran éxito en La Pedriza y las cumbres), junto al [[Corzo]], el [[Ciervo]], el [[Jabalí]], el [[Tejón]], el [[Gato montés]] y el [[Lobo ibérico]], que ha recolonizado de forma natural estas montañas en las últimas décadas.
 
-- **Aves**. En sus cielos sobrevuelan grandes rapaces como el [[Buitre negro]] (con una importante colonia de cría en el valle del Lozoya), el [[águila imperial ibérica]], el [[Águila real]], el [[Buitre leonado]] y el [[halcón peregrino]]. En los pinares habitan el [[Pito negro]], el [[Trepador azul]], el [[Piquituerto]] y el [[Pechiazul]] en los piornales.
+- **Aves**. En sus cielos sobrevuelan grandes rapaces como el [[Buitre negro]] (con una importante colonia de cría en el valle del Lozoya), el [[Águila imperial ibérica]], el [[Águila real]], el [[Buitre leonado]] y el [[Halcón peregrino]]. En los pinares habitan el [[Pito negro]], el [[Trepador azul]], el [[Piquituerto]] y el [[Pechiazul]] en los piornales.
 
-- **Anfibios y reptiles**. Las lagunas glaciares y arroyos albergan especies de gran interés como el [[Tritón alpino]], el [[Sapo partero común]], la [[Rana patilarga]] y reptiles endémicos como la [[Lagartija carpetana]] y el [[lagarto verdinegro]].
+- **Anfibios y reptiles**. Las lagunas glaciares y arroyos albergan especies de gran interés como el [[Tritón alpino]], el [[Sapo partero común]], la [[Rana patilarga]] y reptiles endémicos como la [[Lagartija carpetana]] y el [[Lagarto verdinegro]].
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FTVdeCf95UA?si=ARuUD1NR_YZ45nLK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

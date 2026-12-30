@@ -25,23 +25,23 @@ Su ficha técnica completa puede consultarse en portales cinematográficos como 
 
 ##### Especies destacadas
 
-- **Mamíferos terrestres.** [[Lince ibérico]] (_Lynx pardinus_, con especial protagonismo en [[Sierra de Andújar]]), [[ciervo]] común, [[gamo]], [[jabalí]], [[zorro]] rojo, [[gato montés]], [[conejo]] de monte, [[Liebre ibérica]] y [[meloncillo]].
+- **Mamíferos terrestres.** [[Lince ibérico]] (_Lynx pardinus_, con especial protagonismo en [[Sierra de Andújar]]), [[Ciervo]] común, [[Gamo]], [[Jabalí]], [[Zorro]] rojo, [[Gato montés]], [[Conejo]] de monte, [[Liebre ibérica]] y [[Meloncillo]].
 
-- **Aves rapaces y carroñeras.** [[Águila imperial ibérica]], [[águila real]], [[buitre leonado]], [[buitre negro]], [[búho real]], [[cárabo]] y [[cernícalo vulgar]].
+- **Aves rapaces y carroñeras.** [[Águila imperial ibérica]], [[Águila real]], [[Buitre leonado]], [[Buitre negro]], [[Búho real]], [[Cárabo]] y [[Cernícalo vulgar]].
 
-- **Aves acuáticas, forestales y esteparias.** [[Cigüeña negra]], [[garza imperial]], [[chorlitejo patinegro]], [[paloma torcaz]], [[tórtola europea]], [[Abubilla]], [[Abejaruco]], [[perdiz roja]], [[Arrendajo]] y [[rabilargo]].
+- **Aves acuáticas, forestales y esteparias.** [[Cigüeña negra]], [[Garza imperial]], [[Chorlitejo patinegro]], [[Paloma torcaz]], [[Tórtola europea]], [[Abubilla]], [[Abejaruco]], [[Perdiz roja]], [[Arrendajo]] y [[Rabilargo]].
 
-- **Reptiles y anfibios.** [[Galápago leproso]] y [[galápago europeo]] (en los remansos fluviales), [[lagarto ocelado]], [[culebra bastarda]], [[culebra de escalera]], [[sapo partero bético]], [[sapo corredor]] y [[salamandra común]].
+- **Reptiles y anfibios.** [[Galápago leproso]] y [[Galápago europeo]] (en los remansos fluviales), [[Lagarto ocelado]], [[Culebra bastarda]], [[Culebra de escalera]], [[Sapo partero bético]], [[Sapo corredor]] y [[Salamandra común]].
 
 - **Peces e invertebrados de río.** Bogardilla (_Squalius palaciosi_), cachuelo, calandino y náyades (almejas de agua dulce autóctonas, bioindicadoras de la pureza de los ríos de Sierra Morena).
 
 - **Insectos y arácnidos.** [[Mantis religiosa]], [[Escarabajo ciervo volante]], mariposas mediterráneas (como la cuatro colas o _Charaxes jasius_), libélulas, abejas y arañas lobo.
 
-- **Flora del monte mediterráneo.** [[Encina]], [[alcornoque]], [[quejigo]], [[acebuche]], [[madroño]], [[lentisco]], [[jara pringosa]], [[romero]], [[tomillo]], [[Coscoja]] y vegetación de ribera como [[adelfa|adelfas]], [[fresno|fresnos]] y sauces.
+- **Flora del monte mediterráneo.** [[Encina]], [[Alcornoque]], [[Quejigo]], [[Acebuche]], [[Madroño]], [[Lentisco]], [[Jara pringosa]], [[romero]], [[Tomillo]], [[Coscoja]] y vegetación de ribera como [[Adelfa|adelfas]], [[Fresno|fresnos]] y sauces.
 
 ##### Lugares
 
-- **[[Sierra Morena]]** (el corazón del monte mediterráneo). Parque Natural de la [[Sierra de Andújar]] (Jaén), [[Sierra de Cardeña y Montoro]] (Córdoba), [[Sierra Norte de Sevilla]] y [[Sierra de Aracena]] y [[Picos de Aroche]] (Huelva), escenarios clave para el [[lince ibérico]], las [[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Dehesa|dehesas]] y los bosques de encinas y alcornoques.
+- **[[Sierra Morena]]** (el corazón del monte mediterráneo). Parque Natural de la [[Sierra de Andújar]] (Jaén), [[Sierra de Cardeña y Montoro]] (Córdoba), [[Sierra Norte de Sevilla]] y [[Sierra de Aracena]] y [[Picos de Aroche]] (Huelva), escenarios clave para el [[Lince ibérico]], las [[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Dehesa|dehesas]] y los bosques de encinas y alcornoques.
 
 - **Sierras Béticas** y alta montaña. Parque Natural de las [[Sierra de Cazorla]], Segura y Las Villas (Jaén), [[Sierra de Grazalema]] (Cádiz y Málaga) y las estribaciones de [[Sierra Nevada]] (Granada y Almería), donde destacan los pinares, pinsapares y las cumbres nevadas en invierno.
 

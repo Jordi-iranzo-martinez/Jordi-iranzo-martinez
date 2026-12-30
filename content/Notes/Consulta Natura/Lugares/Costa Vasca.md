@@ -26,7 +26,7 @@ La abrupta transición entre la rasa mareal intermareal, los cantiles expuestos 
 
 - **Vegetación costera y bosques interiores**. En los acantilados dominan los brezales costeros atlánticos (*Erica vagans*) y plantas halófitas resistentes al viento marino. En los valles kársticos y laderas calizas aparecen encinares cantábricos (adaptados a la roca caliza), hayedos en las cotas altas de Izarraitz y bosques mixtos de ribera en las vegas de los ríos.
 
-- **Fauna**. En los acantilados nidifican aves marinas y rupícolas como el [[cormorán moñudo]], la [[gaviota patiamarilla]] y el [[halcón peregrino]]. Las cavidades kársticas de Izarraitz refugian importantes colonias de murciélagos cavernícolas protegidos, mientras que en las rías de Zumaia y Deba descansan aves limícolas migratorias.
+- **Fauna**. En los acantilados nidifican aves marinas y rupícolas como el [[Cormorán moñudo]], la [[Gaviota patiamarilla]] y el [[Halcón peregrino]]. Las cavidades kársticas de Izarraitz refugian importantes colonias de murciélagos cavernícolas protegidos, mientras que en las rías de Zumaia y Deba descansan aves limícolas migratorias.
 
 #### Retos Ambientales y Gestión Sostenible
 

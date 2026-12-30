@@ -3,12 +3,12 @@ tags:
   - LIFE
 ---
 
-El proyecto [LIFE Cerceta Pardilla](https://www.cerceta-pardilla.es/) (LIFE19 NAT/ES/000902) es un proyecto europeo de conservación ejecutado entre 2021 y 2025 y dotado con 6,37 millones de euros, cuyo fin es sacar del riesgo de extinción a la [[cerceta pardilla]], el pato más amenazado de Europa mediante la recuperación de humedales, la cría en cautividad y el control de amenazas.
+El proyecto [LIFE Cerceta Pardilla](https://www.cerceta-pardilla.es/) (LIFE19 NAT/ES/000902) es un proyecto europeo de conservación ejecutado entre 2021 y 2025 y dotado con 6,37 millones de euros, cuyo fin es sacar del riesgo de extinción a la [[Cerceta pardilla]], el pato más amenazado de Europa mediante la recuperación de humedales, la cría en cautividad y el control de amenazas.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ticawwQdiRY?si=ndYEISibTEICMiPs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### Contexto de Emergencia y Objetivos Estratégicos
 
-El proyecto nació como respuesta directa a la declaración de la [[cerceta pardilla]] como especie En Situación Crítica en España ([Orden TEC/1078/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-14181)), después de que los censos tocaran mínimos históricos en 2019 con apenas 33 hembras reproductoras en todo el país. Ante este escenario, se articularon 22 actuaciones estructuradas en cuatro objetivos principales:
+El proyecto nació como respuesta directa a la declaración de la [[Cerceta pardilla]] como especie En Situación Crítica en España ([Orden TEC/1078/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-14181)), después de que los censos tocaran mínimos históricos en 2019 con apenas 33 hembras reproductoras en todo el país. Ante este escenario, se articularon 22 actuaciones estructuradas en cuatro objetivos principales:
 
 - **Recuperación y blindaje del hábitat**. Restaurar al menos 3.000 hectáreas de humedales someros mediterráneos y adquirir fincas estratégicas para garantizar su inundación ecológica durante la primavera y el verano (época crítica de cría).
 

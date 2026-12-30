@@ -23,9 +23,9 @@ Posee una cabeza grande, ancha y algo triangular, con orejas pequeñas y redonde
 
 Luce un denso pelaje impermeable de doble capa (una borra interna suave y aterciopelada muy apreciada en peletería, cubierta por largos pelos de guarda brillantes) de tono pardo oscuro o pardo rojizo en el dorso y más grisáceo o amarillento en el vientre, con una mancha blanquecina en el hocico y la barbilla. Sus patas son cortas; las traseras son grandes y cuentan con membrana interdigital entre cuatro de sus cinco dedos (dejando libre el dedo exterior para acicalarse).
 
-Su cola es larga, cilíndrica, escamosa y casi desnuda (con pelos muy escasos), lo que permite distinguirlo de inmediato de la [[Rata almizclera|rata almizclera]] (*Ondatra zibethicus*, de cola comprimida lateralmente) y del [[Web/content/Notes/Consulta Natura/Vida/Castor|castor europeo]] (*Castor fiber*, de cola ancha y aplanada). Como adaptación singular a la vida acuática, las hembras tienen de cuatro a cinco pares de mamas situadas en posición muy alta en los flancos (casi en el dorso), lo que permite a las crías mamar mientras la madre nada o flota.
+Su cola es larga, cilíndrica, escamosa y casi desnuda (con pelos muy escasos), lo que permite distinguirlo de inmediato de la [[Rata almizclera|rata almizclera]] (*Ondatra zibethicus*, de cola comprimida lateralmente) y del [[Web/content/Notes/Consulta Natura/Vida/Especies/Castor|castor europeo]] (*Castor fiber*, de cola ancha y aplanada). Como adaptación singular a la vida acuática, las hembras tienen de cuatro a cinco pares de mamas situadas en posición muy alta en los flancos (casi en el dorso), lo que permite a las crías mamar mientras la madre nada o flota.
 
-Aunque ambos comparten hábitats fluviales, la [[nutria|nutria]] es un carnívoro mustélido de cuerpo mucho más alargado y flexible, cabeza aplanada sin grandes incisivos naranjas, cola gruesa, musculosa y cubierta de pelo que se estrecha hacia la punta, y huella de cinco dedos sin marcas de incisivos en la vegetación.
+Aunque ambos comparten hábitats fluviales, la [[Nutria|nutria]] es un carnívoro mustélido de cuerpo mucho más alargado y flexible, cabeza aplanada sin grandes incisivos naranjas, cola gruesa, musculosa y cubierta de pelo que se estrecha hacia la punta, y huella de cinco dedos sin marcas de incisivos en la vegetación.
 
 #### Hábitat y distribución
 
