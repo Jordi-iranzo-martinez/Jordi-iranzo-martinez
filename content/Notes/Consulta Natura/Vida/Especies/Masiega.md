@@ -6,7 +6,9 @@ Inconfundible por sus largas hojas acintadas de bordes y quilla finamente aserra
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Cladium mariscus* (L.) Pohl (en Europa y la cuenca mediterránea habita la subespecie nominal *Cladium mariscus* subsp. *mariscus*).
+
 - **Familia**. Cyperaceae (orden Poales, la misma familia que la castañuela *Bolboschoenus maritimus*, el junco de laguna *Schoenoplectus lacustris* y la chufa *Cyperus esculentus*).
+
 - **Otros nombres**. Mansiega, mansiega común, junco espigado, *mansega* o *mansega borda* (en catalán, valenciano y baleárico), *xunca de pantano* (en gallego) y *ingel-ihia* (en euskera).
 
 #### Descripción Botánica y Morfología

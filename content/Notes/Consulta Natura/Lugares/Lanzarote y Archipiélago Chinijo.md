@@ -26,7 +26,7 @@ La aridez extrema (menos de 150 mm de lluvia anual), los suelos volcánicos jóv
 
 - **Fauna esteparia, rupícola y cavernícola**. Las llanuras arenosas de El Jable y Soo albergan la principal población canaria de [[Hubara canaria]] (*Chlamydotis undulata fuertaventurae*), junto a corredores y alcaravanes. Los islotes de Alegranza, Montaña Clara y los Roques son el principal santuario de aves marinas de Canarias ([[Pardela cenicienta]], [[Paíño de Madeira]], [[Petrel de Bulwer]]) y refugio de rapaces amenazadas como el [[Halcón de Eleonora]] y el [[guirre]] o [[alimoche canario]]. En los lagos subterráneos de los Jameos del Agua habita el [[Jameíto]] (*Munidopsis polymorpha*), un pequeño cangrejo albino y ciego endémico.
 
-- **Biodiversidad marina**. La Reserva Marina del Archipiélago Chinijo posee la mayor diversidad biológica marina de Canarias, funcionando como zona de cría y exportación de especies pesqueras ([[Mero]], [[Abadejo]], [[Vieja]], [[Langosta]]) gracias a la afloración de aguas profundas ricas en nutrientes.
+- **Biodiversidad marina**. La Reserva Marina del Archipiélago Chinijo posee la mayor diversidad biológica marina de Canarias, funcionando como zona de cría y exportación de especies pesqueras ([[Mero]], [[Abadejo]], [[Vieja]], [[Langosta roja]]) gracias a la afloración de aguas profundas ricas en nutrientes.
 
 - **Agroecosistemas volcánicos únicos** (La Geria). Tras las erupciones de 1730, la población local desarrolló un sistema agrícola pionero: excavar hoyos cónicos (gerias) en la capa de ceniza volcánica (rofe) para alcanzar el suelo fértil enterrado, protegiendo cada vid o higuera con muros semicirculares de piedra seca (zocos) que frenan el viento y captan la humedad nocturna del rocío.
 

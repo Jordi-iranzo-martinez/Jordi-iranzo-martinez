@@ -19,7 +19,7 @@ El documental puede verse de forma gratuita en el catálogo de RTVE Play (Somos 
 
 #### Especies detacadas
 
-- **Peces marinos**: [[Mero]], [[Morena]], [[Congrio]], [[Dentón]], [[Escórpora]], [[Salpa]], [[Julia|julias]], [[Serrano|serranos]], [[Atún rojo]] y rayas que habitan las praderas submarinas, cuevas y aguas abiertas.
+- **Peces marinos**: [[Mero]], [[Morena mediterránea]], [[Congrio]], [[Dentón]], [[Escórpora]], [[Salpa]], [[Julia|julias]], [[Serrano|serranos]], [[Atún rojo]] y rayas que habitan las praderas submarinas, cuevas y aguas abiertas.
 
 - **Aves marinas**: [[Gaviota de Audouin]], [[Gaviota patiamarilla]], [[Pardela balear]], [[Pardela cenicienta]], [[Cormorán moñudo]] y [[Paíño europeo]] que crían en los acantilados e islotes.
 

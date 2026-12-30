@@ -23,7 +23,7 @@ Con más de 1.400 especies de plantas vasculares (alrededor del 13,5 % de toda l
 
 - **El bosque de pinsapos**. Es el gran emblema del parque. El [[Pinsapo]] (*Abies pinsapo*) es un abeto mediterráneo relíctico de las glaciaciones del Terciario, exclusivo de las sierras de Málaga y Cádiz. La Sierra de las Nieves conserva cerca de 2.000 hectáreas de pinsapares —más del 70 % de la población mundial—, destacando ejemplares monumentales como el Pinsapo de las Escaleretas (en Parauta), de varios siglos de antigüedad.
 
-- **Quejigares de alta montaña y flora serpentinícola**. Por encima de los pinsapares (entre los 1.400 y 1.800 m) sobreviven bosquetes retorcidos de [[Quejigo de montaña]] (*Quercus alpestris*), [[Tejos]] y [[Arces]], adaptados a los fuertes vientos y nevadas. En las rocas peridotitas crece una flora altamente especializada (serpentinícola), mientras que en los roquedos calizos aparecen especies amenazadas como el [[Tabaco gordo]] (*Atropa baetica*) o la recuperada *[[Galium tunetatum]]*.
+- **Quejigares de alta montaña y flora serpentinícola**. Por encima de los pinsapares (entre los 1.400 y 1.800 m) sobreviven bosquetes retorcidos de [[Quejigo de montaña]] (*Quercus alpestris*), [[Tejos]] y [[Arces]], adaptados a los fuertes vientos y nevadas. En las rocas peridotitas crece una flora altamente especializada (serpentinícola), mientras que en los roquedos calizos aparecen especies amenazadas como el [[Tabaco gordo]] (*Atropa baetica*) o la recuperada *[[Galio tunecino]]*.
 
 #### Fauna Silvestre
 

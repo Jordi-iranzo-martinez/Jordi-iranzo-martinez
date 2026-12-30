@@ -35,7 +35,7 @@ A diferencia de los arrecifes tropicales someros, los corales de Cabliers carece
 
 	Aumentan la complejidad estructural del hábitat y filtran grandes volúmenes de agua.
 
-- **Fauna pesquera y megafauna**: [[Besugo]] o voraz (*Pagellus bogaraveo*), [[Langosta roja]], [[Cigala]], [[Congrio]], [[gallineta]], [[Bacaladilla]] y tiburones y rayas de profundidad
+- **Fauna pesquera y megafauna**: [[Besugo]] o voraz (*Pagellus bogaraveo*), [[Langosta roja]], [[Cigala]], [[Congrio]], [[Gallineta]], [[Bacaladilla]] y tiburones y rayas de profundidad
 	
 	Utilizan las ramificaciones coralinas como zona de cría, guardería y alimentación frente a depredadores.
 

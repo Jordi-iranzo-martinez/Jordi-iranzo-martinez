@@ -1,10 +1,14 @@
 
-El martinete común (*Nycticorax nycticorax*) es una garza de tamaño mediano y constitución compacta y rechoncha perteneciente a la familia de los ardeidos, célebre por sus hábitos eminentemente **crepusculares y nocturnos** (rasgo que da origen tanto a su nombre científico *Nycticorax*, «cuervo nocturno», como a sus reclamos roncos emitidos al anochecer) y por el elegante contraste tricolor de los ejemplares adultos en plumaje nupcial: capirote y dorso negro azulado brillante, alas gris perla y partes inferiores blanco puro, rematado por dos o tres largas plumas filamentosas blancas que caen desde la nuca. En España es un reproductor estival colonial muy característico de los bosques de ribera, sotos fluviales y humedales mediterráneos y atlánticos.
+El martinete común (*Nycticorax nycticorax*) es una garza de tamaño mediano y constitución compacta y rechoncha perteneciente a la familia de los ardeidos, célebre por sus hábitos eminentemente **crepusculares y nocturnos** (rasgo que da origen tanto a su nombre científico *Nycticorax*, «cuervo nocturno», como a sus reclamos roncos emitidos al anochecer) y por el elegante contraste tricolor de los ejemplares adultos en plumaje nupcial: capirote y dorso negro azulado brillante, alas gris perla y partes inferiores blanco puro, rematado por dos o tres largas plumas filamentosas blancas que caen desde la nuca.
+
+En España es un reproductor estival colonial muy característico de los bosques de ribera, sotos fluviales y humedales mediterráneos y atlánticos.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Nycticorax nycticorax* (Linnaeus, 1758). En Eurasia, la península ibérica y África habita la subespecie nominal (*Nycticorax nycticorax nycticorax*).
+
 - **Familia**. Ardeidae (orden Pelecaniformes, familia que agrupa a las garzas, garcetas, garcillas, martinetes y avetoros).
+
 - **Otros nombres**. Martinete, garza nocturna, *martinet de nit* o *orval* (en catalán, valenciano y baleárico), *garza da noite* o *martiño* (en gallego) y *amiamoko* o *gau-lertxuna* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,7 +18,9 @@ Es una garza de porte mediano y silueta muy compacta, cabezona, cuellicorta y pa
 Su plumaje experimenta un cambio radical entre los ejemplares jóvenes y los adultos maduros (tarda unos dos o tres años en adquirir la librea definitiva):
 
 - **Ejemplar adulto**. Exhibe un diseño extraordinariamente limpio, elegante y contrastado. La parte superior de la cabeza (píleo y nuca) y todo el dorso (manto y escapulares) son de un intenso color **negro azulado o negro verdoso metálico brillante**, que contrasta vivamente con las alas y la cola de color **gris ceniza o gris perla suave** y con la frente, las mejillas, el cuello, el pecho y el vientre de color **blanco puro** (o blanco grisáceo muy claro). Durante la época reproductora luce dos o tres largas y estrechas plumas ornamentales de color blanco puro (de hasta 15-20 centímetros) que parten de la nuca y caen sobre la espalda. Posee un pico relativamente corto, grueso, fuerte y puntiagudo de color negro, unos ojos grandes y muy expresivos de **iris rojo rubí intenso**, y unas patas cortas de color amarillo verdoso (que se tornan de un llamativo tono **rojo coral o rosado vivo** durante el inicio del celo).
+
 - **Ejemplares juveniles (primer año)**. Presentan un aspecto completamente distinto y críptico: todo su plumaje es de color **pardo chocolate o gris parduzco oscuro densamente salpicado de manchas ovaladas y estrías de color blanco cremoso o ante** en el dorso y las alas, con el cuello y el pecho pardo blanquecino fuertemente estriado de oscuro, el pico pardo amarillento y los ojos de iris amarillo o naranja pálido (a menudo confundidos a distancia con el avetoro común o el avetorillo).
+
 - **Diseño en vuelo**. En vuelo muestra una silueta redondeada, ancha y compacta: alas anchas y obtusas, cabeza recogida entre los hombros sin cuello visible y patas cortas cuyas puntas apenas sobresalen ligeramente por detrás de la cola. Su vuelo es directo, pausado y silencioso, delatándose al anochecer por su inconfundible reclamo ronco, seco y gutural (*kuok* o *kuaark*, similar al graznido de una rana grande o un cuervo).
 
 #### Diferencias frente a Otras Ardeidas Ibéricas Afines

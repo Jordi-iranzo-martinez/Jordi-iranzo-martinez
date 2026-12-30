@@ -1,7 +1,7 @@
 
 La **ontina** (*Artemisia herba-alba*) es una mata leñosa perenne aromática emblemática de los matorrales esteparios, yesíferos y semiáridos del interior y sureste de la península ibérica, inconfundible por su follaje gris blanquecino densamente tomentoso, su porte almohadillado y su penetrante aroma alcanforado.
 
-En España constituye la especie dominante y estructurante de los **ontinares** —formaciones vegetales características de los climas mediterráneos continentales y semiáridos como el valle del Ebro, La Mancha y el sureste ibérico (incluido el interior y sur de la Comunitat Valenciana)—, desempeñando un papel ecológico esencial en la protección de suelos áridos y salinos frente a la erosión.
+En España constituye la especie dominante y estructurante de los **ontinares** —formaciones vegetales características de los climas mediterráneos continentales y semiáridos como el valle del Ebro, La Mancha y el sureste ibérico—, desempeñando un papel ecológico esencial en la protección de suelos áridos y salinos frente a la erosión.
 
 #### Taxonomía y Nombres Comunes
 

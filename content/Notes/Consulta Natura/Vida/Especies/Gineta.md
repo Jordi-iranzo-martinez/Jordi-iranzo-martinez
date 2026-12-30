@@ -1,52 +1,69 @@
 
-La gineta común (Genetta genetta) es un mamífero carnívoro de tamaño mediano perteneciente a la familia Viverridae, único representante europeo de los vivérridos y un extraordinario depredador nocturno y arborícola de los bosques mediterráneos y atlánticos de la península ibérica y las Islas Baleares, inconfundible por su cuerpo esbelto y felino, su hocico afilado, su pelaje moteado y su larguísima cola anillada.
+La **gineta** o **jineta común** (*Genetta genetta*) es un mamífero carnívoro nocturno y arborícola de la familia de los vivérridos, inconfundible por su **cuerpo alargado, esbelto y felino**, su **pelaje gris amarillento salpicado de hileras longitudinales de manchas negras**, su **hocico afilado con manchas faciales blancas** y su **larguísima cola peluda con entre 8 y 10 anillos negros y blancos alternos**.
+
+En la península ibérica e islas Baleares —donde fue introducida desde el norte de África en tiempos históricos (época fenicia, romana o musulmana) y está hoy plenamente integrada en los ecosistemas mediterráneos, siendo muy común en los bosques, pinares, barrancos y marjales de la **Comunitat Valenciana** (como la Serra Calderona, Serra d'Espadà y la Devesa de l'Albufera de València)— desempeña un papel ecológico relevante como depredadora generalista de micromamíferos y dispersora de semillas.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Genetta genetta* (Linnaeus, 1758) (único representante europeo de la familia Viverridae; en la península ibérica habita la subespecie *Genetta genetta genetta*, mientras que en las islas Baleares —Mallorca, Cabrera e Ibiza— existe una forma insular diferenciada denominada tradicionalmente *Genetta genetta isabelae*).
+
+- **Familia**. Viverridae (orden Carnivora, suborden Feliformia, familia de las ginetas, civetas y manturones, emparentada con las mangostas y los félidos más que con los mustélidos).
+
+- **Otros nombres**. Jineta, gato almizclero, *geneta* (en Cataluña, Comunitat Valenciana e Illes Balears), *xineta* (en Galicia), *xineta* (en Asturias) y *katajineta* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es un carnívoro de tamaño mediano y constitución extraordinariamente ágil, flexible y estilizada, con una longitud de cabeza y cuerpo de entre **45 y 55 centímetros**, una cola muy larga de **40 a 50 centímetros** (casi tan larga como el resto del cuerpo) y un peso comprendido entre **1,4 y 2,5 kilogramos** (siendo los machos ligeramente mayores y más robustos que las hembras).
+
+Su aspecto externo combina rasgos de gato y de marta, con señales diagnósticas muy precisas:
+
+- **Cabeza y diseño facial**. Tiene una cabeza pequeña, triangular y estrecha con **hocico puntiagudo**, orejas grandes, anchas y redondeadas muy móviles, y grandes ojos pardo ambarinos de pupila vertical. El rostro muestra un dibujo muy contrastado de color gris oscuro con **dos manchas blancas nítidas debajo de cada ojo**, otra mancha blanca a cada lado del hocico y la punta de la nariz negra.
+
+- **Pelaje moteado y cresta dorsal**. Su pelaje es corto, denso y suave, de color de fondo **gris crema, gris plateado o pardo amarillento pálido**, recorrido a lo largo de la línea media de la espalda por una **franja o cresta longitudinal de pelo negro más largo y eréctil** (que eriza cuando se siente amenazada) y en los flancos por **4 o 5 hileras longitudinales de manchas redondeadas u ovaladas de color negro o pardo negruzco** (que tienden a fusionarse en rayas en el cuello y los hombros).
+
+- **Cola anillada y patas**. Su larguísima cola cilíndrica y muy peluda está decorada por **8 a 10 anillos completos de color negro azabache alternados con anillos blanco crema**, terminando habitualmente en punta blanca o clara (rasgo clave que la distingue de los gatos domésticos atigrados). Sus patas son relativamente cortas, con pies pequeños dotados de **garras semirretráctiles afiladas** que le permiten trepar con extraordinaria destreza por troncos verticales y saltar de rama en rama.
+
+#### Diferencias frente al Gato Montés (*Felis silvestris*) y la Garduña (*Martes foina*)
+
+En los bosques, roquedos y zonas rurales de España la gineta suele confundirse en avistamientos nocturnos o cámaras de fototrampeo con el gato montés y la garduña, distinguiéndose al instante por su hocico afilado y su larga cola con múltiples anillos blancos y negros:
+
+|Característica|Gineta (_Genetta genetta_)|Gato montés (_Felis silvestris_)|Garduña (_Martes foina_)|
+|---|---|---|---|
+|**Forma de la cabeza y hocico**|Estrecha y triangular con **hocico largo y puntiagudo**.|Ancha y redondeada con **hocico muy corto y chato**.|Triangular con hocico corto y orejas pequeñas redondeadas.|
+|**Diseño del pelaje corporal**|Gris crema con **hileras de manchas negras redondeadas**.|Pardo grisáceo con **rayas transversales atigradas** difusas.|Pardo castaño oscuro **uniforme** con **babero blanco** en pecho.|
+|**Cola**|Muy larga (**40-50 cm**), con **8-10 anillos blancos y negros**.|Corta y gruesa (25-32 cm), con **3-5 anillos negros y punta negra roma**.|Larga y muy peluda (23-28 cm), de color **pardo oscuro uniforme**.|
+|**Familia y hábitos**|Vivérrido; muy arborícola y nocturna (usa letrinas elevadas).|Félido; terrestre y crepuscular/nocturno.|Mustélido; arborícola y rupícola nocturna.|
+
+#### Hábitat, Ecología y Distribución
+
+La gineta posee una distribución eminentemente **africana y europea suroccidental**: habita de forma nativa en gran parte de África (norte del Sahara y sabanas del África subsahariana) y fue introducida hace siglos en la península ibérica, las islas Baleares y el oeste y sur de Francia, donde hoy forma parte consolidada de los ecosistemas naturales.
+
+En España está ampliamente distribuida por prácticamente **toda la península ibérica** (desde el nivel del mar hasta unos 1.500-1.800 metros de altitud, siendo especialmente abundante en el monte mediterráneo, pinares, encinares, alcornocales y sotos fluviales de la **Comunitat Valenciana**, Cataluña, Andalucía, Extremadura, Castilla-La Mancha, Galicia y la cornisa cantábrica, y algo más escasa únicamente en las llanuras cerealistas desarboladas de la meseta) y en las **islas Baleares** (Mallorca, Ibiza y Cabrera).
+
+Es una especie **arborícola, rupícola y forestal** que selecciona ambientes con abundante cobertura vegetal o rocosa donde trepar y refugiarse durante el día: bosques mediterráneos (encinares, alcornocales, quejigares, pinares de pino carrasco y piñonero), bosques caducifolios (robledales, castañares), bosques de ribera, barrancos con roquedos y vegetación densa, matorrales altos, huertas tradicionales con muros de piedra seca y casas de campo deshabitadas.
+
+Su alimentación es **carnívora y generalista oportunista**: caza principalmente **micromamíferos** (ratones de campo, topillos, lirones caretos, musarañas y ratas), complementando su dieta con **aves pequeñas y medianas** (mirlos, zorzales, currucas, perdices), **reptiles** (lagartijas, salamanquesas, culebras jóvenes), **anfibios**, **grandes insectos** (escarabajos, saltamontes, grillos) y una notable proporción de **frutos carnosos en otoño e invierno** (higos, moras, madroños, aceitunas, bayas de lentisco y enebro), actuando como un eficaz dispersor de semillas en el bosque mediterráneo.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un animal estrictamente **crepuscular y nocturno**, solitario y territorial: pasa las horas diurnas durmiendo enrollado en el interior de árboles huecos, nidos viejos de rapaces o ardillas, grietas rocosas o espesuras de hiedra y zarzas, y al caer la noche desciende al suelo o se desplaza por las ramas con silenciosa agilidad felina. Un rasgo conductual muy característico es el uso de **letrinas comunales o territoriales** situadas en lugares elevados y prominentes (sobre rocas planas, muros de piedra seca, troncos caídos o repisas de cortados), donde acumula sus excrementos alargados llenos de pelo, huesos y semillas para marcar su territorio.
+
+Carece de una época de celo estrictamente fija en climas mediterráneos suaves, registrándose nacimientos durante casi todo el año con dos picos principales en **primavera (marzo-mayo)** y **otoño (septiembre-noviembre)**. Tras una gestación de unos **70 a 77 días**, la hembra pare en una madriguera protegida entre **2 y 3 crías** (raramente 1 o 4) que nacen ciegas y con el pelaje moteado ya visible; abren los ojos a los 10-12 días, comienzan a ingerir alimento sólido a las 6-7 semanas y se independizan alrededor de los 5-6 meses de vida.
+
+En España figura incluida en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESPRE)** y catalogada como especie de **«Preocupación Menor» (LC)** tanto en la Lista Roja de la UICN como en el Atlas y Libro Rojo de los Mamíferos Terrestres de España, manteniendo poblaciones abundantes y saludables (mientras que en Baleares está sujeta a seguimiento específico para compatibilizar su presencia con la fauna insular endémica).
+
+Sus principales factores de amenaza son:
+
+- **Atropellos en carreteras y vías interurbanas**. Al cruzar carreteras que fragmentan masas forestales y barrancos durante sus desplazamientos nocturnos, el atropello constituye su principal causa de mortalidad no natural en España.
+
+- **Incendios forestales y pérdida de bosque maduro**. Los grandes incendios que destruyen encinares, alcornocales y pinares con árboles viejos y oquedades eliminan simultáneamente sus refugios diurnos y sus áreas de caza.
+
+- **Envenenamiento secundario y persecución ilegal**. El uso ilegal de cebos envenenados, lazos o cepos en cotos de caza y la ingestión de roedores intoxicados con rodenticidas anticoagulantes en entornos rurales y periurbanos provocan mortalidad local.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1xm-nafCnew?si=anzxLFxINRLX846Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Taxonomía y etimología
 
-- **Nombre científico**. Genetta genetta, descrita originalmente por Carlos Linneo en 1758 bajo el nombre de Viverra genetta y ubicada posteriormente en el género Genetta por Georges Cuvier en 1816. Es la especie tipo del género Genetta.
-- **Clasificación**. Orden Carnivora, suborden Feliformia, familia Viverridae, subfamilia Viverrinae. Aunque su aspecto externo recuerda superficialmente a un gato o a un mustélido, está emparentada evolutivamente con las civetas, las mangostas y las hienas (dentro de los feliformes).
-- **Etimología**. Tanto el nombre genérico como el específico (Genetta) y el castellano «gineta» (así como el catalán «geneta») proceden del árabe magrebí y andalusí yarnaít o yernait (nombre con el que se designaba a este animal en el norte de África y al-Ándalus), popularizado en Europa tras la Edad Media.
-- **Subespecies y origen histórico en Europa**. Se reconocen alrededor de cinco subespecies válidas entre África y Europa. En España habitan tradicionalmente dos formas descritas: la subespecie ibérica (Genetta genetta genetta, que incluye también las formas descritas como G. g. rhodanica e hispanica) en la península ibérica y Francia, y la subespecie balear (Genetta genetta isabelae, endémica de la isla de Ibiza, de menor talla y diseño ligeramente distinto), además de poblaciones en Mallorca y Cabrera. Los estudios arqueozoológicos y genéticos confirman que la gineta no es un mamífero nativo pleistoceno de Europa, sino que fue introducida desde el norte de África (Magreb) por navegantes fenicios, romanos y especialmente durante la época musulmana andalusí como animal doméstico cazador de ratones y por el valor de su piel, naturalizándose plenamente en los ecosistemas mediterráneos hace más de mil años.
-- **Nombres vernáculos**. Gineta o jineta (castellano), geneta o gat mesquer (catalán y valenciano), xineta (gallego), katajineta (euskera), Common Genet (inglés) y Genette commune (francés).
-
-Descripción e identificación
-
-- **Dimensiones y dimorfismo sexual**. Es un carnívoro de tamaño mediano y constitución extraordinariamente esbelta, alargada, flexible y musculosa, con extremidades cortas: los adultos miden entre 45 y 58 cm de longitud cabeza-cuerpo, más una cola larguísima casi igual al resto del cuerpo (de 40 a 52 cm), alcanzan unos 18 a 20 cm de alzada a la cruz y pesan entre 1,4 y 2,5 kilogramos (siendo los machos ligeramente mayores y más pesados que las hembras).
-- **Cabeza y sentidos**. Posee una cabeza pequeña y estrecha con un hocico largo, fino y puntiagudo rematado en una trufa negra con una mancha blanca a cada lado, ojos grandes de iris pardo ambarino con pupila vertical elíptica (adaptación a la visión nocturna), grandes orejas ovaladas, altas y muy móviles, y largas vibrisas táctiles en el hocico y las mejillas. Sus sentidos de la vista nocturna, el oído y el olfato están excepcionalmente desarrollados.
-- **Pelaje y cresta dorsal eréctil**. Luce un pelaje corto, denso y suave de color gris plateado, gris amarillento o crema arenoso, recorrido a lo largo de la línea media de la espalda por una banda o cresta de pelo más largo de color negro intenso que puede erizar cuando se siente amenazada o excitada, aumentando aparentemente su volumen corporal. Los flancos, el cuello y las extremidades están salpicados de numerosas manchas oscuras redondeadas o alargadas de color negro o pardo negruzco dispuestas en hileras longitudinales más o menos regulares. La garganta y el vientre son de color blanco grisáceo o crema pálido, el rostro muestra un marcado antifaz oscuro alrededor de los ojos contrastado con manchas blancas debajo de ellos y en el hocico, y las patas inferiores son oscuras o negras.
-- **Cola anillada y garras semirretráctiles**. Su cola es muy larga, gruesa en la base y afilada hacia la punta, adornada con entre 8 y 10 anillos completos alternos de color negro y blanco o crema, terminando habitualmente en la punta blanca (en ocasiones negra). Sus patas tienen cinco dedos en cada extremidad provistos de uñas curvas, afiladas y semirretráctiles (pueden ocultarse parcialmente en fundas cutáneas como en los gatos para mantenerse afiladas), acompañadas de almohadillas plantares desnudas que le proporcionan un agarre silencioso y preciso al trepar.
-- **Diferencias con especies similares**. En España es completamente inconfundible: frente al gato montés (Felis silvestris), la gineta tiene el cuerpo mucho más alargado y bajo, el hocico largo y puntiagudo (chato y ancho en el gato), pelaje moteado en lugar de atigrado y una cola mucho más larga y fina con 8 a 10 anillos estrechos (gruesa y roma con 3 a 5 anillos anchos y punta negra en el gato montés). Frente al meloncillo (Herpestes ichneumon), la gineta tiene pelaje moteado y cola anillada (el meloncillo es pardo grisáceo uniforme con cola larga terminada en pincel negro). Frente a la garduña (Martes foina) y la marta (Martes martes), que tienen pelaje pardo uniforme con babero claro y cola frondosa sin anillos.
-
-Hábitat y distribución
-
-- **Hábitat**. Es una especie eminentemente forestal, termófila y rupícola que prefiere ambientes arbolados o arbustivos con abundante cobertura y refugios elevados: bosques mediterráneos (encinares, alcornocales, quejigares, pinares con sotobosque desarrollado), bosques de ribera y sotos fluviales, dehesas densas, matorrales mediterráneos altos (maquias, coscojares, madroñales), bosques caducifolios cálidos (robledales, castañares) y zonas rocosas o barrancos escarpados con grietas y cuevas, desde el nivel del mar hasta unos 1.500-1.800 metros de altitud en montaña (evitando los bosques húmedos fríos de alta montaña, las estepas cerealistas totalmente deforestadas y los cultivos intensivos sin cobertura arbórea).
-- **Distribución en España y Europa**. Se distribuye por gran parte de África (desde el Magreb hasta el África subsahariana), la península arábiga y el suroeste de Europa (península ibérica, Francia hasta el valle del Loira y poblaciones puntuales en Italia). En España está ampliamente repartida y es relativamente abundante en toda la península ibérica —especialmente en la mitad sur y oeste (Andalucía, Extremadura, Castilla-La Mancha, Madrid), el litoral y sierras mediterráneas (Comunitat Valenciana, Cataluña, Murcia), el valle del Ebro, Galicia y la cornisa cantábrica baja—, así como en las Islas Baleares (presente en Mallorca, Ibiza y el archipiélago de Cabrera, faltando en Menorca y Formentera) y completamente ausente de las Islas Canarias, Ceuta y Melilla.
-
-Comportamiento, marcaje y alimentación
-
-- **Conducta nocturna y agilidad arborícola**. Es un depredador estrictamente nocturno, solitario y silencioso (salvo las hembras acompañadas de sus crías). Durante el día descansa oculta en árboles huecos, nidos abandonados de rapaces o ardillas, espesuras densas de matorral, grietas rocosas o desvanes de casas rurales deshabitadas. Al caer la noche inicia su actividad desplazándose con extraordinaria agilidad tanto por el suelo como por las copas de los árboles: es el carnívoro europeo mejor adaptado a la vida arborícola, capaz de saltar varios metros de rama en rama, descender troncos verticales cabeza abajo gracias a la flexibilidad de sus articulaciones posteriores y equilibrarse sobre ramas finas usando su larga cola como balancín.
-- **Territorialidad y letrinas elevadas**. Los machos y hembras adultos mantienen territorios individuales bien delimitados (los de los machos son mayores, de unas 100 a 500 hectáreas, y se solapan con los de una o varias hembras). Marcan su territorio mediante secreciones olorosas almizcladas producidas por sus glándulas perianales y anales (frotando la región anal contra troncos y piedras), mediante orina y depositando sus excrementos alargados en letrinas comunales características situadas en lugares elevados y prominentes (horquillas altas de árboles, grandes rocas, muros de piedra o ruinas).
-- **Dieta (carnívora especialista en micromamíferos y oportunista)**. A pesar de sus dotes trepadoras, obtiene la mayor parte de su alimento en el suelo:
-    
-    - **Presas principales**. Micromamíferos terrestres, que representan entre el 60 % y el 80 % de su dieta (especialmente ratones de campo Apodemus sylvaticus, topillos, lirones caretos, ratas y musarañas), seguidos de gazapos de conejo, pequeñas aves forestales (que captura tanto en tierra como durmiendo en ramas o nidos), reptiles (lagartijas, salamanquesas, pequeñas culebras) y anfibios.
-    - **Invertebrados y frutos**. Complementa su alimentación con insectos grandes (escarabajos, saltamontes, grillos, orugas), arañas, escolopendras y, durante el verano y el otoño, frutos carnosos silvestres y cultivados (higos, moras, madroños, uvas, aceitunas y bayas), contribuyendo a la dispersión de semillas en el bosque mediterráneo.
-    
-
-Reproducción
-
-- **Ciclo reproductor y celo**. Puede reproducirse a lo largo de gran parte del año en climas mediterráneos suaves, pero presenta dos picos principales de celo: uno principal a finales de invierno y primavera (enero a abril) y otro secundario en verano y otoño (julio a octubre), pudiendo algunas hembras sacar adelante dos camadas en años muy favorables. Durante el cortejo ambos sexos emiten maullidos suaves, ronroneos y gruñidos.
-- **Gestación y desarrollo de las crías**. Tras una gestación de unos 70 a 77 días (entre 10 y 11 semanas), la hembra pare en el interior de un tronco hueco, grieta rocosa o madriguera protegida entre 1 y 4 crías (habitualmente 2 o 3). Los cachorros nacen ciegos, con los oídos cerrados, cubiertos de un pelaje corto ya moteado y con la cola anillada, pesando apenas unos 60 a 85 gramos. Abren los ojos entre los 8 y 12 días, empiezan a ingerir alimento sólido aportado por la madre hacia las 5 o 6 semanas, son destetados entre los 3 y 4 meses (momento en que acompañan a la madre en sus cacerías nocturnas para aprender a cazar) y se independizan entre los 6 y 9 meses de edad. Alcanzan la madurez sexual hacia los 2 años y pueden vivir entre 10 y 13 años en libertad (superando los 18-20 años en cautividad).
-
-Estado de conservación y amenazas
-
-- **Estatus legal**. Catalogada como Preocupación Menor (LC) tanto a escala global en la Lista Roja de la UICN como en el Atlas y Libro Rojo de los Mamíferos Terrestres de España debido a su amplia distribución, su plasticidad ecológica y la estabilidad general de sus poblaciones. En España está incluida en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) y en el Anexo V de la Directiva Hábitats europea (estando además la subespecie ibicenca Genetta genetta isabelae protegida de forma específica en el Catálogo Balear de Especies Amenazadas como especie de especial protección).
-- **Principales amenazas**.
-    
-    - **Atropellos en carreteras**. Constituye la principal causa de mortalidad no natural documentada en España, especialmente en carreteras que atraviesan bosques mediterráneos y sotos fluviales.
-    - **Alteración y fragmentación forestal**. La tala de árboles viejos con oquedades naturales (esenciales como refugio diurno y paridera), la eliminación de bosques de ribera y los grandes incendios forestales.
-    - **Trampas ilegales y rodenticidas**. La mortalidad accidental en cepos, lazos y cajas trampa ilegales colocadas para el control de depredadores en cotos de caza, así como el envenenamiento secundario por ingestión de roedores intoxicados con rodenticidas anticoagulantes.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9f54bMJTjeo?si=Nk4Oy86ASiOaWj0-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

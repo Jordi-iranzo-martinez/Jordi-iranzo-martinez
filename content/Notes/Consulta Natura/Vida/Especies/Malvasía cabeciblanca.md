@@ -1,62 +1,58 @@
 
-La malvasía cabeciblanca (*Oxyura leucocephala*) es un pato buceador de cola rígida catalogado En Peligro de Extinción en España y considerada una de las anátidas más amenazadas de Europa occidental, protagonista de uno de los procesos de recuperación poblacional más emblemáticos de la conservación ibérica.
+La **malvasía cabeciblanca** (*Oxyura leucocephala*) es un pato buceador de tamaño mediano y silueta muy singular perteneciente a la familia de los anátidos (subfamilia Oxyurinae), inconfundible por su **cabeza ancha y abultada de color blanco puro en los machos reproductores** (contrastando con el **pico grueso y abombado de azul cobalto intenso**), su **cuello grueso**, su **cola rígida y puntiaguda que suele mantener erguida como un timón** y su habilidad para sumergirse con rapidez y pasar largos tramos bajo el agua.
 
+En España —donde en la década de 1970 estuvo al borde de la extinción (con apenas una veintena de ejemplares) y se recuperó gracias a programas de conservación y erradicación de la malvasía canela invasora (*Oxyura jamaicensis*)— mantiene sus principales núcleos en **humedales mediterráneos e interiores**, con especial relevancia en la **Comunitat Valenciana** (destacando **L'Albufera de València**, el **Marjal de Pego-Oliva**, **El Hondo** y las salinas/lagunas alicantinas), **Andalucía** y **Castilla-La Mancha**, actuando como bioindicador de la calidad ecológica de lagunas someras con vegetación palustre.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Oxyura leucocephala* (Scopoli, 1769) (género *Oxyura*, patos de cola tiesa; su epíteto *leucocephala* significa literalmente «cabeza blanca»).
+
+- **Familia**. Anatidae (orden Anseriformes, subfamilia Oxyurinae —anátidas buceadoras de cola rígida—).
+
+- **Otros nombres**. Malvasía común, pato malvasía, *ànec capblanc* o *ànec rígid* (en Cataluña y Comunitat Valenciana), *ànec capblanc* (en Illes Balears).
+
+#### Descripción Física y Morfología
+
+Es un pato compacto y de alas relativamente cortas, con una longitud corporal aproximada de **43 a 48 centímetros**, una envergadura de **62 a 70 centímetros** y un peso habitual en torno a **500 a 900 gramos** (con dimorfismo sexual estacional marcado).
+
+Sus rasgos morfológicos más claros son:
+
+- **Cabeza y pico**. Cabeza voluminosa y algo aplanada; en el **macho en plumaje nupcial** destaca la **cara y coronilla blancas** separadas por un collar/capuchón negro en la nuca y el **pico ensanchado en la base y de color azul cobalto brillante**. Las **hembras y los ejemplares en eclipse/invernales** presentan un diseño más discreto: pardo grisáceo con **dos bandas malares/faciales claras** (una superior y otra inferior sobre las mejillas) y pico grisáceo o pardo oscuro.
+
+- **Cola rígida y postura**. Rectrices estrechas, duras y apuntadas (adaptadas a la propulsión subacuática y al equilibrio), a menudo levantadas formando ángulo con el agua al nadar despacio.
+
+- **Plumaje corporal**. Dorso y flancos pardos vermiculados o moteados de tonos canela/ocráceo (más cálidos en verano, más apagados y grisáceos en invierno), con alas cortas que obligan a un despegue laborioso chapoteando sobre la superficie.
+
+#### Diferencias frente a Otras Anátidas en España
+
+En humedales ibéricos y levantinos conviene distinguirla de la malvasía canela invasora y de otras especies acuáticas:
+
+|Característica|Malvasía cabeciblanca (_Oxyura leucocephala_)|Malvasía canela (_Oxyura jamaicensis_)|Porrón común (_Aythya ferina_)|
+|---|---|---|---|
+|**Macho nupcial**|Cabeza **blanca** con negro en nuca; **pico azul cobalto**.|Mejillas **blancas** con píleo negro; dorso castaño rojizo vivo.|Cabeza castaño rojiza; pecho negro; dorso gris fino.|
+|**Hembra / eclipse**|Doble raya facial clara; pico más grueso y abombado.|Diseño facial similar (híbridos fértiles muy problemáticos).|Parda uniforme con banda clara tenue en base del pico.|
+|**Cola en reposo**|Muy **erguida y rígida** con frecuencia.|Muy erguida y rígida con frecuencia.|Más baja o pegada al agua; silueta más redondeada.|
+|**Estatus en España**|Especie autóctona protegida (prioritaria).|**Exótica invasora** (objeto de erradicación).|Autóctona migradora/invernante (con declives locales).|
+
+#### Hábitat, Ecología y Distribución
+
+Presenta una distribución **fragmentada en el Paleártico**, con núcleos en el Mediterráneo occidental (especialmente España y Túnez), Asia central y sectores orientales, combinando poblaciones sedentarias y otras parcialmente migradoras.
+
+En la **península ibérica** ocupa **lagunas endorreicas, albuferas, marjales y embalses someros** con láminas de agua estables, salinidad variable (de dulce a salobre) y **cinturones densos de enea (*Typha*), carrizo (*Phragmites*) y castañuela (*Bolboschoenus*)** para nidificar y refugiarse. Su dieta es principalmente **bentónica y herbívora-omnívora**: consume **semillas, brotes y partes vegetativas de macrófitos acuáticos** (como *Potamogeton*, *Ruppia* o *Chara*), complementados con **larvas de quironómidos, moluscos y crustáceos** extraídos del sedimento.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave **discreta y muy acuática**, que pasa gran parte del día buceando o descansando cerca de la vegetación; en primavera los machos realizan exhibiciones nupciales golpeando el agua con el pico y el pecho, hinchando el cuello y levantando la cola. Construye **nidos flotantes o anclados entre eneas y carrizos** sobre el agua, con puestas habituales de **5 a 9 huevos** grandes de cáscara rugosa blanquecina que incuba la hembra (con pollos nidífugos).
+
+En los marcos de conservación españoles e internacionales es una especie de **alta prioridad** (conviene verificar la categoría vigente en la **Lista Roja de la UICN** y en el **Catálogo Español de Especies Amenazadas** —históricamente catalogada como *En Peligro de Extinción* en España—, además del Anexo I de la Directiva Aves). Sus principales factores de amenaza son:
+
+- **Hibridación con malvasía canela (*Oxyura jamaicensis*)**. La presencia de ejemplares escapados o asilvestrados amenaza la pureza genética de las poblaciones autóctonas, exigiendo control y erradicación continuada.
+
+- **Alteración hídrica y degradación de humedales**. Extracciones de agua, desecaciones, salinización extrema, eutrofización y fluctuaciones bruscas del nivel durante la cría comprometen el éxito reproductor.
+
+- **Contaminación y molestias**. El saturnismo por munición de plomo (donde aún persista), los vertidos agrícolas y las molestias humanas en zonas de cría limitan su expansión.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lW_fPKf8wxk?si=sqOR5lLbnnRiM6GI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-#### Morfología y Dimorfismo Sexual
-
-Es un pato compacto, de cuello corto y grueso, cabeza grande y una cola larga y rígida que suele llevar levantada verticalmente cuando nada o realiza exhibiciones nupciales.
-
-Presenta una cabeza mayoritariamente blanca con un capirote negro en la coronilla y un anillo negro en la base del cuello. Su rasgo más llamativo es el pico ancho, abultado en la base y de un color azul cobalto intenso durante la época reproductora (que se vuelve gris pizarra en invierno). El cuerpo es pardo rojizo castaño finamente vermiculado.
-
-Tienen un plumaje críptico pardo grisáceo oscuro con las mejillas blanquecinas atravesadas por una marcada franja oscura longitudinal debajo del ojo, y un pico gris oscuro abultado en la base.
-
-Sus patas están situadas muy atrás en el cuerpo, lo que le otorga una gran agilidad bajo el agua pero la hace torpe al caminar en tierra firme; apenas levanta el vuelo salvo en desplazamientos nocturnos entre lagunas.
-
-#### Ecología, Hábitat y Comportamiento
-
-Selecciona humedales interiores y costeros de aguas dulces, salobres o hipersalinas —lagunas endorreicas, marismas, embalses y balsas de depuración naturalizadas— que cuenten con aguas relativamente profundas (1 a 3 metros) para bucear y un cinturón denso de vegetación palustre (carrizos, eneas y juncos) donde refugiarse y nidificar.
-
-Es fundamentalmente omnívora con predominio vegetariano: bucea hasta el fondo (en inmersiones de 15 a 30 segundos) para consumir semillas, brotes y rizomas de plantas acuáticas sumergidas (como Potamogeton o Ruppia), complementando su dieta con larvas de quironómidos, moluscos y pequeños crustáceos bentónicos.
-
-El cortejo de los machos es muy vistoso, hinchando el cuello, golpeando el pecho con el pico azul y levantando la cola en abanico. La reproducción ocurre entre abril y julio: la hembra construye un nido flotante oculto entre el carrizal y pone de 5 a 10 huevos grandes y rugosos (de los mayores en proporción al tamaño corporal entre las anátidas). Los pollos son nidífugos y capaces de bucear nada más nacer.
-
-#### Evolución Histórica y Distribución en España
-
-A diferencia de las poblaciones de Europa oriental y Asia central (que son migradoras), la población ibérica es mayoritariamente sedentaria y realiza movimientos dispersivos entre humedales según la disponibilidad hídrica.
-
-A finales de la década de 1970 (concretamente en 1977), la especie estuvo a punto de extinguirse en Europa occidental, quedando reducida a tan solo 22 ejemplares censados en las lagunas endorreicas del sur de Córdoba (principalmente Zóñar, Amarga y Rincón).
-
-Gracias a la prohibición de su caza, la protección de humedales y las reintroducciones, la población española se recuperó hasta superar los 2.000–2.500 ejemplares, recolonizando decenas de humedales repartidos por:
-
-- **Andalucía**: Complejos lagunares de Córdoba, Sevilla, Cádiz, Málaga, Almería (Albufera de Adra) y Huelva.
-
-- **Castilla-La Mancha**: Lagunas manchegas de Ciudad Real, Toledo y el complejo lagunar de Pétrola-Corral Rubio en Albacete.
-
-- **Comunitat Valenciana y Región de Murcia**: Destacan enclaves clave como [[El Hondo]] y las [[Salinas de Santa Pola]] (Alicante), la [[Albufera de València]] y las lagunas de Campotéjar y Las Moreras (Murcia).
-
-- **Comunidad de Madrid e Islas Baleares**: Humedales del sureste madrileño y reintroducciones en [[S'Albufera de Mallorca]].
-
-#### Amenazas
-
-Aunque sus poblaciones muestran una tendencia favorable gracias a los planes de recuperación, la especie continúa expuesta a riesgos críticos que comprometen su estabilidad a largo plazo:
-
-- **Hibridación con la [[Malvasía canela]]** (*Oxyura jamaicensis*). Es su mayor amenaza genética. La malvasía canela, especie invasora norteamericana escapada de colecciones zoológicas en Reino Unido en el siglo XX, llegó a España en los años 80. Sus machos son más agresivos, desplazan a los de malvasía cabeciblanca y se cruzan con sus hembras generando híbridos fértiles, lo que amenaza con absorber genéticamente a la especie nativa.
-
-- **Destrucción y desecación de humedales**. La sobreexplotación de acuíferos para regadíos intensivos, el drenaje de lagunas endorreicas y la eutrofización o contaminación de las aguas reducen drásticamente su hábitat de cría e invernada.
-
-- **Intoxicación por plomo** (plumbismo) y especies invasoras. La ingestión accidental de antiguos perdigones de plomo depositados en el fondo de las lagunas provoca mortalidad por envenenamiento. Asimismo, la introducción de peces exóticos (como la carpa común, Cyprinus carpio) enturbia el agua y destruye las praderas subacuáticas de las que se alimenta.
-- **Molestias humanas y colisiones**. La caza ilegal, la navegación recreativa en lagunas de cría y los tendidos eléctricos próximos a humedales causan pérdidas directas de ejemplares.
-
-#### Conservación
-
-Cuenta con una Estrategia Nacional para la Conservación de la Malvasía Cabeciblanca aprobada por el Ministerio para la Transición Ecológica (MITECO) y planes específicos de recuperación en comunidades como Andalucía, Castilla-La Mancha, Comunitat Valenciana y Murcia.
-
-España lidera junto a otros países europeos programas permanentes de detección temprana y eliminación selectiva de todos los ejemplares puros e híbridos de [[Malvasía canela]] (*Oxyura jamaicensis*) avistados en humedales, logrando mantener bajo control la pureza genética de la población ibérica.
-
-Incluye la declaración de Reservas Naturales y sitios Ramsar en lagunas clave, el control de poblaciones de carpa invasora, la prohibición del uso de munición de plomo en zonas húmedas protegidas y programas de cría en cautividad para refuerzos poblacionales (como los desarrollados en centros especializados y el Oceanogràfic de València).
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/wUqSw5Zrz6Q?si=J8cjZgzGmwpXCYUG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -26,7 +26,7 @@ El medio marino representa más del 98 % de la superficie total del parque y alb
 
 - **Fosas, cañones y escarpes profundos** (Más de 100 m): Incorporados tras la ampliación de 2019; incluyen zonas de afloramiento de nutrientes frente al talud continental que atraen especies pelágicas y oceánicas.
 
-Se han catalogado más de 950 especies de fauna marina y 162 de algas. En sus fondos rocosos abunda el [[Mero]] (*Epinephelus marginatus*), la [[Morena]], el [[Pulpo]], langostas y cigarras de mar. En aguas abiertas son frecuentes el [[Delfín mular]] (*Tursiops truncatus*), el [[Calderón común]], el [[Cachalote]] (*Physeter macrocephalus*), la [[Tortuga boba]] (*Caretta caretta*), el [[Pez espada]] y la [[yintorera]].
+Se han catalogado más de 950 especies de fauna marina y 162 de algas. En sus fondos rocosos abunda el [[Mero]] (*Epinephelus marginatus*), la [[Morena mediterránea]], el [[Pulpo]], langostas y cigarras de mar. En aguas abiertas son frecuentes el [[Delfín mular]] (*Tursiops truncatus*), el [[Calderón común]], el [[Cachalote]] (*Physeter macrocephalus*), la [[Tortuga boba]] (*Caretta caretta*), el [[Pez espada]] y la [[yintorera]].
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jnwPoeK1NJc?si=JhPdaK2ZilNBPeqE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

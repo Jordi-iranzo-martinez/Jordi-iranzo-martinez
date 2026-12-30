@@ -23,7 +23,7 @@ Las aletas dorsal, caudal y anal están fusionadas formando una única y larga a
 
 Su coloración dorsal varía desde el gris azulado oscuro o gris plomo (en ejemplares que viven sobre arena o aguas abiertas) hasta el pardo oscuro o casi negro (en individuos ligados a rocas y cuevas), con el vientre blanquecino o gris pálido y el borde exterior de la aleta continua ribeteado de negro.
 
-Se distingue de la [[Morena|morena mediterránea]] (*Muraena helena*) porque el congrio posee aletas pectorales bien desarrolladas detrás de las aberturas branquiales (ausentes en la morena), tiene piel grisácea o parduzca uniforme sin manchas amarillas ni diseño reticulado, y muestra los poros blancos de la línea lateral muy marcados. Frente a la anguila europea (Anguilla anguilla), el congrio alcanza un tamaño mucho mayor, es exclusivamente marino, tiene los ojos más grandes y el origen de su aleta dorsal nace mucho más cerca de la cabeza.
+Se distingue de la [[Morena mediterránea|morena mediterránea]] (*Muraena helena*) porque el congrio posee aletas pectorales bien desarrolladas detrás de las aberturas branquiales (ausentes en la morena), tiene piel grisácea o parduzca uniforme sin manchas amarillas ni diseño reticulado, y muestra los poros blancos de la línea lateral muy marcados. Frente a la anguila europea (Anguilla anguilla), el congrio alcanza un tamaño mucho mayor, es exclusivamente marino, tiene los ojos más grandes y el origen de su aleta dorsal nace mucho más cerca de la cabeza.
 
 #### Hábitat y distribución
 

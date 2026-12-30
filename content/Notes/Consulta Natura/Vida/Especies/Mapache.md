@@ -2,12 +2,16 @@
 tags:
   - Invasora
 ---
-El mapache (*Procyon lotor*) es un mamífero carnívoro de tamaño mediano y origen norteamericano perteneciente a la familia de los prociónidos, introducido en Europa y en España como especie exótica invasora. Inconfundible por su característico **antifaz facial negro**, su **cola anillada en negro y gris o crema** y la extraordinaria destreza táctil de sus patas delanteras —con cinco dedos largos y muy sensibles que suele humedecer o manipular al explorar presas—, representa una seria amenaza para la biodiversidad de los bosques de ribera y humedales ibéricos.
+El mapache (*Procyon lotor*) es un mamífero carnívoro de tamaño mediano y origen norteamericano perteneciente a la familia de los prociónidos, introducido en Europa y en España como especie exótica invasora. 
+
+Inconfundible por su característico **antifaz facial negro**, su **cola anillada en negro y gris o crema** y la extraordinaria destreza táctil de sus patas delanteras —con cinco dedos largos y muy sensibles que suele humedecer o manipular al explorar presas—, representa una seria amenaza para la biodiversidad de los bosques de ribera y humedales ibéricos.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Procyon lotor* (Linnaeus, 1758) (en el comercio de mascotas y en las sueltas o escapes registrados en Europa y España predominan ejemplares de origen norteamericano, habitualmente asignados a la subespecie nominal *Procyon lotor lotor* o a linajes mezclados).
+
 - **Familia**. Procyonidae (orden Carnivora, caniformia, la misma familia que los coatíes, olingos y kinkajús, emparentada con los mustélidos y los úrsidos).
+
 - **Otros nombres**. Mapache boreal, mapache común, *os rentador* o *mapatxe* (en catalán y valenciano), *mapache* (en gallego) y *mapatxea* (en euskera).
 
 #### Descripción Física e Identificación
@@ -15,7 +19,9 @@ El mapache (*Procyon lotor*) es un mamífero carnívoro de tamaño mediano y ori
 Es un carnívoro robusto, ágil y de complexión algo encorvada (con el tercio posterior ligeramente más alto que el anterior), con una longitud corporal de entre 40 y 65 centímetros, una cola densa y cilíndrica de 20 a 40 centímetros y un peso adulto muy variable según la estación y la disponibilidad de alimento: oscila habitualmente entre **4 y 9 kilogramos** (pudiendo superar los 10 kilogramos en machos adultos bien alimentados o en zonas urbanas/periurbanas).
 
 - **Cabeza y antifaz**. Cara ancha, hocico afilado y orejas redondeadas y erectas. Presenta un **antifaz negro muy contrastado** que rodea los ojos y baja por las mejillas, enmarcado por líneas blancas o grisáceas en la frente, el hocico y sobre las cejas.
+
 - **Pelaje y cola**. Manto espeso y áspero de color **gris plateado, pardo grisáceo o gris negruzco** (más oscuro en el dorso y algo más claro en el vientre). La cola luce entre **5 y 7 anillos oscuros** alternados con otros más claros, rematada en punta negra.
+
 - **Extremidades**. Plantígrado, con manos desnudas y muy sensibles de cinco dedos largos y separados, semejantes a pequeños dedos humanos, con garras no retráctiles.
 
 #### Diferencias frente a Otros Carnívoros Ibéricos Afines
@@ -44,7 +50,9 @@ Es un mamífero principalmente **nocturno y crepuscular**, solitario o en grupos
 Su dieta es **altamente omnívora y oportunista**, lo que explica su éxito invasor:
 
 - **Invertebrados y fauna acuática**. Cangrejos de río, moluscos, camarones, insectos, anfibios y peces.
+
 - **Vertebrados terrestres y aves**. Micromamíferos, reptiles, **huevos y pollos de aves acuáticas o de ribera** (con especial impacto sobre colonias de cría en humedales).
+
 - **Vegetales y residuos**. Frutas, frutos secos, cultivos agrícolas (maíz, frutales) y restos orgánicos en entornos urbanos.
 
 #### Reproducción y Ciclo Vital

@@ -4,7 +4,9 @@ El laurel canario (*Laurus novocanariensis*), conocido popularmente en el archip
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Laurus novocanariensis* Rivas Mart., Lousã, Fern. Prieto, E. Días, J.C. Costa & C. Aguiar (anteriormente clasificado como *Laurus azorica*, nombre que tras las revisiones taxonómicas quedó restringido exclusivamente al laurel endémico de las islas Azores, mientras que el de Canarias y Madeira recibió su denominación actual en 2002).
+
 - **Familia**. Lauraceae (orden Laurales, la misma familia que el laurel común mediterráneo *Laurus nobilis*, el tilo canario *Ocotea foetens*, el viñátigo *Persea indica*, el barbusano *Apollonias barbujana*, el aguacate y el canelo).
+
 - **Otros nombres**. Loro, laurel de Canarias, laurel macaronésico, *llorer canari* (en catalán y valenciano), *loureiro canario* (en gallego) y *kanariar erramua* (en euskera).
 
 #### Descripción Botánica y Morfología

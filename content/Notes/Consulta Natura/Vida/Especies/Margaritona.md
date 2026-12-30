@@ -7,7 +7,9 @@ La margaritona (*Margaritifera auricularia*, conocida también como náyade auri
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Margaritifera auricularia* (Spengler, 1793) (clasificada en ocasiones en el género *Pseudunio* como *Pseudunio auricularius*). En España habita también su pariente cercana, la **margaritona de río o madreperla de río** (*Margaritifera margaritifera*), propia de los ríos silíceos del noroeste peninsular.
+
 - **Familia**. Margaritiferidae (orden Unionida, superfamilia Unionoidea, familia que agrupa a las náyades o almejas perlíferas de agua dulce más antiguas y longevas).
+
 - **Otros nombres**. Náyade auriculada, almeja gigante de río, madreperla de río, *nàiade gegant* o *petxina de riu* (en catalán y valenciano), *ameixa de río* o *margaritona* (en gallego) y *ibai-txirla* (en euskera).
 
 #### Descripción Física y Morfología
@@ -17,7 +19,9 @@ Es el mayor bivalvo de agua dulce de la fauna europea y ibérica, presentando un
 Su morfología externa e interna presenta rasgos muy característicos:
 
 - **Forma y ornamentación externa**. La concha es equivalva (ambas valvas son simétricas) y de contorno ovalado-alargado o ligeramente reniforme (arriñonado, con el borde ventral algo cóncavo en los ejemplares viejos). El exterior está recubierto por un periostraco grueso y resistente de color **pardo oscuro, castaño negruzco o negro azabache**, recorrido por numerosas estrías concéntricas de crecimiento bien marcadas. En los ejemplares adultos y viejos, la región dorsal prominente (el umbo) aparece habitualmente erosionada por la acidez y el arrastre del agua, dejando al descubierto una capa blanca nacarada.
+
 - **Interior nacarado y charnela**. La cara interna de las valvas está revestida de una gruesa y luminosa capa de **nácar blanco azulado o rosado iridiscente** de extraordinaria calidad (origen de su nombre común «margaritona», del latín *margarita*, «perla»). La charnela (articulación dorsal de ambas valvas) es muy robusta y posee tanto dientes cardinales o pseudocardinales gruesos y estriados como dientes laterales alargados bien desarrollados (rasgo diagnóstico que la distingue de *Margaritifera margaritifera*, que carece de dientes laterales).
+
 - **Anatomía blanda**. Posee un pie musculoso grande y blanquecino que proyecta por el borde anterior para enterrarse verticalmente en el lecho del río (dejando asomar únicamente el tercio posterior de la concha con sus dos sifones cortos —inhalante y exhalante— para filtrar el agua), y dos pares de branquias laminares que cumplen simultáneamente funciones respiratorias, alimentarias y de incubación de las larvas.
 
 #### Diferencias frente a Otras Náyades Ibéricas Afines
@@ -46,7 +50,9 @@ Es un organismo **filtrador bentónico** de enorme importancia ecológica: un so
 Su ciclo reproductor es uno de los más complejos y fascinantes de la fauna fluvial, al incluir una fase larvaria obligada como **parásito branquial de peces autóctonos**:
 
 1. **Fecundación e incubación branquial**. A finales del invierno (febrero-marzo), los machos liberan esperma al agua que es aspirado por las hembras a través de su sifón inhalante. Las hembras fecundan millones de óvulos y los incuban en sus branquias durante varias semanas hasta que se desarrollan unas larvas microscópicas bivalvas (de apenas 0,13 milímetros) llamadas **gloquidios**.
+
 2. **Fase parásita en peces hospedadores**. Entre marzo y abril, la hembra expulsa sincrónicamente millones de gloquidios al agua. Para sobrevivir, estas larvas deben adherirse en pocas horas a los filamentos branquiales de un pez hospedador específico compatible: originalmente su hospedador principal era el **esturión europeo** (*Acipenser sturio*, hoy extinguido en el Ebro), cumpliendo actualmente este papel esencial el **blenio de río o fraile** (*Salaria fluviatilis*) —pez autóctono también muy amenazado— y, en menor medida, algunas especies de barbos o esturiones exóticos utilizados en cría controlada.
+
 3. **Metamorfosis y asentamiento**. Durante 4 a 6 semanas el gloquidio permanece enquistado en las branquias del pez (sin causarle daño significativo), alimentándose de sus fluidos mientras realiza la metamorfosis hacia un diminuto bivalvo juvenil, momento en que se desprende y cae al fondo del río para enterrarse en el sedimento durante sus primeros años de vida.
 
 #### Amenazas y Conservación
@@ -56,12 +62,12 @@ La margaritona (*Margaritifera auricularia*) está catalogada como especie **«E
 Sus principales factores de amenaza son:
 
 - **Desaparición de sus peces hospedadores y barreras fluviales**. La extinción del esturión europeo en el Ebro por la construcción de grandes embalses y presas infranqueables (Mequinenza, Ribarroja, Flix) y el grave declive del blenio de río (*Salaria fluviatilis*) han interrumpido el ciclo reproductor natural de la especie.
+
 - **Dragados y obras hidráulicas en canales y ríos**. El revestimiento con hormigón de canales de tierra (como el Canal Imperial de Aragón) o los dragados de gravas en el lecho del Ebro provocan la mortalidad directa de centenares de ejemplares adultos.
+
 - **Especies exóticas invasoras y contaminación**. La expansión masiva en el río Ebro del **mejillón cebra** (*Dreissena polymorpha*) —que se incrusta en racimos sobre las conchas de las margaritonass impidiéndoles abrirse y respirar— y de la **almeja asiática** (*Corbicula fluminea*), junto con la depredación por siluros y cangrejos invasores y la contaminación agrícola, comprometen gravemente su supervivencia.
 
 Actualmente se desarrollan intensos programas de cría en cautividad en centros especializados de Aragón y Cataluña (infestando artificialmente blenios de río con gloquidios) para producir juveniles y reforzar las poblaciones del Ebro.
-
-
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ltz5jnW65y8?si=ClIs7IUGHG-kssGd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

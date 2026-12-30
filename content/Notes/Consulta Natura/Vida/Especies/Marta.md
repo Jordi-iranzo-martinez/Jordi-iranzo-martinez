@@ -4,7 +4,9 @@ La marta (*Martes martes*) es un mamífero carnívoro de tamaño mediano y agili
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Martes martes* (Linnaeus, 1758). En la península ibérica y Europa occidental se reconoce habitualmente la subespecie nominal *Martes martes martes* (con ligeras variaciones morfológicas en poblaciones insulares como las de Baleares o Córcega/Cerdeña, donde su presencia histórica o actual ha sido objeto de estudio).
+
 - **Familia**. Mustelidae (orden Carnivora, familia que agrupa a las martas, garduñas, comadrejas, armiños, turones, visones y tejones).
+
 - **Otros nombres**. Marta común, marta de los pinos, *marta* (en catalán, valenciano y gallego) y *lepahoria* o *marta* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,6 +16,7 @@ Es un mustélido esbelto, flexible y de proporciones equilibradas, con una longi
 Su anatomía está finamente adaptada a la vida arborícola: posee extremidades cortas pero musculosas con cinco dedos provistos de **garras semi-retráctiles** afiladas y plantas de los pies cubiertas de pelo denso en invierno (que amplían la superficie de apoyo sobre la nieve y mejoran el agarre en cortezas).
 
 - **Pelaje y mancha gular**. El manto es espeso, sedoso y lustroso, de color **pardo castaño o pardo chocolate** (más oscuro y rico en invierno, algo más apagado o rojizo en verano). En la garganta y el pecho luce una **mancha amarillenta, anaranjada o crema suave**, habitualmente redondeada o con bordes difusos y **sin prolongarse en dos ramas hacia las patas delanteras**.
+
 - **Cabeza y orejas**. Hocico algo más oscuro y fino que el de la garduña, trufa (nariz) **negra o pardo muy oscuro** (rasgo clave de separación) y orejas relativamente grandes, anchas y redondeadas con un borde pálido conspicuo en invierno.
 
 #### Diferencias frente a Otros Mustélidos Ibéricos Afines
@@ -42,6 +45,7 @@ Es un carnívoro principalmente **crepuscular y nocturno**, aunque en bosques mu
 Su dieta es **omnívora y oportunista**, variando según la estación:
 
 - **Primavera y verano**. Micromamíferos (ratones, topillos, ardillas), aves forestales y sus pollos o huevos, insectos y anfibios.
+
 - **Otoño e invierno**. Incrementa el consumo de frutos silvestres y bayas (serbales, arándanos, moras, escaramujos, acebos), carroña y presas terrestres.
 
 El celo ocurre en verano (junio-agosto), pero presenta **implantación embrionaria diferida**, por lo que la gestación efectiva se prolonga y los partos (habitualmente de 2 a 4 crías) tienen lugar en primavera (marzo-abril) en el interior de huecos de árbol o refugios protegidos. Las crías nacen ciegas y abren los ojos en torno a las 4-5 semanas; se emancipan hacia el otoño.
@@ -51,5 +55,7 @@ El celo ocurre en verano (junio-agosto), pero presenta **implantación embrionar
 A escala global figura como *Preocupación Menor* en la Lista Roja de la UICN, pero en España sus poblaciones locales son sensibles a la fragmentación del bosque maduro y a la gestión forestal intensiva.
 
 - **Pérdida de arbolado viejo y cavidades**. Las cortas uniformes y la retirada de madera muerta reducen sus refugios de cría.
+
 - **Fragmentación y atropellos**. Las vías de comunicación que dividen masas forestales limitan la dispersión de juveniles.
+
 - **Competencia y capturas accidentales**. En zonas de contacto con la garduña o en áreas con trampeo ilegal/no selectivo puede verse afectada de forma puntual.

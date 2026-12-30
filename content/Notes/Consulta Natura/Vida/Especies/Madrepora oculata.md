@@ -1,5 +1,5 @@
 
-**Madrepora oculata** es un coral pétreo colonial de aguas profundas (azooxantelado, sin algas simbióticas), inconfundible por sus **ramificaciones arbóreas en zigzag**, su **esqueleto calcáreo blanco, rosado o anaranjado pálido** y sus **coralitos dispuestos en filas alternas** a lo largo de las ramas.
+***Madrepora oculata*** es un coral pétreo colonial de aguas profundas (azooxantelado, sin algas simbióticas), inconfundible por sus **ramificaciones arbóreas en zigzag**, su **esqueleto calcáreo blanco, rosado o anaranjado pálido** y sus **coralitos dispuestos en filas alternas** a lo largo de las ramas.
 
 En el Atlántico nororiental y el **mar Mediterráneo** —incluidos cañones submarinos, montes y taludes de la vertiente ibérica y el entorno levantino— es uno de los constructores clave de arrecifes y jardines coralígenos profundos, ofreciendo refugio tridimensional a esponjas, gorgonias, crustáceos y peces demersales.
 

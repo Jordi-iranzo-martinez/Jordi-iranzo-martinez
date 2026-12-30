@@ -1,57 +1,57 @@
 
-El halcón de Eleonora (Falco eleonorae) es un ave rapaz diurna de tamaño mediano perteneciente a la familia Falconidae, una de las aves más extraordinarias y especializadas del mundo mediterráneo y macaronésico, célebre por nidificar en acantilados marinos e islotes deshabitados y por retrasar su reproducción hasta finales del verano y principios del otoño para alimentar a sus pollos con las millones de aves migratorias que cruzan el mar rumbo a África.
+El **halcón de Eleonora** (*Falco eleonorae*) es una rapaz diurna esbelta, ágil y migradora de larga distancia perteneciente a la familia de los falcónidos, inconfundible por su **silueta estilizada de alas largas y puntiagudas y cola larga escalonada**, su **polimorfismo cromático** (con **morfo oscuro** casi negro hollín y **morfo claro** con dorso pardo oscuro y partes inferiores rojizo-ocráceas barradas) y su **calendario reproductor tardío** (vinculado al paso otoñal de aves migratorias sobre el Mediterráneo).
 
-Taxonomía y etimología
+En España —con colonias insulares y costeras de enorme valor (especialmente en las **islas Baleares**, como Cabrera, Dragonera y acantilados de Mallorca y Menorca, además de citas en el litoral mediterráneo y pasos migratorios que pueden rozar la **Comunitat Valenciana** o el sureste peninsular)— cumple un papel ecológico singular como depredador aéreo especializado de paseriformes en tránsito y, en verano, de grandes insectos.
 
-- **Nombre científico**. Falco eleonorae, descrita originalmente por el naturalista italiano Giuseppe Gené en 1839 a partir de ejemplares recolectados en Cerdeña. Es una especie monotípica (sin subespecies reconocidas).
+#### Taxonomía y Nombres Comunes
 
-- **Clasificación**. Orden Falconiformes, familia Falconidae.
-- **Etimología**. El nombre genérico Falco es la palabra latina clásica con la que los romanos designaban al halcón (derivada de falx, «hoz», en alusión al perfil arqueado de sus alas en vuelo o a sus garras curvas); el epíteto específico eleonorae fue elegido por Gené en honor a Leonor de Arborea (Eleonora d'Arborea, 1347-1404), jueza gobernante de Arborea en Cerdeña que promulgó en 1392 la Carta de Logu, el primer código legal europeo conocido que protegía expresamente los nidos de halcones y azores frente al expolio.
-- **Nombres vernáculos**. Halcón de Eleonora o halcón marino (castellano), falcó de la reina o falcó marí (catalán y valenciano), falcón da raíña (gallego), Eleonora belatza (euskera), Eleonora's Falcon (inglés) y Faucon d'Éléonore (francés).
+- **Nombre científico**. *Falco eleonorae* Géné, 1839 (especie monotípica dentro del género *Falco*, estrechamente emparentada con el halcón peregrino, *Falco peregrinus*, y el halcón borní, *Falco biarmicus*).
 
-Descripción e identificación
+- **Familia**. Falconidae (orden Falconiformes).
 
-- **Dimensiones y dimorfismo sexual**. Es un halcón de tamaño mediano y silueta extraordinariamente estilizada, elegante y alargada (con proporciones intermedias entre un alcotán europeo y un halcón peregrino): mide entre 36 y 42 cm de longitud total, alcanza una envergadura alar de 87 a 104 cm y pesa entre 320 y 460 gramos (siendo las hembras alrededor de un 15-20 % mayores y más pesadas que los machos). Posee alas muy largas, estrechas y puntiagudas, y una cola larga, estrecha y ligeramente redondeada en el extremo.
-- **Polimorfismo de plumaje (morfo claro y morfo oscuro)**. Al igual que algunos busardos o págalos, presenta dos fases o morfos de coloración bien diferenciados en ambos sexos (determinados genéticamente, sin relación con la edad ni la estación):
-    
-    - **Morfo claro (mayoritario, alrededor del 70-75 % de la población)**. Presenta el dorso, las alas y la cola de color gris pizarra muy oscuro o pardo negruzco uniforme, una cabeza oscura con bigotera negra bien marcada que contrasta nítidamente con las mejillas y la garganta de color blanco puro o crema, y el pecho y el vientre de tono ocre rojizo o anteado cálido densamente rayado de estrías longitudinales negras (recordando a un alcotán adulto pero mucho más estilizado, de cola más larga y sin calzas rojas tan vivas).
-    - **Morfo oscuro (minoritario, alrededor del 25-30 % de la población)**. Luce un plumaje completamente de color gris pizarra oscuro, hollín o negro parduzco uniforme tanto por encima como por debajo (sin garganta blanca ni bigotera visible, con únicamente un ligero barrado más claro en la cara inferior de las plumas remeras en vuelo).
-    
-- **Partes desnudas y juveniles**. Los adultos tienen el pico gris azulado con la punta negra, ojos grandes y oscuros, y un dimorfismo sutil en la cera del pico y el anillo ocular: en los machos adultos son de color amarillo limón vivo en primavera y verano, mientras que en las hembras adultas suelen ser de tono gris azulado pálido o verdoso (amarillentos solo en ejemplares muy viejos). Las patas son de color amarillo intenso en ambos sexos. Los juveniles tienen un plumaje similar al del morfo claro pero de tono pardo más cálido en el dorso, con finos bordes ocráceos en las plumas y cera y patas gris azuladas pálidas.
-- **Silueta y vuelo**. Su vuelo es inconfundible por su agilidad acrobática y elegancia: combina aleteos profundos, elásticos y relativamente pausados con planeos largos sobre corrientes ascendentes y picados vertiginosos, recordando en su silueta de alas muy largas y cola estrecha a un enorme vencejo o a un charrán oscuro.
-- **Diferencias con especies similares**. Se distingue del alcotán europeo (Falco subbuteo) por ser claramente más grande, tener la cola mucho más larga, las alas más largas y estrechas, las infracobertoras alares muy oscuras (casi negras, en contraste con las remeras algo más claras) y hábitos estrictamente marinos y coloniales. Frente al halcón peregrino (Falco peregrinus), el halcón de Eleonora es mucho más esbelto, ligero y estilizado, con alas más estrechas y cola más larga.
+- **Otros nombres**. Halcón de la reina, *falcó de la reina* (en Cataluña, Comunitat Valenciana e Illes Balears), *falcón de Eleonora* (en Galicia y Asturias).
 
-Hábitat y distribución
+#### Descripción Física y Morfología
 
-- **Hábitat**. Durante la época reproductora es una especie estrictamente marina y rupícola que nidifica exclusivamente en acantilados marinos escarpados, islotes rocosos deshabitados, farallones y pequeñas islas situadas frente a rutas migratorias de aves terrestres. Durante la primavera y principios del verano (antes de empezar a criar) realiza desplazamientos diarios hacia el interior costero para cazar insectos sobre humedales, marjales, bosques mediterráneos, cultivos y zonas montañosas cercanas a la costa. En sus cuarteles de invernada africanos frecuenta selvas húmedas abiertas, sabanas arboladas, claros forestales y zonas agrícolas.
-- **Distribución mundial y colonias clave en España**. Su área de cría mundial se restringe exclusivamente a islas y acantilados del mar Mediterráneo (desde España hasta Grecia y Chipre, donde se concentra más del 70 % de la población mundial en las islas del mar Egeo) y del océano Atlántico oriental próximo (islotes del norte de Lanzarote en Canarias, islas Salvajes y costa atlántica de Marruecos como Mogador). España alberga una parte muy importante de la población mundial occidental (estimada en unas 1.500 a 1.800 parejas reproductoras), repartida en tres archipiélagos clave:
-    
-    - **Islas Baleares**. Constituye el principal bastión español y del Mediterráneo occidental (con más de 1.000-1.200 parejas), concentradas especialmente en los acantilados de la Serra de Tramuntana y costa norte de Mallorca, la isla de Sa Dragonera, el archipiélago de Cabrera, Menorca e Ibiza y Formentera (islotes de Es Vedrà y Tagomago).
-    - **Islas Columbretes (Castellón, Comunitat Valenciana)**. Este pequeño archipiélago volcánico situado a unas 30 millas frente a la costa de Castellón alberga una de las colonias más emblemáticas, densas y mejor estudiadas del Mediterráneo (con alrededor de 80 a 110 parejas reproductoras entre l'Illa Grossa, la Ferrera, la Foradada y el Carallot).
-    - **Islas Canarias**. Cría únicamente en los islotes deshabitados del archipiélago Chinijo al norte de Lanzarote (Alegranza, Montaña Clara, Roque del Este y acantilados de Famara, con unas 250-300 parejas), además de contar con registros históricos o esporádicos en acantilados de Almería o Murcia.
-    
-- **Fenología y migración transcontinental hacia Madagascar**. Es un migrador de larguísima distancia extraordinario: llega a sus colonias españolas entre finales de abril y mayo, cría tardíamente entre julio y octubre, y emprende la migración postnupcial a finales de octubre o principios de noviembre cruzando el desierto del Sáhara, el África ecuatorial y el canal de Mozambique para pasar el invierno (de noviembre a marzo) concentrado casi en su totalidad en la isla de Madagascar y las islas Mascareñas (Reunión y Mauricio), recorriendo cerca de 10.000 kilómetros en cada viaje.
+Es un halcón de tamaño mediano y proporciones muy elegantes —algo más estilizado y de cola proporcionalmente más larga que el halcón peregrino—, con una longitud corporal de entre **36 y 42 centímetros**, una envergadura alar de **87 a 105 centímetros** y un peso variable según sexo y estación (las hembras suelen ser algo mayores y más pesadas que los machos).
 
-Comportamiento, dieta dual y estrategia de caza
+Sus rasgos diagnósticos más claros son:
 
-- **Conducta colonial y sociabilidad**. A diferencia de la mayoría de halcones (que son estrictamente solitarios y territoriales), el halcón de Eleonora es una rapaz altamente gregaria y colonial que nidifica formando colonias densas con nidos situados a veces a apenas unos pocos metros de distancia entre sí, caza en grupos coordinados y comparte dormideros comunales.
-- **Cambio estacional radical en la dieta (insectívoro en primavera, ornitófago en otoño)**. Presenta una de las estrategias ecológicas más asombrosas de la biología evolutiva, dividida en dos fases completamente distintas:
-    
-    - **Fase insectívora (abril a julio)**. Desde su llegada primaveral hasta mediados del verano, se alimenta casi exclusivamente de grandes insectos voladores que captura en pleno vuelo y devora en el aire: libélulas, caballitos del diablo, saltamontes, langostas, grillos, escarabajos, cigarras, hormigas aladas y mariposas, desplazándose a menudo decenas de kilómetros tierra adentro hacia marjales (como el Prat de Cabanes-Torreblanca en Castellón o S'Albufera en Mallorca) y bosques costeros para cazarlos.
-    - **Fase ornitófaga de caza cooperativa (agosto a octubre)**. A partir de agosto, coincidiendo exactamente con el inicio de la migración otoñal de millones de pequeñas aves paseriformes y transaharianas hacia África, los halcones se concentran sobre el mar alrededor de sus islotes formando auténticas «barreras aéreas» vivientes a distintas altitudes (desde rasante sobre las olas hasta más de 1.000 metros de altura) para interceptar en pleno vuelo sobre el mar abierto a las aves migrantes agotadas y sin refugio: currucas, mosquiteros, papamoscas, colirrojos, tarabillas, bisbitas, lavanderas, alondras, golondrinas, vencejos, abubillas, codornices e incluso pequeños limícolas o chotacabras. Cuando capturan excedentes durante los días de paso masivo, despluman las presas y las almacenan ocultas en grietas rocosas cercanas al nido («despensas» naturales) para alimentar a sus pollos durante los días sin migración.
-    
+- **Polimorfismo de plumaje**. Presenta dos morfos principales (con intermedios): el **morfo oscuro** (aproximadamente dos tercios o más de la población según localidades), uniformemente **pardo negruzco o hollín** con infracoberteras alares muy oscuras; y el **morfo claro**, con dorso pardo oscuro, cabeza contrastada con bigotera marcada y **pecho y vientre anteados o canela rojizos con listado longitudinal/transversal oscuro**, además de infracoberteras alares oscuras que contrastan en vuelo.
 
-Reproducción
+- **Partes desnudas y juvenil**. En adultos la cera y el anillo orbital son azul grisáceos o amarillentos según edad/estado, el pico es gris azulado con punta negra y las patas son amarillentas (más apagadas en el morfo oscuro). Los **juveniles** muestran un plumaje más pardo con bordes claros en las plumas y partes inferiores estriadas.
 
-- **Nidificación tardía sincronizada con la migración otoñal**. Es el ave reproductora más tardía de todo el hemisferio norte: mientras que casi todas las aves europeas crían en primavera, el halcón de Eleonora comienza las puestas en la segunda mitad de julio y principios de agosto, de manera que la eclosión de los pollos (entre finales de agosto y principios de septiembre) coincida exactamente con el pico máximo de paso migratorio postnupcial de las aves europeas sobre el Mediterráneo y Canarias. No construye nido: deposita los huevos directamente sobre el suelo desnudo o tierra suelta en una pequeña depresión escarbada en repisas de acantilados, grietas rocosas, pequeñas cuevas o al abrigo de matas de vegetación halófila costera (como el hinojo marino o la sosa).
-- **Puesta y cría**. La hembra realiza una única puesta anual de 2 a 3 huevos (raramente 1 o 4) de color crema rosado o amarillento densamente moteados de pardo rojizo. La hembra incuba principalmente durante unos 28 a 30 días mientras el macho le aporta presas. Los pollos permanecen en el nido entre 35 y 40 días, emprendiendo sus primeros vuelos entre finales de septiembre y mediados de octubre; apenas dos o tres semanas después de aprender a volar, emprenden por sí mismos su primer viaje migratorio de 10.000 km hasta Madagascar. Alcanzan la madurez sexual entre los 2 y 3 años de edad y pueden superar los 15-18 años de longevidad en libertad.
+- **Vuelo**. Batidas rápidas y profundas alternadas con planeos tensos y giros acrobáticos de gran precisión en el aire.
 
-Estado de conservación y amenazas
+#### Diferencias frente al Halcón Peregrino (*Falco peregrinus*) y el Cernícalo Primilla (*Falco naumanni*)
 
-- **Estatus legal**. A escala global está catalogado como Preocupación Menor (LC) en la Lista Roja de la UICN (tras recuperarse parcialmente desde que fue catalogado como Casi Amenazado gracias a la protección estricta de sus colonias insulares), pero en España figura catalogado como «Vulnerable» (VU) en el Libro Rojo de las Aves de España (2021) debido a la concentración de toda su población en unos pocos enclaves insulares altamente sensibles y a los declives observados en algunas colonias. Está incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE), en el Apéndice II del Convenio CITES y en el Anexo I de la Directiva Aves europea.
-- **Principales amenazas**.
-    
-    - **Depredadores terrestres introducidos en islas e islotes**. La presencia de ratas negras (Rattus rattus) y gatos asilvestrados en islotes costeros provoca el fracaso reproductor masivo al devorar huevos y pollos recién nacidos (motivo por el cual se realizan campañas periódicas de desratización en islotes como Columbretes o Cabrera).
-    - **Molestias humanas y turismo náutico en época de cría**. El desembarco ilegal en islotes protegidos, el fondeo de embarcaciones recreativas, motos acuáticas y actividades de escalada junto a los acantilados de nidificación entre julio y octubre, que obligan a los adultos a abandonar los nidos dejando los huevos y pollos expuestos al sol letal del verano o a la depredación por gaviotas patiamarillas (Larus michahellis).
-    - **Uso de plaguicidas y declive de aves migratorias**. La contaminación por pesticidas organoclorados y metales pesados acumulados a través de su dieta insectívora y ornitófaga, así como el declive generalizado de las poblaciones europeas de pequeñas aves paseriformes migratorias y los cambios en los regímenes de vientos por el cambio climático.
-    - **Amenazas en cuarteles de invernada en Madagascar**. La deforestación acelerada de los bosques tropicales de Madagascar (su única área de invernada mundial) y el uso intensivo de insecticidas contra plagas de langosta.
+En costas, islas y pasos migratorios del Mediterráneo español conviene distinguirlo de otros falcónidos:
+
+|Característica|Halcón de Eleonora (_Falco eleonorae_)|Halcón peregrino (_Falco peregrinus_)|Cernícalo primilla (_Falco naumanni_)|
+|---|---|---|---|
+|**Silueta y cola**|Muy estilizado; **alas largas y cola larga** algo cuneiforme.|Más compacto y potente; alas anchas en base, cola más corta.|Pequeño y ágil; alas estrechas, cola algo redondeada.|
+|**Coloración**|Morfo oscuro negruzco o claro canela; **infracoberteras oscuras**.|Dorso gris pizarra, capirote negro y pecho barrado claro.|Macho dorso rojizo sin motas y **uñas blanquecinas**.|
+|**Fenología en España**|Estival-otoñal; **cría tardía (agosto-octubre)**.|Residente todo el año (con refuerzo invernal).|Estival; cría en primavera-verano.|
+|**Hábitat habitual**|Acantilados marinos e islas mediterráneas.|Cortados rocosos, costas y ciudades.|Cortados, edificios históricos y estepas agrícolas.|
+
+#### Hábitat, Ecología y Distribución
+
+Su área de cría se concentra en **islotes, cabos y acantilados marinos del Mediterráneo** (desde Baleares, Cerdeña y Grecia hasta el Egeo y sectores del norte de África), realizando una migración transcontinental hacia **Madagascar** y costas del océano Índico occidental donde pasa el invierno austral.
+
+En España destaca el archipiélago **balear** como núcleo principal, con observaciones en tránsito a lo largo del litoral mediterráneo y estrecho. Su dieta cambia a lo largo del ciclo:
+
+- **Fuera de la cría y principios de verano**. Predominio de **grandes insectos voladores** (libélulas, cigarras, escarabajos, ortópteros).
+
+- **Época de cría (finales de verano y otoño)**. Especialización en **aves migratorias** (currucas, mosquiteros, papamoscas, codornices, vencejos o limícolas pequeñas) capturadas al vuelo sobre el mar o en pasos costeros, sincronizando la ceba de los pollos con el pico del paso otoñal.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un halcón **colonial y gregario** durante la reproducción (a diferencia de la mayoría de halcones, que son territoriales y solitarios), formando colonias laxas o compactas en **repisas, grietas y oquedades de cantiles marinos**. Pone habitualmente entre **2 y 3 huevos** (a veces 1 o 4) directamente sobre el sustrato rocoso, con incubación de unos 28-33 días y pollos que vuelan ya avanzado el otoño.
+
+En los marcos de conservación conviene revisar la **Lista Roja de la UICN**, la **Directiva Aves** de la UE (Anexo I), el **Catálogo Español de Especies Amenazadas / LESPRE** y los planes autonómicos correspondientes. Sus principales factores de amenaza son:
+
+- **Molestias en colonias y turismo náutico**. Tránsito de embarcaciones, escalada o drones cerca de acantilados de cría durante el final del verano y el otoño.
+
+- **Alteración de rutas migratorias y contaminación**. Pérdida de escalas costeras, tendidos o colisiones y acumulación de contaminantes orgánicos persistentes en presas.
+
+- **Depredadores introducidos y eventos extremos**. Ratas, gatos asilvestrados o mustélidos en islotes y temporales severos que afectan a nidos expuestos.

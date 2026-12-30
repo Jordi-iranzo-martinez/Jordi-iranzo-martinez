@@ -4,7 +4,9 @@ La mariposa apolo (*Parnassius apollo*) es un lepidóptero diurno de gran porte 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Parnassius apollo* (Linnaeus, 1758) (en la península ibérica se han descrito numerosas subespecies o razas locales vinculadas a sistemas montañosos concretos, con variabilidad en el tamaño de los ocelos y el contraste alar).
+
 - **Familia**. Papilionidae (orden Lepidoptera, subfamilia Parnassiinae, grupo de mariposas de montaña de vuelo planeador y larvas ligadas a plantas crasas).
+
 - **Otros nombres**. Apolo, *apolo* (en catalán y valenciano), *bolboreta apolo* (en gallego) y *apolo tximeleta* (en euskera).
 
 #### Descripción Física e Identificación
@@ -12,7 +14,9 @@ La mariposa apolo (*Parnassius apollo*) es un lepidóptero diurno de gran porte 
 Es una mariposa robusta y vistosa, con una envergadura alar que suele oscilar entre **6,5 y 8,5 centímetros** (con ligeras variaciones según la altitud y la población), cuerpo velludo y oscuro y antenas cortas con maza oscura.
 
 - **Alas anteriores**. Fondo blanco crema o marfil con el margen externo semitransparente (sin escamas en el borde apical) y manchas negras redondeadas o alargadas en la celda y el área postdiscal.
+
 - **Alas posteriores**. Mantienen el fondo blanco crema y destacan por **dos grandes ocelos rojos** (a veces con centro blanquecino) cercados de negro, además de dos manchas negras basales en la cara inferior que en el cortejo o defensa pueden teñirse de rojo.
+
 - **Vuelo y postura**. Vuelo relativamente lento, planeado y pausado, con frecuentes pausas para solearse con las alas extendidas sobre rocas o flores.
 
 #### Diferencias frente a Otras Mariposas Ibéricas Afines
@@ -39,7 +43,9 @@ Prefiere **laderas rocosas, canchales calizos o silíceos, claros de pinar y pra
 El ciclo suele ser anual (o bianual en cotas muy frías), con adultos volando principalmente entre **junio y agosto**.
 
 - **Plantas nutricias larvarias**. Las orugas se alimentan sobre todo de plantas crasas del género *Sedum* (uñas de gato y sedos de roca) y, en menor medida, *Sempervivum*.
+
 - **Oruga y crisálida**. La larva es negra aterciopelada con hileras de puntos amarillos o anaranjados y pelos cortos; forma un capullo laxo entre piedras, hojarasca o musgo a ras de suelo donde crisalida.
+
 - **Adultos**. Liban néctar de cardos, escabiosas, tomillos y otras flores de montaña.
 
 #### Amenazas y Conservación
@@ -47,5 +53,7 @@ El ciclo suele ser anual (o bianual en cotas muy frías), con adultos volando pr
 A escala europea figura en anexos de protección comunitaria y en España cuenta con figuras de protección según la comunidad autónoma y el **Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE)** en las poblaciones o categorías aplicables.
 
 - **Matorralización y abandono del pastoreo**. La invasión de matorral denso o arbolado cierra los claros soleados y reduce las plantas nutricias.
+
 - **Cambio climático y fragmentación**. El calentamiento empuja a las poblaciones hacia cotas más altas y aísla núcleos pequeños, elevando el riesgo de endogamia.
+
 - **Recolección ilegal y molestias**. El expolio entomológico y el tránsito intenso en canchales sensibles afectan a núcleos reducidos.

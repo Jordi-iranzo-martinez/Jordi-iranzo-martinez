@@ -4,7 +4,9 @@ El meloncillo (*Herpestes ichneumon*) es un mamífero carnívoro de tamaño medi
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Herpestes ichneumon* (Linnaeus, 1758) (en la península ibérica se ha distinguido tradicionalmente la subespecie ibérica *Herpestes ichneumon widdringtonii*, ligera y genéticamente afín a las poblaciones norteafricanas).
+
 - **Familia**. Herpestidae (orden Carnivora, suborden Feliformia, familia que agrupa a las mangostas, suricatas y cusimanses, más estrechamente emparentada con los vivérridos —como la gineta— que con los mustélidos).
+
 - **Otros nombres**. Mangosta común, mangosta egipcia, *mangosta* o *meloncillo* (en catalán y valenciano), *mangosta* (en gallego) y *mangosta arrunta* (en euskera).
 
 #### Descripción Física e Identificación
@@ -41,6 +43,7 @@ A diferencia de la inmensa mayoría de los carnívoros ibéricos, el meloncillo 
 Su dieta es **carnívora y oportunista**, desempeñando un importante papel ecológico en los ecosistemas mediterráneos:
 
 - **Presas principales**. Se alimenta fundamentalmente de pequeños mamíferos —especialmente **conejos europeos** (*Oryctolagus cuniculus*, sobre todo gazapos y ejemplares jóvenes que captura incluso en el interior de sus madrigueras) y **micromamíferos** (topillos, ratones de campo, ratas y musarañas)—, así como de reptiles (lagartijas, lagartos ocelados y todo tipo de serpientes, incluidas culebras bastardas, culebras de escalera y **víboras hocicudas**, frente a cuyo veneno posee receptores nicotínicos modificados que le confieren una elevada resistencia fisiológica natural).
+
 - **Presas secundarias**. Complementa su dieta con aves que nidifican o comen en el suelo (perdices, codornices, alondras) y sus huevos, anfibios, grandes insectos (escarabajos, saltamontes, grillotopos), cangrejos de río, carroña y, ocasionalmente en verano y otoño, frutos silvestres (higos, moras, madroños).
 
 #### Reproducción y Ciclo Vital

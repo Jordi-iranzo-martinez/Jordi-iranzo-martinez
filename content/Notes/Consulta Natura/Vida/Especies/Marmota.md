@@ -3,12 +3,16 @@ tags:
   - Pokémon
 ---
 
-La marmota alpina (*Marmota marmota*) es un roedor terrestre de gran tamaño perteneciente a la familia de los esciúridos (ardillas y perritos de las praderas), emblemático de los pastizales alpinos y canchales de las grandes cordilleras europeas. Aunque se extinguió en la península ibérica al finalizar la última glaciación hace unos 10.000 años, fue reintroducida con éxito en los Pirineos a mediados del siglo XX, consolidando una próspera población en ambas vertientes pirenaicas donde resulta inconfundible por su cuerpo rechoncho, sus agudos silbidos de alarma que resuenan entre las rocas y su prolongada hibernación subterránea de casi medio año.
+La marmota alpina (*Marmota marmota*) es un roedor terrestre de gran tamaño perteneciente a la familia de los esciúridos (ardillas y perritos de las praderas), emblemático de los pastizales alpinos y canchales de las grandes cordilleras europeas. 
+
+Aunque se extinguió en la península ibérica al finalizar la última glaciación hace unos 10.000 años, fue reintroducida con éxito en los Pirineos a mediados del siglo XX, consolidando una próspera población en ambas vertientes pirenaicas donde resulta inconfundible por su cuerpo rechoncho, sus agudos silbidos de alarma que resuenan entre las rocas y su prolongada hibernación subterránea de casi medio año.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Marmota marmota* (Linnaeus, 1758). Se reconocen dos subespecies naturales en Europa: la subespecie alpina (*Marmota marmota marmota*, originaria de los Alpes e introducida en los Pirineos) y la subespecie de los montes Tatra (*Marmota marmota latirostris*, endémica de los Cárpatos occidentales).
+
 - **Familia**. Sciuridae (orden Rodentia, tribu Marmotini, estrechamente emparentada con las ardillas terrestres, los susliks y los perritos de las praderas).
+
 - **Otros nombres**. Marmota europea, marmota de los Alpes, *marmota* (en catalán, valenciano y gallego) y *marmota* o *muxar* (en euskera).
 
 #### Descripción Física e Identificación
@@ -18,7 +22,9 @@ Es el mayor representante europeo de la familia de las ardillas y uno de los roe
 Su anatomía está perfectamente adaptada a la vida excavadora y al clima riguroso de la alta montaña:
 
 - **Cabeza y dentición**. Posee una cabeza grande, ancha y algo aplanada, con el hocico corto y romo armado con cuatro potentes dientes incisivos de color amarillo anaranjado y crecimiento continuo. Sus orejas son muy pequeñas, redondeadas y casi ocultas entre el denso pelaje, mientras que sus ojos oscuros están situados en posición alta y lateral para vigilar el entorno mientras pasta.
+
 - **Pelaje denso y coloración**. Está cubierta por un pelaje espeso, áspero y muy aislante que muda una vez al año en verano, de color **pardo grisáceo, pardo amarillento o castaño rojizo jaspeado** en el dorso y los flancos, con la parte superior de la cabeza y la nuca de tono **gris oscuro o negruzco**, el hocico y la barbilla blanquecinos o crema pálido, las partes inferiores más claras de tono ocráceo o amarillento y la **punta de la cola de color negro intenso**.
+
 - **Extremidades excavadoras**. Tiene patas cortas, gruesas y extraordinariamente musculosas, provistas de cuatro dedos en las manos (con el pulgar reducido) y cinco dedos en los pies, rematados en **garras largas, fuertes y ligeramente curvadas** diseñadas para excavar profundas galerías en suelos pedregosos de montaña.
 
 #### Diferencias frente a Otros Mamíferos Alpinos Ibéricos

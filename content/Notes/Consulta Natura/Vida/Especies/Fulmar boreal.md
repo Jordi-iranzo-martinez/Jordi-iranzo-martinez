@@ -1,49 +1,56 @@
 
-El fulmar boreal (Fulmarus glacialis) es un ave marina pelágica de tamaño mediano perteneciente a la familia Procellariidae, ampliamente distribuida por las aguas frías y subárticas del Atlántico Norte y el Pacífico Norte, célebre por su vuelo planeador rígido y rasante sobre las olas, sus narinas tubulares características y su singular defensa química mediante regurgitación de aceite estomacal, con presencia invernal regular frente a las costas atlánticas y cantábricas de España.
+El **fulmar boreal** (*Fulmarus glacialis*) es un ave marina pelágica de tamaño mediano y aspecto robusto perteneciente a la familia de los proceláridos, inconfundible por su **vuelo planeador rígido y rasante sobre las olas** (alternando aleteos rápidos y breves con largos planeos sin apenas mover las alas), su **pico corto, grueso y amarillento con tubos nasales muy marcados** y su **silueta compacta de gaviota oceánica**.
+
+En España —donde no cría, pero aparece como **pelágico regular en el Atlántico norte y noroeste** (especialmente en otoño e invierno frente a Galicia y el Cantábrico) y como **divagante o raro en el Mediterráneo** (incluida la fachada levantina y aguas próximas a la Comunitat Valenciana)— actúa como depredador y carroñero de superficie ligado a frentes oceánicos y flota pesquera.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Fulmarus glacialis* (Linnaeus, 1761) (en el Atlántico norte y aguas europeas se trata habitualmente la subespecie nominal *Fulmarus glacialis glacialis*, con polimorfismo de coloración entre morfos claros y oscuros).
+
+- **Familia**. Procellariidae (orden Procellariiformes, la misma familia que las pardelas, los petreles y los pardelejos).
+
+- **Otros nombres**. Fulmar, *fulmar* (en Cataluña, Comunitat Valenciana e Illes Balears), *fulmar boreal* (en Galicia y Asturias), *fulmar boreala* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es un procelárido macizo, de cuello corto y cabeza gruesa, con una longitud corporal de unos **43 a 52 centímetros**, una envergadura alar de **100 a 112 centímetros** y un peso variable según sexo y condición.
+
+Su aspecto presenta una marcada variación individual (polimorfismo):
+
+- **Morfo claro (el más habitual en citas ibéricas)**. Cabeza, cuello y partes inferiores **blancas**, dorso y alas **gris azulado pálido** y cola grisácea; pico amarillo con fosas nasales tubulares prominentes.
+
+- **Morfo oscuro**. Plumaje **gris pizarra o pardo grisáceo uniforme** en cuerpo y alas, conservando el mismo pico robusto con tubos nasales y el porte pesado.
+
+- **Vuelo y postura**. Alas relativamente anchas y rectas, mantenidas en ángulo casi horizontal al planear cerca de la superficie; en el agua flota alto y compacto, con el pico algo levantado.
+
+#### Diferencias frente a Gaviotas y Pardelas en Aguas Españolas
+
+En alta mar, cabos y travesías de ferry suele confundirse con gaviotas grandes o pardelas:
+
+|Característica|Fulmar boreal (_Fulmarus glacialis_)|Gaviota patiamarilla (_Larus michahellis_)|Pardela cenicienta (_Calonectris borealis_)|
+|---|---|---|---|
+|**Tipo de vuelo**|Planeos rígidos y horizontales con aleteos cortos.|Aleteos amplios y planeos más altos y flexibles.|Planeos arqueados en «U» y aleteos pausados.|
+|**Pico**|Corto, grueso, amarillento, con **tubos nasales**.|Largo, robusto, amarillo con gonis rojo.|Largo, amarillento/verdoso, sin tubos prominentes.|
+|**Silueta**|Cuello muy corto, cuerpo rechoncho, cola corta.|Cuerpo más esbelto, cola blanca ancha.|Alas más largas y estrechas, cola cuneiforme.|
+
+#### Hábitat, Ecología y Distribución
+
+Cría en **acantilados costeros, islas y escarpes del Atlántico norte y Ártico** (Islandia, islas Británicas, Noruega, Groenlandia, Svalbard y costas de Canadá), pasando gran parte del año en mar abierto sobre plataformas continentales, taludes y zonas de afloramiento.
+
+En España es fundamentalmente **visitante pelágico otoñal e invernal** en el Cantábrico y Galicia, con observaciones mucho más escasas y dispersas en el golfo de Cádiz y el Mediterráneo occidental. Su dieta es **carnívora y carroñera**: consume cefalópodos, crustáceos, peces pequeños, medusas y **descartes de pesca** (lo que le hace seguir con frecuencia a arrastreros).
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave de larga vida y reproducción tardía, que forma colonias densas en cantiles durante la época de cría (con una sola puesta anual y un largo periodo de cuidado parental). Como defensa ante depredadores o manipulaciones, **regurgita un aceite estomacal fétido** que puede apelmazar el plumaje de otras aves.
+
+En la evaluación global conviene consultar la **Lista Roja de la UICN** y, para el marco español, los listados de aves marinas y el **LESPRE**. Sus principales amenazas son:
+
+- **Ingestión de plásticos y microplásticos**. Al alimentarse en superficie y confundir fragmentos flotantes con presas o descartes, acumula residuos en el estómago (es uno de los bioindicadores clásicos de basura marina).
+
+- **Cambios en las pesquerías y disponibilidad de presas**. Variaciones en los descartes comerciales y en la distribución de peces forrajeros y zooplancton.
+
+- **Calentamiento oceánico y contaminantes**. Alteración de frentes térmicos en el Atlántico norte y bioacumulación de contaminantes persistentes.
+
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/MLkcZeS868k?si=xpRbGFaMxyMfz4Tw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-Taxonomía y etimología
-
-- **Nombre científico**. Fulmarus glacialis, descrita originalmente por Carlos Linneo en 1761 bajo el nombre de Procellaria glacialis y ubicada posteriormente en el género Fulmarus por James Francis Stephens en 1826.
-- **Clasificación**. Orden Procellariiformes, familia Procellariidae. A pesar de su parecido superficial con las gaviotas (orden Charadriiformes), no guarda ningún parentesco con ellas y pertenece al orden de los procelariformes junto a pardelas, paíños y albatros.
-- **Etimología**. El nombre genérico Fulmarus procede del nórdico antiguo fúlmár (compuesto por fúll, «fétido» o «apestoso», y már, «gaviota»), en referencia directa al aceite estomacal de olor penetrante y desagradable que regurgita como defensa; el epíteto específico glacialis significa «glacial» o «de las regiones heladas» en latín, aludiendo a su distribución septentrional.
-- **Subespecies**. Se reconocen tradicionalmente tres subespecies geográficas con ligeras diferencias en tamaño, grosor del pico y proporción de morfos oscuros: la subespecie nominal ártica (Fulmarus glacialis glacialis), que cría en el alto Ártico atlántico (Groenlandia, Islandia, Svalbard, isla del Oso y norte de Noruega); la subespecie boreal atlántica (Fulmarus glacialis auduboni), que nidifica en las costas templado-frías del Atlántico Norte (islas británicas, islas Feroe, sur de Noruega, Francia y norte de Alemania, siendo la forma habitual que alcanza aguas españolas); y la subespecie del Pacífico (Fulmarus glacialis rodgersii), distribuida por el mar de Bering y el Pacífico Norte.
-- **Nombres vernáculos**. Fulmar boreal o petrel glacial (castellano), fulmar boreal (catalán y valenciano), fulmar boreal o pardela glacial (gallego), fulmar ipartarra (euskera), Northern Fulmar (inglés) y Fulmar boréal (francés).
-
-Descripción e identificación
-
-- **Dimensiones**. Es un procelárido robusto, compacto y de cuello corto y grueso: mide entre 45 y 50 cm de longitud total, alcanza una envergadura alar de 102 a 112 cm y pesa entre 650 y 1.000 gramos. Ambos sexos tienen idéntico plumaje (sin dimorfismo sexual externo, siendo los machos ligeramente mayores y de pico más grueso).
-- **Polimorfismo de plumaje (morfo claro y morfo oscuro)**. Presenta una marcada variación geográfica de plumaje que va desde ejemplares mayoritariamente blancos hasta individuos completamente gris humo oscuro (siendo los morfos claros predominantes en el Atlántico boreal y los morfos oscuros más frecuentes en las poblaciones del alto Ártico):
-    
-    - **Morfo claro (habitual en aguas españolas)**. Cabeza, cuello, pecho, vientre y cola de color blanco puro; manto y cara superior de las alas de color gris perla uniforme con un característico parche pálido difuso en la base de las plumas primarias exteriores (sin puntas negras contrastadas como en las gaviotas); y cara inferior de las alas blanca con un fino borde oscuro.
-    - **Morfo oscuro o azulado (fase «azul»)**. Todo el cuerpo, la cabeza y las alas son de color gris azulado uniforme o gris humo oscuro más o menos intenso.
-    
-- **Pico tubular y ojos**. Posee un pico corto, muy grueso, robusto y ganchudo en la punta formado por varias placas córneas de colores amarillo verdoso, gris azulado y negro, coronado en su parte superior por dos tubos nasales fusionados (narinas tubulares características de todos los procelariformes, a través de los cuales excretan el exceso de sal ingerido con el agua de mar mediante una glándula nasal especializada y detectan olores a kilómetros sobre el océano). Tiene ojos oscuros enmarcados por una pequeña mancha negruzca delante del ojo que le confiere una expresión suave y «palomuna». Sus patas son cortas, palmeadas y de color gris azulado o rosado pálido.
-- **Silueta en vuelo (rasgo diagnóstico frente a las gaviotas)**. A distancia puede confundirse superficialmente con una gaviota común o patiamarilla, pero su modo de volar es completamente distinto e inconfundible: vuela con las alas rígidas, rectas y estiradas en cruz (sin doblarlas por la articulación carpiana como las gaviotas), alternando series de aleteos rápidos, cortos y mecánicos con largos planeos rasantes y muy inclinados sobre las crestas de las olas aprovechando las corrientes ascendentes del viento marino.
-
-Hábitat y distribución
-
-- **Hábitat**. Es una especie estrictamente marina y pelágica que pasa la mayor parte de su vida en mar abierto sobre aguas frías y templadas de la plataforma continental y el talud oceánico, acercándose a tierra firme únicamente durante la época reproductora para nidificar en acantilados marinos escarpados, islas rocosas, farallones y, ocasionalmente, ruinas o edificios costeros elevados.
-- **Distribución mundial y presencia en España**. Cría en las costas e islas subárticas y templado-frías del Atlántico Norte (desde el noreste de Canadá, Groenlandia, Islandia, Svalbard, Escandinavia e islas británicas hasta el norte de Francia) y del Pacífico Norte (Alaska, islas Aleutianas, Kamchatka y mar de Ojotsk), siendo una de las aves marinas más abundantes del hemisferio norte (con varios millones de parejas). En España no nidifica, pero mantiene una presencia regular como visitante invernal y migrante pelágico (principalmente entre octubre y abril, con registros ocasionales en otras épocas tras temporales) en las aguas del mar Cantábrico, el golfo de Vizcaya y el litoral atlántico de Galicia (con aparición frecuente de ejemplares orillados o muertos en playas cantábricas y gallegas tras fuertes temporales atlánticos invernales), siendo muy raro y accidental en el golfo de Cádiz y el mar Mediterráneo.
-
-Comportamiento, defensa química y alimentación
-
-- **Conducta pelágica y gregaria**. Es un ave sumamente sociable en alta mar que suele congregarse en grandes bandos detrás de los barcos pesqueros de arrastre y palangre (donde compite agresivamente con gaviotas y alcatraces por los descartes y vísceras de pescado), aunque resulta torpe en tierra firme debido a la posición atrasada de sus patas (apoyándose sobre los tarsos para caminar en las repisas). Al igual que las gaviotas, emite en las colonias y disputas alimenticias una serie de cacareos guturales, roncos y nasales tipo «ak-ak-ak-arrr».
-- **Defensa química mediante aceite estomacal**. Su mecanismo defensivo más célebre consiste en almacenar en su proventrículo (estómago glandular) un aceite rico en lípidos y ceras de color anaranjado brillante producido a partir de la digestión de sus presas (que además sirve como reserva energética de alta densidad para alimentar a los pollos y realizar largos vuelos). Cuando un depredador (gaviota, págalo, zorro ártico o humano) se acerca al nido, tanto los adultos como los pollos desde sus primeros días de vida proyectan con gran puntería un chorro de este aceite fétido hasta 1 o 2 metros de distancia: además de su olor repugnante persistente, el aceite apelmaza y destruye la impermeabilidad del plumaje de las aves depredadoras, pudiendo provocarles la muerte por hipotermia al caer al mar.
-- **Dieta**. Es un depredador y carroñero marino oportunista que captura presas en la superficie del mar o realizando breves zambullidas someras (de apenas 1 a 3 metros de profundidad): consume crustáceos planctónicos (krill, copépodos, anfípodos), calamares y otros cefalópodos pelágicos, medusas, poliquetos marinos, pequeños peces pelágicos (lanzones, arenques, espadines, capelanes, bacaladillas) y grandes cantidades de descartes pesqueros, vísceras y carroña de cetáceos flotantes.
-
-Reproducción
-
-- **Fidelidad de pareja y madurez muy tardía**. Forma parejas monógamas muy estables de por vida que regresan cada año exactamente a la misma repisa rocosa de la colonia. Posee un ciclo vital extraordinariamente lento: no alcanza la madurez sexual hasta los 8 a 12 años de edad, pero es una de las aves más longevas del mundo, superando habitualmente los 30 a 40 años en libertad (con récords anillados superiores a los 50 años).
-- **Nidificación, puesta única y cría**. La temporada de cría transcurre entre mayo y agosto en las colonias norteñas. No construye nido elaborado: deposita el huevo directamente sobre la roca desnuda, tierra o hierba en una pequeña depresión de cornisas estrechas de acantilados marinos verticales. La hembra realiza una única puesta anual (sin puesta de reposición si pierde el huevo) de un solo huevo grande y blanco (de unos 74 x 50 mm). Ambos progenitores se turnan en largos periodos de incubación de varios días seguidos durante unos 48 a 53 días en total. El pollo nace cubierto de un espeso plumón gris blanco, es atendido y defendido en la repisa durante las dos primeras semanas y luego queda solo mientras ambos padres viajan cientos de kilómetros mar adentro para traerle aceite estomacal concentrado, alcanzando un peso superior al de los adultos antes de adelgazar y emprender su primer vuelo hacia el mar entre los 46 y 53 días de edad.
-
-Estado de conservación y amenazas
-
-- **Estatus legal**. Está catalogado como Preocupación Menor (LC) a escala global en la Lista Roja de la UICN (aunque algunas evaluaciones regionales europeas lo sitúan en categorías de atención por descensos locales tras décadas de expansión histórica impulsada por los descartes pesqueros). En España figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE).
-- **Principales amenazas**.
-    
-    - **Ingestión de plásticos marinos (bioindicador oficial)**. El fulmar boreal es el bioindicador estándar empleado en los convenios internacionales del Atlántico Norte (Convenio OSPAR) para medir la contaminación marina por plásticos: al alimentarse exclusivamente en la superficie del mar, confunde fragmentos plásticos flotantes, pellets industriales y espumas con presas (llegando más del 90 % de los ejemplares estudiados en el mar del Norte y Atlántico a contener plásticos en su estómago, lo que provoca obstrucciones digestivas, inanición y liberación de toxinas).
-    - **Capturas accidentales en artes de pesca (bycatch)**. La mortalidad por enganche y ahogamiento en palangres demersales y pelágicos al acudir a comer cebos y descartes detrás de los pesqueros.
-    - **Cambio climático y contaminación química**. El calentamiento de las aguas subárticas (que desplaza hacia el norte las masas de zooplancton y peces de aguas frías), los vertidos de hidrocarburos (mareas negras) y la bioacumulación de contaminantes orgánicos persistentes y metales pesados.

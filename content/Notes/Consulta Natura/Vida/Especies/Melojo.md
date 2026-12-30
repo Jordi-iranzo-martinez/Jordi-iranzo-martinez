@@ -6,7 +6,9 @@ Inconfundible por sus grandes hojas profundamente lobuladas y densamente cubiert
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Quercus pyrenaica* Willd. (pese a su epíteto específico *pyrenaica* —asignado erróneamente por el botánico alemán Carl Ludwig Willdenow al creer que las muestras de herbario procedían de los Pirineos—, es un árbol sumamente escaso en la cordillera pirenaica, teniendo su verdadero centro de distribución en el oeste y centro de la península ibérica).
+
 - **Familia**. Fagaceae (orden Fagales, la misma familia que la encina *Quercus ilex*, el alcornoque *Quercus suber*, el quejigo *Quercus faginea*, el roble carballo *Quercus robur*, el roble albar *Quercus petraea*, el haya y el castaño).
+
 - **Otros nombres**. Rebollo, roble melojo, roble negro, tocio, *roure reboll* (en catalán y valenciano), *cerquiño* o *rebolo* (en gallego) y *ametza* (en euskera).
 
 #### Descripción Botánica y Morfología

@@ -2,8 +2,9 @@
 tags:
   - Invasora
 ---
+La malvasía canela (*Oxyura jamaicensis*), conocida también como pato zambullidor rojo o malvasía jamaicense, es una anátida buceadora de tamaño pequeño y silueta muy compacta perteneciente a la familia de los anátidos, originaria de Norteamérica e introducida en Europa durante el siglo XX. 
 
-La malvasía canela (*Oxyura jamaicensis*), conocida también como pato zambullidor rojo o malvasía jamaicense, es una anátida buceadora de tamaño pequeño y silueta muy compacta perteneciente a la familia de los anátidos, originaria de Norteamérica e introducida en Europa durante el siglo XX. Célebre por el llamativo plumaje castaño rojizo brillante y el pico azul turquesa intenso de los machos en celo, así como por su larga cola rígida levantada en abanico, está catalogada en España y en toda la Unión Europea como una **especie exótica invasora de máxima peligrosidad ecológica**, ya que hibrida de forma fértil con nuestra amenazada **malvasía cabeciblanca** (*Oxyura leucocephala*), poniendo en grave riesgo de extinción por contaminación genética a la población autóctona española.
+Célebre por el llamativo plumaje castaño rojizo brillante y el pico azul turquesa intenso de los machos en celo, así como por su larga cola rígida levantada en abanico, está catalogada en España y en toda la Unión Europea como una **especie exótica invasora de máxima peligrosidad ecológica**, ya que hibrida de forma fértil con nuestra amenazada **malvasía cabeciblanca** (*Oxyura leucocephala*), poniendo en grave riesgo de extinción por contaminación genética a la población autóctona española.
 
 #### Taxonomía y Nombres Comunes
 

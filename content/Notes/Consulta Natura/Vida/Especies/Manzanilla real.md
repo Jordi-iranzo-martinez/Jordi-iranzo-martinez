@@ -1,10 +1,14 @@
 
-La manzanilla real (*Artemisia granatensis*), conocida también como manzanilla de Sierra Nevada o manzanilla real de Granada, es una pequeña planta herbácea perenne aromática perteneciente a la familia de las asteráceas (compuestas), endémica exclusiva de las altas cumbres silíceas de Sierra Nevada (Granada y Almería). Considerada una de las joyas botánicas más emblemáticas y amenazadas de la flora alpina española, destaca por su porte almohadillado densamente cubierto de un tomento blanco plateado sedoso, su intenso y exquisito aroma balsámico y su extraordinaria fama etnobotánica en la medicina popular andaluza, motivo por el cual estuvo al borde de la extinción por recolección abusiva.
+La manzanilla real (*Artemisia granatensis*), conocida también como manzanilla de Sierra Nevada o manzanilla real de Granada, es una pequeña planta herbácea perenne aromática perteneciente a la familia de las asteráceas (compuestas), endémica exclusiva de las altas cumbres silíceas de Sierra Nevada (Granada y Almería). 
+
+Considerada una de las joyas botánicas más emblemáticas y amenazadas de la flora alpina española, destaca por su porte almohadillado densamente cubierto de un tomento blanco plateado sedoso, su intenso y exquisito aroma balsámico y su extraordinaria fama etnobotánica en la medicina popular andaluza, motivo por el cual estuvo al borde de la extinción por recolección abusiva.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Artemisia granatensis* Boiss. (descrita por el célebre botánico suizo Pierre Edmond Boissier en 1838 durante sus exploraciones en Sierra Nevada; pertenece a la sección *Absinthium* del género *Artemisia*, estrechamente emparentada con las artemisas alpinas o *génépi* de los Alpes y Pirineos, como *Artemisia umbelliformis* y *Artemisia glacialis*).
+
 - **Familia**. Asteraceae (Compositae, orden Asterales, la misma familia que la manzanilla dulce *Matricaria chamomilla*, la manzanilla romana *Chamaemelum nobile*, el ajenjo *Artemisia absinthium* y la árnica).
+
 - **Otros nombres**. Manzanilla de Sierra Nevada, manzanilla fina de la sierra, manzanilla real de Granada, *camamilla reial* o *camamilla de Sierra Nevada* (en catalán y valenciano) y *macela real* (en gallego).
 
 #### Descripción Botánica y Morfología

@@ -4,7 +4,9 @@ La garduña (*Martes foina*) es un mamífero carnívoro de tamaño mediano perte
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Martes foina* (Erxleben, 1777). En el ámbito europeo y mediterráneo se trata habitualmente sin subdivisiones subespecíficas de consenso generalizado (con variantes regionales debatidas en la literatura clásica).
+
 - **Familia**. Mustelidae (orden Carnivora, familia que agrupa a comadrejas, visones, nutrias, tejones, martas y turones).
+
 - **Otros nombres**. * Fagina* o *fagina comuna* (en catalán y valenciano, junto a *mostela* en usos locales imprecisos), *garduña* o *fura* (en gallego) y *lepahoria* / *erbinudea* (en euskera).
 
 #### Descripción Física e Identificación

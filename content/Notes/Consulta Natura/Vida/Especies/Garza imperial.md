@@ -4,7 +4,9 @@ La garza imperial (*Ardea purpurea*) es una zancuda esbelta, esquiva y de plumaj
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Ardea purpurea* Linnaeus, 1766. En el ámbito paleártico occidental (Europa y África) se trata habitualmente la subespecie nominal (*Ardea purpurea purpurea*).
+
 - **Familia**. Ardeidae (orden Pelecaniformes, familia que agrupa a garzas, garcetas, avetoros y martinetes).
+
 - **Otros nombres**. *Agró roig* (en catalán y valenciano), *garza vermella* (en gallego) y *lertxun gorria* (en euskera).
 
 #### Descripción Física e Identificación

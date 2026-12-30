@@ -4,7 +4,9 @@ El lenguado común (*Solea solea*, conocido también en la literatura clásica c
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Solea solea* (Linnaeus, 1758) (sinónimo histórico *Solea vulgaris* Quensel, 1806; es una especie monotípica dentro del género *Solea*).
+
 - **Familia**. Soleidae (orden Pleuronectiformes, familia que agrupa a los lenguados verdaderos caracterizados por tener ambos ojos en el lado derecho del cuerpo, boca pequeña arqueada y aletas dorsal y anal continuas hasta la cola).
+
 - **Otros nombres**. Lenguado europeo, lenguado de roca, *llenguado comú* o *palaia* (en catalán, valenciano y baleárico), *linguado común* (en gallego) y *mihi-arrain arrunta* (en euskera).
 
 #### Descripción Física y Morfología
@@ -14,7 +16,9 @@ Es un pez teleósteo pleuronectiforme de cuerpo ovalado, alargado, muy aplanado 
 Al igual que todos los peces planos, nace como una larva pelágica bilateralmente simétrica con un ojo a cada lado de la cabeza que nada erguida en la columna de agua; sin embargo, durante su metamorfosis (hacia los 10-15 milímetros de longitud), el ojo izquierdo migra por encima del cráneo hacia el lado derecho, y el pez pasa a descansar y nadar apoyado sobre su costado izquierdo en el fondo marino:
 
 - **Lado ocular (costado derecho, superior)**. Presenta ambos ojos pequeños y próximos entre sí situados en la parte anterior derecha de la cabeza (el ojo superior algo adelantado respecto al inferior), una boca pequeña, terminal y fuertemente arqueada con diminutos dientes viliformes presentes únicamente en el lado ciego de las mandíbulas, y escamas ctenoideas pequeñas y ásperas al tacto. Su coloración es altamente críptica y variable según el sustrato, dominando tonos **pardo grisáceos, pardo amarillentos o castaño verdosos** salpicados de manchas irregulares más oscuras y difusas que le permiten volverse prácticamente invisible sobre arena o fango. Su rasgo diagnóstico más seguro es la presencia en la aleta pectoral derecha de una **mancha negra ovalada muy bien delimitada situada únicamente en la mitad distal (punta) de la aleta** (con la base de la aleta clara o parduzca).
+
 - **Lado ciego (costado izquierdo, inferior)**. Es completamente plano, desprovisto de ojos y de color **blanco puro o blanco marfil** uniforme, presentando en la parte inferior de la cabeza numerosas papilas sensoriales táctiles y gustativas filamentosas (que utiliza para detectar presas enterradas en la oscuridad del fondo) y un orificio nasal anterior tubular pequeño y no dilatado.
+
 - **Aletas**. Posee una aleta dorsal muy larga que nace en la parte anterior de la cabeza por delante del ojo superior y recorre todo el perfil dorsal hasta unirse mediante una pequeña membrana a la aleta caudal redondeada (bordeada de un fino ribete oscuro), así como una aleta anal igualmente larga que recorre todo el perfil ventral hasta la cola.
 
 #### Diferencias frente a Otros Lenguados y Peces Planos Ibéricos Afines
