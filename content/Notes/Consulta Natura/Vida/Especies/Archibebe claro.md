@@ -1,10 +1,14 @@
 
-El **archibebe claro** (*Tringa nebularia*) es un ave limícola de gran porte, silueta estilizada y elegante y vuelo potente perteneciente a la familia de los escolopácidos. Inconfundible por sus **largas patas de color verde grisáceo o verde amarillento pálido**, su **largo pico grisáceo ligeramente curvado hacia arriba**, su plumaje gris plateado claro y blanco muy limpio en invierno y su característico reclamo aflautado y resonante en tres notas descendentes (*«tiu-tiu-tiu»*), constituye uno de los migrantes e invernantes más frecuentes y llamativos de las salinas, marismas, arrozales y ríos de **España** y la **Comunitat Valenciana**.
+El **archibebe claro** (*Tringa nebularia*) es un ave limícola de gran porte, silueta estilizada y elegante y vuelo potente perteneciente a la familia de los escolopácidos. 
+
+Inconfundible por sus **largas patas de color verde grisáceo o verde amarillento pálido**, su **largo pico grisáceo ligeramente curvado hacia arriba**, su plumaje gris plateado claro y blanco muy limpio en invierno y su característico reclamo aflautado y resonante en tres notas descendentes (*«tiu-tiu-tiu»*), constituye uno de los migrantes e invernantes más frecuentes y llamativos de las salinas, marismas, arrozales y ríos de **España** y la **Comunitat Valenciana**.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Tringa nebularia* (Gunnerus, 1767) (especie monotípica sin subespecies reconocidas; el epíteto específico *nebularia* deriva del latín *nebula*, «niebla» o «nube», en referencia a las turberas húmedas y brumosas del norte de Eurasia donde nidifica).
+
 - **Familia**. Scolopacidae (orden Charadriiformes, familia que agrupa a los archibebes, andarríos, correlimos, agujas y zarapitos).
+
 - **Otros nombres**. *Gamba verda* (en catalán, valenciano y baleárico), *bilurico claro* (en gallego) y *kuliska zuria* (en euskera).
 
 #### Descripción Física e Identificación

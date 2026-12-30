@@ -1,10 +1,14 @@
 
-La posidonia oceánica (*Posidonia oceanica*) no es un alga, sino una **planta superior marina** (fanerógama submarina con raíces, tallos, hojas, flores y frutos) perteneciente a la familia de las posidoniáceas y endémica exclusiva del mar Mediterráneo. Constituye la piedra angular ecológica del litoral mediterráneo español —incluido el litoral de la Comunitat Valenciana y las Islas Baleares, donde sus praderas entre Ibiza y Formentera fueron declaradas Patrimonio de la Humanidad por la UNESCO—, desempeñando funciones insustituibles en la producción de oxígeno marino, el secuestro de carbono azul, el refugio de cientos de especies y la protección natural de las playas frente a la erosión.
+La posidonia oceánica (*Posidonia oceanica*) no es un alga, sino una **planta superior marina** (fanerógama submarina con raíces, tallos, hojas, flores y frutos) perteneciente a la familia de las posidoniáceas y endémica exclusiva del mar Mediterráneo. 
+
+Constituye la piedra angular ecológica del litoral mediterráneo español —incluido el litoral de la Comunitat Valenciana y las Islas Baleares, donde sus praderas entre Ibiza y Formentera fueron declaradas Patrimonio de la Humanidad por la UNESCO—, desempeñando funciones insustituibles en la producción de oxígeno marino, el secuestro de carbono azul, el refugio de cientos de especies y la protección natural de las playas frente a la erosión.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Posidonia oceanica* (L.) Delile (única especie mediterránea del género *Posidonia*, cuyo nombre honra a Poseidón, dios griego del mar; las restantes ocho especies del género habitan exclusivamente en aguas templadas de Australia).
+
 - **Familia**. Posidoniaceae (orden Alismatales, monocotiledónea marina adaptada evolutivamente hace unos 100 millones de años desde ancestros terrestres al medio marino sumergido).
+
 - **Otros nombres**. Alga de vidrieros, altina, *posidònia* o *alga* (en catalán, valenciano y baleárico) y *itsas-belarra* (en euskera).
 
 #### Descripción Botánica y Morfología

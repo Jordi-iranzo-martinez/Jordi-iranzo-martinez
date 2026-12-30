@@ -5,10 +5,7 @@ tags:
 ---
 La **ardilla roja** (*Sciurus vulgaris*) es un roedor arborícola diurno perteneciente a la familia de los esciúridos, inconfundible por su **larga cola peluda y esponjosa**, sus **pinceles de pelo en las orejas** (especialmente largos y densos en invierno) y su extraordinaria agilidad entre las copas de los árboles. 
 
-
-
-
-Muy habitual en pinares y bosques mixtos de gran parte de **España** —incluida la **Comunitat Valenciana**, donde resulta fácil de observar tanto en parques periurbanos con pinar como en sierras interiores—, desempeña un papel ecológico clave en la dispersión de semillas y esporas de hongos subterráneos.
+Muy habitual en pinares y bosques mixtos de gran parte de **España**, desempeña un papel ecológico clave en la dispersión de semillas y esporas de hongos subterráneos.
 
 #### Taxonomía y Nombres Comunes
 
@@ -23,6 +20,7 @@ Muy habitual en pinares y bosques mixtos de gran parte de **España** —incluid
 Es un roedor estilizado de tamaño mediano, con una longitud de cabeza y cuerpo de unos **19 a 24 cm**, una cola muy poblada de **15 a 20 cm** y un peso adulto que oscila entre **250 y 350 gramos** (sin dimorfismo sexual apreciable en tamaño o coloración).
 
 - **Pelaje y coloración**. El dorso, los flancos y la cola varían desde el **pardo rojizo vivo** (más frecuente en verano y en áreas templadas) hasta tonos **pardo oscuros, castaños o casi negruzcos** (especialmente en invierno o en poblaciones montanas); el pecho y el vientre son siempre de un **blanco puro o crema** muy contrastado.
+
 - **Cabeza y extremidades**. Ojos grandes y oscuros, orejas redondeadas coronadas por **penachos o pinceles de pelo** (que casi desaparecen tras la muda estival y vuelven a crecer en otoño), cuatro dedos largos en las manos con garras curvas afiladas y cinco dedos en los pies, con tobillos muy flexibles que le permiten descender por los troncos cabeza abajo.
 
 #### Diferencias frente a Otros Roedores Arborícolas o Exóticos Afines

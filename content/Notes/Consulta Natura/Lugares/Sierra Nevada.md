@@ -23,7 +23,7 @@ A pesar de representar apenas el 0,01 % de la superficie de la región mediterr�
 
 Durante las glaciaciones actuó como refugio para especies árticas y alpinas que, al retirarse el hielo, quedaron aisladas en sus cumbres evolucionando hacia especies propias.
 
-- **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[Tomillo]], [[Jara]], [[Retama]]).
+- **Termo y Mesomediterráneo** (Hasta 1.300 m): Encinares basales, alcornocales relictos y matorral mediterráneo aromático ([[romero]], [[Tomillo]], [[Jaras]], [[Retama]]).
 
 - **Supramediterráneo** (1.300 – 1.900 m): Bosques caducifolios de roble [[Melojo]] (*Quercus pyrenaica*), [[Castaño]], [[Arces]], [[Serbal]]es y pinares autóctonos de [[Pino silvestre]] nevadense.
 

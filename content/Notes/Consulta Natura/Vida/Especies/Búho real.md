@@ -57,10 +57,15 @@ En España el búho real figura incluido en el Listado de Especies Silvestres en
 Sin embargo, sigue enfrentándose a importantes causas de mortalidad no natural derivadas de infraestructuras y actividades humanas:
 
 - **Electrocución y colisión en tendidos eléctricos**. Constituye su principal causa de mortalidad no natural en España, debido a su gran envergadura alar y a su costumbre de utilizar las crucetas de los apoyos eléctricos en zonas abiertas como atalayas de caza nocturna.
+
 - **Atropellos en carreteras y líneas ferroviarias**. Al cazar en vuelo rasante sobre cunetas donde abundan conejos y roedores o al descender a recoger animales atropellados, sufre frecuentes colisiones con vehículos.
+
 - **Uso ilegal de cebos envenenados y trampas**. Aunque no es un carroñero habitual, puede ingerir presas envenenadas o caer en lazos y cepos ilegales colocados en cotos de caza.
+
 - **Molestias durante la época de cría**. Dado que incuba en pleno invierno (enero-marzo), la escalada deportiva no regulada en cortados rocosos, las batidas de caza mayor cerca de los cantiles y las obras forestales en época invernal pueden provocar el abandono irreversible de las puestas.
 
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/NxyYEgE8JxI?si=-Ax1wOr7z5BY-wEA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/JCLySkmQVq4?si=wxstlT5IYjU6qNgM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

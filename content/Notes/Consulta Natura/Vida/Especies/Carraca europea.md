@@ -2,70 +2,60 @@
 tags:
   - Migratorio
 ---
+La **carraca europea** (*Coracias garrulus*) es un ave coraciiforme de tamaño mediano y colorido espectacular perteneciente a la familia de los corácidos, inconfundible por su **plumaje turquesa o azul celeste brillante en cabeza, cuello y partes inferiores**, su **dorso castaño canela o rojizo intenso**, sus **alas con contraste de azul eléctrico y negro azabache** (especialmente llamativas en vuelo) y su **pico negro, robusto y ligeramente ganchudo**.
 
-La carraca europea (*Coracias garrulus*) es un ave coraciforme de la familia Coraciidae y el único representante de esta familia que habita en Europa. 
+En España —donde es un **reproductor estival distribuido de forma fragmentada por la mitad sur, centro y este peninsular** (con núcleos destacados en Castilla-La Mancha, Extremadura, Andalucía, Aragón, Madrid y enclaves mediterráneos, incluyendo comarcas de la Comunitat Valenciana y Cataluña, faltando en la cornisa cantábrica húmeda y en los archipiélagos)— cumple un papel ecológico relevante como depredador diurno de grandes insectos y pequeños vertebrados en paisajes agrícolas y dehesas.
 
-Destaca por su vistoso plumaje de tonos azul turquesa y castaño rojizo, similar al de las aves tropicales, y por su vuelo acrobático durante el celo. 
+#### Taxonomía y Nombres Comunes
 
-En España también recibe nombres locales como *gaig blau* (en Cataluña y Comunidad Valenciana), *rolieiro* (en Galicia) o *azulejo* (en zonas del centro y sur).
+- **Nombre científico**. *Coracias garrulus* Linnaeus, 1758 (especie tipo del género *Coracias*; en Europa y la península ibérica se asigna habitualmente a la subespecie nominal *Coracias garrulus garrulus*).
+
+- **Familia**. Coraciidae (orden Coraciiformes —carracas, martines pescadores y abejarucos—).
+
+- **Otros nombres**. Carraca, *gaig blau* (en Cataluña y Comunitat Valenciana), *carraca* (en Galicia/referencias occidentales), *txori-urdina* / *karraka* en referencias vascas.
+
+#### Descripción Física y Morfología
+
+Es un ave compacta de cabeza grande y vuelo directo con aleteos firmes, con una longitud corporal habitual de **30 a 32 centímetros**, una envergadura alar de **52 a 58 centímetros** y un peso que suele situarse entre **130 y 180 gramos**.
+
+Sus rasgos morfológicos más diagnósticos son:
+
+- **Contraste turquesa y canela**. Cabeza, cuello y vientre azul turquesa; manto/escapulares pardo canela; obispillo azul intenso.
+
+- **Alas en vuelo**. En vuelo muestra un damero vistoso de **coberteras azul cobalto/turquesa y rémiges oscuras**, con cola azulada algo redondeada o ligeramente escotada según la muda.
+
+- **Voz**. Reclamos ásperos, rasgados y metálicos (*«rak-rak»* o *«krr-krr»*), más frecuentes en vuelos territoriales.
+
+#### Diferencias frente a Otras Aves Coloridas en España
+
+En campos abiertos, dehesas, olivares y secanos de España conviene separarla de otras aves de colores vivos:
+
+|Característica|Carraca europea (_Coracias garrulus_)|Abejaruco europeo (_Merops apiaster_)|Arrendajo (_Garrulus glandarius_)|Martín pescador (_Alcedo atthis_)|
+|---|---|---|---|---|
+|**Colores principales**|Azul turquesa + **dorso canela**; pico negro.|Dorso amarillo/canela, garganta amarilla, **pico curvo**.|Rosado/pardo + **azul en ala**; obispillo blanco.|Azul eléctrico dorsal, pecho naranja, **pico largo**.|
+|**Tamaño**|Mediano (**30-32 cm**).|Mediano (27-29 cm sin rectrices centrales).|Mediano (32-36 cm).|Pequeño (16-18 cm).|
+|**Hábitat habitual**|Dehesas, secanos, olivares y cortados/árboles.|Taludes arenosos, cultivos, viñedos y riberas.|Bosques de frondosas, pinares y dehesas.|Ríos limpios, canales, lagunas y costas.|
+
+#### Hábitat, Ecología y Distribución
+
+Tiene una distribución **paleártica occidental y central**, criando en el sur y este de Europa, norte de África y Asia occidental, e invernando en sabanas y zonas arboladas del **África subsahariana**. En España ocupa **dehesas, mosaicos agroganaderos de secano, olivares tradicionales, almendrales, bordes de regadío y áreas de monte mediterráneo abierto** con perchas altas (postes, cables, ramas secas) y huecos para anidar.
+
+Su dieta es **carnívora y mayoritariamente entomófaga**, centrada en **grandes insectos** (saltamontes, grillos, escarabajos, cigarras, chinches), además de **arácnidos, caracoles, lagartijas, salamanquesas, ratones y pollos** de forma ocasional, cazados al acecho desde perchas.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave **territorial en cría y discreta fuera de sus exhibiciones aéreas**, con vuelos acrobáticos y picados nupciales en primavera. No excava su propio hueco y depende de **cavidades en árboles viejos (encinas, alcornoques, chopos), agujeros de pícidos, construcciones rurales o cajas nido**, poniendo **3 a 5 huevos** blancos incubados unos 17-19 días; los pollos permanecen en el nido cerca de 4 semanas.
+
+En España figura protegida (incluida en el **LESPRE** y en el Anexo I de la Directiva Aves; conviene consultar la categoría vigente en el Libro Rojo y catálogos autonómicos), mientras que a escala global las evaluaciones de la UICN han mostrado fluctuaciones por cambios en áreas de cría y paso. Entre sus principales factores de amenaza destacan:
+
+- **Pérdida de árboles viejos y huecos de nidificación**. Cortas, podas severas y sustitución de cultivos tradicionales por plantaciones intensivas homogéneas.
+
+- **Uso de fitosanitarios y escasez de presas**. Reducción de ortópteros y coleópteros grandes en paisajes agrícolas simplificados.
+
+- **Mortalidad en infraestructuras y migración**. Atropellos en carreteras, electrocuciones/colisiones en tendidos y presiones en rutas migratorias y de invernada.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1fzT9-VqIyM?si=wY97CDO_2_hOx5oH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Morfología e identificación
-
-Es un ave de tamaño mediano (similar al de una paloma o un arrendajo), aspecto compacto y cabeza voluminosa. No presenta dimorfismo sexual evidente en el plumaje (machos y hembras son visualmente iguales):
-
-- **Plumaje llamativo**. Cabeza, cuello, pecho y vientre de un intenso color azul verdoso o turquesa. El manto (espalda) es de tono castaño rojizo cálido (canela), contrastando con el obispillo azul violáceo y las plumas de vuelo negras.
-
-- **Dimensiones**. Mide entre 29 y 32 cm de longitud, alcanza una envergadura de 66 a 73 cm y pesa alrededor de 130 a 160 gramos.
-
-- **Pico y patas**. Posee un pico negro, recto, robusto y ligeramente ganchudo en la punta (adaptado para capturar y machacar insectos grandes), y patas cortas de color amarillento.
-
-- **Jóvenes**. Tienen colores mucho más apagados que los adultos, con tonos parduzcos y gris verdosos en la cabeza y el pecho durante su primer verano.
-
-- **Voz**. Su nombre común es onomatopéyico y alude a su reclamo áspero, seco y repetitivo, similar al sonido de una carraca («rak-rak-rak»).
-
-#### Comportamiento y alimentación
-
-Es un depredador diurno que pasa gran parte del día posado en lugares despejados con buena visibilidad —como postes de vallados, cables eléctricos, ramas secas o ruinas— desde donde otea el suelo. Al detectar una presa, se lanza en picado para capturarla y regresa al posadero para golpearla antes de tragarla.
-
-Su nombre en inglés (*European Roller*) proviene de sus espectaculares exhibiciones aéreas primaverales: el macho asciende a gran altura y se deja caer realizando giros, volteretas y balanceos laterales bruscos mientras emite graznidos para marcar territorio y atraer a la hembra.
-
-Se alimenta fundamentalmente de grandes invertebrados terrestres, como escarabajos (coleópteros), saltamontes, langostas, grillos, mantis, cigarras, arañas y ciempiés. 
-
-Complementa su dieta con pequeños vertebrados (lagartijas, salamanquesas, ranas, micromamíferos) y, ocasionalmente a finales de verano, con frutos carnosos como higos o uvas.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VhzSoUpo9TE?si=1mN54hMcrTJloVPz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-#### Reproducción
-
-No excava sus propios nidos, sino que aprovecha oquedades ya existentes: agujeros hechos por pájaros carpinteros (como el pito real) en árboles viejos (álamos, chopos, encinas, almendros o palmeras), grietas en cortados arcillosos o taludes arenosos, y huecos en construcciones humanas aisladas (muros de piedra, puentes, ruinas o cajas nido instaladas para su conservación).
-
-Realiza una sola puesta anual entre mayo y junio de 3 a 5 huevos blancos brillantes directamente sobre el fondo de la cavidad (sin apenas aporte de material). Ambos progenitores incuban durante 17 a 19 días. Los pollos permanecen en el nido entre 25 y 30 días antes de volar, momento en el que son alimentados activamente con insectos grandes por ambos padres.
-
-#### Hábitat, distribución y migración en España
-
-Prefiere paisajes abiertos y soleados con clima cálido o templado y baja altitud (generalmente por debajo de los 600 metros, aunque en depresiones del sureste como Guadix alcanza los 1.000 metros). Ocupa mosaicos agropecuarios tradicionales de secano (cereal, barbechos, olivares, almendrales), dehesas abiertas, estepas arboladas y sotos fluviales cercanos a zonas de cultivo.
-
-En España es un visitante estival con distribución discontinua. Falta en el cuadrante noroeste (Galicia y cornisa cantábrica), Baleares, Canarias, Ceuta y Melilla. En la Península se reparte en dos grandes bloques separados por el Sistema Ibérico:
-
-- **Subpoblación meridional y central**: Sur de Castilla y León, Madrid, Extremadura, Castilla-La Mancha, interior de Andalucía, Región de Murcia y sur de la Comunidad Valenciana.
-
-- **Subpoblación nororiental**: Valle del Ebro (sur de Huesca, Lleida y Tarragona) y un núcleo importante en las llanuras del Empordà (Girona).
-
-Es un migrador transahariana que llega a España en abril y emprende la migración postnupcial entre agosto y septiembre. Según los estudios de seguimiento satelital de SEO/BirdLife, realiza gran parte del viaje de noche y atraviesa el Sáhara hasta alcanzar sus cuarteles de invernada en las sabanas del África subsahariana (desde el Sahel y África occidental hasta el África austral, recorriendo entre 4.000 y más de 8.000 km).
-
-#### Estado de conservación y amenazas
-
-La carraca europea atraviesa una situación crítica en territorio español. 
-
-Aunque a escala global figura como Preocupación Menor, en España está catalogada como En Peligro en el Libro Rojo de las Aves de España debido a una fuerte contracción de su área de distribución y a la desaparición de numerosas parejas en la meseta castellana, Extremadura, Madrid y Andalucía en las últimas décadas.
-
-Sus principales factores de amenaza son:
-
-1. **Intensificación agrícola y pesticidas**. La desaparición de linderos, barbechos y cultivos tradicionales en mosaico, junto con el uso masivo de insecticidas, provoca una drástica escasez de los grandes insectos de los que depende para alimentar a sus pollos.
-
-2. **Pérdida de lugares de nidificación**. La tala de árboles viejos y muertos en sotos fluviales y linderos, la sustitución de secanos arbolados por regadíos intensivos y la rehabilitación o demolición de construcciones rurales antiguas eliminan las cavidades donde cría.
-
-3. **Mortalidad en rutas migratorias**. La caza furtiva durante el paso migratorio en países del Mediterráneo y Oriente Medio, así como las sequías y la degradación de hábitats en el Sahel africano.
-
-4. **Atropellos**. Al cazar frecuentemente posada en cunetas y postes junto a carreteras secundarias, sufre una elevada mortalidad por colisión con vehículos.

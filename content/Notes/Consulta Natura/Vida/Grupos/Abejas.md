@@ -1,10 +1,14 @@
 
-Las abejas (*Anthophila*) son un clado de insectos himenópteros estrechamente emparentados con las avispas y las hormigas, fundamentales para el mantenimiento de los ecosistemas terrestres y la agricultura global debido a su papel como principales agentes polinizadores. Aunque popularmente se suele identificar el término con la abeja doméstica o melífera (*Apis mellifera*), existen más de 20.000 especies descritas en todo el mundo —alrededor de 1.100 de ellas presentes en la península ibérica—, la inmensa mayoría de las cuales son solitarias y no producen miel.
+Las abejas (*Anthophila*) son un clado de insectos himenópteros estrechamente emparentados con las avispas y las hormigas, fundamentales para el mantenimiento de los ecosistemas terrestres y la agricultura global debido a su papel como principales agentes polinizadores. 
+
+Aunque popularmente se suele identificar el término con la abeja doméstica o melífera (*Apis mellifera*), existen más de 20.000 especies descritas en todo el mundo —alrededor de 1.100 de ellas presentes en la península ibérica—, la inmensa mayoría de las cuales son solitarias y no producen miel.
 
 #### Taxonomía y Clasificación
 
 - **Nombre científico**. Clado *Anthophila* (superfamilia *Apoidea*). Las especies más representativas incluyen la abeja europea (*Apis mellifera*), el abejorro común (*Bombus terrestris*) y géneros silvestres como *Osmia*, *Andrena*, *Megachile* o *Xylocopa*.
+
 - **Familia**. Se dividen en siete familias principales: *Apidae* (abejas melíferas, abejorros y abejas carpinteras), *Megachilidae* (abejas cortadoras de hojas y albañiles), *Halictidae* (abejas del sudor), *Andrenidae* (abejas mineras), *Colletidae* (abejas del poliéster), *Melittidae* y *Stenotritidae*.
+
 - **Otros nombres**. Abeja melífera, abeja de la miel, *abella* (en catalán y gallego) o *erlea* (en euskera).
 
 #### Morfología y Adaptaciones

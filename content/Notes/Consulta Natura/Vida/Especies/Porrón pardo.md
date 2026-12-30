@@ -1,10 +1,14 @@
 
-El porrón pardo (*Aythya nyroca*) es un pato buceador de tamaño pequeño a mediano perteneciente a la familia de los anátidos, célebre por su elegante plumaje castaño caoba intenso, sus llamativas infracoberteras caudales de color blanco puro y el iris blanco brillante de los machos adultos. Estrictamente ligado a humedales someros de agua dulce con densa vegetación palustre y abundante flora acuática sumergida, constituye una de las aves acuáticas más escasas y amenazadas de Europa occidental, contando en España con pequeñas poblaciones reproductoras cuidadosamente gestionadas —con especial protagonismo de los humedales del sur de la Comunitat Valenciana y Andalucía—.
+El porrón pardo (*Aythya nyroca*) es un pato buceador de tamaño pequeño a mediano perteneciente a la familia de los anátidos, célebre por su elegante plumaje castaño caoba intenso, sus llamativas infracoberteras caudales de color blanco puro y el iris blanco brillante de los machos adultos. 
+
+Estrictamente ligado a humedales someros de agua dulce con densa vegetación palustre y abundante flora acuática sumergida, constituye una de las aves acuáticas más escasas y amenazadas de Europa occidental, contando en España con pequeñas poblaciones reproductoras cuidadosamente gestionadas —con especial protagonismo de los humedales del sur de la Comunitat Valenciana y Andalucía—.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Aythya nyroca* (Güldenstädt, 1770) (especie monotípica sin subespecies reconocidas; el epíteto específico *nyroca* procede del nombre común ruso de este pato).
+
 - **Familia**. Anatidae (orden Anseriformes, subfamilia Aythyinae, dentro del género *Aythya* junto al porrón europeo *Aythya ferina*, el porrón moñudo *Aythya fuligula* y el porrón bastardo *Aythya marila*).
+
 - **Otros nombres**. Porrón castaño, *morell xocolater* (en catalán y valenciano), *pato ferruxento* (en gallego) y *murgilari arrea* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,8 +18,11 @@ Es el más pequeño, esbelto y ligero de los porrones europeos habituales, con u
 Presenta un dimorfismo sexual relativamente discreto en el color general del cuerpo —ambos sexos son castaños—, pero con rasgos diagnósticos muy claros en el ojo y el contraste del plumaje:
 
 - **Macho adulto en plumaje nupcial**. Exhibe una cabeza, cuello, pecho y flancos de un intenso y cálido color **castaño rojizo oscuro o caoba brillante** uniforme, que contrasta nítidamente con el dorso y las alas de color pardo negruzco oscuro, el vientre blanco (oculto cuando nada) y un triángulo inconfundible de color **blanco puro brillante en las plumas infracoberteras caudales** (debajo de la cola). Su rasgo diagnóstico más llamativo a corta distancia es el ojo de **iris blanco puro o blanco perlado**, acompañado en la época de celo de un pequeño punto blanco en la base de la mandíbula inferior.
+
 - **Hembra adulta y macho en eclipse**. Presentan tonos castaños más apagados y parduzcos (menos rojizos y brillantes que el macho en celo), conservando el triángulo blanco puro bajo la cola, pero diferenciándose inmediatamente por tener el **iris de color pardo oscuro** (nunca blanco).
+
 - **Ejemplares juveniles**. Muestran un plumaje pardo terroso apagado y algo moteado en los flancos, con el triángulo infracaudal blanco algo manchado de pardo y los ojos oscuros.
+
 - **Diseño en vuelo**. En vuelo resulta muy llamativo e identificable por exhibir una ancha y brillante **franja alar longitudinal de color blanco puro** que recorre tanto las plumas secundarias como gran parte de las primarias internas, contrastando vivamente con el borde posterior negro del ala y el dorso oscuro.
 
 #### Diferencias frente a Otros Porrones y Patos Buceadores Afines

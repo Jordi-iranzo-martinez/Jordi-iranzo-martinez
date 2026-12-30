@@ -1,5 +1,7 @@
 
-El alzacola rojizo (*Cercotrichas galactotes*, clasificado también en revisiones recientes como *Erythropygia galactotes*) es un ave paseriforme insectívora sumamente inquieta y expresiva perteneciente a la familia de los muscicápidos, emblema de los cultivos leñosos mediterráneos tradicionales (viñedos, olivares, almendrales y huertos) y de los tarayales y matorrales termófilos de la península ibérica. Inconfundible por su llamativa **cola larga y redondeada de color castaño rojizo intenso rematada en una banda subterminal negra y puntas blancas**, que levanta verticalmente y despliega continuamente en forma de abanico tanto al posarse como al correr por el suelo, atraviesa actualmente una grave regresión poblacional en España que lo ha llevado a ser catalogado como especie **«En Peligro de Extinción»**.
+El alzacola rojizo (*Cercotrichas galactotes*, clasificado también en revisiones recientes como *Erythropygia galactotes*) es un ave paseriforme insectívora sumamente inquieta y expresiva perteneciente a la familia de los muscicápidos, emblema de los cultivos leñosos mediterráneos tradicionales (viñedos, olivares, almendrales y huertos) y de los tarayales y matorrales termófilos de la península ibérica. 
+
+Inconfundible por su llamativa **cola larga y redondeada de color castaño rojizo intenso rematada en una banda subterminal negra y puntas blancas**, que levanta verticalmente y despliega continuamente en forma de abanico tanto al posarse como al correr por el suelo, atraviesa actualmente una grave regresión poblacional en España que lo ha llevado a ser catalogado como especie **«En Peligro de Extinción»**.
 
 #### Taxonomía y Nombres Comunes
 

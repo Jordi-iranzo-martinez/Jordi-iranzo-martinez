@@ -12,7 +12,7 @@ Lejos de formar un único taxón, reúnen varios órdenes y familias que compart
 
 - **Suliformes (alcatraces, cormoranes y fragatas)**. Buceadores o zambullidores de plumaje que empapa con facilidad para ganar flotabilidad controlada; sobresalen el **[[Alcatraz atlántico|alcatraz atlántico]]** (*Morus bassanus*) y el **[[Cormorán grande|cormorán grande]]** (*Phalacrocorax carbo*).
 
-- **Caradriformes (gaviotas, charranes, fumareles, págalos y álcidos)**. El grupo más variado en costas y puertos: **gaviota de Audouin** (*Ichthyaetus audouinii*), **gaviota patiamarilla** (*Larus michahellis*), **charrán patinegro** (*Thalasseus sandvicensis*), **charrancito común** (*Sternula albifrons*) y, en el norte o en irrupciones invernales, **frailecillo atlántico** (*Fratercula arctica*) o **arao común** (*Uria aalge*).
+- **Caradriformes (gaviotas, charranes, fumareles, págalos y álcidos)**. El grupo más variado en costas y puertos: **[[gaviota de Audouin|gaviota de Audouin]]** (*Ichthyaetus audouinii*), **[[gaviota patiamarilla|gaviota patiamarilla]]** (*Larus michahellis*), **[[charrán patinegro|charrán patinegro]]** (*Thalasseus sandvicensis*), **[[Charrancito común|charrancito común]]** (*Sternula albifrons*) y, en el norte o en irrupciones invernales, **[[frailecillo atlántico|frailecillo atlántico]]** (*Fratercula arctica*) o **[[arao común|arao común]]** (*Uria aalge*).
 
 - **Otros grupos con presencia marina estacional**. Ciertos patos marinos (como la **negrita común** *Melanitta nigra*) y somormujos/zampullines en inviernos o pasos migratorios.
 
@@ -38,8 +38,6 @@ Lejos de formar un único taxón, reúnen varios órdenes y familias que compart
 #### Hábitat, Distribución y Contexto en la Comunitat Valenciana
 
 A escala global ocupan todos los océanos, desde los polos hasta el trópico. En **España**, la fachada atlántica y cantábrica concentra grandes colonias de acantilado y pasos migratorios masivos, mientras que el **Mediterráneo** destaca por sus islotes, cabos y complejos lagunares.
-
-En la **Comunitat Valenciana**, la combinación de cabos rocosos, reservas marinas y humedales litorales —como las **illes Columbretes**, el **Cap de Sant Antoni / Montgó**, el **Parque Natural de l'Albufera**, las **Salinas de Santa Pola** o el **Parque Natural de las Lagunas de La Mata y Torrevieja**— sostiene tanto colonias sensibles como concentraciones de paso e invernada, muy vinculadas a la disponibilidad de pequeños pelágicos (como boquerones/anchoas y sardinas) y a la tranquilidad de los islotes.
 
 #### Ecología Trófica y Ciclo Vital
 

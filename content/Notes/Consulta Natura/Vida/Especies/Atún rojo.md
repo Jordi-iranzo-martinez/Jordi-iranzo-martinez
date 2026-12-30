@@ -6,7 +6,9 @@ Superdepredador emblemático de las aguas templadas del océano Atlántico y el 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Thunnus thynnus* (Linnaeus, 1758). Anteriormente considerado conespecífico con el atún rojo del Pacífico (*Thunnus orientalis*) y el atún rojo del sur (*Thunnus maccoyii*), reconocidos hoy como tres especies independientes.
+
 - **Familia**. Scombridae (orden Scombriformes, familia que agrupa a los atunes, bonitos, melvas, caballas y estorninos).
+
 - **Otros nombres**. Atún rojo atlántico, atún de aleta azul, cimarrón (en el Cantábrico para ejemplares adultos grandes), *tonyina vermella* o *tonyina d'aleta blava* (en catalán y valenciano), *atún vermello* (en gallego) y *hegalaburra* (en euskera).
 
 #### Descripción Física y Adaptaciones Anatómicas

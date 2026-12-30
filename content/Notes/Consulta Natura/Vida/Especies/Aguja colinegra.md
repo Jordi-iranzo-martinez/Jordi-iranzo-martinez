@@ -4,7 +4,9 @@ La aguja colinegra (*Limosa limosa*) es un ave limícola de gran tamaño, porte 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Limosa limosa* (Linnaeus, 1758). En Europa occidental y la península ibérica coinciden dos subespecies durante la migración y la invernada: la subespecie nominal continental (*Limosa limosa limosa*) y la subespecie islandesa (*Limosa limosa islandica*).
+
 - **Familia**. Scolopacidae (orden Charadriiformes, familia que agrupa a agujas, zarapitos, correlimos, archibebes y agachadizas).
+
 - **Otros nombres**. *Tètol cuanegre* (en catalán y valenciano), *mazarico rabinegro* (en gallego) y *kuliska beltza* (en euskera).
 
 #### Descripción Física e Identificación

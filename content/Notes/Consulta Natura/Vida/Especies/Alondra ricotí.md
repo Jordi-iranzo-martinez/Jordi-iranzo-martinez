@@ -1,5 +1,7 @@
 
-La alondra ricotí (*Chersophilus duponti*), también conocida como rocín o alondra de Dupont, es un pequeño ave paseriforme esteparia extremadamente esquiva y singular, considerada una de las joyas más amenazadas de la avifauna europea. España alberga la única población reproductora de todo el continente europeo, restringida a estepas naturales y parameras de matorral bajo de la península ibérica, donde resulta mucho más fácil escuchar su inquietante canto aflautado al amanecer que lograr observarla entre la vegetación.
+La alondra ricotí (*Chersophilus duponti*), también conocida como rocín o alondra de Dupont, es un pequeño ave paseriforme esteparia extremadamente esquiva y singular, considerada una de las joyas más amenazadas de la avifauna europea. 
+
+España alberga la única población reproductora de todo el continente europeo, restringida a estepas naturales y parameras de matorral bajo de la península ibérica, donde resulta mucho más fácil escuchar su inquietante canto aflautado al amanecer que lograr observarla entre la vegetación.
 
 #### Taxonomía y Nombres Comunes
 

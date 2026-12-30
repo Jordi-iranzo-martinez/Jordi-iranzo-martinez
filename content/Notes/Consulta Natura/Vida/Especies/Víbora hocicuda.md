@@ -1,5 +1,4 @@
 
-
 La víbora hocicuda (*Vipera latastei*) es un reptil ofidio venenoso de pequeño a mediano tamaño endémico del suroeste de Europa y el norte de África, muy reconocible por su cabeza triangular bien diferenciada del cuello, su característico apéndice nasal levantado en la punta del hocico y el dibujo en zigzag que recorre su dorso.
 
 En la península ibérica es la víbora de distribución más amplia —ocupando casi todo el territorio peninsular excepto la franja cantábrica y pirenaica más húmeda—, donde desempeña un papel ecológico relevante como depredador especializado de micromamíferos y pequeños reptiles en ambientes mediterráneos secos y pedregosos.

@@ -1,10 +1,14 @@
 
-El álamo blanco (*Populus alba*) es un árbol caducifolio de gran porte, crecimiento muy rápido y copa amplia e irregular, emblemático de los bosques de ribera y sotos fluviales de la cuenca mediterránea y Europa central. Se reconoce fácilmente a distancia por el llamativo contraste cromático de su follaje: hojas de un verde oscuro brillante por el haz y cubiertas por una densa borra algodonosa de color blanco puro en el envés que centellea con el viento.
+El álamo blanco (*Populus alba*) es un árbol caducifolio de gran porte, crecimiento muy rápido y copa amplia e irregular, emblemático de los bosques de ribera y sotos fluviales de la cuenca mediterránea y Europa central. 
+
+Se reconoce fácilmente a distancia por el llamativo contraste cromático de su follaje: hojas de un verde oscuro brillante por el haz y cubiertas por una densa borra algodonosa de color blanco puro en el envés que centellea con el viento.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Populus alba* L.
+
 - **Familia**. Salicaceae (la misma familia que los sauces, las mimbreras y el resto de los chopos).
+
 - **Otros nombres**. Chopo blanco, álamo plateado, *àlber* o *polltre blanc* (en catalán y valenciano), *lamigueiro branco* o *chopo branco* (en gallego) y *zurzuria* (en euskera).
 
 #### Descripción Botánica y Morfología

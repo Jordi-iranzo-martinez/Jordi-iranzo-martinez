@@ -1,38 +1,55 @@
 
-La salpa o salema (Sarpa salpa) es un pez teleósteo marino gregario perteneciente a la familia Sparidae, muy abundante en los fondos rocosos someros y praderas submarinas del mar Mediterráneo y del océano Atlántico oriental, inconfundible por las diez a doce franjas longitudinales de color amarillo dorado brillante que recorren sus flancos plateados y por ser uno de los pocos peces estrictamente herbívoros en estado adulto de nuestras costas.
+La **salpa** —referida de forma habitual en España al pez costero **salpa o boga de mar** (*Sarpa salpa*), aunque el término también designa en oceanografía a los **tunicados pelágicos coloniales del género *Salpa*** (como *Salpa fusiformis* o *Salpa maxima*)— es en su acepción más frecuente un pez óseo marino de la familia de los espáridos, inconfundible por su **cuerpo ovalado y comprimido lateralmente de tono plateado o gris azulado**, sus **10 a 12 líneas longitudinales doradas o amarillo anaranjadas muy nítidas a lo largo de los flancos**, su **pequeña mancha negra en la axila de la aleta pectoral** y su **boca pequeña con dientes incisivos cortantes** adaptados al ramoneo.
+
+En España —donde es un habitante muy común y gregario de **praderas de *Posidonia oceanica*, fondos rocosos someros y litorales mediterráneos, baleares, canarios y del sur atlántico** (con presencia destacada en la **Comunitat Valenciana**, Cataluña, Baleares, Andalucía y Canarias)— cumple un papel ecológico clave como **herbívoro marino** que recorta hojas de fanerógamas marinas y algas, favoreciendo la renovación del dosel vegetal y sirviendo de presa a depredadores costeros.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Sarpa salpa* (Linnaeus, 1758) (familia Sparidae; en el ámbito planctónico, el género *Salpa* Forskål, 1775 agrupa tunicados gelatinosos sin relación filogenética con el pez).
+
+- **Familia**. Sparidae (orden Spariformes / Perciformes sensu lato).
+
+- **Otros nombres**. Boga de mar, *saupa* o *salpa* (en Cataluña, Comunitat Valenciana e Illes Balears), *salpa* (en Galicia y Andalucía), *salpa* / *boga* (en Canarias).
+
+#### Descripción Física y Morfología
+
+Es un espárido de talla media y silueta algo alargada dentro de la familia, con una longitud adulta habitual de **20 a 35 centímetros** (pudiendo alcanzar ocasionalmente los 45-50 cm).
+
+Sus rasgos morfológicos más claros son:
+
+- **Librea con bandas doradas**. Dorso **gris verdoso o azulado**, flancos plateados recorridos por **franjas longitudinales doradas continuas** y aleta caudal ahorquillada con bordes oscuros.
+
+- **Dentición herbívora**. Dientes incisivos anchos y cortantes en ambas mandíbulas, ideales para cortar fibras de *Posidonia*, *Cymodocea* o algas frondosas.
+
+- **Aleta pectoral**. Mancha oscura característica en la base/axila de la pectoral, útil en ejemplares frescos.
+
+#### Diferencias frente a Otros Espáridos y Organismos Similares en España
+
+En snorkel, pesca recreativa o mercados litorales conviene separarla de especies próximas:
+
+|Característica|Salpa (_Sarpa salpa_)|Boga (_Boops boops_)|Sargo común (_Diplodus sargus_)|Salpas planctónicas (_Salpa_ spp.)|
+|---|---|---|---|---|
+|**Grupo biológico**|Pez óseo (Sparidae).|Pez óseo (Sparidae).|Pez óseo (Sparidae).|Tunicado pelágico (Thaliacea).|
+|**Diseño principal**|Bandas longitudinales **doradas** continuas.|Ojos grandes; 1 banda tenue o plateado.|Cuerpo más alto; **bandas verticales oscuras**.|Cuerpo gelatinoso translúcido, solitario o en cadena.|
+|**Hábitat habitual**|Praderas de *Posidonia* y rocas someras.|Aguas abiertas costeras y fondos mixtos.|Rocas, bloques y zonas batidas.|Columna de agua oceánica/pelágica.|
+
+#### Hábitat, Ecología y Distribución
+
+Tiene una distribución **atlántica oriental y mediterránea** (desde el golfo de Vizcaya y sur de Gran Bretaña hasta Sudáfrica, incluyendo todo el Mediterráneo y Canarias). En España frecuenta **aguas someras y luminosas (0 a 30-40 m)** sobre **praderas de *Posidonia oceanica*, fondos de *Cymodocea nodosa*, cantiles rocosos y escolleras**.
+
+Su dieta es **predominantemente herbívora** (con cambios ontogénicos hacia el consumo de fanerógamas marinas y algas pardas/verdes, e ingestión incidental de epífitos).
+
+#### Comportamiento, Reproducción y Conservación
+
+Forma **cardúmenes numerosos y activos**, a menudo mezclados con juveniles de otros espáridos. Presenta **hermafroditismo proterándrico** (muchos ejemplares actúan primero como machos y cambian a hembras con la edad), con desove estacional variable según la cuenca (otoño-invierno en buena parte del Mediterráneo).
+
+En la Lista Roja de la UICN figura como de **«Preocupación Menor» (LC)** a escala global. En el plano gastronómico local, su carne tiene fama irregular (puede acumular compuestos alucinógenos/tóxicos puntuales asociados a microalgas o metabolitos de su dieta en ciertos episodios, por lo que conviene manipularla con cautela). Entre sus factores de presión destacan:
+
+- **Regresión de praderas marinas**. El fondeo incontrolado, la contaminación y el calentamiento reducen su hábitat de alimentación y cría.
+
+- **Pesca costera y redes de enmalle**. Las capturas en artes litorales afectan a cardúmenes concentrados en caladeros someros.
+
+- **Cambios térmicos y proliferaciones algales**. Variaciones en la temperatura superficial modifican su distribución y la calidad del recurso trófico.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/y1FuXlHRigA?si=4KAfKDEP9dQsE-R_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-Taxonomía y etimología
-
-- **Nombre científico**. Sarpa salpa, descrita originalmente por Carlos Linneo en 1758 bajo el nombre de Sparus salpa y ubicada posteriormente en el género monotípico Sarpa por Charles Lucien Bonaparte en 1831. Es el único representante vivo del género Sarpa.
-- **Clasificación**. Clase Actinopterygii, orden Eupercaria (tradicionalmente Perciformes), familia Sparidae.
-- **Etimología**. Tanto el nombre genérico Sarpa como el específico salpa proceden de la palabra latina clásica salpa (derivada a su vez del griego antiguo sálpē), denominación empleada por autores grecolatinos como Aristóteles, Ovidio y Plinio el Viejo para referirse a este pez costero.
-- **Nombres vernáculos**. Salpa, salema, saboga o panchona (castellano), salpa o sàrpara (catalán y valenciano), salema (gallego), salema (euskera), Salema Porgy (inglés) y Saupe (francés).
-
-Descripción e identificación
-
-- **Dimensiones**. Es un espárido de tamaño mediano y cuerpo ovalado, alargado, fusiforme y moderadamente comprimido lateralmente: los adultos miden habitualmente entre 25 y 40 cm de longitud total (alcanzando excepcionalmente hasta 45-51 cm en ejemplares viejos) y pesan entre 0,5 y 1,5 kilogramos (con récords cercanos a los 2-3 kg).
-- **Cabeza, boca y dentición especializada**. Posee una cabeza relativamente pequeña con el perfil dorsal convexo, hocico corto y romo, ojos pequeños con iris dorado brillante y una boca pequeña y terminal no protráctil con labios gruesos. Como adaptación anatómica única entre los espáridos mediterráneos a su dieta herbívora, carece por completo de dientes molares trituradores y presenta una única hilera de dientes incisivos muy apretados, cortantes y planos en ambas mandíbulas (con cúspides bífidas en la mandíbula superior y una sola cúspide triangular aserrada en la inferior), diseñados a modo de tijeras para segar algas y fanerógamas marinas.
-- **Aletas**. Tiene una única aleta dorsal larga con 11 o 12 radios espinosos y 14 a 17 radios blandos, una aleta anal corta con 3 espinas y 13 a 15 radios blandos, aletas pectorales puntiagudas y cortas, y una aleta caudal fuertemente ahorquillada.
-- **Coloración (librea listada inconfundible)**. Luce un dorso de color gris azulado o verdoso oliváceo metálico y unos flancos plateados brillantes recorridos longitudinalmente desde detrás de la cabeza hasta la base de la cola por 10 a 12 líneas estrechas y paralelas de color amarillo dorado intenso o anaranjado vivo (el rasgo diagnóstico más inmediato bajo el agua). Presenta además una pequeña mancha negra muy marcada en la base superior de cada aleta pectoral, un tono dorado encima de los ojos y el vientre blanco plateado.
-- **Diferencias con especies similares**. En las aguas costeras españolas es completamente inconfundible gracias a sus diez a doce rayas horizontales doradas sobre fondo plateado: frente a otros espáridos con bandas como la oblada (Oblada melanura, que tiene una gran mancha negra rodeada de blanco en el pedúnculo caudal), el sargo común (Diplodus sargus, con bandas verticales oscuras) o la boga (Boops boops, más cilíndrica, con ojos muy grandes y líneas laterales muy tenues), la salpa destaca al instante por sus brillantes franjas longitudinales doradas y su comportamiento gregario pastando sobre las rocas.
-
-Hábitat y distribución
-
-- **Hábitat**. Es una especie estrictamente marina, costera y nectobentónica que habita aguas someras bien iluminadas desde apenas medio metro de profundidad en la zona intermareal y rompientes rocosos hasta unos 50-70 metros (concentrándose mayoritariamente entre los 1 y 20 metros de profundidad). Muestra marcada preferencia por fondos rocosos cubiertos de algas fotófilas, escolleras portuarias y praderas submarinas de fanerógamas marinas (especialmente Posidonia oceanica y Cymodocea nodosa), penetrando también ocasionalmente en bahías abrigadas, estuarios y lagunas costeras salobres.
-- **Distribución geográfica**. Se extiende por todo el mar Mediterráneo, el mar Negro y el océano Atlántico oriental —desde el golfo de Vizcaya y las costas ibéricas hasta Sudáfrica, incluyendo los archipiélagos de Madeira, Canarias y Cabo Verde—. En España es una especie muy común y abundante en todo el litoral mediterráneo (Cataluña, Comunitat Valenciana, Murcia, Andalucía, Islas Baleares, Ceuta y Melilla), en el archipiélago canario, en el golfo de Cádiz y en las costas atlánticas y cantábricas.
-
-Comportamiento, alimentación e ictioalucinotoxismo
-
-- **Conducta gregaria y pastoreo sincronizado**. Es un pez eminentemente gregario y diurno que forma grandes cardúmenes compactos (desde varias decenas hasta varios centenares de ejemplares de talla similar) que nadan sincronizadamente a media agua o rasantes sobre el fondo, deteniéndose en grupo para ramonear y pastar sobre rocas tapizadas de algas y praderas de posidonia. Es muy rápida y asustadiza: ante cualquier peligro todo el banco gira al unísono con movimientos bruscos y reflejos plateados sincronizados.
-- **Dieta y cambio ontogénico hacia el herbivorismo**. Presenta un marcado cambio alimenticio a lo largo de su desarrollo: los alevines y juveniles pequeños (menores de 10-12 cm) son principalmente carnívoros y zooplanctófagos (consumen copépodos, larvas de crustáceos y pequeños invertebrados bentónicos), pero a partir de esa talla se vuelven casi estrictamente herbívoros, alimentándose de macroalgas verdes, pardas y rojas (como Ulva, Enteromorpha, Cystoseira, Dictyota, Padina o Jania) y de las hojas de fanerógamas marinas como Posidonia oceanica y Cymodocea nodosa (donde desempeña un papel ecológico clave como principal herbívoro vertebrado mediterráneo). Para digerir la celulosa vegetal posee un intestino extraordinariamente largo y enrollado (hasta 3-4 veces la longitud de su cuerpo) con abundante flora bacteriana fermentadora.
-- **Ictioalucinotoxismo (el «pez que provoca alucinaciones»)**. Aunque se captura en pesca artesanal y deportiva y se comercializa en lonjas mediterráneas, la salpa es célebre en toxicología marina por provocar ocasionalmente cuadros de ictioalucinotoxismo tras su consumo (especialmente cuando se ingieren la cabeza, las vísceras o ejemplares capturados en determinadas épocas del año, como finales de verano y otoño): al pastar macroalgas y epífitos de Posidonia oceanica, acumula en su hígado, cerebro y carne toxinas indólicas y alcaloides procedentes de dinoflagelados epífitos (como Gambierdiscus o Ostreopsis) y algas verdes como Caulerpa, que provocan en quien la consume alucinaciones visuales y auditivas intensas, pesadillas, vértigo, descoordinación motora y trastornos gastrointestinales durante 24 a 36 horas sin secuelas permanentes (fenómeno conocido ya por los antiguos romanos, que la llamaban «pez de los sueños»). Por ello, si se consume, debe eviscerarse y limpiarse minuciosamente inmediatamente después de su captura y evitar el consumo de la cabeza y vísceras.
-
-Reproducción
-
-- **Hermafroditismo proterándrico**. Al igual que muchos espáridos, la salpa es un hermafrodita proterándrico: todos los individuos nacen y alcanzan la madurez sexual inicialmente como machos (hacia los 2-3 años de edad y unos 18-22 cm de longitud) y, al crecer y superar los 28-32 cm (entre los 4 y 5 años), la mayoría invierte su sexo transformándose funcionalmente en hembras.
-- **Freza estacional y desarrollo pelágico**. En el mar Mediterráneo y el Atlántico ibérico presenta dos periodos principales de reproducción: uno en primavera (de marzo a mayo) y otro en otoño (de septiembre a noviembre), variando según la temperatura del agua. La freza es pelágica y colectiva en aguas abiertas costeras: hembras y machos liberan sincronizadamente sus gametos al agua para una fecundación externa, originando huevos pelágicos flotantes y larvas planctónicas que derivan con las corrientes durante varias semanas antes de asentarse en aguas costeras muy someras y praderas de fanerógamas como alevines. Puede alcanzar los 12-15 años de longevidad.
-
-Estado de conservación
-
-- **Estatus legal**. Está catalogada como Preocupación Menor (LC) tanto a escala global en la Lista Roja de la UICN como en la evaluación del mar Mediterráneo, dada su amplia distribución geográfica, su elevada abundancia en fondos costeros rocosos y su bajo valor comercial relativo frente a otros espáridos más apreciados en gastronomía (como la dorada, el sargo o el dentón).

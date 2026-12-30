@@ -1,49 +1,53 @@
 
-La **bacaladilla** (*Micromesistius poutassou*), conocida también en los puertos y lonjas españoles como **lirio** o **maire**, es un pez óseo marino bentopelágico de tamaño pequeño a mediano perteneciente a la familia de los gádidos (la misma familia que el bacalao, el abadejo y la faneca). Inconfundible por su **cuerpo alargado, estrecho, fusiforme y comprimido lateralmente**, su **mandíbula inferior claramente prominente desprovista de barbillón mentoniano**, sus **tres aletas dorsales muy separadas entre sí** y su carne blanca, blanda y delicada, constituye una de las especies pesqueras más abundantes del talud continental del océano Atlántico nororiental y el mar Mediterráneo occidental.
+La **bacaladilla** (*Micromesistius poutassou*) es un pez óseo marino pelágico-demersal de tamaño pequeño a mediano perteneciente a la familia de los gádidos, inconfundible por su **cuerpo alargado, comprimido lateralmente y estilizado**, su **mandíbula inferior ligeramente prominente (sin barbilla mentoniana)**, sus **tres aletas dorsales muy separadas entre sí** (con un amplio espacio entre la segunda y la tercera), sus **dos aletas anales largas** y su **coloración plateada brillante en los flancos con dorso gris azulado o verdoso y una mancha negra característica en la base de las aletas pectorales**.
+
+En España —donde es un **recurso pesquero muy habitual en las lonjas y mercados del Cantábrico, Galicia, el litoral atlántico y el Mediterráneo** (incluida la Comunitat Valenciana y Cataluña)— cumple un papel ecológico clave como **especie forrajera intermedia**, conectando el zooplancton y los pequeños crustáceos con depredadores mayores (merluzas, congrios, túnidos, delfines y aves marinas como araos, alcas y gaviotas).
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Micromesistius poutassou* (Risso, 1827) (especie monotípica en el hemisferio norte dentro del género *Micromesistius*, emparentada únicamente con la polaca o bacaladilla austral *Micromesistius australis* del hemisferio sur).
-- **Familia**. Gadidae (orden Gadiformes, familia que agrupa a los bacalaos, eglefinos, merlanes, fanecas, abadejos y carboneros).
-- **Otros nombres**. Lirio (denominación habitual en el Cantábrico, Galicia y centro de España), perlita, *maire*, *maira* o *lluceta* (en catalán, valenciano y baleárico), *lirio* o *bacallá* (en gallego) y *patxiku* o *bakailao txikia* (en euskera).
+- **Nombre científico**. *Micromesistius poutassou* (Risso, 1827) (género *Micromesistius*, familia Gadidae).
+
+- **Familia**. Gadidae (orden Gadiformes —bacalaos, eglefinos, fanecas, abadejos y bacaladillas—).
+
+- **Otros nombres**. Lirio, perlita, *maira* (en Galicia), *maira* / *llirio* (en Asturias), *mairu* (en el País Vasco), *maire* / *lluera* (en Cataluña y Comunitat Valenciana) y *lluera* (en Illes Balears).
 
 #### Descripción Física y Morfología
 
-Es un gádido de tamaño pequeño a mediano y silueta muy esbelta, estilizada y hidrodinámica, que alcanza habitualmente entre **20 y 35 centímetros** de longitud total y entre **80 y 250 gramos** de peso en los ejemplares comerciales (pudiendo llegar excepcionalmente en individuos viejos de hasta 10-12 años de edad a medir **45-50 centímetros** y pesar alrededor de **600-800 gramos**, siendo las hembras algo mayores y de crecimiento más rápido que los machos).
+Es un gádido esbelto de carne blanca y magra, con una longitud habitual de **20 a 35 centímetros** en capturas comerciales (pudiendo alcanzar en raras ocasiones los 40-50 cm).
 
-Su anatomía presenta rasgos morfológicos diagnósticos muy claros que permiten diferenciarla al instante de cualquier otro gádido o merlúcido:
+Sus rasgos morfológicos más diagnósticos son:
 
-- **Cabeza, ojos grandes y mandíbula prominente**. Posee una cabeza cónica y perfilada con **ojos grandes** (adaptación visual a la penumbra de las aguas profundas del talud continental), una boca grande y oblicua con la **mandíbula inferior sobresaliendo claramente por delante de la superior** (prognatismo mandibular muy marcado), armada con una hilera de pequeños dientes puntiagudos y **completamente desprovista de barbillón sensorial en el mentón** (rasgo diagnóstico clave frente al bacalao y la faneca).
-- **Tres aletas dorsales muy separadas y dos anales**. Constituye su carácter anatómico más inconfundible: presenta **tres aletas dorsales cortas y triangulares separadas entre sí por amplios espacios intermedios** (la separación entre la segunda y la tercera aleta dorsal es claramente mayor que la longitud de la base de la segunda dorsal), acompañadas en el perfil ventral por **dos aletas anales**, siendo la **primera aleta anal extraordinariamente larga** (su base nace muy adelantada bajo el espacio entre las pectorales y la primera dorsal y se extiende hasta la vertical de la segunda dorsal) y la segunda anal corta y simétrica a la tercera dorsal. Sus aletas pelvianas son pequeñas y están situadas en posición yugular (por delante de las pectorales), y su aleta caudal es ligeramente escotada.
-- **Coloración pelágica y escamas caedizas**. El dorso es de color **azul grisáceo metálico o pardo azulado oscuro**, los flancos son de un **gris plateado brillante** con reflejos violáceos o nacarados (especialmente intensos en ejemplares recién capturados, origen de su nombre comercial «perlita») y el vientre es blanco plateado, mostrando con frecuencia una **pequeña mancha negra en la base superior de las aletas pectorales** y un peritoneo (membrana interna de la cavidad abdominal) de color negro intenso. Está recubierta de escamas cicloideas finas y muy caedizas que se desprenden fácilmente durante la captura.
+- **Aletas separadas**. Tres dorsales cortas y muy espaciadas (la tercera muy alejada de la segunda) y dos anales largas; línea lateral continua y poco sinuosa.
 
-#### Diferencias frente a Otros Gádidos y Merlúcidos Ibéricos Afines
+- **Boca sin barbilla**. A diferencia del bacalao o la faneca, carece de barbilla desarrollada bajo el mentón y muestra el maxilar inferior ligeramente adelantado.
 
-En las lonjas, pescaderías y caladeros del Atlántico y el Mediterráneo suele compararse con el **merlán** (*Merlangius merlangus*), la **faneca** (*Trisopterus luscus*) y la **merluza europea** (*Merluccius merluccius*), de los que se distingue observando el número y separación de sus aletas dorsales y la presencia de barbillón:
+- **Librea plateada**. Dorso gris azulado/pardo oscuro, flancos plateados, vientre blanquecino y **mancha oscura/negra en la axila o base de la aleta pectoral**.
 
-|Característica|Bacaladilla (*Micromesistius poutassou*)|Merlán (*Merlangius merlangus*)|Faneca (*Trisopterus luscus*)|Merluza europea (*Merluccius merluccius*)|
+#### Diferencias frente a Otros Gádidos Comunes en España
+
+En pescaderías y arrastres de plataforma/talud de España conviene separarla de otros gadiformes frecuentes:
+
+|Característica|Bacaladilla (_Micromesistius poutassou_)|Fadeca / faneca (_Trisopterus luscus_)|Merlán (_Merlangius merlangus_)|Bacalao (_Gadus morhua_)|
 |---|---|---|---|---|
-|**Número de aletas dorsales**|**3 aletas dorsales** muy separadas entre sí.|**3 aletas dorsales** muy juntas o casi contiguas.|**3 aletas dorsales** unidas en su base.|**2 aletas dorsales** (la segunda muy larga).|
-|**Barbillón en el mentón**|Ausente.|Ausente o diminuto vestigial.|Presente, largo y bien visible.|Ausente.|
-|**Mandíbula inferior**|Claramente prominente por delante de la superior.|Mandíbula superior ligeramente prominente.|Mandíbula superior ligeramente prominente.|Mandíbula inferior ligeramente prominente.|
-|**Silueta y coloración**|Muy esbelta y fusiforme; azul grisácea plateada uniforme.|Esbelta; dorso pardo verdoso o amarillento con mancha negra axilar.|Cuerpo alto y comprimido; pardo cobrizo con bandas oscuras verticales.|Muy alargada; gris acero por encima y blanco plateado por debajo.|
+|**Barbilla mentoniana**|Ausente.|Presente y bien visible.|Ausente o muy diminuta.|Presente, larga y conspicua.|
+|**Separación dorsal**|Muy marcada (amplio hueco entre 2.ª y 3.ª).|Aletas muy próximas entre sí.|Próximas/ligeramente separadas.|Próximas.|
+|**Mancha pectoral**|Oscura/negra en la base.|Oscura en la base (cuerpo más alto).|A menudo oscura en la base.|Variable, sin mancha negra tan nítida.|
+|**Hábitat habitual**|Pelágico-demersal sobre talud/plataforma.|Demersal costero/rocoso-arenoso.|Plataforma continental.|Aguas frías del Atlántico norte.|
 
-#### Hábitat, Distribución y Migraciones
+#### Hábitat, Ecología y Distribución
 
-La bacaladilla se distribuye ampliamente por el **océano Atlántico nororiental** —desde el mar de Barents, Islandia, Groenlandia oriental, Noruega, las Islas Feroe y las Islas Británicas, pasando por el golfo de Vizcaya, Galicia, Portugal y el golfo de Cádiz hasta Marruecos y el Sahara occidental— y por la totalidad del **mar Mediterráneo occidental y central** (especialmente abundante en el mar Balear, el golfo de León, el mar Catalán, el litoral de la Comunitat Valenciana y el mar de Alborán).
+Tiene una distribución **atlántica nororiental y mediterránea**, desde el mar de Barents y Noruega hasta el noroeste de África y el Mediterráneo occidental y central. En España habita sobre **la plataforma continental y el talud superior** (habitualmente entre **150 y 600-1.000 metros** de profundidad, con migraciones verticales nocturnas hacia capas más superficiales).
 
-Habita principalmente en aguas profundas de la **plataforma continental externa y el talud continental**, entre los **150 y los 1.000 metros de profundidad** (concentrándose habitualmente entre los 250 y los 500 metros sobre fondos fangosos y arcillosos). Es una especie **bentopelágica o mesopelágica**: pasa las horas diurnas formando densos cardúmenes cerca del fondo marino o a media agua y realiza **migraciones verticales diarias** ascendiendo hacia capas más superficiales durante la noche para alimentarse, además de ejecutar amplias migraciones latitudinales estacionales entre sus áreas de alimentación estivales (en aguas septentrionales) y sus áreas de puesta invernales y primaverales (en taludes templados como el oeste de Irlanda y el golfo de Vizcaya).
+Su dieta es **carnívora y planctófaga/ictiófaga**, centrada en **eufausiáceos (kril), anfípodos, copépodos y camarones**, además de **pequeños peces y cefalópodos** en ejemplares mayores.
 
-#### Ecología Trófica, Reproducción y Ciclo Vital
+#### Comportamiento, Reproducción y Conservación
 
-Constituye una **especie clave de enlace trófico** en los ecosistemas profundos del talud continental: por un lado depreda masivamente sobre el zooplancton y el micronecton profundo, y por otro sirve de alimento esencial a grandes depredadores demersales y pelágicos como la **merluza europea**, el **rape**, el **congrio**, el **pez espada**, el **atún blanco**, los **calderones comunes**, los **delfines mulares y listados** y diversos tiburones de profundidad.
+Es un pez **gregario y migrador**, formando cardúmenes densos que realizan desplazamientos estacionales hacia áreas de freza (como el borde de la plataforma al oeste de las islas Británicas y sectores del talud ibérico) entre finales de invierno y primavera. La puesta es pelágica y muy fecunda, con huevos y larvas que se desarrollan en columnas de agua abiertas.
 
-Su dieta es **carnívora**, alimentándose fundamentalmente de **crustáceos pelágicos y nectónicos** (eufausiáceos o krill del norte, misidáceos, anfípodos hiperíidos, copépodos grandes y camarones profundos como *Pasiphaea*), complementados en los ejemplares adultos de mayor talla con **pequeños peces mesopelágicos** (peces linterna mictófidos, argiropelecidos y juveniles de gádidos) y pequeños cefalópodos (sepiolas y calamares jóvenes).
+En las evaluaciones de conservación suele figurar como de **«Preocupación Menor» (LC)** a escala global/regional (con gestión pesquera sujeta a TAC y cuotas en el Atlántico nororiental, y regulación específica en el Mediterráneo). Entre sus principales factores de presión destacan:
 
-Alcanza la madurez sexual entre los **2 y 3 años de edad** (con unos 18 a 22 centímetros de longitud total). La reproducción tiene lugar a finales del invierno y principios de la primavera (**entre febrero y abril** en aguas atlánticas ibéricas, y entre **enero y marzo** en el mar Mediterráneo). Los adultos se congregan en grandes cardúmenes reproductores a media agua sobre el talud continental (entre 200 y 500 metros de profundidad) y liberan miles de pequeños huevos pelágicos flotantes (de alrededor de 1 a 1,3 milímetros de diámetro) que ascienden hacia las capas superficiales iluminadas, donde eclosionan a los 4-6 días dando lugar a larvas planctónicas que crecen rápidamente durante su primer año de vida.
+- **Pesca de arrastre y cerco/pelágica**. La variabilidad del reclutamiento hace que las biomasas fluctúen con rapidez ante capturas intensas.
 
-#### Pesca, Gastronomía y Conservación
+- **Variabilidad oceanográfica y clima**. Cambios en corrientes, temperatura del agua y disponibilidad de zooplancton que alteran el éxito de las clases anuales.
 
-En España la bacaladilla se captura mayoritariamente mediante **arrastre de fondo y arrastre semipelágico** en el talud continental tanto en el caladero del Cantábrico-Noroeste como en el Mediterráneo occidental (donde el *maire* es una captura tradicional muy apreciada en lonjas de Cataluña, Comunitat Valenciana, Murcia y Andalucía para frituras de pescado, caldos de pescado, guisos marineros y elaboraciones de surimi). Debido al alto contenido enzimático de su tejido muscular, su carne blanca, fina y magra es **extremadamente perecedera**, por lo que requiere conservación inmediata en hielo desde el momento de su captura para mantener su firmeza y frescura óptimas.
-
-A escala global figura catalogada como **«Preocupación Menor»** en la Lista Roja de la UICN gracias a su vastísima biomasa en el Atlántico nororiental; no obstante, sus poblaciones experimentan fuertes fluctuaciones interanuales ligadas a las corrientes oceánicas y la supervivencia larvaria, por lo que en el Atlántico nororiental su pesquería está gestionada mediante **Totales Admisibles de Capturas (TAC) y cuotas anuales** basadas en las evaluaciones científicas del Consejo Internacional para la Exploración del Mar (**ICES**), mientras que en el mar Mediterráneo está regulada dentro de los planes plurianuales de pesca demersal mediante límites de esfuerzo pesquero, vedas espaciales y temporales y selectividad de mallas.
+- **Descartes y talla de maduración**. La captura de juveniles en pesquerías mixtas exige selectividad y vedas efectivas.

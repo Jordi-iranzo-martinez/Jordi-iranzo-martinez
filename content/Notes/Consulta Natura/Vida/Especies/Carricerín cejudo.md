@@ -1,5 +1,7 @@
 
-El carricerín cejudo (*Acrocephalus paludicola*) es un pequeño ave paseriforme palustre perteneciente a la familia de los acrocefálidos, considerado el ave paseriforme migradora más rara y amenazada de Europa continental. Estrictamente especializado en carrizales bajos, juncales y praderas inundables de vegetación herbácea densa, no cría en la península ibérica pero utiliza los humedales españoles como escalas críticas de descanso y alimentación durante sus pasos migratorios entre sus áreas de cría en Europa central y oriental y sus cuarteles de invernada en el África subsahariana.
+El carricerín cejudo (*Acrocephalus paludicola*) es un pequeño ave paseriforme palustre perteneciente a la familia de los acrocefálidos, considerado el ave paseriforme migradora más rara y amenazada de Europa continental. 
+
+Estrictamente especializado en carrizales bajos, juncales y praderas inundables de vegetación herbácea densa, no cría en la península ibérica pero utiliza los humedales españoles como escalas críticas de descanso y alimentación durante sus pasos migratorios entre sus áreas de cría en Europa central y oriental y sus cuarteles de invernada en el África subsahariana.
 
 #### Taxonomía y Nombres Comunes
 

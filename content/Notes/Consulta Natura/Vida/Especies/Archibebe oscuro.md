@@ -1,5 +1,7 @@
 
-El **archibebe oscuro** (*Tringa erythropus*) es un ave limícola de tamaño grande y constitución extraordinariamente esbelta, estilizada y elegante perteneciente a la familia de los escolopácidos. Célebre por la espectacular transformación estacional de su plumaje —pasando de una librea **gris ceniza muy pálida y limpia con patas de color rojo carmín intenso** en invierno a un llamativo **plumaje nupcial completamente negro ahumado moteado de blanco y patas negras** en primavera—, así como por su larguísimo pico recto y finísimo y su costumbre de vadear aguas relativamente profundas (llegando incluso a nadar con soltura), constituye uno de los limícolas migradores e invernantes más vistosos de los humedales de **España** y la **Comunitat Valenciana**.
+El **archibebe oscuro** (*Tringa erythropus*) es un ave limícola de tamaño grande y constitución extraordinariamente esbelta, estilizada y elegante perteneciente a la familia de los escolopácidos. 
+
+Célebre por la espectacular transformación estacional de su plumaje —pasando de una librea **gris ceniza muy pálida y limpia con patas de color rojo carmín intenso** en invierno a un llamativo **plumaje nupcial completamente negro ahumado moteado de blanco y patas negras** en primavera—, así como por su larguísimo pico recto y finísimo y su costumbre de vadear aguas relativamente profundas (llegando incluso a nadar con soltura), constituye uno de los limícolas migradores e invernantes más vistosos de los humedales de **España** y la **Comunitat Valenciana**.
 
 #### Taxonomía y Nombres Comunes
 

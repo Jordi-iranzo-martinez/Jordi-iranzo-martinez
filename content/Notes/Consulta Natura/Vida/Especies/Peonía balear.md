@@ -1,10 +1,14 @@
 
-La peonía balear (*Paeonia cambessedesii*) es una planta herbácea perenne de gran valor ornamental y botánico perteneciente a la familia de las peoniáceas, endémica exclusiva de las Islas Baleares (Mallorca, Menorca y Cabrera). Considerada una de las joyas más emblemáticas de la flora mediterránea insular, destaca por el llamativo tono púrpura rojizo del envés de sus hojas y sus tallos, sus grandes y espectaculares flores de color rosa intenso con estambres dorados y sus vistosos frutos abiertos que exhiben semillas contrastadas de color rojo coral y negro brillante.
+La peonía balear (*Paeonia cambessedesii*) es una planta herbácea perenne de gran valor ornamental y botánico perteneciente a la familia de las peoniáceas, endémica exclusiva de las Islas Baleares (Mallorca, Menorca y Cabrera).
+
+Considerada una de las joyas más emblemáticas de la flora mediterránea insular, destaca por el llamativo tono púrpura rojizo del envés de sus hojas y sus tallos, sus grandes y espectaculares flores de color rosa intenso con estambres dorados y sus vistosos frutos abiertos que exhiben semillas contrastadas de color rojo coral y negro brillante.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Paeonia cambessedesii* (Willk.) Willk. (el epíteto específico honra al botánico francés Jacques Cambessèdes, autor de la primera flora moderna de las Islas Baleares en el siglo XIX).
+
 - **Familia**. Paeoniaceae (único género de la familia, *Paeonia*, orden Saxifragales).
+
 - **Otros nombres**. Rosa albardera, rosa de montaña balear, *rosa albardera* o *peònia* (en catalán y baleárico).
 
 #### Descripción Botánica y Morfología

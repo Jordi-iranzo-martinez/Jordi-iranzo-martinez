@@ -2,7 +2,6 @@
 tags:
   - Pokémon
 ---
-
 La **orca** (*Orcinus orca*) es el mayor de los delfínidos y uno de los superdepredadores marinos más versátiles del planeta, inconfundible por su **contraste blanco y negro**, su **alta aleta dorsal** (especialmente imponente en los machos adultos) y su organización social en grupos familiares estables.
 
 En aguas de España es más frecuente en el **estrecho de Gibraltar** y el golfo de Cádiz —donde destaca la subpoblación amenazada vinculada al atún rojo—, con avistamientos más ocasionales en el Cantábrico, Galicia, Canarias y el Mediterráneo (incluido el litoral valenciano), ejerciendo un papel clave en la dinámica de redes tróficas marinas.

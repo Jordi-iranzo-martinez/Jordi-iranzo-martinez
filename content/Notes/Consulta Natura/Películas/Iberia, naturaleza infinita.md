@@ -22,13 +22,13 @@ El documental (100 minutos, apto para todos los públicos) está disponible en p
 
 - **Aves**: [[Águila real]], [[Quebrantahuesos]], [[Urogallo cantábrico]], [[Sisón común]], [[Avutarda]], [[Buitre leonado]], [[Buitre negro]], [[Alimoche]], [[Águila imperial ibérica]], [[Web/content/Notes/Consulta Natura/Vida/Especies/Flamenco]], [[Cigüeña blanca]]
 
-- **Mamíferos**: [[Oso pardo]], [[Visón europeo]], [[Lince ibérico]], [[Lobo ibérico]], [[Ciervo]], [[Cabra montés]], [[Rebeco]], [[Jabalí]], [[Zorro]], [[Nutria]], [[Conejo]]
+- **Mamíferos**: [[Oso pardo]], [[Visón europeo]], [[Lince ibérico]], [[Lobo ibérico]], [[Ciervo]], [[Cabra montés]], [[Rebeco cantábrico]], [[Jabalí]], [[Zorro]], [[Nutria]], [[Conejo]]
 
 - **Reptiles y anfibios**: [[Lagarto ocelado]], [[Culebra de escalera]], [[Galápago europeo]], [[Tritón jaspeado]], [[Rana común]]
 
 - **Invertebrados**: [[Mariposa isabelina]], [[Escarabajo ciervo volante]], [[Libélula]]
 
-- **Flora y ecosistemas**: [[Haya]], [[Roble]], [[Encina]], [[Alcornoque]], [[Pino negro]], [[Pino piñonero]], [[Sabina]], [[Brezales]]
+- **Flora y ecosistemas**: [[Hayas]], [[Robles]], [[Encina]], [[Alcornoque]], [[Pino negro]], [[Pino piñonero]], [[Sabinas]], [[Brezales]]
 
 ##### Lugares
 

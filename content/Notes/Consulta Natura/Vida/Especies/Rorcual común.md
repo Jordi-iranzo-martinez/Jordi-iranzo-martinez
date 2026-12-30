@@ -1,53 +1,72 @@
 
-El rorcual común (Balaenoptera physalus) es un cetáceo misticeto pelágico perteneciente a la familia Balaenopteridae, el segundo animal más grande del planeta (solo superado por la ballena azul) y el gran misticeto más habitual y emblemático de las aguas españolas, tanto en el mar Mediterráneo como en el océano Atlántico y el archipiélago canario.
+El **rorcual común** (*Balaenoptera physalus*) es el segundo animal más grande del planeta tras el rorcual azul y el gran misticeto más habitual en aguas españolas perteneciente a la familia de los balenoptéridos, inconfundible por su **cuerpo extraordinariamente largo, esbelto y fusiforme de color gris oscuro en el dorso y blanco puro en el vientre**, su **sorprendente pigmentación facial asimétrica** (con la mandíbula inferior derecha blanca y la izquierda gris oscura), su **cabeza afilada en forma de «V»** y su **alto soplo vertical en columna** que supera los 4 a 6 metros de altura.
+
+En España —donde constituye la gran ballena característica tanto del **mar Mediterráneo occidental** (especialmente en el corredor de migración mediterráneo entre la península ibérica y las islas Baleares y en el mar de Liguria) como de las **aguas oceánicas del Atlántico** (golfo de Vizcaya, talud de Galicia, estrecho de Gibraltar y archipiélago canario)— desempeña un papel ecológico fundamental como superfiltrador pelágico de eufausiáceos y pequeños peces gregarios y como regulador del reciclaje de nutrientes oceánicos («bomba biológica de cetáceos»).
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Balaenoptera physalus* (Linnaeus, 1758) (en el hemisferio norte habita la subespecie nominal *Balaenoptera physalus physalus*, dentro de la cual la población del mar Mediterráneo presenta diferenciación genética y acústica propia respecto a la población del Atlántico Norte).
+
+- **Familia**. Balaenopteridae (orden Artiodactyla, infraorden Cetacea, suborden Mysticeti —ballenas con barbas—).
+
+- **Otros nombres**. Ballena de aleta, rorcual ordinario, *rorqual comú* (en Cataluña, Comunitat Valenciana e Illes Balears), *rorcual común* o *balea común* (en Galicia), *ballena común* (en Asturias) y *zere arrunta* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es un misticeto gigante de proporciones extraordinariamente hidrodinámicas (apodado el «galgo de los mares» por su velocidad y silueta estilizada), con una longitud adulta habitual de entre **18 y 23 metros** en el hemisferio norte (llegando excepcionalmente ejemplares antárticos a superar los 25-26 metros) y un peso comprendido entre **40 y 70 toneladas**, siendo las hembras ligeramente mayores que los machos.
+
+Sus rasgos morfológicos más diagnósticos son:
+
+- **Asimetría facial única entre los cetáceos**. Su rasgo más inconfundible es la coloración desigual de la cabeza: la **mandíbula inferior derecha, el labio inferior derecho y el tercio anterior de las barbas del lado derecho son de color blanco crema**, mientras que **todo el lado izquierdo de la cabeza y la mandíbula inferior izquierda son de color gris pizarra oscuro** (asimetría que se extiende también a una marca clara en forma de «chevrón» o «V» invertida detrás de la cabeza en el flanco derecho y que probablemente le ayuda a desorientar bancos de peces o kril al girar de lado durante la captura).
+
+- **Cabeza en «V» y aleta dorsal retrasada**. Vista desde arriba, la cabeza es estrecha, plana y afilada en forma de cuña o «V», con **una única cresta rostral central** desde el doble espiráculo hasta la punta del hocico. Su **aleta dorsal es relativamente pequeña (de 40 a 60 cm), inclinada hacia atrás y situada muy retrasada** (en el último tercio del dorso), de modo que en superficie aparece unos segundos después de verse el soplo alto y estrecho en forma de cono invertido.
+
+- **Pliegues gulares y barbas**. Posee entre **55 y 100 pliegues gulares** largos que se extienden desde la barbilla hasta el ombligo y permiten dilatar enormemente la cavidad bucal durante la alimentación por embestida, además de entre **260 y 480 placas de barbas** a cada lado de la mandíbula superior.
+
+#### Diferencias frente a Otros Rorcuales Presentes en Aguas Españolas
+
+En avistamientos oceánicos, travesías marítimas o varamientos en costas españolas el rorcual común suele compararse con el rorcual boreal (*Balaenoptera borealis*) y el rorcual azul (*Balaenoptera musculus*), distinguiéndose fácilmente por su asimetría mandibular y su silueta estilizada:
+
+|Característica|Rorcual común (_Balaenoptera physalus_)|Rorcual boreal (_Balaenoptera borealis_)|Rorcual azul (_Balaenoptera musculus_)|
+|---|---|---|---|
+|**Tamaño adulto**|Muy grande (**18-23 m**; 40-70 t).|Grande (**13-17 m**; 15-25 t).|Gigante (**22-27 m**; 80-130+ t).|
+|**Coloración de mandíbulas**|**Asimétrica**: mandíbula derecha **blanca**, izquierda oscura.|Ambas oscuras (**simétricas**).|Ambas oscuras (**simétricas**).|
+|**Coloración del cuerpo**|Gris oscuro uniforme en dorso; vientre blanco.|Gris pizarra con cicatrices ovaladas blancas.|Gris azulado **jaspeado/moteado** de claro.|
+|**Aleta dorsal y aparición**|Pequeña y retrasada (**asoma tras el soplo**).|**Alta, falcada y adelantada** (asoma con el soplo).|Muy pequeña, triangular y muy retrasada.|
+|**Presencia en España**|**Habitual en Mediterráneo y Atlántico**.|Regular en talud atlántico y Canarias; muy rara en Med.|Rara y ocasional en Atlántico; excepcional en Med.|
+
+#### Hábitat, Ecología y Distribución
+
+El rorcual común posee una distribución **cosmopolita en todos los grandes océanos del planeta** (Atlántico, Pacífico e Índico), contando además con una **población residente y semimigratoria propia en el mar Mediterráneo**.
+
+En España es, con diferencia, el misticeto más frecuente y mejor estudiado en ambos frentes marítimos:
+
+- **Vertiente mediterránea**. Se desplaza regularmente a lo largo del **corredor de migración mediterráneo** (entre la plataforma y el talud continental de Cataluña, la Comunitat Valenciana, la Región de Murcia y las islas Baleares), el **mar de Alborán**, el **estrecho de Gibraltar** y el mar Balear, desplazándose entre las zonas de alimentación estival del Mediterráneo noroccidental (mar de Liguria y golfo de León) y las áreas invernales del Mediterráneo sur y el mar de Alborán.
+
+- **Vertiente atlántica**. Se observa regularmente en aguas profundas del **golfo de Vizcaya**, el **talud continental de Galicia y el Cantábrico**, el **golfo de Cádiz** y en torno a las **islas Canarias** (especialmente en pasos migratorios de primavera y otoño).
+
+Su dieta es **carnívora y filtradora por embestida (*lunge feeding*)**: acelera hacia densas concentraciones de presas, abre la boca en ángulo recto engullendo decenas de toneladas de agua y filtra a través de sus barbas principalmente **eufausiáceos (kril, como *Meganyctiphanes norvegica* en el Mediterráneo y Atlántico norte)**, además de **copépodos** y **pequeños peces pelágicos gregarios** (sardina, anchoa, caballa, espadín y lanzón).
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un nadador extraordinariamente veloz y potente, capaz de mantener velocidades de crucero de 10-15 km/h y alcanzar puntas superiores a los 35-40 km/h. Suele desplazarse en **solitario, en parejas o en pequeños grupos de 3 a 7 individuos** (reuniéndose en agregaciones más numerosas en zonas ricas en kril), realiza inmersiones habituales de entre **5 y 15 minutos** hasta los 150-250 metros de profundidad y rara vez muestra la aleta caudal fuera del agua al sumergirse. Emite vocalizaciones de muy baja frecuencia (pulsos rítmicos en torno a los 20 Hz, inaudibles para el oído humano) que viajan cientos de kilómetros bajo el agua para mantener contacto social y reproductivo.
+
+El apareamiento y los partos tienen lugar principalmente durante el **otoño e invierno** en aguas templadas: tras una gestación de unos **11 a 11,5 meses**, la hembra pare **una única cría** de unos 6 a 6,5 metros de longitud y casi 2 toneladas de peso (con un intervalo entre partos de 2 a 3 años), que es amamantada durante 6 a 7 meses hasta alcanzar los 11-12 metros antes del destete.
+
+En España figura incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESPRE)** y en el Anexo IV de la Directiva Hábitats de la Unión Europea, estando catalogado globalmente como especie **«Vulnerable» (VU)** en la Lista Roja de la UICN (mientras que la **subpoblación mediterránea**, estimada en apenas unos 1.500-2.000 individuos adultos, está evaluada en la categoría de mayor amenaza **«En Peligro» (EN)** por la UICN).
+
+Sus principales factores de amenaza son:
+
+- **Colisiones con grandes buques mercantes y ferris de alta velocidad**. En el mar Mediterráneo occidental, el estrecho de Gibraltar y las rutas atlánticas, los atropellos por buques de gran tonelaje constituyen la primera causa documentada de mortalidad no natural de la especie.
+
+- **Ruido submarino antropogénico y prospecciones sísmicas**. El intenso tráfico marítimo, los sonares y las prospecciones geofísicas solapan directamente con las frecuencias graves (20 Hz) de sus llamadas de comunicación, generando estrés crónico y enmascaramiento acústico.
+
+- **Cambio climático, alteración de floraciones de kril y contaminación por microplásticos**. El calentamiento acelerado del mar Mediterráneo y del Atlántico norte altera la productividad del kril (*Meganyctiphanes norvegica*), a lo que se suma la ingestión masiva de microplásticos y ftalatos al filtrar grandes volúmenes de agua superficial.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/hLcAf7D-NfM?si=sbYSCizPLIE6ZQHc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Taxonomía y etimología
 
-- **Nombre científico**. Balaenoptera physalus, descrita originalmente por Carlos Linneo en 1758 bajo el nombre de Balaena physalus y ubicada posteriormente en el género Balaenoptera por Bernard Germain de Lacépède en 1804.
-- **Clasificación**. Orden Artiodactyla (infraorden Cetacea), parvorden Mysticeti, familia Balaenopteridae.
-- **Etimología**. El nombre genérico Balaenoptera procede del latín balaena («ballena») y del griego antiguo pterón («aleta»), en alusión a la presencia de una aleta dorsal (ausente en las ballenas francas); el epíteto específico physalus deriva del griego antiguo phýsalos («fuelle» o «que sopla con fuerza»), haciendo referencia a su potente soplo vertical y a la dilatación de sus pliegues gulares al alimentarse. Su nombre común antiguo en las costas españolas es «ballena de aleta».
-- **Subespecies y poblaciones**. Se reconocen tradicionalmente tres o cuatro subespecies geográficas: el rorcual común del hemisferio norte (Balaenoptera physalus physalus), que incluye tanto la población atlántica nororiental como una subpoblación residente y genéticamente diferenciada en el mar Mediterráneo; el rorcual común antártico (Balaenoptera physalus quoyi), de mayor tamaño; el rorcual común pigmeo del hemisferio sur (Balaenoptera physalus patachonica); y el rorcual común del Pacífico Norte (Balaenoptera physalus velifera).
-- **Nombres vernáculos**. Rorcual común o ballena de aleta (castellano), rorqual comú (catalán y valenciano), rorcual común o balea común (gallego), zere arrunta (euskera), Fin Whale (inglés) y Rorqual commun (francés).
-
-Descripción e identificación
-
-- **Dimensiones récord y dimorfismo sexual**. Es el segundo ser vivo más grande que existe en la Tierra tras la ballena azul (Balaenoptera musculus): en el hemisferio norte los adultos miden habitualmente entre 18 y 22 metros de longitud total (alcanzando excepcionalmente hasta 24 metros, y hasta 26-27 metros en las poblaciones antárticas) y pesan entre 40 y 70 toneladas. Como en todos los misticetos, las hembras son ligeramente más grandes y largas que los machos (alrededor de 1 a 1,5 metros más).
-- **Silueta hidrodinámica y aletas**. Posee un cuerpo extraordinariamente largo, esbelto, estilizado e hidrodinámico (lo que le vale el sobrenombre de «el galgo de los mares»), con una cabeza estrecha y afilada en forma de «V» recorrida por una única cresta longitudinal central desde el espiráculo doble hasta la punta del rostro. Su aleta dorsal (de 50 a 60 cm de altura) es prominente, estrecha, falcada y situada muy atrás (en el último tercio del dorso); sus aletas pectorales son relativamente pequeñas y estrechas, el pedúnculo caudal es muy alto y comprimido lateralmente (con quilla dorsal y ventral muy marcadas), y la aleta caudal es ancha y triangular con una muesca central bien definida.
-- **Coloración asimétrica de la cabeza (rasgo diagnóstico infalible)**. El dorso y los flancos superiores son de color gris oscuro o gris parduzco uniforme, mientras que el vientre y la cara inferior de las aletas pectorales y caudal son de color blanco puro, presentando con frecuencia un dibujo claro en forma de «V» invertida (chevrón) detrás de la cabeza. Su rasgo anatómico más singular en todo el reino animal es la **asimetría cromática de la mandíbula**: el lado derecho de la mandíbula inferior, los labios derechos y el tercio anterior de las barbas del lado derecho son de color blanco crema o amarillento, mientras que el lado izquierdo de la mandíbula inferior y el resto de las barbas son completamente de color gris oscuro o negruzco.
-- **Barbas y pliegues gulares**. Carece de dientes y posee entre 260 y 480 láminas córneas filtradoras (barbas) a cada lado del paladar (de hasta 70-90 cm de longitud), rayadas de gris azulado y blanco amarillento, y entre 50 y 100 largos pliegues ventrales (surcos gulares) que se extienden desde la barbilla hasta el ombligo y permiten dilatar enormemente la cavidad bucal como un acordeón al engullir grandes volúmenes de agua.
-- **Diferencias con especies similares**. En aguas españolas se distingue de la ballena azul (Balaenoptera musculus) por su coloración gris oscura uniforme sin moteado azulado, su cabeza en forma de «V» aguda, su aleta dorsal mucho más alta y falcada y la asimetría blanca de su mandíbula derecha. Frente al rorcual norteño o boreal (Balaenoptera borealis), el rorcual común es mucho más grande, tiene la mandíbula inferior derecha blanca y saca primero el espiráculo y luego la aleta dorsal tras un largo intervalo al sumergirse. Frente al rorcual aliblanco (Balaenoptera acutorostrata), es casi tres veces mayor y carece de las bandas blancas transversales en las aletas pectorales.
-
-Hábitat y distribución
-
-- **Hábitat**. Es una especie esencialmente pelágica y oceánica que habita aguas profundas más allá de la plataforma continental (generalmente por encima de los 200 a 2.000 metros de profundidad), aunque se aproxima con frecuencia a costas donde el talud continental o los cañones submarinos se acercan al litoral, concentrándose en frentes oceánicos, áreas de afloramiento y giros marinos ricos en krill y pequeños peces pelágicos.
-- **Distribución mundial y presencia en España**. Tiene una distribución cosmopolita en todos los grandes océanos del mundo (desde aguas polares hasta tropicales, siendo menos abundante en las aguas ecuatoriales más cálidas). En aguas españolas mantiene una presencia regular y de gran relevancia ecológica tanto en el Atlántico como en el Mediterráneo:
-    
-    - **Mar Mediterráneo español**. Alberga una subpoblación mediterránea genéticamente diferenciada que realiza desplazamientos estacionales entre las zonas de alimentación estival del mar de Liguria y el golfo de León y las áreas de invernada y tránsito del mar Balear, el golfo de València, las costas de Cataluña (garraf, Costa Brava y delta del Ebro), el litoral de Alicante (cabo de la Nao y cabo de San Antonio), Murcia y el mar de Alborán (por donde además penetran algunos ejemplares atlánticos a través del estrecho de Gibraltar).
-    - **Atlántico ibérico y Canarias**. Es un visitante y migrante regular en aguas profundas de Galicia y el golfo de Vizcaya (mar Cantábrico), el golfo de Cádiz y en todo el archipiélago canario (especialmente entre invierno y primavera).
-    
-
-Comportamiento, velocidad, acústica y alimentación
-
-- **El «galgo de los mares» (velocidad y buceo)**. Es uno de los cetáceos más rápidos del océano, capaz de mantener velocidades de crucero de 10 a 15 km/h y alcanzar ráfagas superiores a los 35-40 km/h. Al respirar en superficie emite un soplo vertical recto, estrecho y muy alto (de 4 a 6 metros de altura) visible a varios kilómetros en días calmados; suele realizar secuencias de 3 a 6 respiraciones cada 10-20 segundos antes de efectuar inmersiones profundas de entre 10 y 20 minutos hasta profundidades de 200 a 450 metros, arqueando mucho el pedúnculo caudal al sumergirse pero sin llegar a sacar nunca la aleta caudal fuera del agua.
-- **Comunicación acústica de baja frecuencia**. Suele desplazarse en solitario, en parejas o en pequeños grupos dispersos de 3 a 7 individuos (pudiendo congregarse decenas de ejemplares en zonas muy ricas en alimento). Emite vocalizaciones de frecuencia ultrabaja (pulsos potentes centrados en torno a los 20 Hz, en el límite inferior de la audición humana) que viajan cientos de kilómetros bajo el mar para comunicarse, mantener el contacto durante las migraciones y atraer pareja durante el celo.
-- **Dieta y alimentación por embestida (lunge feeding)**. Es un filtrador macrofágico oportunista que ingiere hasta 1 o 2 toneladas diarias de alimento durante los meses de mayor abundancia: en el Mediterráneo y el Atlántico norte su presa principal es el krill norteño o eufausiáceo pelágico (Meganyctiphanes norvegica), complementado en el Atlántico con pequeños peces gregarios (arenques, espadines, sardinas, boquerones, caballas, lanzones y capelanes) y calamares. Emplea una técnica espectacular de caza por embestida: acelera contra una nube densa de krill o banco de peces (a menudo girando sobre su costado derecho blanco para deslumbrar y concentrar a las presas), abre la boca en un ángulo de casi 90 grados engullendo decenas de toneladas de agua y alimento de un solo bocado, cierra la boca y contrae sus pliegues gulares empujando el agua hacia fuera a través de sus barbas mientras retiene el alimento en su interior.
-
-Reproducción
-
-- **Ciclo vital y madurez**. Alcanza la madurez sexual entre los 6 y 10 años de edad (cuando mide en torno a 17,5-19 metros en el hemisferio norte). El apareamiento ocurre principalmente durante los meses de otoño e invierno en aguas templadas o subtropicales, periodo en el que los machos emiten largas secuencias rítmicas de llamadas graves de 20 Hz («canciones» reproductoras).
-- **Gestación y cría**. Tras una gestación de aproximadamente 11 a 12 meses, la hembra pare una única cría (ballenato) de entre 6 y 6,5 metros de longitud y unas 1,5 a 2 toneladas de peso. La cría se alimenta de una leche extremadamente rica en grasa (30-50 %) durante unos 6 a 7 meses, creciendo rápidamente hasta alcanzar los 11-12 metros en el momento del destete. Las hembras tienen una cría cada 2 o 3 años. Es una especie extraordinariamente longeva, superando con frecuencia los 80-90 años de vida (con registros documentados superiores a un siglo).
-
-Estado de conservación y amenazas
-
-- **Estatus legal**. Está catalogado como «Vulnerable» (VU) a escala global en la Lista Roja de la UICN (y evaluado como «En Peligro» EN para la subpoblación residente del mar Mediterráneo). En España figura catalogado como «Vulnerable» en el Catálogo Español de Especies Amenazadas (CEEA) y está protegido internacionalmente en el Apéndice I del Convenio CITES (prohibición estricta del comercio internacional), el Anexo IV de la Directiva Hábitats europea y el Anexo II de los convenios de Berna y Barcelona (contando además con el Corredor de Migración de Cetáceos del Mediterráneo entre la costa catalano-valenciana y Baleares declarado Área Marina Protegida y Zona ZEPIM para su salvaguarda).
-- **Principales amenazas**.
-    
-    - **Colisiones con grandes buques (tráfico marítimo)**. Constituye la principal causa directa de mortalidad no natural en aguas españolas y en todo el Mediterráneo occidental (especialmente en el mar Balear, golfo de València, golfo de León y estrecho de Gibraltar), donde los corredores migratorios del rorcual común se cruzan con rutas de ferris rápidos y grandes portacontenedores.
-    - **Contaminación acústica submarina**. El ruido crónico generado por el tráfico marítimo intenso, las prospecciones sísmicas con cañones de aire comprimido y los sónares militares enmascara sus llamadas de baja frecuencia de 20 Hz, dificultando su comunicación, reproducción y orientación, y provocando estrés fisiológico.
-    - **Enredos en artes de pesca y basura marina**. El enredo en redes de enmalle a la deriva ilegales, cabos y palangres, así como la ingestión de microplásticos y nanoplásticos filtrados junto con el agua y el krill (que liberan contaminantes químicos y ftalatos en sus tejidos).
-    - **Cambio climático**. La alteración de las corrientes marinas, el calentamiento superficial del Mediterráneo y la disminución de las concentraciones de krill pelágico (Meganyctiphanes norvegica) comprometen su balance energético anual.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/gIIUQQVVb20?si=VyrTkpObpzGn48G8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

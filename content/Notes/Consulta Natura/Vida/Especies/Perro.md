@@ -3,7 +3,9 @@ tags:
   - Alba
   - Pokémon
 ---
-El perro doméstico (*Canis lupus familiaris*) es un mamífero carnívoro perteneciente a la familia de los cánidos, descendiente directo de poblaciones ancestrales ya extintas del lobo gris euroasiático (*Canis lupus*). Constituye la primera especie animal domesticada por el ser humano —hace entre 15.000 y más de 30.000 años, en pleno Paleolítico superior antes del surgimiento de la agricultura—, habiendo evolucionado desde entonces en estrecha simbiosis cultural, ecológica y laboral con las sociedades humanas hasta convertirse en el mamífero terrestre con mayor variabilidad morfológica y funcional del planeta.
+El perro doméstico (*Canis lupus familiaris*) es un mamífero carnívoro perteneciente a la familia de los cánidos, descendiente directo de poblaciones ancestrales ya extintas del lobo gris euroasiático (*Canis lupus*).
+
+Constituye la primera especie animal domesticada por el ser humano —hace entre 15.000 y más de 30.000 años, en pleno Paleolítico superior antes del surgimiento de la agricultura—, habiendo evolucionado desde entonces en estrecha simbiosis cultural, ecológica y laboral con las sociedades humanas hasta convertirse en el mamífero terrestre con mayor variabilidad morfológica y funcional del planeta.
 
 #### Taxonomía y Nombres Comunes
 

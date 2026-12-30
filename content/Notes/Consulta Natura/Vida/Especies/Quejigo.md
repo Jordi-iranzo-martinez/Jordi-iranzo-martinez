@@ -53,3 +53,4 @@ Sus principales factores de amenaza son:
 - **Incendios forestales y abandono silvícola**. Aunque rebrota de cepa tras el fuego, los incendios recurrentes y la falta de gestión de antiguos montes bajos envejecidos debilitan las masas forestales y favorecen su sustitución por matorrales heliófilos.
 
 - **Cambio climático y sequías extremas**. El aumento de las temperaturas y la disminución de las precipitaciones primaverales y estivales provocan procesos de decaimiento en los quejigares situados en laderas secas y cotas bajas.
+

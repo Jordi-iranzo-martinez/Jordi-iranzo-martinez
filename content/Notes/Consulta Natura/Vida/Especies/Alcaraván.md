@@ -1,10 +1,14 @@
 
-El alcaraván común (*Burhinus oedicnemus*) es un ave esteparia de hábitos crepusculares y nocturnos, perteneciente al orden de los charadriformes, aunque a diferencia de la mayoría de sus parientes limícolas está completamente adaptado a ambientes secos, áridos y abiertos lejos del agua. Destaca por su extraordinario plumaje críptico de tonos terrosos, su cabeza grande y redondeada con enormes ojos de color amarillo brillante y su inquietante canto aflautado que resuena en las noches primaverales de las llanuras mediterráneas.
+El alcaraván común (*Burhinus oedicnemus*) es un ave esteparia de hábitos crepusculares y nocturnos, perteneciente al orden de los charadriformes, aunque a diferencia de la mayoría de sus parientes limícolas está completamente adaptado a ambientes secos, áridos y abiertos lejos del agua. 
+
+Destaca por su extraordinario plumaje críptico de tonos terrosos, su cabeza grande y redondeada con enormes ojos de color amarillo brillante y su inquietante canto aflautado que resuena en las noches primaverales de las llanuras mediterráneas.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Burhinus oedicnemus* (Linnaeus, 1758). En España habitan dos subespecies: la subespecie nominal (*Burhinus oedicnemus oedicnemus*) en la península ibérica y Baleares, y la subespecie endémica macaronésica (*Burhinus oedicnemus insularum*) en las Islas Canarias orientales (Fuerteventura, Lanzarote y La Graciosa), además de *B. o. distinctus* en Canarias centrales y occidentales.
+
 - **Familia**. Burhinidae (orden Charadriiformes, emparentada evolutivamente con los ostreros, cigüeñuelas y avocetas).
+
 - **Otros nombres**. Alcaraván común, chorlito de tierra, *torlit* (en Cataluña, Comunitat Valenciana y Baleares), *alcaraván* (en Galicia), *atxalaparra* (en el País Vasco) y *alcaraván* o *perenquén* (en algunas zonas de Canarias).
 
 #### Descripción Física e Identificación

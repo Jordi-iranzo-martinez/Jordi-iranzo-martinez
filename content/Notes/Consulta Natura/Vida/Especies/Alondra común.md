@@ -1,5 +1,7 @@
 
-La alondra común (*Alauda arvensis*) es un pequeño ave paseriforme esteparia y agraria, célebre en toda Europa tanto por su vuelo nupcial vertical a gran altura como por su canto extraordinariamente melodioso, continuo y complejo, que ha inspirado durante siglos la literatura y la música populares. Aunque presenta un plumaje discreto y críptico adaptado a pasar desapercibida en el suelo, es una de las aves más emblemáticas de los cultivos de cereal, pastizales y parameras abiertas de la península ibérica.
+La alondra común (*Alauda arvensis*) es un pequeño ave paseriforme esteparia y agraria, célebre en toda Europa tanto por su vuelo nupcial vertical a gran altura como por su canto extraordinariamente melodioso, continuo y complejo, que ha inspirado durante siglos la literatura y la música populares. 
+
+Aunque presenta un plumaje discreto y críptico adaptado a pasar desapercibida en el suelo, es una de las aves más emblemáticas de los cultivos de cereal, pastizales y parameras abiertas de la península ibérica.
 
 #### Taxonomía y Nombres Comunes
 

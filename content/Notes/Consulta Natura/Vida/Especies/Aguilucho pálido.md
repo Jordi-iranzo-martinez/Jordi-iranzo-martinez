@@ -1,10 +1,14 @@
 
-El aguilucho pálido (*Circus cyaneus*) es una rapaz diurna de tamaño mediano, silueta estilizada y vuelo ágil, propia de espacios abiertos, brezales, matorrales atlánticos, marismas y extensas llanuras cerealistas. En la península ibérica presenta una doble faceta fenológica: cuenta con una población reproductora sedentaria restringida principalmente a la mitad norte, mientras que durante el otoño e invierno recibe un contingente muy numeroso de ejemplares invernantes procedentes del norte y centro de Europa que se reparten por casi toda la geografía española.
+El aguilucho pálido (*Circus cyaneus*) es una rapaz diurna de tamaño mediano, silueta estilizada y vuelo ágil, propia de espacios abiertos, brezales, matorrales atlánticos, marismas y extensas llanuras cerealistas. 
+
+En la península ibérica presenta una doble faceta fenológica: cuenta con una población reproductora sedentaria restringida principalmente a la mitad norte, mientras que durante el otoño e invierno recibe un contingente muy numeroso de ejemplares invernantes procedentes del norte y centro de Europa que se reparten por casi toda la geografía española.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Circus cyaneus* (Linnaeus, 1766). Tradicionalmente incluía al aguilucho norteamericano (*Circus hudsonius*), considerado hoy como especie independiente.
+
 - **Familia**. Accipitridae (orden Accipitriformes, dentro del género *Circus* junto al aguilucho cenizo y el aguilucho lagunero).
+
 - **Otros nombres**. Aguilucho rastrero, *arpella pàl·lida* (en catalán y valenciano), *tartaraña cincenta* o *gatafornela* (en gallego) y *mirotz zuria* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,7 +18,9 @@ Es una rapaz de tamaño intermedio entre el grácil aguilucho cenizo y el corpul
 Presenta un marcado dimorfismo sexual en el plumaje:
 
 - **Macho adulto**. Muestra un elegante plumaje de color gris perlado o gris azulado muy claro y uniforme en la cabeza, el cuello, el pecho, el dorso y la parte superior de las alas, sin barras negras longitudinales en las plumas secundarias (lo que lo distingue claramente del macho de aguilucho cenizo). Sobre este fondo gris claro contrastan de manera muy nítida las puntas de las alas de color negro intenso (formando una amplia cuña negra terminal), una ancha banda de color blanco puro en la base de la cola (obispillo) y todo el vientre, flancos y parte inferior de las alas de color blanco limpio sin estriado rojizo. Sus ojos son de iris amarillo brillante.
+
 - **Hembra adulta**. Presenta un plumaje críptico de tonos pardos oscuros en el dorso y color crema o ante claro densamente estriado de pardo en el pecho y el vientre. Destaca por poseer una ancha y brillante mancha blanca en la base de la cola (obispillo blanco muy evidente, más ancho que en la hembra de aguilucho cenizo), una cola larga con cuatro o cinco bandas transversales oscuras bien marcadas y un rostro con disco facial definido por mejillas pardas enmarcadas en blanco.
+
 - **Ejemplares juveniles**. Se asemejan mucho a las hembras adultas en la parte dorsal, pero presentan el pecho, el vientre y los calzones de un tono rojizo o acanelado cálido con estriado pardo longitudinal bien visible (a diferencia de los jóvenes de aguilucho cenizo, que tienen el vientre rojizo liso sin estrías).
 
 #### Hábitat, Distribución y Migración
@@ -24,6 +30,7 @@ El aguilucho pálido se distribuye ampliamente por toda Eurasia septentrional y 
 En España muestra una distribución estacional claramente diferenciada:
 
 - **Población reproductora**. Se concentra casi exclusivamente en el tercio norte peninsular (Galicia, Asturias, Cantabria, País Vasco, Navarra, norte de Castilla y León, La Rioja y puntos del Sistema Ibérico norte y Pirineos), con núcleos aislados y escasos en el Sistema Central. Durante la cría selecciona brezales atlánticos, tojales, piornales, claros de repoblaciones forestales jóvenes, pastizales húmedos de montaña y cultivos de cereal fresco en zonas frescas y lluviosas, desde el nivel del mar hasta los 1.600 metros de altitud.
+
 - **Población invernante**. Entre octubre y marzo llegan a la península ibérica y a las Islas Baleares miles de ejemplares procedentes de Escandinavia, Gran Bretaña, Francia, Alemania y Europa central. Durante el invierno ocupa de forma generalizada las grandes llanuras cerealistas de ambas mesetas, el valle del Ebro, Extremadura, Andalucía y los humedales litorales y marjales mediterráneos (como L'Albufera de València, el Marjal de Pego-Oliva o el Delta del Ebro), donde aprovecha la abundancia de roedores y pequeñas aves invernantes.
 
 #### Alimentación y Técnica de Caza

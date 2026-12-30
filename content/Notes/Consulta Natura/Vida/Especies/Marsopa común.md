@@ -1,62 +1,60 @@
 
-La marsopa común (*Phocoena phocoena*) es el cetáceo más pequeño y discreto de las aguas europeas y de la península ibérica, perteneciente a la familia de los focénidos (marsopas verdaderas, distintas de los delfines). Con su tamaño compacto, su cabeza redondeada completamente desprovista de pico y su pequeña aleta dorsal triangular de base ancha, habita principalmente las aguas costeras frías y templadas de la plataforma continental del Atlántico norte y del mar Negro. En España cuenta con una pequeña población residente y críticamente amenazada en las costas atlánticas de Galicia y el mar Cantábrico, siendo en cambio extraordinariamente rara o prácticamente ausente en el mar Mediterráneo occidental.
+La **marsopa común** (*Phocoena phocoena*) es el cetáceo odontoceto más pequeño de las aguas europeas perteneciente a la familia de los focénidos, inconfundible por su **cuerpo compacto, robusto y fusiforme sin pico o rostro prominente**, su **cabeza corta y redondeada**, su **aleta dorsal baja, triangular y de base ancha situada en el centro del dorso** y su **comportamiento discreto y huidizo en superficie** (sin realizar saltos acrobáticos ni acercarse a proas de embarcaciones como los delfines).
+
+En España —donde habita de forma residente o regular únicamente en las **aguas costeras y de plataforma continental del noroeste y norte peninsular** (especialmente en las rías y costas de **Galicia** y el **mar Cantábrico**, constituyendo una subpoblación ibérica aislada y críticamente amenazada, mientras que es sumamente rara o prácticamente extinta en el mar Mediterráneo occidental)— desempeña un papel ecológico relevante como depredadora costera de pequeños peces bentónicos y pelágicos.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Phocoena phocoena* (Linnaeus, 1758). Se reconocen varias subespecies geográficas aisladas, destacando la marsopa del Atlántico norte (*Phocoena phocoena phocoena*) —dentro de la cual las poblaciones de las aguas ibéricas y del noroeste africano constituyen una unidad evolutiva diferenciada de mayor tamaño corporal— y la marsopa del mar Negro (*Phocoena phocoena relicta*).
-- **Familia**. Phocoenidae (orden Artiodactyla, infraorden Cetacea, familia distinta de Delphinidae; las marsopas verdaderas se caracterizan por carecer de rostro, tener aleta dorsal triangular baja y poseer dientes en forma de espátula en lugar de cónicos).
-- **Otros nombres**. Marsopa, cochino de mar, *marsopa comuna* (en catalán y valenciano), *toniña* (en gallego) y *mazopa arrunta* (en euskera).
+- **Nombre científico**. *Phocoena phocoena* (Linnaeus, 1758) (especie tipo del género *Phocoena*; en el Atlántico Norte vive la subespecie nominal *Phocoena phocoena phocoena*, dentro de la cual las poblaciones de las aguas atlánticas de la península ibérica y el noroeste de África forman un linaje genético y ecológico diferenciado).
 
-#### Descripción Física e Identificación
+- **Familia**. Phocoenidae (orden Artiodactyla, infraorden Cetacea, suborden Odontoceti —marsopas verdaderas, separadas de los delfines oceánicos de la familia Delphinidae por su cráneo sin rostro, sus dientes espatulados y su aleta dorsal triangular—).
 
-Es el cetáceo de menor tamaño de toda la fauna europea, presentando un cuerpo corto, robusto, fusiforme y algo rechoncho, con una longitud adulta que oscila habitualmente entre 1,45 y 1,85 metros (pudiendo alcanzar excepcionalmente los 2 metros en las hembras de la población ibérica, que son ligeramente mayores y más pesadas que los machos) y un peso adulto comprendido entre 50 y 85 kilogramos.
+- **Otros nombres**. Marsopa, puerco marino, *marsopa comuna* (en Cataluña e Illes Balears), *toniña* o *arroaz pequeno* (en Galicia), *mazopa* (en Asturias y Cantabria) y *mazopa* o *izurde txiki* (en el País Vasco).
 
-Su anatomía presenta rasgos morfológicos inconfundibles que permiten diferenciarla fácilmente de cualquier delfín:
+#### Descripción Física y Morfología
 
-- **Cabeza redondeada sin pico**. Posee una cabeza pequeña, cónica y roma, completamente **desprovista de hocico o pico** diferenciado (a diferencia de los delfines comunes, listados o mulares). La línea de la boca es recta y ligeramente inclinada hacia arriba, armada con entre 22 y 28 pares de diminutos dientes aplanados en forma de **espátula o pala** en cada mandíbula (rasgo diagnóstico anatómico de la familia Phocoenidae).
-- **Aleta dorsal triangular baja**. Situada ligeramente por detrás de la mitad del dorso, es pequeña, baja, de base muy ancha y forma **triangular recta** (no falcada ni curvada en hoz como en los delfines), presentando a menudo una fila de pequeños tubérculos o protuberancias dérmicas en su borde anterior. Sus aletas pectorales son pequeñas, ovaladas y de punta redondeada.
-- **Coloración sobria**. El dorso, la parte superior de la cabeza y las aletas son de color **gris oscuro, gris pizarra o gris parduzco uniforme**, difuminándose progresivamente en los flancos hacia un tono gris claro o gris moteado y pasando a un vientre de color **blanco puro**. Una fina banda oscura parte de la comisura de la boca hasta la base de cada aleta pectoral, delimitando una barbilla blanca.
+Es el cetáceo más pequeño de la fauna marina española: mide habitualmente entre **1,4 y 1,8 metros** de longitud total en ejemplares adultos (llegando excepcionalmente las hembras grandes a los **1,9 metros**) y pesa entre **45 y 70 kilogramos**, siendo las hembras ligeramente mayores y más pesadas que los machos.
 
-#### Diferencias frente a los Delfines Costeros Ibéricos
+Sus rasgos morfológicos más diagnósticos son:
 
-En las rías gallegas y el mar Cantábrico convive con el delfín común (*Delphinus delphis*) y el delfín mular (*Tursiops truncatus*), pero su pequeño tamaño, su cabeza sin pico y su comportamiento discreto la distinguen con facilidad:
+- **Cabeza redondeada sin rostro (pico) y dientes espatulados**. A diferencia de los delfines comunes, listados y mulares —que poseen un hocico alargado bien diferenciado—, la marsopa tiene una **cabeza pequeña, cónica y redondeada sin pico**, con la boca corta y recta; sus mandíbulas albergan entre **22 y 28 pares de dientes diminutos en forma de pala o espátula** en cada hemimandíbula (en lugar de dientes cónicos puntiagudos).
 
-|Característica|Marsopa común (*Phocoena phocoena*)|Delfín común (*Delphinus delphis*)|Delfín mular (*Tursiops truncatus*)|
+- **Aleta dorsal triangular baja y aletas pectorales pequeñas**. Posee una **aleta dorsal pequeña (de unos 15-20 cm de altura), triangular, de base ancha y borde posterior recto o ligeramente cóncavo** (nunca falcada ni puntiaguda), a menudo con pequeños tubérculos dérmicos en su borde anterior; sus aletas pectorales son cortas, ovaladas y oscuras.
+
+- **Coloración contrailuminada gris oscuro y blanco**. El dorso y la parte superior de la cabeza son de color **gris oscuro o gris parduzco**, los flancos presentan un **gris más claro o moteado** y el vientre y la garganta son de color **blanco puro**, destacando una **fina banda oscura que une la comisura de la boca con la base de la aleta pectoral**.
+
+#### Diferencias frente a Otros Pequeños Cetáceos en Aguas Españolas
+
+En avistamientos costeros, rías o varamientos en España la marsopa común suele confundirse con juveniles de **delfín común** (*Delphinus delphis*), **delfín listado** (*Stenella coeruleoalba*) o **delfín mular** (*Tursiops truncatus*), distinguiéndose con seguridad por la ausencia de pico y su comportamiento discreto:
+
+|Característica|Marsopa común (_Phocoena phocoena_)|Delfín común (_Delphinus delphis_)|Delfín mular (_Tursiops truncatus_)|
 |---|---|---|---|
-|**Tamaño adulto**|Muy pequeño (1,45-1,85 m; 50-85 kg).|Mediano-pequeño (1,80-2,40 m; 70-130 kg).|Grande y robusto (2,50-3,80 m; 150-400 kg).|
-|**Hocico / pico**|Ausente (cabeza redondeada y roma).|Largo, fino y bien marcado.|Corto, grueso y bien separado del melón.|
-|**Forma de la aleta dorsal**|Pequeña, baja y triangular recta.|Alta, estrecha y falcada (curvada hacia atrás).|Alta, ancha y fuertemente falcada.|
-|**Dientes**|Aplanados en forma de espátula.|Cónicos y puntiagudos.|Cónicos, gruesos y puntiagudos.|
-|**Comportamiento en superficie**|Muy discreta; rueda suavemente sin saltar ni acercarse a barcos.|Muy activa y acrobática; salta y acompaña a embarcaciones.|Activa, sociabiliza y surfea olas de proa.|
+|**Tamaño adulto**|Muy pequeño (**1,4-1,8 m**; 45-70 kg).|Mediano (**1,8-2,4 m**; 75-130 kg).|Grande y robusto (**2,5-3,6 m**; 150-350+ kg).|
+|**Hocico / pico**|**Ausente** (cabeza corta y redondeada).|**Largo y estrecho**, bien diferenciado.|**Corto y grueso**, bien diferenciado.|
+|**Forma de la aleta dorsal**|Pequeña, **triangular baja** y de base ancha.|Alta, estrecha y **falcada** (curvada atrás).|Alta, robusta y **falcada**.|
+|**Conducta en superficie**|Discreta; **no salta ni acompaña barcos**; grupos de 1-4.|Muy activa y acrobática; grupos grandes; se acerca a barcos.|Activa y sociable; salta y se acerca a embarcaciones.|
+|**Distribución en España**|**Galicia y Cantábrico** (ausente/extinta en Mediterráneo).|Atlántico, Canarias y mar de Alborán / Mediterráneo.|Atlántico, Canarias y todo el Mediterráneo.|
 
-#### Hábitat y Distribución
+#### Hábitat, Ecología y Distribución
 
-La marsopa común se distribuye por las aguas costeras frías y templadas del hemisferio norte (Atlántico norte, mar del Norte, mar Báltico, Pacífico norte y mar Negro).
+La marsopa común posee una distribución **circumpolar y templado-fría en el hemisferio norte**, habitando aguas costeras y de plataforma continental del Atlántico Norte, el Pacífico Norte, el mar Báltico y el mar Negro (siendo prácticamente inexistente en el mar Mediterráneo occidental).
 
-En España su presencia regular queda restringida exclusivamente a la **demarcación marina noratlántica** —especialmente en las aguas costeras y rías de **Galicia** (Rías Baixas, Costa da Morte y Rías Altas) y de forma más escasa y dispersa a lo largo del **mar Cantábrico** (Asturias, Cantabria y País Vasco) y el extremo occidental del golfo de Cádiz—. En el **mar Mediterráneo español** (incluido el litoral de la Comunitat Valenciana, Cataluña y Baleares) es una especie prácticamente ausente o accidental (extinguida hace siglos en el Mediterráneo occidental, con solo registros históricos excepcionales de ejemplares divagantes entrados por el estrecho de Gibraltar).
+En España su distribución actual se restringe de forma estricta a las **aguas costeras y de plataforma continental del noroeste y norte atlántico** (principalmente **Galicia** —desde las Rías Baixas hasta la Mariña lucense— y el **litoral cantábrico** de Asturias, Cantabria y País Vasco, con citas muy ocasionales en el golfo de Cádiz), seleccionando **aguas someras productivas de menos de 100-150 metros de profundidad, rías, bahías abiertas, estuarios y bordes de plataforma** con fondos arenosos o fangosos.
 
-Es un cetáceo estrictamente **costero y de plataforma continental**: habita en aguas someras de menos de 200 metros de profundidad (concentrándose sobre todo entre los 10 y los 100 metros), rías, bahías abrigadas, estuarios y zonas de corrientes mareales ricas en bancos de peces pelágicos y demersales.
+Debido a su pequeño tamaño corporal y a la elevada pérdida de calor en aguas templado-frías, posee una **tasa metabólica extraordinariamente alta** que la obliga a alimentarse con mucha frecuencia: su dieta es **carnívora y oportunista**, compuesta principalmente por **pequeños peces demersales y pelágicos gregarios** —como **faneca, merlán, bacaladilla, lanzón, sardina, anchoa, jurel, caballa, gobios y peces planos juveniles**—, complementados con **pequeños cefalópodos (sepias y calamares) y crustáceos**.
 
-#### Comportamiento, Ecolocalización y Alimentación
+#### Comportamiento, Reproducción y Conservación
 
-A diferencia de los delfines oceánicos, la marsopa común es un animal muy **tímido, esquivo y discreto**. Suele desplazarse en solitario, en parejas (madre y cría) o en pequeños grupos laxos de 2 a 6 individuos (reuniéndose ocasionalmente en agregaciones mayores en zonas de abundancia estacional de alimento). Rara vez salta fuera del agua ni se acerca a la proa de los barcos; al salir a respirar asoma únicamente la parte superior de la cabeza y su pequeña aleta dorsal triangular realizando un movimiento suave y silencioso de rodadura hacia adelante acompañado de un breve soplido seco (origen de su nombre inglés *puffing pig*).
+Es un cetáceo **tímido, esquivo y poco gregario**, que suele desplazarse **en solitario, en parejas (madre y cría) o en pequeños grupos de 2 a 5 individuos** (reuniéndose en grupos mayores solo en concentraciones puntuales de alimento). Al salir a respirar rueda suavemente en superficie mostrando apenas la cabeza y la aleta dorsal triangular durante un instante, acompañando su aparición con un **sonido respiratorio seco y característico como un estornudo o bufido corto** (*«puff»*, motivo por el que en inglés se la llama *puffing pig*), sin sacar nunca la aleta caudal fuera del agua al sumergirse. Se orienta y caza mediante **clics de ecolocalización de frecuencia extremadamente alta** (en torno a 130 kHz, inaudibles para sus presas y para grandes depredadores como las orcas).
 
-Debido a su pequeño tamaño corporal y a su elevada relación superficie/volumen en aguas frías, posee una **tasa metabólica extraordinariamente alta** que le obliga a alimentarse casi de forma continua tanto de día como de noche (consumiendo diariamente alrededor del 7 % al 10 % de su propio peso corporal en alimento). Para localizar sus presas emplea un sistema de **ecolocalización de altísima frecuencia** (chasquidos ultrasónicos de banda estrecha alrededor de 130 kHz, inaudibles tanto para el ser humano como para grandes depredadores como las orcas).
+Su ciclo vital es rápido y corto en comparación con otros cetáceos (rara vez supera los 12-15 años de vida): alcanza la madurez sexual hacia los **3-4 años** y se reproduce casi todos los años. Los apareamientos tienen lugar en verano y, tras una gestación de **10 a 11 meses**, la hembra pare entre **mayo y julio** una **única cría** de unos 70-80 cm y 5-7 kg de peso, que es amamantada durante 8 a 10 meses mientras comienza a capturar peces pequeños a partir de los 3-4 meses.
 
-Su dieta es carnívora y piscívora, basada en pequeños peces gregarios pelágicos y demersales no espinosos (de entre 10 y 30 centímetros de longitud): sardinas, boquerones o anchoas, espadines, caballas jóvenes, jureles, fanecas, bacaladillas, merluzas juveniles, lanzones y gobios, complementados con pequeños calamares y crustáceos.
+En España la **población ibérica de marsopa común** está catalogada como especie **«En Peligro de Extinción»** en el **Catálogo Español de Especies Amenazadas (CEEA)** (tras reclasificarse desde *Vulnerable* debido a su declive y aislamiento genético) y protegida en los **Anexos II y IV de la Directiva Hábitats** de la Unión Europea, figurando globalmente como de **«Preocupación Menor» (LC)** en la Lista Roja de la UICN pero como **«En Peligro Crítico» (CR)** en su evaluación regional ibérica y mediterránea.
 
-#### Reproducción y Ciclo Vital
+Sus principales factores de amenaza son:
 
-Presenta un ciclo vital rápido («estrategia de vida acelerada») en comparación con otros cetáceos: las hembras alcanzan la madurez sexual muy pronto, entre los 3 y los 4 años de edad (con unos 1,45-1,55 metros de longitud), y suelen reproducirse **cada año o cada dos años**.
+- **Captura accidental (bycatch) en artes de pesca costera**. El enmallamiento en **redes de enmalle de fondo (trasmallos, volantas, betas y miños)** y artes de arrastre costero constituye la primera causa de mortalidad no natural en Galicia y el Cantábrico, causando decenas de varamientos anuales.
 
-El apareamiento tiene lugar en verano (entre junio y agosto). Tras una gestación de unos 10 a 11 meses, la hembra pare entre mayo y julio una única cría relativamente grande (de unos 70 a 80 centímetros de longitud y 6-8 kilogramos de peso). La lactancia dura alrededor de 8 a 10 meses, aunque la cría empieza a capturar pequeños peces por sí misma a partir de los 3-4 meses de vida. En libertad su esperanza de vida es relativamente corta para un cetáceo, oscilando habitualmente entre los 12 y los 15 años (raramente superando los 20 años).
+- **Sobrepesca de peces presa y competencia trófica**. Debido a su altísimo requerimiento energético diario, la disminución local de pequeños peces pelágicos y demersales (faneca, sardina, lanzón) afecta rápidamente a su supervivencia y éxito reproductor.
 
-#### Amenazas y Conservación
-
-En España la marsopa común está catalogada como especie **«En Peligro de Extinción»** en el Catálogo Español de Especies Amenazadas (desde 2020, tras constatarse el aislamiento genético y el grave declive de la población ibérica, estimada en apenas unos 2.500-3.000 individuos entre Galicia y Portugal), aunque a escala global figura como «Preocupación Menor» en la Lista Roja de la UICN.
-
-Sus principales factores de amenaza de origen humano son:
-
-- **Captura accidental en artes de pesca (bycatch)**. Constituye su principal causa de mortalidad directa: al habitar en aguas costeras someras donde se calan multitud de redes fijas de enmalle (trasmallos, miños, volantas) y redes de arrastre costero, queda enmallada con frecuencia y muere por asfixia al no poder subir a respirar.
-- **Contaminación química y bioacumulación**. Su hábitat costero y su altísimo metabolismo provocan que acumule en su grasa elevadas concentraciones de contaminantes organoclorados persistentes (PCB), pesticidas y metales pesados que deterioran su sistema inmunitario y reducen la fertilidad de las hembras.
-- **Contaminación acústica submarina y sobrepesca**. El ruido continuo del tráfico marítimo costero, dragados, obras portuarias y parques eólicos marinos interfiere en su ecolocalización y la desplaza de sus áreas óptimas de cría y alimentación, agravado por la sobreexplotación pesquera de sardinas y pequeños pelágicos.
+- **Contaminación química (PCB), ruido submarino y tráfico marítimo**. La bioacumulación de bifenilos policlorados (PCB) en su capa de grasa provoca inmunosupresión y fallos reproductivos en hembras jóvenes, mientras que el ruido subacuático de embarcaciones, obras portuarias y parques eólicos marinos interfiere en su sistema de ecolocalización de alta frecuencia.

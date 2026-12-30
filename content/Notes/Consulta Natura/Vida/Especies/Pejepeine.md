@@ -1,5 +1,4 @@
 
-
 El pejepeine (*Xyrichtys novacula*) es un pez óseo marino costero de la familia de los lábridos, inconfundible por su cuerpo muy alto y comprimido lateralmente, su perfil cefálico casi vertical y afilado en forma de cuchilla y su extraordinaria capacidad para enterrarse instantáneamente en la arena limpia cuando percibe peligro.
 
 En las aguas españolas es una especie muy característica y apreciada tanto en el litoral mediterráneo e islas Baleares —donde recibe el célebre nombre de **raor** o **galán**— como en el golfo de Cádiz y las islas Canarias, desempeñando un papel ecológico relevante como depredador bentónico de fondos arenosos someros.

@@ -35,7 +35,7 @@ Urdaibai integra 86 tipos de hábitats y alberga más de 800 especies de flora y
 
 - **Fauna forestal y fluvial**. En los bosques y ríos habita el amenazado [[Visón europeo]] (*Mustela lutreola*), junto la [[Nutria]], el [[Gato montés]], el [[Corzo]], el [[Jabalí]] y murciélagos cavernícolas en las cavidades kársticas. Entre los anfibios y reptiles destacan la [[Rana patilarga]] y la [[Culebra de Esculapio]].
 
-- **Vegetación adaptada a la sal y la caliza**. En la marisma se escalonan comunidades halófilas según el tiempo de inundación de las mareas (*[[Zostera noltei]]* en fangos sumergidos, [[Espartinas]], [[Salicornia]] y extensos carrizales ([[Carrio]])). En los roquedos calizos prospera la [[Encina]], el [[Madroño]], el [[Laurel]] y el [[Aladierno]] formando una densa selva mediterránea.
+- **Vegetación adaptada a la sal y la caliza**. En la marisma se escalonan comunidades halófilas según el tiempo de inundación de las mareas (*[[Zostera enana]]* en fangos sumergidos, [[Espartinas]], [[Salicornia]] y extensos carrizales ([[Carrio]])). En los roquedos calizos prospera la [[Encina]], el [[Madroño]], el [[Laurel]] y el [[Aladierno]] formando una densa selva mediterránea.
 
 #### Patrimonio cultural e historia milenaria
 

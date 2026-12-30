@@ -2,13 +2,16 @@
 tags:
   - Pokémon
 ---
+El alcornoque (*Quercus suber*) es un árbol perennifolio de tamaño mediano a grande perteneciente a la familia de las fagáceas, emblemático del Mediterráneo occidental y célebre por su **gruesa corteza suberosa, esponjosa, aislante e ignífuga (el corcho)**.
 
-El alcornoque (*Quercus suber*) es un árbol perennifolio de tamaño mediano a grande perteneciente a la familia de las fagáceas, emblemático del Mediterráneo occidental y célebre por su **gruesa corteza suberosa, esponjosa, aislante e ignífuga (el corcho)**. Esta extraordinaria adaptación evolutiva lo convierte en uno de los pocos árboles mediterráneos capaces de sobrevivir intactos a los incendios forestales —rebrotando con vigor desde las yemas latentes protegidas bajo su corcho— y sostiene tanto bosques naturales de altísima biodiversidad (alcornocales) como sistemas agrosilvopastorales milenarios (las dehesas), contando en la **Comunitat Valenciana** con uno de sus enclaves mediterráneos más singulares y valiosos en la **Sierra de Espadán**.
+Esta extraordinaria adaptación evolutiva lo convierte en uno de los pocos árboles mediterráneos capaces de sobrevivir intactos a los incendios forestales —rebrotando con vigor desde las yemas latentes protegidas bajo su corcho— y sostiene tanto bosques naturales de altísima biodiversidad (alcornocales) como sistemas agrosilvopastorales milenarios (las dehesas), contando en la **Comunitat Valenciana** con uno de sus enclaves mediterráneos más singulares y valiosos en la **Sierra de Espadán**.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Quercus suber* L. (descrita por Carlos Linneo en 1753; el epíteto específico *suber* es la denominación latina clásica del corcho). Es una especie monotípica dentro del género *Quercus* (subgénero *Cerris*), aunque en zonas de contacto con otras quercíneas puede hibridar de forma natural (como el mestizo *Quercus* × *morisii* con la encina, o el quejigo moruno *Quercus* × *hispanica* con el quejigo).
+
 - **Familia**. Fagaceae (orden Fagales, la misma familia que la encina *Quercus ilex*, el quejigo *Quercus faginea*, el melojo *Quercus pyrenaica*, el roble carballo *Quercus robur*, el haya y el castaño).
+
 - **Otros nombres**. Alcornoque común, *suro* o *surera* (en catalán, valenciano y baleárico), *sobreira* (en gallego) y *artelatza* (en euskera).
 
 #### Descripción Botánica y Morfología

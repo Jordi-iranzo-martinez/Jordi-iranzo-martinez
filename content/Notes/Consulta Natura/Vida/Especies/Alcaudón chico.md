@@ -2,7 +2,9 @@
 tags:
   - Situación_crítica
 ---
-El alcaudón chico (*Lanius minor*) es un ave paseriforme depredadora de tamaño mediano perteneciente a la familia de los lánidos, célebre por su elegante plumaje tricolor de tonos gris perla, blanco rosado y negro intenso, su amplio antifaz negro que cubre la frente y los ojos, y por ser el alcaudón más escaso y amenazado de Europa occidental. Migrador transahariano de larguísimo recorrido —que viaja cada otoño desde el Mediterráneo hasta las sabanas del África austral—, cuenta en España con una de las poblaciones reproductoras más críticas y vigiladas de toda la fauna ibérica, restringida exclusivamente a unos pocos enclaves agrícolas del noreste peninsular.
+El alcaudón chico (*Lanius minor*) es un ave paseriforme depredadora de tamaño mediano perteneciente a la familia de los lánidos, célebre por su elegante plumaje tricolor de tonos gris perla, blanco rosado y negro intenso, su amplio antifaz negro que cubre la frente y los ojos, y por ser el alcaudón más escaso y amenazado de Europa occidental. 
+
+Migrador transahariano de larguísimo recorrido —que viaja cada otoño desde el Mediterráneo hasta las sabanas del África austral—, cuenta en España con una de las poblaciones reproductoras más críticas y vigiladas de toda la fauna ibérica, restringida exclusivamente a unos pocos enclaves agrícolas del noreste peninsular.
 
 #### Taxonomía y Nombres Comunes
 

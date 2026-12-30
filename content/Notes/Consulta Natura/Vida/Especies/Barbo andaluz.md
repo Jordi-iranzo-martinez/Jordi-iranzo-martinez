@@ -1,10 +1,14 @@
 
-El barbo andaluz (*Luciobarbus sclateri*), también llamado barbo gitano, es un pez óseo de agua dulce perteneciente a la familia de los ciprínidos, endémico del cuadrante meridional de la península ibérica. Constituye una de las especies autóctonas más emblemáticas y abundantes de los ríos mediterráneos y atlánticos del sur peninsular, desempeñando un papel ecológico esencial como ingeniero bentónico de los ecosistemas fluviales ibéricos.
+El barbo andaluz (*Luciobarbus sclateri*), también llamado barbo gitano, es un pez óseo de agua dulce perteneciente a la familia de los ciprínidos, endémico del cuadrante meridional de la península ibérica. 
+
+Constituye una de las especies autóctonas más emblemáticas y abundantes de los ríos mediterráneos y atlánticos del sur peninsular, desempeñando un papel ecológico esencial como ingeniero bentónico de los ecosistemas fluviales ibéricos.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Luciobarbus sclateri* (Günther, 1868) (sinónimo anterior frecuente: *Barbus sclateri*; el epíteto específico honra al zoólogo británico Philip Lutley Sclater).
+
 - **Familia**. Cyprinidae (orden Cypriniformes, familia que agrupa a los barbos, bogas, madrillas, cachos, calandinos y carpas).
+
 - **Otros nombres**. Barbo gitano, barbo común del sur, barbo del Guadalquivir, *barb andalús* (en catalán y valenciano), *barbo andaluz* (en gallego) y *andaluziar barboa* (en euskera).
 
 #### Descripción Física y Morfología

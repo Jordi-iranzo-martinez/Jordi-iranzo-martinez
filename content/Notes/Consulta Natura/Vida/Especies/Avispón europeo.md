@@ -4,7 +4,9 @@ El **avispón europeo** (*Vespa crabro*) es un insecto himenóptero eusocial de 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Vespa crabro* Linnaeus, 1758 (en Europa occidental y la península ibérica habita principalmente la subespecie *Vespa crabro germana*, caracterizada por los tonos rojizos intensos en el tórax y el primer segmento abdominal).
+
 - **Familia**. Vespidae (orden Hymenoptera, subfamilia Vespinae, grupo de las avispas sociales verdaderas que construyen nidos de celulosa papirácea).
+
 - **Otros nombres**. Avispón común, tábano (en algunas zonas rurales, aunque los tábanos verdaderos son dípteros), *vespa cabra* o *borinot* (en catalán y valenciano), *vespón* (en gallego) y *liztor arrunta* (en euskera).
 
 #### Descripción Física y Morfología
@@ -14,7 +16,9 @@ Es un himenóptero de tamaño muy grande y constitución robusta y pesada: las o
 Su morfología y coloración presentan rasgos diagnósticos muy claros:
 
 - **Cabeza y ojos**. Posee una cabeza grande, ancha y abultada detrás de los ojos (vértex muy desarrollado, rasgo diagnóstico del género *Vespa*), de color **amarillo dorado o amarillo anaranjado vivo** con la frente amarillenta y grandes ojos compuestos reniformes (escotados) acompañados de tres ocelos simples en lo alto de la cabeza. Sus mandíbulas son muy potentes y dentadas, diseñadas para roer madera muerta y despedazar presas.
+
 - **Tórax y patas**. El tórax es robusto, velloso y de un característico color **castaño rojizo cálido o pardo ferruginoso** (con marcas negras en el centro del escudo dorsal), y sus patas son completamente de color **pardo rojizo o castaño anaranjado** (nunca negras con puntas amarillas). Sus alas son grandes, membranosas y teñidas de un tono **ámbar o pardo rojizo translúcido** (plegándose longitudinalmente en reposo como en todos los véspidos).
+
 - **Abdomen**. El gáster (abdomen) exhibe bandas alternas de color **amarillo vivo y negro o castaño oscuro**, destacando que el primer segmento abdominal es de tono castaño rojizo y que las franjas negras de los segmentos siguientes proyectan hacia atrás **puntos o prolongaciones redondeadas en forma de lágrima** sobre el amarillo.
 
 #### Diferencias frente a Otros Grandes Himenópteros Ibéricos Afines
@@ -38,7 +42,9 @@ Habita desde el nivel del mar hasta los 1.400-1.600 metros de altitud, seleccion
 Su ciclo biológico es **estrictamente anual** (a diferencia de las abejas melíferas, las colonias nunca sobreviven al invierno):
 
 1. **Primavera (abril-mayo)**. Tras hibernar en solitario bajo cortezas, hojarasca o grietas protegidas, la **reina fecundada** despierta y funda en solitario un pequeño nido inicial construyendo las primeras celdillas hexagonales de papel de madera masticada, donde pone los primeros huevos y cría a la primera generación de obreras estériles.
+
 2. **Verano (junio-agosto)**. Las obreras asumen todas las tareas de ampliación del nido, búsqueda de alimento y cuidado de las larvas, alcanzando la colonia su máximo esplendor a finales de verano (con entre **200 y 700 individuos** y un nido ovalado de aspecto pardo amarillento marmóreo construido siempre en lugares protegidos: huecos de troncos viejos, desvanes, falsos techos, cajas nido o grietas de muros, rara vez al aire libre en copas altas).
+
 3. **Otoño e invierno (septiembre-noviembre)**. La colonia produce cientos de machos fértiles (zánganos) y nuevas reinas jóvenes que abandonan el nido para aparearse en vuelo; con los primeros fríos otoñales mueren la reina vieja, todas las obreras y los machos, quedando el nido vacío para siempre (nunca se reutiliza al año siguiente), mientras que únicamente las nuevas reinas fecundadas buscan refugio para hibernar hasta la primavera siguiente.
 
 #### Comportamiento, Alimentación y Papel Ecológico
@@ -48,6 +54,7 @@ A pesar de su aspecto imponente y su potente zumbido, el avispón europeo es un 
 Su dieta varía radicalmente entre los adultos y las larvas:
 
 - **Alimentación de las larvas (carnívora)**. Las obreras cazan activamente gran cantidad de **insectos y artrópodos vivos** (moscas, tábanos, mosquitos, orugas defoliadoras, saltamontes, cigarras, escarabajos, arañas y otras avispas más pequeñas), los mastican formando una pasta proteica y alimentan con ella a las larvas en sus celdillas. Una sola colonia mediana captura varios kilogramos de insectos durante el verano, actuando como un eficaz regulador biológico de plagas forestales y agrícolas.
+
 - **Alimentación de los adultos (azucarada)**. Los avispones adultos necesitan carbohidratos energéticos y se alimentan de **néctar floral**, **mielada de pulgones**, **savia exudada por heridas de árboles** (llegando a roer superficialmente la corteza tierna de fresnos, abedules, sauces o lilas para beber su savia) y **frutos maduros caídos** (higos, uvas, peras, ciruelas y manzanas).
 
 #### Seguridad, Amenazas y Conservación
@@ -55,6 +62,7 @@ Su dieta varía radicalmente entre los adultos y las larvas:
 En Europa y España el avispón europeo goza de buen estado general («Preocupación Menor»), pero en varios países europeos (como Alemania o Austria) cuenta con **protección legal estricta** debido a su importante función ecológica y a la frecuente confusión que sufre por parte de la población con la **avispa asiática invasora** (*Vespa velutina*).
 
 - **Precauciones sanitarias**. Aunque su veneno no es más tóxico por unidad que el de una avispa común o una abeja, debido a su mayor tamaño inyecta una cantidad superior de veneno, provocando una picadura localmente muy dolorosa e inflamatoria (peligrosa únicamente en personas con alergia grave a himenópteros o en caso de picaduras múltiples al perturbar un nido). Si aparece un nido en una vivienda habitada, debe evitarse cualquier intento de destrucción casera y avisar a servicios especializados.
+
 - **Amenazas ambientales**. Sus principales amenazas locales son la **eliminación injustificada de sus nidos por confusión con la avispa asiática**, el uso de trampas no selectivas para velutina que capturan masivamente reinas de avispón europeo en primavera, la tala de árboles viejos con oquedades naturales y el empleo intensivo de insecticidas en campos y bosques.
 
 

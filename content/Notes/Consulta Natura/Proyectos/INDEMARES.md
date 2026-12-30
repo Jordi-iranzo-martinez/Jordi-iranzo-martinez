@@ -18,7 +18,7 @@ El proyecto contó con un presupuesto total de 15,4 millones de euros (cofinanci
 
 - **Explorar los fondos profundos**. Realizar campañas con buques oceanográficos, robots submarinos (ROV) y sonares multihaz para cartografiar cañones submarinos, montes sumergidos y arrecifes de coral de aguas frías apenas conocidos hasta entonces.
 
-- **Completar la Red Natura 2000 marina**. Recopilar la base científica necesaria para proponer nuevos [[LIC|Lugares de Importancia Comunitaria]] (LIC) y [[Zonas de Especial Protección para las Aves|Zonas de Especial Protección para las Aves]] (ZEPA) en las regiones marinas atlántica, mediterránea y macaronésica.
+- **Completar la Red Natura 2000 marina**. Recopilar la base científica necesaria para proponer nuevos [[LIC|Lugares de Importancia Comunitaria]] (LIC) y [[Web/content/Notes/Consulta Natura/Conceptos/Zonas de Especial Protección para las Aves|Zonas de Especial Protección para las Aves]] (ZEPA) en las regiones marinas atlántica, mediterránea y macaronésica.
 
 - **Fomentar la gobernanza participativa**. Analizar las actividades humanas (pesca, navegación, turismo) e implicar a los sectores marítimos desde el inicio para redactar directrices de gestión consensuadas y evitar conflictos sociales.
 

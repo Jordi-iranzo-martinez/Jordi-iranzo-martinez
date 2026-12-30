@@ -6,7 +6,9 @@ Celebrado en todas las culturas del hemisferio norte por su imponente porte, su 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Corvus corax* Linnaeus, 1758. En España habitan dos subespecies claramente diferenciadas: la subespecie hispánica (*Corvus corax hispanus*) en la península ibérica y las Islas Baleares (ligeramente más pequeña, de pico más arqueado y cuello más corto que la nominal centroeuropea *Corvus corax corax*), y la subespecie endémica de las Islas Canarias (*Corvus corax canariensis*), de tamaño algo menor y plumaje ligeramente parduzco cuando se desgasta.
+
 - **Familia**. Corvidae (orden Passeriformes, familia que agrupa a los cuervos, cornejas, grajas, grajillas, urracas, rabilargos, arrendajos y chovas).
+
 - **Otros nombres**. Cuervo común, *corb* (en catalán, valenciano y baleárico), *corvo grande* o *corvo carnazal* (en gallego) y *erroia* (en euskera).
 
 #### Descripción Física e Identificación

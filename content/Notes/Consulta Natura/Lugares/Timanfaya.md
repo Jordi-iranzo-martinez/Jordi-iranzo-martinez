@@ -41,7 +41,7 @@ La extrema aridez de la isla (con menos de 125 mm de lluvia al año) y la ausenc
 
 A primera vista Timanfaya parece un desierto mineral, pero alberga una biodiversidad altamente especializada en colonizar la roca recién formada:
 
-- **Colonizadores pioneros**. Los líquenes son los verdaderos protagonistas vegetales del parque, con alrededor de 150 especies inventariadas. Tiñen las coladas negras de tonos amarillos, blancos y verdosos, y desempeñan un papel ecológico clave al disgregar lentamente la roca volcánica para crear el primer sustrato fértil. En las zonas más antiguas crecen matorrales adaptados a la sequía como la [[Tabaiba dulce]], el [[Verode]] y la [[Aulaga]].
+- **Colonizadores pioneros**. Los líquenes son los verdaderos protagonistas vegetales del parque, con alrededor de 150 especies inventariadas. Tiñen las coladas negras de tonos amarillos, blancos y verdosos, y desempeñan un papel ecológico clave al disgregar lentamente la roca volcánica para crear el primer sustrato fértil. En las zonas más antiguas crecen matorrales adaptados a la sequía como la [[Tabaiba dulce]], el [[Verode]] y la [[Aliaga común]].
 - 
 - **Fauna terrestre y marina**. Entre los vertebrados destacan reptiles endémicos como el [[Lagarto de Haría]] (*Gallotia atlantica*) y el [[Perenquén majorero]], además de pequeños mamíferos como la [[Musaraña canaria]]. En el aire y en su franja costera —declarada Zona de Especial Protección para las Aves (ZEPA)— nidifican especies de gran valor como la [[Pardela cenicienta]], el [[Petrel de Bulwer]], el [[Alcaudón real]], el [[Cernícalo vulgar]] y el guirre ([[Alimoche canario]]).
 

@@ -1,10 +1,14 @@
 
-La almorta (*Lathyrus sativus*) es una planta herbácea anual perteneciente a la familia de las leguminosas, cultivada desde hace milenios en la cuenca mediterránea, Asia meridional y África oriental tanto para la obtención de sus semillas comestibles (con las que se elabora tradicionalmente la harina de almortas para las gachas manchegas) como para forraje animal. Extremadamente rústica y resistente a la sequía extrema y a los suelos pobres, posee una célebre dualidad histórica y toxicológica: ha servido como alimento de supervivencia en épocas de hambruna, pero su consumo abusivo y continuado provoca el latirismo, una grave enfermedad neurológica irreversible.
+La almorta (*Lathyrus sativus*) es una planta herbácea anual perteneciente a la familia de las leguminosas, cultivada desde hace milenios en la cuenca mediterránea, Asia meridional y África oriental tanto para la obtención de sus semillas comestibles (con las que se elabora tradicionalmente la harina de almortas para las gachas manchegas) como para forraje animal. 
+
+Extremadamente rústica y resistente a la sequía extrema y a los suelos pobres, posee una célebre dualidad histórica y toxicológica: ha servido como alimento de supervivencia en épocas de hambruna, pero su consumo abusivo y continuado provoca el latirismo, una grave enfermedad neurológica irreversible.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Lathyrus sativus* L.
+
 - **Familia**. Fabaceae (Leguminosae, la misma familia que el guisante, la lenteja, el garbanzo, el haba o la veza).
+
 - **Otros nombres**. Muela, tito, guija, pedruelo, chicharro, diente de muerto, *guixa* o *caixal* (en catalán y valenciano), *chícharo* o *hervella* (en gallego) y *ilartxoa* (en euskera).
 
 #### Descripción Botánica y Morfología

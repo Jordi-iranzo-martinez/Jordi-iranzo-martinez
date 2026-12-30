@@ -1,10 +1,14 @@
 
-La chocha perdiz (*Scolopax rusticola*), conocida universalmente en el ámbito rural y cinegético español como **becada** o **sorda**, es un ave limícola forestal muy singular perteneciente a la familia de los escolopácidos. A diferencia de la inmensa mayoría de sus parientes limícolas que habitan costas, marismas y humedales abiertos, la chocha perdiz ha evolucionado para vivir oculta en el interior de bosques húmedos y umbríos, presentando un plumaje extraordinariamente críptico que imita a la perfección la hojarasca seca del suelo, un pico larguísimo y sensible para sondar el mantillo forestal y unos grandes ojos situados muy arriba y atrás en la cabeza que le proporcionan una visión panorámica casi completa de 360 grados.
+La chocha perdiz (*Scolopax rusticola*), conocida universalmente en el ámbito rural y cinegético español como **becada** o **sorda**, es un ave limícola forestal muy singular perteneciente a la familia de los escolopácidos. 
+
+A diferencia de la inmensa mayoría de sus parientes limícolas que habitan costas, marismas y humedales abiertos, la chocha perdiz ha evolucionado para vivir oculta en el interior de bosques húmedos y umbríos, presentando un plumaje extraordinariamente críptico que imita a la perfección la hojarasca seca del suelo, un pico larguísimo y sensible para sondar el mantillo forestal y unos grandes ojos situados muy arriba y atrás en la cabeza que le proporcionan una visión panorámica casi completa de 360 grados.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Scolopax rusticola* Linnaeus, 1758 (es una especie monotípica sin subespecies reconocidas).
+
 - **Familia**. Scolopacidae (orden Charadriiformes, familia que agrupa a las becadas, agachadizas, agujas, zarapitos y correlimos).
+
 - **Otros nombres**. Becada, sorda, gallinuela, pitorra (en el norte peninsular), *becada* o *cega* (en catalán y valenciano), *arcea* o *galinhola* (en gallego) y *oilagorra* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,7 +18,9 @@ Es un ave limícola de tamaño mediano y constitución muy compacta, rechoncha y
 Su anatomía está altamente especializada para la vida crepuscular y nocturna en el sotobosque denso:
 
 - **Cabeza y ojos**. Posee una cabeza grande y angulosa con unos ojos grandes, oscuros y situados en posición extraordinariamente alta y retrasada en los laterales del cráneo, adaptación evolutiva que le permite vigilar prácticamente todo su entorno (incluyendo la espalda y el cielo) mientras mantiene el pico clavado en el suelo buscando alimento. La parte posterior de la cabeza (píleo y nuca) está atravesada por tres o cuatro anchas bandas transversales negras separadas por finas líneas pálidas (rasgo diagnóstico clave frente a las agachadizas, que tienen rayas longitudinales en la cabeza).
+
 - **Pico largo y flexible**. El pico es muy largo, recto, robusto en la base y de color pardo rosado con la punta oscura; su mandíbula superior es flexible en el tercio distal y está dotada de miles de terminaciones nerviosas táctiles (corpúsculos de Herbst) que le permiten detectar las vibraciones de las lombrices bajo tierra y abrir únicamente la punta del pico enterrada para sujetarlas como unas pinzas.
+
 - **Plumaje críptico y alas**. Todo el dorso, las alas y la cola presentan un complejo mosaico mimético de tonos pardo rojizos, castaños, ocres, gris ceniza y negro con finos vermiculados y manchas irregulares que la hacen prácticamente invisible cuando permanece inmóvil sobre la hojarasca del bosque. Las partes inferiores (garganta, pecho y vientre) son de color crema grisáceo o ante pálido densamente barradas transversalmente de pardo oscuro. Sus alas son relativamente cortas, anchas y redondeadas (adaptadas a maniobrar con rapidez entre troncos y ramas), y sus patas son cortas, fuertes y de color gris rosado.
 
 #### Diferencias frente a las Agachadizas (*Gallinago* spp.)
@@ -36,6 +42,7 @@ La chocha perdiz posee una vasta distribución paleártica que abarca gran parte
 En España presenta dos situaciones poblacionales bien diferenciadas según la época del año:
 
 - **Población reproductora (sedentaria o dispersiva corta)**. Cría de forma escasa y localizada principalmente en los bosques húmedos de la mitad norte y sistemas montañosos: Cordillera Cantábrica (Asturias, Cantabria, León, Palencia), País Vasco, Navarra, Pirineos (Aragón y Cataluña), Galicia, Sistema Ibérico norte (La Rioja, Soria, Burgos) y puntos aislados del Sistema Central, además de mantener una población reproductora sedentaria en las **Islas Canarias** occidentales (Tenerife, La Palma, La Gomera y El Hierro, vinculada a los bosques de laurisilva y fayal-brezal).
+
 - **Población invernante (muy abundante)**. Entre finales de octubre y marzo la península ibérica y las Islas Baleares reciben cientos de miles de ejemplares invernantes procedentes de Escandinavia, Rusia, los países bálticos y Europa central. Durante el invierno se reparte por bosques caducifolios y mixtos (hayedos, robledales, castañares, abedulares), encinares y alcornocales húmedos, pinares con sotobosque denso de brezo, madroño o helecho, y sotos fluviales de prácticamente toda España (incluido el interior montañoso de la Comunitat Valenciana, como Els Ports, Alt Maestrat y el interior de Valencia).
 
 Selecciona siempre bosques maduros y húmedos con cubierta arbórea densa que la proteja durante el día y suelos profundos, blandos, ricos en humus y húmedos donde poder clavar su pico con facilidad durante la noche.

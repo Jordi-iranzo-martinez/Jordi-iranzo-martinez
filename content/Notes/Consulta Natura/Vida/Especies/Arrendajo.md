@@ -1,51 +1,52 @@
 
-El arrendajo euroasiático (*Garrulus glandarius*) es un córvido forestal de tamaño mediano, plumaje inconfundible y comportamiento tan astuto como desconfiado, célebre por su **espejuelo alar azul eléctrico barrado de negro**, su **obispillo blanco puro** y su **cresta eréctil** que levanta cuando está alerta o excitado. 
+El **arrendajo** o **arrendajo euroasiático** (*Garrulus glandarius*) es un ave paseriforme de tamaño mediano perteneciente a la familia de los córvidos, inconfundible por su **plumaje rosado o pardo vináceo suave**, su **pequeño penacho eréctil en la coronilla con estrías oscuras**, su **bigotera negra marcada a ambos lados del pico**, su **obispillo blanco puro** y su **espejuelo alar azul eléctrico barrado de negro** (visible al posarse o volar).
 
-Considerado el gran «jardinero» de los bosques templados y mediterráneos por su costumbre de enterrar miles de bellotas en otoño —muchas de las cuales germinan y regeneran robledales, encinares y quejigares—, combina un canto estridente y áspero con un asombroso talento como imitador acústico.
+En España —donde es un **residente común y ampliamente distribuido por bosques arbolados de la península ibérica** (faltando o siendo muy escaso en zonas esteparias abiertas, áreas desarboladas y en los archipiélagos)— cumple un papel ecológico clave como **principal dispersor y «plantador» de bellotas** (de encina, roble y quejigo), contribuyendo de forma decisiva a la regeneración forestal y al mantenimiento de masas mixtas.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Garrulus glandarius* (Linnaeus, 1758). En la península ibérica y gran parte de Europa occidental habita la subespecie nominal *Garrulus glandarius glandarius* (con ligeras variaciones clinales en el diseño del píleo hacia el sur y el norte).
-- **Familia**. Corvidae (orden Passeriformes, el grupo de los córvidos, junto a cuervos, cornejas, urracas y chovas).
-- **Otros nombres**. Arrendajo común, *gaig* (en catalán y valenciano), *arrendajo* o *gaio* (en gallego) y *eskinosoa* o *eskailarra* (en euskera).
+- **Nombre científico**. *Garrulus glandarius* (Linnaeus, 1758) (género *Garrulus*, familia Corvidae; en la península ibérica se reconocen tradicionalmente subespecies como *G. g. fasciatus* en gran parte del territorio, con matices regionales como *G. g. lusitanicus* en el oeste/suroeste según autores).
 
-#### Descripción Física e Identificación
+- **Familia**. Corvidae (orden Passeriformes —cuervos, cornejas, grajas, urracas y chovas—).
 
-Es un córvido de tamaño mediano y silueta robusta, con una longitud corporal de entre **32 y 35 centímetros**, una envergadura alar de 52 a 58 centímetros y un peso adulto que suele oscilar entre **140 y 190 gramos** (sin dimorfismo sexual marcado en el plumaje). Presenta patas robustas de color pardo rosado claro, pico negro corto, fuerte y ligeramente ganchudo en la punta, y ojos claros (azul grisáceo o celeste pálido en los adultos, más oscuros en los jóvenes).
+- **Otros nombres**. Arrendajo común, *gaig* (en Cataluña y Comunitat Valenciana), *gaio* (en Galicia), *glayu* (en Asturias), *eskai* / *eskinoso* (en el País Vasco).
 
-Su plumaje reúne varios rasgos diagnósticos imposibles de confundir a corta o media distancia:
+#### Descripción Física y Morfología
 
-- **Cuerpo y cabeza**. El dorso, el pecho y los flancos son de un cálido color **pardo vinoso o rosado leonado**, más claro en la garganta (blanquecina). La frente y el píleo muestran un **veteado negro y blanco** muy característico que puede elevarse en forma de **pequeña cresta eréctil** cuando el ave se siente inquieta. En los lados de la garganta destaca una **bigotera negra** bien definida.
-- **Alas y cola**. Las alas son de color pardo oscuro con un **espejuelo rectangular azul eléctrico brillante finamente barrado de negro** (en las coberteras secundarias), acompañado de un panel blanco en las primarias exteriores muy visible al volar. La cola es negra y bastante larga.
-- **Obispillo**. La base superior de la cola es de un **blanco puro** que funciona como señal óptica inmediata cuando el arrendajo levanta el vuelo entre el arbolado.
+Es un córvido forestal ágil y compacto, con una longitud corporal habitual de **32 a 36 centímetros**, una envergadura de **52 a 58 centímetros** y un peso que suele situarse entre **140 y 190 gramos**.
 
-#### Diferencias frente a Otros Córvidos Ibéricos Afines
+Sus rasgos morfológicos más diagnósticos son:
 
-En bosques y zonas arboladas de España puede cruzarse con la **urraca** (*Pica pica*) o el **rabilargo** (*Cyanopica cooki*), aunque su hábitat forestal y su patrón cromático los separan con claridad:
+- **Espejuelo azul y obispillo blanco**. En vuelo muestra alas anchas redondeadas con **banda azul brillante barrada de negro**, rémiges oscuras y un **contraste blanco limpio en el obispillo** y en la cola negra.
 
-|Característica|Arrendajo (*Garrulus glandarius*)|Urraca (*Pica pica*)|Rabilargo (*Cyanopica cooki*)|
-|---|---|---|---|
-|**Coloración general**|Pardo vinoso con **espejuelo azul barrado** y obispillo blanco.|Blanco y negro con iridiscencias verdes y cola muy larga.|Gris parduzco, gorro negro, alas y cola azul celeste.|
-|**Hábitat preferente**|Bosques caducifolios, mixtos y mediterráneos densos.|Campos abiertos, setos, cultivos y entornos periurbanos.|Encinares, pinares y dehesas del oeste y centro peninsular.|
-|**Voz habitual**|Graznido áspero (*«jaaa»*) e imitaciones de rapaces.|Charla metálica y repetitiva (*«chac-chac»*).|Silbidos nasales y reclamos agudos en bandos.|
+- **Cabeza y pico**. Pico negro, recto y robusto, adaptado tanto a romper bellotas como a capturar presas; coronilla con listas oscuras que eriza cuando está excitado.
 
-#### Hábitat y Distribución
+- **Voz y mimetismo**. Repertorio muy ruidoso y variado, con graznidos rasgados característicos y notable capacidad de **imitación de rapaces** (como el busardo ratonero) y otras aves.
 
-El arrendajo ocupa una amplísima franja paleártica desde Europa occidental y el norte de África hasta Asia oriental. En España es un **residente sedentario** común y extendido por casi toda la península ibérica —especialmente en la franja cantábrica, el sistema Central, los Montes de Toledo, Andalucía y los sistemas Ibérico y Bético—, faltando en amplias zonas esteparias desarboladas y en los archipiélagos. En la **Comunitat Valenciana** es habitual en masas forestales y barrancos arbolados de Castellón, Valencia y Alicante (como la Sierra de Espadán, la Calderona, el Montgó o los carrascales del interior), con movimientos otoñales cortos ligados a la fructificación.
+#### Diferencias frente a Otros Córvidos Comunes en España
 
-Prefiere **bosques maduros o bien estructurados** con sotobosque: robledales, hayedos, castañares, encinares, alcornocales, quejigares y pinares mixtos con frondosas, desde el nivel del mar hasta cotas montanas cercanas a los 1.800-2.000 metros.
+En bosques, dehesas y bordes de monte de España conviene separarlo de otros córvidos frecuentes:
 
-#### Comportamiento, Alimentación y Reproducción
+|Característica|Arrendajo (_Garrulus glandarius_)|Urraca (_Pica pica_)|Rabilargo (_Cyanopica cooki_)|Chova piquirroja (_Pyrrhocorax pyrrhocorax_)|
+|---|---|---|---|---|
+|**Coloración principal**|Rosado/pardo vináceo; **azul en ala**; obispillo blanco.|Blanco y negro con reflejos verdes/azules; cola muy larga.|Gris parduzco, gorro negro y **cola azul larga**.|Negro brillante; **pico y patas rojos**.|
+|**Hábitat en España**|Bosques de frondosas, pinares y dehesas.|Campos abiertos, setos, cultivos y parques.|Encinares, dehesas y pinares (centro/sur/oeste).|Riscos, cortados, pueblos y pastos de montaña.|
+|**Conducta**|Discreto entre copas, muy ruidoso al alertar.|Bulliciosa, en grupos o parejas en zonas abiertas.|Gregaria, en bandos cohesivos.|Muy gregaria y acrobática en bandos.|
 
-Es un ave diurna, discreta entre el follaje y muy vigilante. Suele moverse en parejas o pequeños grupos familiares dispersos, y en otoño se vuelve más conspicuo por sus desplazamientos en busca de fruto. Su repertorio vocal incluye un graznido rasposo y potente —que emplea como alarma para avisar a otros animales del bosque— y **imitaciones muy fieles** del maullido de un ratonero, el reclamo de otras aves o ruidos del entorno.
+#### Hábitat, Ecología y Distribución
 
-Su dieta es **omnívora y estacionalmente flexible**:
+Tiene una distribución **paleártica amplia** (Europa, norte de África y buena parte de Asia). En España habita en **robledales, encinares, alcornocales, hayedos, castañares, pinares mixtos, dehesas y sotos fluviales**, desde el nivel del mar hasta cotas montanas arboladas.
 
-- **Otoño e invierno**. Domina el consumo de **bellotas** (que transporta en una bolsa sublingual extensible para esconderlas bajo hojarasca o tierra), hayucos, castañas y frutos silvestres.
-- **Primavera y verano**. Aumenta mucho el peso de **invertebrados** (escarabajos, orugas, hormigas, arañas), además de huevos, pollos de paseriformes, pequeños roedores o reptiles cuando se presentan.
+Su alimentación es **omnívora y estacional**, con fuerte peso vegetal en otoño e invierno: **bellotas** (que esconde en miles de escondites), hayucos, castañas y bayas, complementadas en primavera y verano con **escarabajos, orugas, hormigas, caracoles, pequeños vertebrados y, ocasionalmente, huevos o pollos**.
 
-La reproducción transcurre entre **abril y junio**, con una puesta anual habitual de **4 a 7 huevos** verdosos o grisáceos finamente moteados de pardo. Construye un nido en forma de copa bien escondido en horquillas de árboles o arbustos altos (a menudo entre 2 y 8 metros), incubado principalmente por la hembra durante unos **16 a 17 días**; los pollos permanecen en el nido unas **3 semanas** y siguen ligados a los padres un tiempo tras volar.
+#### Comportamiento, Reproducción y Conservación
 
-#### Amenazas y Conservación
+Es un ave **territorial en cría y más móvil o dispersiva en otoño**, muy desconfiada y experta en aprovechar la cobertura arbórea. Construye un nido en forma de copa de ramitas y raíces en horquillas de árboles o arbustos densos, con **4 a 7 huevos** verdosos o grisáceos finamente moteados incubados unos 16-17 días; los pollos empluman en torno a las 3 semanas.
 
-A escala global y en España está catalogado como **«Preocupación Menor»** y no presenta problemas graves de conservación a corto plazo. Sus principales condicionantes locales son la **fragmentación y tala rasa de bosques maduros**, los **incendios forestales** en masas mediterráneas y, en zonas muy concretas, la **caza o control ilegal** mal justificado por su reputación como depredador de nidos, pese a su papel clave en la regeneración forestal.
+A escala global y en España figura como **«Preocupación Menor» (LC)** en las evaluaciones habituales, sin amenazas críticas sobre su conjunto poblacional, aunque depende de la continuidad forestal. Entre sus principales factores de gestión o presión destacan:
+
+- **Fragmentación y talas rasas de bosques maduros**. Reducción de árboles productores de bellota y de perchas seguras.
+
+- **Alteración de cosechas forestales**. Sequías severas o plagas (como *Lymantria* o seca de encina) que reducen el recurso otoñal.
+
+- **Conflictos cinegéticos históricos**. Menores hoy en comparación con décadas pasadas, pero sensibles a persecución local o cebos no selectivos.

@@ -1,5 +1,4 @@
 
-
 El ruiseñor común (*Luscinia megarhynchos*) es un pequeño ave paseriforme de la familia de los muscicápidos célebre en toda Europa y la cultura mediterránea por poseer uno de los cantos más potentes, ricos, melodiosos y variados del reino animal, audible tanto de día como en plena noche.
 
 En la península ibérica e islas Baleares es un reproductor estival muy común y ampliamente distribuido, estrechamente ligado a bosques de ribera, sotos fluviales y matorrales frescos y densos donde desempeña un papel ecológico relevante como insectívoro y dispersor estival de semillas.

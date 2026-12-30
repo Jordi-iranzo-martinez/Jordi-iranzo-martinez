@@ -30,7 +30,7 @@ Todos los episodios restaurados de la serie están disponibles de forma gratuita
 
 - **Grandes rapaces y carroñeras**. El [[Águila real]] (cuya caza sobre cabras monteses y zorros dio la vuelta al mundo), el [[Águila imperial ibérica]], el [[Águila perdicera]], el [[Águila culebrera]], el [[Azor]] (El proyectil viviente), el [[Halcón peregrino]], el [[Búho real]], el [[Buitre leonado]], el [[Buitre negro]], el [[Quebrantahuesos]] y el [[Alimoche]].
 
-- **Herbívoros y ungulados**. La [[Cabra montés]], el [[Ciervo]], el [[Gamo]], el [[Corzo]], el [[Rebeco]] (sarrio) y el [[Jabalí]].
+- **Herbívoros y ungulados**. La [[Cabra montés]], el [[Ciervo]], el [[Gamo]], el [[Corzo]], el [[Rebeco cantábrico]] (sarrio) y el [[Jabalí]].
 
 - **Aves forestales, acuáticas y esteparias**. El [[Urogallo cantábrico]], la [[Avutarda]], la [[Cigüeña blanca]] y [[Cigüeña negra]], el [[Web/content/Notes/Memorias Hispanas/Cultura/Música y danza/Géneros/Flamenco]], la [[Espátula]], el [[Martín pescador]], el [[Mirlo acuático]], el [[Abejaruco]], la [[Abubilla]] y los pájaros carpinteros.
 

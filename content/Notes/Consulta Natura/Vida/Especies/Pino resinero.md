@@ -1,5 +1,7 @@
 
-El pino resinero (*Pinus pinaster*), conocido también como pino negral, pino rodeno o pino marítimo, es una conífera perennifolia de gran porte perteneciente a la familia de las pináceas, nativa del Mediterráneo occidental y la fachada atlántica europea. Inconfundible por su corteza extraordinariamente gruesa, rugosa y profundamente agrietada de tonos pardo rojizos o negruzcos, sus larguísimas acículas gruesas y rígidas, y sus grandes piñas cónicas y punzantes, constituye la especie forestal productora de resina por excelencia en España y un elemento característico tanto de los arenales costeros atlánticos como de las sierras silíceas de rodeno del interior y del arco mediterráneo.
+El pino resinero (*Pinus pinaster*), conocido también como pino negral, pino rodeno o pino marítimo, es una conífera perennifolia de gran porte perteneciente a la familia de las pináceas, nativa del Mediterráneo occidental y la fachada atlántica europea. 
+
+Inconfundible por su corteza extraordinariamente gruesa, rugosa y profundamente agrietada de tonos pardo rojizos o negruzcos, sus larguísimas acículas gruesas y rígidas, y sus grandes piñas cónicas y punzantes, constituye la especie forestal productora de resina por excelencia en España y un elemento característico tanto de los arenales costeros atlánticos como de las sierras silíceas de rodeno del interior y del arco mediterráneo.
 
 #### Taxonomía y Nombres Comunes
 

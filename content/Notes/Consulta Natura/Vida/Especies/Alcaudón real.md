@@ -1,10 +1,14 @@
 
-El alcaudón real (*Lanius meridionalis*, conocido también como alcaudón real meridional o ibérico, y tratado en algunas clasificaciones internacionales junto con el alcaudón real norteño *Lanius excubitor*) es un ave paseriforme depredadora de tamaño mediano perteneciente a la familia de los lánidos. Célebre por su comportamiento de auténtica «rapaz en miniatura», su inconfundible plumaje contrastado de **dorso gris pizarra oscuro, ancho antifaz facial negro y partes inferiores blanco grisáceas con matiz rosado**, su pico negro robusto y ganchudo y su célebre costumbre de **empalar sus presas en espinas de arbustos o alambradas** como despensa, constituye el único alcaudón sedentario presente durante todo el año en los paisajes abiertos y mediterráneos de **España** y la **Comunitat Valenciana**.
+El alcaudón real (*Lanius meridionalis*, conocido también como alcaudón real meridional o ibérico, y tratado en algunas clasificaciones internacionales junto con el alcaudón real norteño *Lanius excubitor*) es un ave paseriforme depredadora de tamaño mediano perteneciente a la familia de los lánidos.
+
+Célebre por su comportamiento de auténtica «rapaz en miniatura», su inconfundible plumaje contrastado de **dorso gris pizarra oscuro, ancho antifaz facial negro y partes inferiores blanco grisáceas con matiz rosado**, su pico negro robusto y ganchudo y su célebre costumbre de **empalar sus presas en espinas de arbustos o alambradas** como despensa, constituye el único alcaudón sedentario presente durante todo el año en los paisajes abiertos y mediterráneos de **España** y la **Comunitat Valenciana**.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Lanius meridionalis* Temminck, 1820 (descrita por el naturalista neerlandés Coenraad Jacob Temminck; taxonómicamente separada como especie endémica del suroeste de Europa frente al alcaudón norteño *Lanius excubitor* de Europa central y septentrional y frente a los alcaudones desérticos africanos y asiáticos del complejo *Lanius elegans* / *L. lahtora*).
+
 - **Familia**. Laniidae (orden Passeriformes, familia que agrupa a los alcaudones verdaderos, paseriformes carnívoros dotados de pico ganchudo con diente tomial en la mandíbula superior).
+
 - **Otros nombres**. Alcaudón real ibérico, alcaudón meridional, verdugo, *botxí* o *botxí meridional* (en catalán y valenciano), *picanzo real* (en gallego) y *antxeta handia* (en euskera).
 
 #### Descripción Física e Identificación

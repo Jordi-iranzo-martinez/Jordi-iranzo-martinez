@@ -1,10 +1,14 @@
 
-El pino piñonero (*Pinus pinea*) es una conífera perennifolia de porte majestuoso y silueta inconfundible perteneciente a la familia de las pináceas, emblemática de los arenales costeros, valles y llanuras del ámbito mediterráneo. Célebre mundialmente tanto por su característica **copa aparasolada en forma de sombrilla o paraguas** como por producir los **piñones comestibles** más grandes y apreciados de la gastronomía mediterránea, constituye un árbol cultural y ecológico de primer orden en los paisajes costeros e interiores de la península ibérica.
+El pino piñonero (*Pinus pinea*) es una conífera perennifolia de porte majestuoso y silueta inconfundible perteneciente a la familia de las pináceas, emblemática de los arenales costeros, valles y llanuras del ámbito mediterráneo. 
+
+Célebre mundialmente tanto por su característica **copa aparasolada en forma de sombrilla o paraguas** como por producir los **piñones comestibles** más grandes y apreciados de la gastronomía mediterránea, constituye un árbol cultural y ecológico de primer orden en los paisajes costeros e interiores de la península ibérica.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Pinus pinea* L. (es una especie monotípica sin subespecies reconocidas, con una variabilidad genética extraordinariamente baja en toda la cuenca mediterránea debido a su intenso cultivo y dispersión humana desde la Antigüedad).
+
 - **Familia**. Pinaceae (orden Pinales, la misma familia que el pino carrasco *Pinus halepensis*, el pino resinero *Pinus pinaster*, el pino silvestre *Pinus sylvestris* y el pino laricio *Pinus nigra*).
+
 - **Otros nombres**. Pino manso, pino doncel, pino real, pino albar (en algunas comarcas andaluzas), *pi pinyer* o *pi pinyoner* (en catalán, valenciano y baleárico), *piñeiro manso* (en gallego) y *pinazi-pinua* (en euskera).
 
 #### Descripción Botánica y Morfología

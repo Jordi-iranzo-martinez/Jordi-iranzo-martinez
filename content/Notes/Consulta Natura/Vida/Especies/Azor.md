@@ -4,7 +4,9 @@ El **azor común** (*Accipiter gentilis*, reclasificado en algunas listas taxon�
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Accipiter gentilis* (Linnaeus, 1758) (en revisiones filogenéticas recientes propuesto también dentro del género *Astur* como *Astur gentilis*). En la península ibérica y Europa occidental habita la subespecie nominal *Accipiter gentilis gentilis*, existiendo una subespecie endémica insular en Córcega y Cerdeña (*A. g. arrigonii*).
+
 - **Familia**. Accipitridae (orden Accipitriformes, familia que agrupa a las águilas, buitres, milanos, aguiluchos, ratoneros, gavilanes y azores).
+
 - **Otros nombres**. Azor común, azor palomero, *astor* (en catalán, valenciano y baleárico), *azor* (en gallego) y *aztore arrunta* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,7 +16,9 @@ Es una rapaz forestal de constitución atlética, robusta y musculosa, caracteri
 Su silueta y plumaje están diseñados para la caza persecutoria de alta precisión en el interior del bosque:
 
 - **Plumaje adulto (a partir del segundo año)**. Toda la parte superior (píleo, nuca, dorso, alas y cola) es de un uniforme y elegante color **gris pizarra parduzco o gris azulado oscuro**, destacando en la cabeza una **ancha y nítida ceja de color blanco puro** que nace sobre el pico y se ensancha detrás del ojo contrastando con la mejilla negruzca. Toda la parte inferior (garganta, pecho, vientre y calzas) es de color **blanco puro**, densa y regularmente recorrida por **finas barras horizontales ondulosas de color pardo oscuro o gris negruzco**, mientras que las plumas infracoberteras caudales (bajo la cola) son de un llamativo **blanco puro esponjoso** que eriza durante los vuelos territoriales.
+
 - **Plumaje juvenil (primer año)**. Presenta un aspecto completamente distinto y críptico: el dorso es de color **pardo castaño oscuro** con los bordes de las plumas de tono ante o crema pálido (aspecto escamado), y todas las partes inferiores son de color **crema amarillento, ocre cálido o ante rosado** recorridas por **gruesas gotas y estrías longitudinales (verticales) de color pardo oscuro** (nunca barras horizontales).
+
 - **Ojos, pico y garras**. Posee ojos grandes y expresivos que evolucionan con la edad desde el **amarillo pálido** en los juveniles hasta el **amarillo dorado intenso** en adultos jóvenes y el **naranja rojizo o rojo rubí vivo** en los ejemplares adultos viejos. Su pico es corto, robusto y muy ganchudo de color negro azulado con cera amarilla, y sus patas son largas, gruesas y de color **amarillo vivo**, armadas con garras extraordinariamente largas, curvas y potentes (especialmente la uña posterior) diseñadas para atrapar y matar presas en pleno vuelo.
 
 #### Diferencias frente a Otras Rapaces Forestales Ibéricas Afines

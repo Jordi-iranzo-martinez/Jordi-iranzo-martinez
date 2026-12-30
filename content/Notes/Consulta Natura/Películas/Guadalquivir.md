@@ -31,4 +31,4 @@ El largometraje (93 minutos, apto para todos los públicos) está disponible de 
 
 - **Invertebrados y peces**. [[Araña lobo]], [[Libélula]], [[Mantis religiosa]], [[Barbo común]], [[Trucha común]]
 
-- **Flora y paisajes**. [[Pino laricio]], [[Pino piñonero]], [[Encina]], [[Alcornoque]], [[Sabina]], [[Adelfa]], [[Tamujo]], [[Junco]], [[Barrón]]
+- **Flora y paisajes**. [[Pino laricio]], [[Pino piñonero]], [[Encina]], [[Alcornoque]], [[Sabinas]], [[Adelfa]], [[Tamujo]], [[Juncos]], [[Barrón]]

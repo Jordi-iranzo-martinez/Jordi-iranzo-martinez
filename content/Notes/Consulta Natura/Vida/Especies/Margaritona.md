@@ -2,7 +2,9 @@
 tags:
   - Situación_crítica
 ---
-La margaritona (*Margaritifera auricularia*, conocida también como náyade auriculada o almeja gigante de río, y emparentada estrechamente con la margaritona de río norteña *Margaritifera margaritifera*) es un molusco bivalvo de agua dulce de gran tamaño perteneciente a la familia de los margaritiféridos. Considerada una auténtica reliquia viviente y el mayor invertebrado fluvial de Europa —con ejemplares que superan los 18 centímetros de longitud y alcanzan los 80-100 años de edad—, es una especie críticamente amenazada cuya supervivencia depende de la conservación de los tramos bajos de grandes ríos limpios y de los peces autóctonos que hospedan sus larvas parásitas (gloquidios).
+La margaritona (*Margaritifera auricularia*, conocida también como náyade auriculada o almeja gigante de río, y emparentada estrechamente con la margaritona de río norteña *Margaritifera margaritifera*) es un molusco bivalvo de agua dulce de gran tamaño perteneciente a la familia de los margaritiféridos. 
+
+Considerada una auténtica reliquia viviente y el mayor invertebrado fluvial de Europa —con ejemplares que superan los 18 centímetros de longitud y alcanzan los 80-100 años de edad—, es una especie críticamente amenazada cuya supervivencia depende de la conservación de los tramos bajos de grandes ríos limpios y de los peces autóctonos que hospedan sus larvas parásitas (gloquidios).
 
 #### Taxonomía y Nombres Comunes
 

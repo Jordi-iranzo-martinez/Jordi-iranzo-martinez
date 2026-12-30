@@ -1,5 +1,7 @@
 
-La culebra de cogulla argelina (*Macroprotodon cucullatus*) es un pequeño ofidio nocturno y crepuscular perteneciente a la familia de los colúbridos, presente en Europa únicamente en las Islas Baleares (Mallorca y Menorca), donde fue introducida en época histórica desde el norte de África. Discreta, subterránea y de movimientos pausados, destaca por su llamativo diseño cefálico oscuro en forma de «capucha» o cogulla y por poseer dentición opistoglifa con un veneno muy débil completamente inofensivo para el ser humano.
+La culebra de cogulla argelina (*Macroprotodon cucullatus*) es un pequeño ofidio nocturno y crepuscular perteneciente a la familia de los colúbridos, presente en Europa únicamente en las Islas Baleares (Mallorca y Menorca), donde fue introducida en época histórica desde el norte de África. 
+
+Discreta, subterránea y de movimientos pausados, destaca por su llamativo diseño cefálico oscuro en forma de «capucha» o cogulla y por poseer dentición opistoglifa con un veneno muy débil completamente inofensivo para el ser humano.
 
 #### Taxonomía y Nombres Comunes
 

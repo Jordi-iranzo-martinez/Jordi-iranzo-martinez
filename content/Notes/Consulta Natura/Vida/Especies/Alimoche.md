@@ -1,5 +1,7 @@
 
-El alimoche común (*Neophron percnopterus*) es el más pequeño y singular de los cuatro buitres que habitan en Europa y la península ibérica. A diferencia del buitre leonado o el buitre negro, es un ave migradora transahariana que llega cada primavera procedente del África subsahariana para reproducirse, destacando por su plumaje adulto blanco y negro, su rostro desnudo de color amarillo vivo y su sorprendente capacidad para utilizar piedras como herramientas para romper huevos.
+El alimoche común (*Neophron percnopterus*) es el más pequeño y singular de los cuatro buitres que habitan en Europa y la península ibérica. 
+
+A diferencia del buitre leonado o el buitre negro, es un ave migradora transahariana que llega cada primavera procedente del África subsahariana para reproducirse, destacando por su plumaje adulto blanco y negro, su rostro desnudo de color amarillo vivo y su sorprendente capacidad para utilizar piedras como herramientas para romper huevos.
 
 #### Taxonomía y Nombres Comunes
 

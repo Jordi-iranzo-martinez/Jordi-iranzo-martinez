@@ -1,26 +1,42 @@
 
-Las **golondrinas, vencejos y aviones** forman el gremio ecológico de las **aves insectívoras aéreas** que dominan los cielos urbanos, rurales y naturales de España durante la primavera y el verano. Aunque comparten una silueta aerodinámica con alas largas y estrechas, un vuelo acrobático incansable y una dieta basada casi en exclusiva en el **aeroplancton** (mosquitos, moscas, pulgones y pequeños insectos voladores), pertenecen a **dos órdenes evolutivamente muy distintos** —ejemplo clásico de evolución convergente—: las **golondrinas y aviones** son aves paseriformes de la familia **Hirundinidae**, mientras que los **vencejos** pertenecen al orden de los apodiformes (familia **Apodidae**), estando mucho más emparentados con los colibríes y chotacabras que con las golondrinas.
+Las **golondrinas, vencejos y aviones** forman el gremio ecológico de las **aves insectívoras aéreas** que dominan los cielos urbanos, rurales y naturales de España durante la primavera y el verano. 
+
+Aunque comparten una silueta aerodinámica con alas largas y estrechas, un vuelo acrobático incansable y una dieta basada casi en exclusiva en el **aeroplancton** (mosquitos, moscas, pulgones y pequeños insectos voladores), pertenecen a **dos órdenes evolutivamente muy distintos** —ejemplo clásico de evolución convergente—: las **golondrinas y aviones** son aves paseriformes de la familia **Hirundinidae**, mientras que los **vencejos** pertenecen al orden de los apodiformes (familia **Apodidae**), estando mucho más emparentados con los colibríes y chotacabras que con las golondrinas.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dp4o3YtcgUo?si=Sf0BabtcWaPcL65g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Taxonomía y Especies Principales en España
 
 - **Orden Passeriformes — Familia Hirundinidae (golondrinas y aviones)**. Pequeñas aves cantoras capaces de posarse sin dificultad en cables, ramas o el suelo (donde recogen barro húmedo para construir sus nidos):
-  - **Golondrina común** (*Hirundo rustica*), la más familiar en entornos rurales y periurbanos, con garganta rojo castaño y larga cola profundamente ahorquillada.
-  - **Golondrina dáurica** (*Cecropis daurica*), mediterránea y en expansión hacia el norte, con obispillo rojizo pálido, nuca castaña y nido de barro cerrado con túnel de entrada.
-  - **Avión común** (*Delichon urbicum*), estrictamente urbano y colonial, con obispillo y vientre de color blanco puro y nido semiesférico cerrado bajo aleros.
-  - **Avión zapador** (*Riparia riparia*), ligado a ríos y graveras, pardo terroso por encima con banda pectoral parda y nido excavado en túneles en taludes arenosos.
-  - **Avión roquero** (*Ptyonoprogne rupestris*), rupícola y el único mayoritariamente **sedentario** (presente todo el año en cortados rocosos y pueblos de montaña), pardo uniforme con manchas blancas en la cola abierta.
+
+	- **[[Golondrina común]]** (*Hirundo rustica*), la más familiar en entornos rurales y periurbanos, con garganta rojo castaño y larga cola profundamente ahorquillada.
+
+	- **[[Golondrina dáurica]]** (*Cecropis daurica*), mediterránea y en expansión hacia el norte, con obispillo rojizo pálido, nuca castaña y nido de barro cerrado con túnel de entrada.
+
+	- **[[Avión común]]** (*Delichon urbicum*), estrictamente urbano y colonial, con obispillo y vientre de color blanco puro y nido semiesférico cerrado bajo aleros.
+
+	- **[[Avión zapador]]** (*Riparia riparia*), ligado a ríos y graveras, pardo terroso por encima con banda pectoral parda y nido excavado en túneles en taludes arenosos.
+
+	- **[[Avión roquero]]** (*Ptyonoprogne rupestris*), rupícola y el único mayoritariamente **sedentario** (presente todo el año en cortados rocosos y pueblos de montaña), pardo uniforme con manchas blancas en la cola abierta.
+
 - **Orden Apodiformes — Familia Apodidae (vencejos)**. Aves estrictamente aéreas que **nunca se posan voluntariamente en el suelo ni en cables** (sus patas son diminutas y con los cuatro dedos dirigidos hacia adelante para agarrarse únicamente a paredes verticales o grietas):
-  - **Vencejo común** (*Apus apus*), el protagonista de los cielos urbanos estivales con sus bandos chillones (*«srii-srii»*), completamente negro parduzco salvo una pequeña mancha blanquecina en la garganta.
-  - **Vencejo pálido** (*Apus pallidus*), más mediterráneo y costero (muy abundante en ciudades del litoral como València, Alicante, Málaga o Palma), de tono pardo ratón más claro, garganta blanca más amplia y alas más anchas.
-  - **Vencejo real** (*Tachymarptis melba*), notablemente mayor (casi el doble que el común), con el dorso pardo y el **vientre y la garganta de color blanco puro** separados por un collar pardo.
-  - **Vencejo cafre** (*Apus caffer*) y **vencejo moro** (*Apus affinis*), especies africanas de obispillo blanco en proceso de colonización del sur y este peninsular.
+
+	- **[[Vencejo común]]** (*Apus apus*), el protagonista de los cielos urbanos estivales con sus bandos chillones (*«srii-srii»*), completamente negro parduzco salvo una pequeña mancha blanquecina en la garganta.
+
+	- **[[Vencejo pálido]]** (*Apus pallidus*), más mediterráneo y costero (muy abundante en ciudades del litoral como València, Alicante, Málaga o Palma), de tono pardo ratón más claro, garganta blanca más amplia y alas más anchas.
+
+	- **[[Vencejo real]]** (*Tachymarptis melba*), notablemente mayor (casi el doble que el común), con el dorso pardo y el **vientre y la garganta de color blanco puro** separados por un collar pardo.
+
+	- **[[Vencejo cafre]]** (*Apus caffer*) y **vencejo moro** (*Apus affinis*), especies africanas de obispillo blanco en proceso de colonización del sur y este peninsular.
 
 #### Claves Visuales y Conductuales para Diferenciarlos en Vuelo
 
 Aunque a contraluz pueden parecer similares, observar la **forma de las alas, la manera de volar, el posado y el vocalizo** permite separar al instante a los hirundínidos (golondrinas y aviones) de los apódidos (vencejos):
 
 1. **Forma de las alas y estilo de vuelo**. Los **vencejos** tienen alas extraordinariamente largas, estrechas y curvadas en forma de **hoz o guadaña**, batiendo con aleteos rápidos y rígidos alternados con largos planeos circulares sin doblar las alas; las **golondrinas y aviones** tienen alas más anchas y triangulares que pliegan claramente en cada aleteo, con un vuelo más elástico y ondulante.
+
 2. **Posado en cables o ramas**. Si el ave está posada en un cable eléctrico, antena o rama, **siempre es una golondrina o un avión**; los vencejos jamás se posan en cables ni en el suelo (duermen, se aparean y recolectan material para el nido en pleno vuelo).
+
 3. **Vocalizaciones**. Los vencejos emiten chillidos agudos, estridentes y prolongados en grupo (*«srii-srii»*), mientras que golondrinas y aviones producen gorjeos melodiosos, suaves y notas secas (*«uit»* o *«prrit»*).
 
 #### Tabla Comparativa de las Especies Urbanas y Rurales Más Comunes en España
@@ -51,6 +67,3 @@ Sus principales factores de amenaza son:
 - **Uso masivo de insecticidas y desaparición de puntos de barro**. Los tratamientos fitosanitarios agrícolas y urbanos reducen drasticamente el aeroplancton, mientras que el asfaltado y encauzamiento de acequias eliminan el barro húmedo necesario para que hirundínidos construyan sus nidos.
 
 - **Olas de calor extremas en verano**. Las temperaturas superiores a 40 °C bajo cubiertas metálicas o tejas provocan el abandono prematuro del nido y la muerte por deshidratación de cientos de pollos de vencejo cada verano.
-
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dp4o3YtcgUo?si=Sf0BabtcWaPcL65g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

@@ -26,7 +26,7 @@ El parque alberga cerca de un millar de especies vegetales gracias a sus distint
 
 - **Matorral mediterráneo**. Gran parte de las laderas están tapizadas por un aromático sotobosque de [[Jara pringosa]] y [[Jara cervuna]], [[Brezales]], [[Madroño]], [[romero]], [[Cantueso]] y [[Cornicabra]].
 
-- **Reliquias atlánticas y ribera**. En las gargantas húmedas y bordes de los ríos sobreviven especies impropias del entorno seco manchego, como el [[Tejo]], el [[Acebo]], el [[Abedul]], el [[Aliso]], el [[Fresno]], el [[Arraclán]] y plantas carnívoras como la [[Drosera]] en las turberas.
+- **Reliquias atlánticas y ribera**. En las gargantas húmedas y bordes de los ríos sobreviven especies impropias del entorno seco manchego, como el [[Tejo]], el [[Acebo]], el [[Abedul]], el [[Aliso]], el [[Fresno común]], el [[Arraclán]] y plantas carnívoras como la [[Drosera]] en las turberas.
 
 #### Fauna Emblemática
 

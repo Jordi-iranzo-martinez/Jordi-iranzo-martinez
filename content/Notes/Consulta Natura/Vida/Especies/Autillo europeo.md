@@ -1,69 +1,65 @@
  
-El autillo europeo (*Otus scops*) es el ave rapaz nocturna más pequeña de toda la avifauna ibérica y europea, perteneciente a la familia de los estrígidos. 
+El **autillo europeo** (*Otus scops*) es la rapaz nocturna más pequeña de España perteneciente a la familia de los estrígidos, inconfundible por su **diminuto tamaño similar al de un mirlo o un estornino**, su **plumaje extremadamente mimético de tonos pardo grisáceos o rojizos jaspeados con finas vermiculaciones que imitan a la perfección la corteza de un árbol**, sus **dos pequeños penachos cefálicos («orejas») eréctiles**, sus **grandes ojos de iris amarillo intenso** y su **inconfundible reclamo nocturno aflautado y monótono (*«tiú... tiú... tiú...»*) repetido cada dos o tres segundos**.
 
-Célebre por su extraordinario plumaje críptico de tonos gris parduzcos y corteza de árbol —que lo vuelve prácticamente invisible cuando descansa pegado al tronco de un árbol durante el día—, sus llamativos ojos de **iris amarillo limón brillante**, sus dos pequeños penachos cefálicos («orejas») y su inconfundible canto nocturno monótono, aflautado y metálico (*«tiu... tiu... tiu...»*, repetido rítmicamente cada dos o tres segundos durante las noches cálidas de primavera y verano), es el único búho estrictamente migrador transahariano de España.
+En España —donde es un **reproductor estival ampliamente distribuido por casi toda la península ibérica y las islas Baleares** (faltando únicamente en la franja más húmeda y fría del norte cantábrico y en las islas Canarias), manteniendo además pequeños núcleos invernantes sedentarios en el litoral mediterráneo cálido y el sur peninsular— desempeña un papel ecológico relevante como depredador nocturno de grandes insectos agrícolas y forestales.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Otus scops* (Linnaeus, 1758). En la península ibérica y las Islas Baleares habita la subespecie mediterránea occidental *Otus scops mallorcae* (caracterizada por un tono grisáceo algo más frío y menos rufescente que la subespecie nominal *Otus scops scops* de Europa central y oriental).
-- **Familia**. Strigidae (orden Strigiformes, familia que agrupa a los búhos, autillos, cárabos y mochuelos verdaderos, distinta de la familia Tytonidae a la que pertenece la lechuza común).
-- **Otros nombres**. Autillo, *xot* (en catalán, valenciano y baleárico), *moucho de orellas* (en gallego) y *apo-hontza* (en euskera).
+- **Nombre científico**. *Otus scops* (Linnaeus, 1758) (especie tipo del género *Otus*; en la península ibérica y las islas Baleares habita la subespecie *Otus scops mallorcae*, ligeramente más grisácea y pequeña que la subespecie nominal centroeuropea *O. s. scops*).
 
-#### Descripción Física e Identificación
+- **Familia**. Strigidae (orden Strigiformes —búhos, mochuelos, cárabos y autillos—).
 
-Es una rapaz nocturna de tamaño diminuto y silueta muy estilizada y esbelta (apenas mayor que un mirlo o un estornino), con una longitud corporal de entre **19 y 21 centímetros**, una envergadura alar de 47 a 54 centímetros y un peso extraordinariamente ligero que oscila entre los **65 y los 100 gramos** (siendo las hembras ligeramente más pesadas que los machos, especialmente antes de la puesta).
+- **Otros nombres**. Autillo, corneja pequeña (en desuso), *xot* (en Cataluña, Comunitat Valenciana e Illes Balears), *moucho de orellas* (en Galicia), *cuquiellu* / *autillu* (en Asturias) y *apo-hontz* (en el País Vasco).
 
-No existe dimorfismo sexual apreciable en el plumaje, presentando una librea críptica extraordinariamente detallada que imita a la perfección la corteza agrietada y los líquenes de los árboles:
+#### Descripción Física y Morfología
 
-- **Plumaje críptico de corteza**. El color general del cuerpo varía entre el **gris ceniza parduzco y el pardo rojizo o ferruginoso cálido** (existen distintos morfotipos cromáticos individuales más grises o más rojizos), densamente cubierto por un laberinto finísimo de vermiculaciones oscuras, rayas longitudinales negras, manchas ocráceas y puntos blancos muy contrastados sobre las plumas escapulares de los hombros (que forman una característica línea blanca en los costados del dorso).
-- **Cabeza, ojos amarillos y «orejas»**. Posee un disco facial redondeado pero poco marcado de tono gris claro bordeado por una fina línea oscura, un pico pequeño y ganchudo de color gris pizarra negruzco, unos ojos grandes y muy expresivos de **iris amarillo limón o amarillo dorado brillante**, y dos **pequeños penachos de plumas erectas** a ambos lados de la cabeza («orejas» o cuernecillos). Cuando se siente amenazado durante el día adopta una espectacular **postura críptica de camuflaje**: estira verticalmente todo el cuerpo volviéndose delgado como una rama seca, comprime el plumaje contra su cuerpo, entrecierra los ojos hasta dejar una fina rendija y yergue al máximo sus penachos cefálicos.
-- **Patas y alas**. Sus tarsos están emplumados de gris moteado hasta el nacimiento de los dedos desnudos de color gris parduzco, y sus alas son relativamente largas, estrechas y puntiagudas, proporcionándole un vuelo ágil, silencioso y ondulante.
+Es la rapaz nocturna de menor envergadura y peso de la fauna ibérica: mide entre **19 y 21 centímetros** de longitud corporal, alcanza una envergadura alar de **47 a 54 centímetros** y pesa entre **65 y 100 gramos**, presentando ambos sexos un aspecto prácticamente idéntico (siendo las hembras ligeramente más pesadas).
 
-#### Diferencias frente a Otras Pequeñas Rapaces Nocturnas Ibéricas
+Sus rasgos morfológicos más diagnósticos son:
 
-En los campos, huertos y bosques españoles puede confundirse a primera vista —especialmente en la península— con el **mochuelo europeo** (*Athene noctua*) o con ejemplares jóvenes de **búho chico** (*Asio otus*), pero sus penachos cefálicos, su menor tamaño y su silueta estilizada lo distinguen con claridad:
+- **Plumaje críptico de corteza y postura de camuflaje**. Presenta dos fases cromáticas individuales (una **fase gris parduzca** predominante en España y una **fase pardo rojiza o rufa** menos frecuente), cubiertas de un complejo diseño de **estrías verticales oscuras, finas barras transversales y manchas blancas en los hombros (escapulares)**. Cuando se siente observado durante el día, se estira verticalmente pegado al tronco, entrecierra los ojos hasta dejarlos como dos rendijas y eriza sus **dos pequeños penachos auriculares** volviéndose prácticamente invisible.
 
-|Característica|Autillo europeo (*Otus scops*)|Mochuelo europeo (*Athene noctua*)|Búho chico (*Asio otus*)|
+- **Ojos amarillos y disco facial incompleto**. Posee **ojos grandes con el iris de color amarillo limón vivo** (enmarcados por un disco facial grisáceo bordado de oscuro) y un pico corto, ganchudo y negruzco casi oculto entre las plumas rictales.
+
+- **Alas largas y patas emplumadas**. A diferencia del mochuelo europeo (de alas cortas y redondeadas), el autillo tiene **alas relativamente largas y estrechas** adaptadas a sus largas migraciones transaharianas, y tarsos cubiertos de plumas hasta la base de los dedos grisáceos.
+
+#### Diferencias frente a Otras Pequeñas Rapaces Nocturnas en España
+
+En noches primaverales, parques, huertos y dehesas de España el autillo europeo puede compararse con el **mochuelo europeo** (*Athene noctua*) y el **búho chico** (*Asio otus*), distinguiéndose fácilmente por su silueta estilizada, sus «orejas» y su canto aflautado:
+
+|Característica|Autillo europeo (_Otus scops_)|Mochuelo europeo (_Athene noctua_)|Búho chico (_Asio otus_)|
 |---|---|---|---|
-|**Tamaño y complexión**|Diminuto y muy esbelto (19-21 cm; 65-100 g).|Pequeño pero muy rechoncho y cabezón (21-23 cm; 140-200 g).|Notablemente mayor (35-37 cm; 220-350 g).|
-|**Penachos cefálicos («orejas»)**|Presentes (dos pequeños penachos eréctiles).|Ausentes (cabeza lisa, ancha y aplanada).|Presentes y muy largos y prominentes.|
-|**Color del iris (ojos)**|Amarillo limón brillante.|Amarillo pálido brillante con «cejas» blancas marcadas.|Naranja intenso o ámbar rojizo vivo.|
-|**Canto nocturno típico**|Silbido breve, puro y monótono (*«tiu... tiu... tiu...»*).|Reclamo agudo, nasal y maullante (*«kiu»* o *«gu-iik»*).|Ulular grave y apagado (*«huu... huu...»*); pollos chirrían.|
-|**Fenología en España**|Estrictamente **estival** y migrador transahariano (marzo-octubre).|Sedentario presente todo el año.|Sedentario con refuerzo invernante.|
+|**Tamaño y peso**|Muy pequeño (**19-21 cm**; 65-100 g).|Pequeño y rechoncho (**21-23 cm**; 140-200 g).|Mediano-grande (**35-37 cm**; 220-350 g).|
+|**Penachos cefálicos («orejas»)**|**Presentes** (cortos, eréctiles según estado de alerta).|**Ausentes** (cabeza ancha y aplanada).|**Muy largos y prominentes** en lo alto de la cabeza.|
+|**Color de los ojos**|**Amarillo limón** vivo.|Amarillo pálido con «cejas» blancas marcadas.|**Naranja rojizo intenso**.|
+|**Fenología y canto**|Estival (abril-septiembre); silbido aflautado **«tiú... tiú...»**.|Residente todo el año; maullido agudo **«kiú»**.|Residente todo el año; ulular grave **«huu... huu...»**.|
 
-#### Hábitat, Distribución y Migración
+#### Hábitat, Ecología y Distribución
 
-El autillo europeo posee una distribución paleártica meridional y central que abarca toda la cuenca mediterránea (península ibérica, sur de Francia, Italia, Balcanes, Grecia y norte de África), Europa central y oriental, Anatolia y Asia central hasta Siberia occidental.
+El autillo europeo posee una distribución **paleártica meridional y mediterránea**, nidificando desde la península ibérica y el noroeste de África a través del sur y centro de Europa hasta Asia central, e invernando mayoritariamente en las sabanas arboladas y el Sahel del África subsahariana (aunque un pequeño número de ejemplares permanece todo el año en enclaves térmicos del sur de España, el litoral mediterráneo y Baleares).
 
-En España es una especie fundamentalmente **estival y migradora transahariana**: llega a la península ibérica y Baleares entre **finales de marzo y abril**, cría durante la primavera y el verano y emprende el viaje de regreso en **septiembre y octubre** hacia las sabanas arboladas del África subsahariana (principalmente en el Sahel y África occidental desde Senegal hasta Nigeria y Camerún), aunque en las últimas décadas se ha vuelto cada vez más regular la presencia de pequeños grupos invernantes en zonas cálidas del litoral mediterráneo y meridional (como Andalucía litoral, Murcia, Baleares y la Comunitat Valenciana).
+En España está ampliamente distribuido por **casi toda la península ibérica y las islas Baleares** (desde el nivel del mar hasta alrededor de los 1.400-1.500 metros en montañas mediterráneas, siendo muy escaso o ausente en Galicia costera, la cornisa cantábrica húmeda y las islas Canarias).
 
-Se distribuye de forma amplia y abundante por la mayor parte de la **península ibérica** y las **Islas Baleares** (Mallorca, Menorca, Ibiza y Formentera), faltando únicamente en las zonas más frías y lluviosas del extremo norte atlántico (franja costera de Galicia y cornisa cantábrica) y en las Islas Canarias (donde aparece solo como migrador escaso o accidental). En la **Comunitat Valenciana** es una de las aves nocturnas más familiares y abundantes durante la primavera y el verano (*el xot*), presente tanto en **L'Horta de València**, naranjales, algarrobales, olivares y marjales arbolados (como L'Albufera y Pego-Oliva) como en los parques y jardines urbanos de ciudades y pueblos y en los bosques aclarados del interior de Castellón, Valencia y Alicante.
+Habita en **medios arbolados abiertos, luminosos y cálidos con abundante disponibilidad de insectos**: **dehesas de encinas y alcornoques, huertos tradicionales de frutales viejos (olivares, almendrales, algarrobos, cítricos, cerezos), bosques abiertos mediterráneos, sotos fluviales, setos arbolados, parques urbanos, jardines históricos, paseos arbolados y ruinas rurales con arbolado cercano**.
 
-Habita desde el mismo nivel del mar hasta los 1.300-1.500 metros de altitud. Selecciona ambientes abiertos o semiabiertos con presencia de árboles viejos provistos de oquedades: cultivos leñosos mediterráneos tradicionales (olivares, almendrales, algarrobales, huertos de frutales y cítricos), dehesas aclaradas, bosques de ribera (choperas, saucedas y alamedas), bordes de pinares y encinares, campings, parques urbanos y jardines arbolados.
+Su alimentación es **eminentemente insectívora**: caza principalmente de noche al acecho desde ramas bajas o en vuelos ágiles, consumiendo **grandes insectos nocturnos** como **saltamontes, grillos, alacranes cebolleros, polillas (esfíngidos y noctuidos), escarabajos (ciervos volantes, melolontas, carábidos), cigarras, mantis religiosas y arañas**, complementando su dieta en época de cría con **pequeños reptiles (salamanquesas, lagartijas), micromamíferos (musarañas, topillos jóvenes) y pequeñas aves** cuando escasean los insectos.
 
-#### Comportamiento, Canto Nocturno y Alimentación
+#### Comportamiento, Reproducción y Conservación
 
-Es un ave estrictamente **nocturna y crepuscular**. Durante todo el día permanece dormitando completamente inmóvil apoyada contra el tronco o una rama gruesa de un árbol denso, pasando totalmente inadvertida gracias a su plumaje mimético. Al caer la noche inicia su actividad vocal y de caza, delatando su presencia por su característico **canto territorial**: una única nota pura, aflautada, limpia y algo metálica (*«tiu»* o *«kiu»*), emitida de forma incansable cada 2,5 o 3 segundos durante horas seguidas, respondiendo con frecuencia la hembra a dúo con un tono ligeramente más agudo y menos regular.
+Es un ave **estrictamente nocturna y crepuscular**, que pasa todo el día inmóvil posada junto al tronco de un árbol denso y comienza su actividad al anochecer, cuando los machos (y con frecuencia también las hembras en dúo) emiten durante horas su característico **silbido monótono, aflautado y ligeramente metálico (*«tiú»* o *«kiú»*)** a intervalos regulares de unos 2,5-3 segundos.
 
-Su dieta es **eminentemente insectívora**, capturando sus presas tanto en el aire como sobre el follaje y en el suelo: grandes insectos nocturnos —especialmente **mariposas nocturnas (polillas)**, **saltamontes**, **grillos**, **grillotopos**, **chicharras o cigarras**, **escarabajos** (escarabeidos y cerambícidos) y **mantis religiosas**—, complementados con arañas, escolopendras, lombrices de tierra y, de forma puntual durante la cría de los pollos, pequeños vertebrados como lagartijas, salamanquesas, ranitas, ratones de campo jóvenes o musarañas.
+Llega de África entre finales de marzo y abril y nidifica entre **mayo y julio** (realizando una única puesta anual): al no construir nido propio, ocupa **cavidades naturales en árboles viejos, antiguos agujeros de pájaros carpinteros, grietas en muros, edificaciones rurales o cajas nido**, depositando directamente sobre el fondo entre **3 y 5 huevos de color blanco puro brillante** (a veces 6). La hembra incuba sola durante 24-25 días mientras el macho la alimenta, y ambos progenitores ceban a los pollos con cientos de insectos cada noche hasta que abandonan el hueco hacia las 3-4 semanas de edad (antes de dominar plenamente el vuelo, trepando por las ramas cercanas).
 
-#### Reproducción y Ciclo Vital
-
-La reproducción tiene lugar entre **abril y julio** (realizando habitualmente una única puesta anual). Es una especie monógama estacional que no construye nido propio: la hembra deposita los huevos directamente sobre el serrín o detritos acumulados en el fondo de **oquedades naturales de árboles viejos** (olivos centenarios, algarrobos, almendros, chopos, encinas o sauces), antiguos agujeros excavados por pitos reales o picos picapinos, grietas en muros de masías antiguas, nidos viejos de urraca o **cajas nido artificiales** (que ocupa con enorme facilidad en huertos y parques).
-
-La puesta consta habitualmente de **3 a 5 huevos** (raramente 2 o 6) de color blanco puro brillante y forma casi esférica, puestos con intervalos de dos días. La hembra incuba sola durante unos **24 a 25 días** mientras el macho le lleva insectos al hueco del nido. Los pollos nacen cubiertos de un denso plumón blanco puro (eclosión asíncrona), son cebados intensamente por ambos progenitores durante unas **3 a 4 semanas** (entre 21 y 29 días) y abandonan el nido antes de dominar plenamente el vuelo, trepando por las ramas cercanas hasta completar su independencia hacia las cinco semanas de vida.
-
-#### Amenazas y Conservación
-
-En España el autillo europeo está incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE)** —estando estrictamente prohibida su captura o molestia— y figura catalogado como «Preocupación Menor» en la Lista Roja de la UICN, aunque diversas poblaciones locales españolas y europeas muestran tendencias regresivas en las últimas décadas.
+En España figura incluido en el **Listado de Especies Silvestres en Régimen de Protección Especial (LESPRE)** y catalogado globalmente como de **«Preocupación Menor» (LC)** en la Lista Roja de la UICN, aunque los seguimientos nocturnos de aves (programa NOCTUA de SEO/BirdLife) señalan **fluctuaciones y declives locales** en comarcas agrícolas intensivas.
 
 Sus principales factores de amenaza son:
 
-- **Uso masivo de insecticidas y plaguicidas agrícolas**. Constituye su amenaza principal y directa: al depender casi en exclusiva de grandes insectos nocturnos, los tratamientos químicos intensivos en huertos de frutales, cítricos, olivares y cultivos extensivos eliminan su base alimentaria y provocan intoxicaciones secundarias.
+- **Uso masivo de insecticidas y plaguicidas agrícolas**. Al depender casi exclusivamente de grandes insectos nocturnos (ortópteros, polillas y escarabajos) para alimentarse y sacar adelante a sus pollos, los tratamientos fitosanitarios en cultivos y parques provocan escasez trófica y mortalidad directa.
 
-- **Pérdida de arbolado viejo con cavidades y agricultura intensiva**. La tala de árboles viejos y huecos (olivos centenarios, algarrobos, chopos de ribera) y la reconversión hacia cultivos súperintensivos sin árboles viejos eliminan sus lugares de nidificación, problema que se mitiga eficazmente instalando **cajas nido específicas** en huertos, jardines y bosques de ribera.
+- **Desaparición de árboles viejos con cavidades y huertos tradicionales**. El arranque de olivares, almendrales y frutales añosos, la poda drástica de arbolado urbano maduro y la rehabilitación de construcciones rurales sin mantener huecos reducen sus lugares de nidificación.
 
-- **Atropellos nocturnos y sequías en el Sahel**. Al cazar insectos atraídos por las luces de las carreteras o sobre el asfalto caliente sufre atropellos nocturnos, sumados a la degradación y sequías recurrentes en sus áreas de invernada africana.
+- **Atropellos en carreteras y sequías en áreas de invernada**. Su hábito de cazar insectos atraídos por las luces de las carreteras o sobre el asfalto templado provoca numerosos atropellos nocturnos, sumándose la degradación climática del Sahel africano.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ILbDfSs0oCs?si=rLoXCt4daOwhOOiO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

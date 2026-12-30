@@ -31,4 +31,4 @@ El documental (100 minutos, apto para todos los públicos) está disponible de f
 
 - **Invertebrados:** [[Arañas cangrejo]], [[Mantis religiosa]], [[Gran capricornio]]
 
-- **Flora:** [[Encina]], [[Alcornoque]], [[Quejigo]], [[Peonía]], [[Jara]], [[Retama]]
+- **Flora:** [[Encina]], [[Alcornoque]], [[Quejigo]], [[Peonías]], [[Jaras]], [[Retama]]

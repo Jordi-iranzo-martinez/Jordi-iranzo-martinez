@@ -2,8 +2,9 @@
 tags:
   - Pokémon
 ---
+El ánade real (*Anas platyrhynchos*), conocido también en ornitología como ánade azulón, es el pato de superficie más abundante, conocido y ampliamente distribuido de todo el hemisferio norte y de la península ibérica. 
 
-El ánade real (*Anas platyrhynchos*), conocido también en ornitología como ánade azulón, es el pato de superficie más abundante, conocido y ampliamente distribuido de todo el hemisferio norte y de la península ibérica. Ancestro salvaje directo de la inmensa mayoría de las razas de patos domésticos del mundo, destaca por el espectacular dimorfismo sexual de los adultos en plumaje nupcial —con la inconfundible cabeza y cuello de color **verde esmeralda iridiscente**, el collar blanco y el pecho castaño púrpura de los machos frente al plumaje pardo moteado críptico de las hembras—, así como por su extraordinaria plasticidad ecológica que le permite prosperar desde humedales naturales y marismas hasta parques urbanos y canales de riego.
+Ancestro salvaje directo de la inmensa mayoría de las razas de patos domésticos del mundo, destaca por el espectacular dimorfismo sexual de los adultos en plumaje nupcial —con la inconfundible cabeza y cuello de color **verde esmeralda iridiscente**, el collar blanco y el pecho castaño púrpura de los machos frente al plumaje pardo moteado críptico de las hembras—, así como por su extraordinaria plasticidad ecológica que le permite prosperar desde humedales naturales y marismas hasta parques urbanos y canales de riego.
 
 #### Taxonomía y Nombres Comunes
 

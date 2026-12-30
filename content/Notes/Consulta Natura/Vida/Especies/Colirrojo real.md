@@ -1,48 +1,52 @@
 
-El colirrojo real (Phoenicurus phoenicurus) es un pequeño y vistoso pájaro paseriforme de la familia Muscicapidae, habitante de bosques caducifolios maduros, dehesas y parques arbolados de la península ibérica, inconfundible por su llamativa cola de color rojo anaranjado vibrante que hace vibrar constantemente.
+El **colirrojo real** (*Phoenicurus phoenicurus*) es un ave paseriforme insectívora esbelta y vistosa perteneciente a la familia de los muscicápidos, inconfundible por su **cola y obispillo de color rojo anaranjado intenso (con las rectrices centrales oscuras)** que agita con un característico temblor al posarse, su **macho reproductor con frente blanca, garganta y cara negro azabache, píleo gris ceniciento y pecho/flancos naranja cálido**, y su **silueta ágil de posadero en ramas bajas y lindes arboladas**.
 
-Taxonomía y etimología
+En España —donde es principalmente un **reproductor estival localizado en bosques maduros y dehesas del interior y norte peninsular** (sistemas montañosos, robledales, castañares, pinares abiertos y dehesas, con presencia también en paso migratorio muy notable por toda la península, Baleares y el litoral mediterráneo, incluida la Comunitat Valenciana)— cumple un papel ecológico relevante como depredador de invertebrados forestales y dispersor ocasional de frutos en verano.
 
-- **Nombre científico**. Phoenicurus phoenicurus, descrita originalmente por Carlos Linneo en 1758 bajo el nombre de Motacilla phoenicurus.
+#### Taxonomía y Nombres Comunes
 
-- **Clasificación**. Orden Passeriformes, familia Muscicapidae (antiguamente incluido en la familia Turdidae).
+- **Nombre científico**. *Phoenicurus phoenicurus* (Linnaeus, 1758) (género *Phoenicurus*, familia Muscicapidae; en Europa occidental y la península ibérica se asigna habitualmente a la subespecie nominal *Phoenicurus phoenicurus phoenicurus*).
 
-- **Etimología**. Tanto el nombre genérico como el específico (Phoenicurus) proceden del griego antiguo phoiníkouros, formado por phoînix («rojo púrpura» o «carmesí») y ourá («cola»), en alusión directa al intenso color rojizo de su cola.
+- **Familia**. Muscicapidae (orden Passeriformes —papamoscas, tarabillas, collalbas y colirrojos—).
 
-- **Subespecies**. Se reconocen dos subespecies principales: la nominal (P. p. phoenicurus), distribuida por casi toda Europa y Asia hasta Siberia (incluida la península ibérica), y P. p. samamisicus, presente desde los Balcanes y Grecia hasta Oriente Próximo y el Cáucaso (caracterizada por mostrar un panel alar blanco muy visible en los machos).
+- **Otros nombres**. Colirrojo real, *cotxa cua-roja* / *cuaroja* (en Cataluña y Comunitat Valenciana), *rabirrubio* / *rabirrubia* (en referencias tradicionales), *txori-gorri* / *buztan-gorri* en referencias vascas.
 
-- **Nombres vernáculos**. Cotxa cua-roja (catalán y valenciano), rabirrubio real (gallego), buztangorri argia (euskera), Common Redstart (inglés) y Rougequeue à front blanc (francés).
+#### Descripción Física y Morfología
 
-Descripción e identificación
+Es un paseriforme de tamaño pequeño-mediano, con una longitud corporal habitual de **13 a 14,5 centímetros**, una envergadura alar de **23 a 26 centímetros** y un peso que suele situarse entre **13 y 20 gramos**, con marcado dimorfismo sexual.
 
-- **Dimensiones**. Mide entre 13 y 14,5 cm de longitud total, alcanza una envergadura alar de 20 a 24 cm y pesa entre 12 y 20 gramos. Tiene una silueta esbelta y estilizada, con patas finas y oscuras y un pico delgado y negro propio de aves insectívoras.
-- **Macho adulto (plumaje nupcial)**. Presenta una de las libreas más coloridas y contrastadas de los bosques europeos: frente blanca pura, cara y garganta de color negro intenso (a modo de antifaz), píleo y dorso de tono gris azulado pizarra, pecho y flancos de un vivo color naranja rojizo o herrumbre, y vientre blanquecino. En otoño (plumaje fresco tras la muda), el negro de la garganta y el naranja del pecho quedan parcialmente velados por los bordes claros de las plumas nuevas, que se van desgastando hacia la primavera.
-- **Hembra adulta**. Es mucho más discreta y apagada: partes superiores de tono pardo grisáceo uniforme, partes inferiores de color crema o ante rosado claro (sin negro en la garganta ni frente blanca) y un fino anillo ocular blanquecino.
-- **Rasgo diagnóstico común (la cola roja)**. Ambos sexos y todas las edades exhiben el obispillo y las plumas laterales de la cola de un intenso color rojo anaranjado brillante (con las dos plumas centrales de tono pardo oscuro), acompañados de un característico movimiento nervioso de vibración o temblor vertical de la cola cada vez que se posan.
-- **Juveniles**. Los pollos recién volantones presentan un plumaje pardo intensamente moteado y escamado de crema (similar al de un petirrojo juvenil), pero se identifican de inmediato por su cola rojo anaranjada ya plenamente desarrollada.
-- **Diferencias con el colirrojo tizón (Phoenicurus ochruros)**. Aunque comparten la cola rojiza vibrante, el macho de colirrojo tizón es de color negro carbón o gris muy oscuro en el pecho y el vientre (sin naranja ventral ni frente blanca) y muestra un panel blanco en el ala; la hembra de tizón es de tono gris humo más oscuro y uniforme tanto por encima como por debajo (sin los tonos pardos cálidos ni el pecho anteado de la hembra de colirrojo real). Además, ocupan hábitats distintos: el real es forestal y arborícola, mientras que el tizón es rupícola y urbano.
+Sus rasgos morfológicos más diagnósticos son:
 
-Hábitat y distribución
+- **Macho nupcial**. Frente blanca nítida, cara y garganta negras, píleo y dorso gris pizarra, pecho y flancos anaranjados y vientre blanquecino.
 
-- **Hábitat**. Es una especie estrictamente forestal y arborícola que selecciona bosques maduros con abundante arbolado viejo que ofrezca oquedades naturales para anidar y un estrato arbustivo poco denso para cazar: robledales, melojares, hayedos, castañares, dehesas de encinas y alcornoques, pinares aclarados, bosques de ribera, sotos fluviales, huertos tradicionales y grandes parques urbanos antiguos.
-- **Distribución en España**. Cría de forma repartida pero localizada principalmente en la mitad norte y áreas montañosas del centro peninsular: cordillera Cantábrica, Pirineos, Sistema Ibérico, Sistema Central (sierras de Gredos, Guadarrama y Ayllón), Montes de Toledo, Extremadura y sierras béticas orientales, faltando en amplias zonas deforestadas de ambas mesetas, el valle del Ebro, el sureste árido, Baleares y Canarias.
-- **Fenología**. Es un migrador transahariano estival estricto. Llega a sus áreas de cría españolas entre finales de marzo y abril, y emprende el paso postnupcial entre agosto y octubre hacia sus cuarteles de invernada en las sabanas arboladas del África tropical (Sahel), momento en el que resulta mucho más fácil observarlo por todo el territorio peninsular y balear en paso migratorio.
+- **Hembra y juvenil**. Plumaje pardo grisáceo terroso uniforme sin contraste negro en garganta ni frente blanca; el rasgo clave es el **obispillo y la cola rojo ladrillo/anaranjado** (menos saturados que en el macho adulto).
 
-Comportamiento y alimentación
+- **Movimiento de cola**. Temblor o sacudida vertical rápida y repetida de la cola al posarse.
 
-- **Conducta**. Es un ave inquieta, ágil y arborícola que suele permanecer oculta entre el follaje a media altura, aunque resulta muy visible cuando los machos cantan desde ramas despejadas. Caza tanto posándose al acecho para lanzarse sobre insectos en el suelo o entre las hojas como atrapándolos al vuelo con breves piruetas aéreas a modo de papamoscas.
-- **Vocalizaciones**. Su reclamo habitual es un silbido suave, aflautado y ascendente tipo «huit» o «fii-tek». Su canto nupcial es melodioso, rápido y algo melancólico: comienza con una nota clara y sostenida seguida de un breve trino descendente y una serie rápida de notas variadas en las que suele intercalar imitaciones de otras aves del bosque.
-- **Dieta**. Es fundamentalmente insectívoro durante la primavera y el verano, consumiendo orugas, escarabajos, dípteros, hormigas, pulgones, saltamontes, arañas y pequeños miriápodos. A finales de verano y durante la migración otoñal complementa su dieta con frutos silvestres y bayas (saúco, zarzamora, arándano, grosella).
+#### Diferencias frente a Otros Colirrojos y Aves Similares en España
 
-Reproducción
+En bosques, parques, huertos y pasos migratorios de España conviene separarlo de otros colirrojos y paseriformes de cola rojiza:
 
-- **Nidificación**. La temporada de cría transcurre entre abril y julio, realizando habitualmente una puesta anual (y ocasionalmente dos en años favorables). Es una especie troglodita que instala su nido en cavidades de árboles viejos, nidos abandonados de pájaros carpinteros, grietas en muros de piedra o edificios rurales y cajas nido artificiales. La hembra construye una taza laxa de hierba seca, musgo, corteza deshilachada y raicillas, tapizada interiormente con abundante pelo, lana y plumas.
-- **Puesta y cría**. La puesta habitual consta de 5 a 7 huevos de un llamativo color azul verdoso uniforme y brillante. La hembra incuba en solitario durante unos 12 a 14 días; ambos progenitores alimentan activamente a los pollos en el nido durante 14 a 15 días hasta que emprenden el vuelo.
+|Característica|Colirrojo real (_Phoenicurus phoenicurus_)|Colirrojo tizón (_Phoenicurus ochruros_)|Tarabilla norteña (_Saxicola rubetra_)|Papamoscas cerrojillo (_Ficedula hypoleuca_)|
+|---|---|---|---|---|
+|**Macho (cría)**|Frente blanca, **garganta negra**, gris dorsal, pecho naranja.|Gris/negruzco general; **sin frente blanca**; cola roja.|Ceja blanca ancha, garganta naranja; **cola blanca en base**.|Blanco y negro sin rojo en cola.|
+|**Hembra / juvenil**|Pardo claro; cola roja; sin moteado pectoral denso.|Pardo oscuro/ahumado; cola roja; más sombrío.|Estriada; **ceja clara muy marcada**; sin cola roja.|Pardo grisáceo; **mancha alar blanca**; sin cola roja.|
+|**Hábitat habitual**|Bosques maduros, dehesas, pinares abiertos y pasos.|Roquedos, pueblos, tejados, canteras y zonas abiertas.|Prados húmedos, pastizales y lindes en paso.|Bosques caducifolios, parques y pasos.|
 
-Estado de conservación y amenazas
+#### Hábitat, Ecología y Distribución
 
-- **Estatus legal**. Aunque a escala global figura como Preocupación Menor (LC) en la Lista Roja de la UICN, en España ha experimentado un acusado declive poblacional y una contracción de su área de cría en las últimas décadas, motivo por el cual está catalogado como «Vulnerable» (VU) en el Libro Rojo de las Aves de España (2021) y figura incluido en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE).
-- **Principales amenazas**.
-    - **Pérdida de bosques maduros y arbolado viejo**. La tala de árboles viejos con oquedades naturales, las prácticas forestales excesivamente intensivas que eliminan pies muertos o huecos y la sustitución de robledales y dehesas por plantaciones jóvenes sin cavidades para nidificar.
-    - **Uso de plaguicidas e insecticidas**. La disminución de la biomasa de insectos forestales y agrícolas por tratamientos químicos.
-    - **Sequías en el Sahel y cambio climático**. Las sequías prolongadas en sus cuarteles de invernada africanos (que reducen drásticamente la supervivencia invernal) y el desajuste fenológico entre su llegada primaveral y el pico de abundancia de orugas en los bosques europeos.
+Tiene una distribución **paleártica occidental y central**, criando desde Europa (incluida la península ibérica en núcleos dispersos) y el noroeste de África hasta Asia central, e invernando en sabanas y zonas arboladas del **África subsahariana**. En España ocupa **robledales, pinares maduros, castañares, hayedos abiertos, dehesas con arbolado viejo y sotos**, aprovechando durante los pasos **huertos, ribazos, setos y arbolado litoral**.
+
+Su dieta es **carnívora y mayoritariamente insectívora**, centrada en **orugas, escarabajos, hormigas, dípteros, arañas y larvas**, capturados tanto al acecho desde ramas como en breves vuelos o picados al suelo; en verano incorpora **bayas y frutos pequeños**.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave **territorial en época de cría y activa en estratos medios/bajos del arbolado**, con canto melódico breve y reclamos aflautados mezclados con notas ásperas. Nidifica en **cavidades de árboles viejos, huecos de muros o cajas nido**, con **5 a 7 huevos** azul verdosos pálidos incubados unas 2 semanas; los pollos abandonan el nido hacia las 2 semanas.
+
+En España figura protegida (incluida en el **LESPRE**; conviene consultar la categoría vigente en el Libro Rojo de las Aves de España y catálogos autonómicos), mientras que a escala global suele evaluarse como de **«Preocupación Menor» (LC)** con tendencias sensibles a la gestión forestal. Entre sus principales factores de amenaza destacan:
+
+- **Pérdida de árboles maduros y huecos**. Silvicultura intensiva, retirada de madera muerta y escasez de cavidades naturales.
+
+- **Uso de fitosanitarios y declive de artrópodos**. Reducción de presas clave (especialmente orugas y coleópteros) en bosques y entornos agrícolas cercanos.
+
+- **Presiones en migración e invernada**. Sequías en el Sahel, degradación de zonas de parada y colisiones/depredación en áreas urbanas.

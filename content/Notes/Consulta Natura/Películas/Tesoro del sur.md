@@ -37,7 +37,7 @@ Su ficha técnica completa puede consultarse en portales cinematográficos como 
 
 - **Insectos y arácnidos.** [[Mantis religiosa]], [[Escarabajo ciervo volante]], mariposas mediterráneas (como la cuatro colas o _Charaxes jasius_), libélulas, abejas y arañas lobo.
 
-- **Flora del monte mediterráneo.** [[Encina]], [[Alcornoque]], [[Quejigo]], [[Acebuche]], [[Madroño]], [[Lentisco]], [[Jara pringosa]], [[romero]], [[Tomillo]], [[Coscoja]] y vegetación de ribera como [[Adelfa|adelfas]], [[Fresno|fresnos]] y sauces.
+- **Flora del monte mediterráneo.** [[Encina]], [[Alcornoque]], [[Quejigo]], [[Acebuche]], [[Madroño]], [[Lentisco]], [[Jara pringosa]], [[romero]], [[Tomillo]], [[Coscoja]] y vegetación de ribera como [[Adelfa|adelfas]], [[Fresno común|fresnos]] y sauces.
 
 ##### Lugares
 

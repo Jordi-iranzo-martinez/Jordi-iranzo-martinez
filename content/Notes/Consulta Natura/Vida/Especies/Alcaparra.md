@@ -4,7 +4,9 @@ La alcaparra (*Capparis spinosa*) es un arbusto leñoso perenne de porte rastrer
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Capparis spinosa* L. (en la península ibérica y Baleares se reconocen principalmente la subespecie nominal *Capparis spinosa* subsp. *spinosa* y la subespecie inerme *Capparis spinosa* subsp. *rupestris*, además de formas a veces tratadas como *Capparis sicula*).
+
 - **Familia**. Capparaceae (orden Brassicales, emparentada estrechamente con las crucíferas o brasicáceas como la col, la mostaza o el rábano).
+
 - **Otros nombres**. Alcaparrera, tapenera (en la Región de Murcia, Alicante y sur de Valencia), tápana o tápena (el botón floral y el fruto en el sureste peninsular), *tàpera* o *taperera* (en Cataluña, Comunitat Valenciana y Baleares), y *alcaparreira* (en Galicia).
 
 #### Descripción Botánica y Morfología

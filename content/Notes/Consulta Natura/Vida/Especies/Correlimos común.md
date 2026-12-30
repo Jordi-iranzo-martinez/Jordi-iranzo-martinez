@@ -1,47 +1,52 @@
 
-El correlimos común (Calidris alpina) es una pequeña ave limícola de la familia Scolopacidae, la especie más abundante y representativa de su género en los humedales, estuarios y costas de la península ibérica durante los pasos migratorios y el invierno.
+El **correlimos común** (*Calidris alpina*) es un ave limícola pequeña y compacta perteneciente a la familia de los escolopácidos, inconfundible por su **pico negro relativamente largo y ligeramente curvado hacia abajo en la punta**, su **patrón de vuelo con una franja alar blanca nítida y centro del obispillo/cola oscuros** y, en plumaje reproductor, su **característico babero o parche ventral negro azabache** sobre un dorso rojizo y moteado.
 
-#### Taxonomía y nombres comunes
+En España —donde es **uno de los limícolas invernantes y migradores más abundantes y extendidos** por costas, estuarios, salinas, marismas, albuferas y humedales interiores (destacando el delta del Ebro, la Albufera de Valencia, el marjal de El Hondo, las marismas del Guadalquivir y Doñana, la bahía de Cádiz, las rías gallegas y cantábricas, y las islas Baleares), sin nidificación regular confirmada— cumple un papel ecológico relevante como depredador de invertebrados bentónicos en zonas intermareales y láminas someras.
 
-- **Nombre científico**. *Calidris alpina*, descrito por Carlos Linneo en 1758.
+#### Taxonomía y Nombres Comunes
 
-- **Clasificación**. Orden Charadriiformes, familia Scolopacidae.
+- **Nombre científico**. *Calidris alpina* (Linnaeus, 1758) (género *Calidris*, familia Scolopacidae; en Europa occidental y en los pasos/invernadas de España intervienen varias subespecies, entre ellas *C. a. alpina*, *C. a. schinzii* y *C. a. arctica*).
 
-- **Subespecies**. Posee una distribución circumpolar con varias subespecies reconocidas; en España se han registrado tres que migran por la fachada atlántica: *C. a. alpina* (procedente del norte de Fenoescandinavia y Rusia), *C. a. schinzii* (de Islandia, islas británicas y costas del Báltico) y C. a. arctica (del alto Ártico de Groenlandia oriental).
+- **Familia**. Scolopacidae (orden Charadriiformes —correlimos, archibebes, agujas, zarapitos y becadas—).
 
-- **Nombres vernáculos**. *Territ variant* (catalán y valenciano), pilro común (gallego), txirri arrunta (euskera), Dunlin (inglés) y Bécasseau variable (francés).
+- **Otros nombres**. Correlimos, *territ variant* / *becadell* (en Cataluña y Comunitat Valenciana), *pilro común* / *mazarico* en usos litorales, *kurlinta arrunt* en referencias vascas.
 
-#### Descripción e identificación
+#### Descripción Física y Morfología
 
-Mide entre 17 y 21 cm de longitud, alcanza de 32 a 36 cm de envergadura alar y pesa entre 40 y 60 gramos.
+Es una limícola de porte algo rechoncho y patas oscuras, con una longitud corporal habitual de **16 a 22 centímetros** (según subespecie y sexo), una envergadura alar de **32 a 40 centímetros** y un peso que suele situarse entre **40 y 70 gramos**.
 
-El plumaje adulto (nupcial) es muy contrastado y llamativo: exhibe el dorso de tonos castaño rojizo brillante listado de negro, cabeza y pecho blancos densamente estriados de oscuro y una extensa mancha negra en el vientre.
+Sus rasgos morfológicos más diagnósticos son:
 
-Con el plumaje invernal (no reproductor) pierde por completo el parche ventral negro y los tonos rojizos; adquiere una coloración discreta de tono pardo grisáceo uniforme por encima, pecho grisáceo finamente listado y partes inferiores blancas.
+- **Pico y postura**. Pico negro de longitud moderada a larga, algo más recto en machos y más decurvado en hembras; al alimentarse adopta una postura inclinada con sondeos rápidos en el fango.
 
-El plumaje juvenil es similar al adulto estival pero sin mancha negra sólida en el vientre (presenta motas oscuras en los flancos) y con bordes claros en las plumas del manto que dibujan una marcada «V» pálida en el dorso.
+- **Plumaje estival vs. invernal**. En verano luce **vientre negro**, dorso castaño rojizo y cabeza estriada; en invierno es **gris ceniciento uniforme en el dorso**, pecho grisáceo claro y vientre blanco.
 
-Tiene patas negras de longitud media y un pico negro relativamente largo y ligeramente curvado hacia abajo en el tercio distal. En vuelo muestra una franja alar blanca estrecha y el obispillo blanco dividido longitudinalmente por una banda central oscura.
+- **En vuelo**. Banda alar blanca visible, obispillo con franjas laterales blancas y centro oscuro, y vuelo sincronizado en bandos compactos.
 
-Sirve como «especie patrón» para identificar otros correlimos. Se diferencia del [[Correlimos menudo|correlimos menudo]] (*Calidris minuta*) por su mayor tamaño y pico mucho más largo y curvado; del [[Correlimos tridáctilo|correlimos tridáctilo]] (Calidris alba) por tener el dorso más oscuro y el pico algo curvo; y del correlimos zarapitín (Calidris ferruginea) por tener el pico menos largo y menos arqueado, las patas más cortas y el obispillo partido por una línea oscura (blanco puro en el zarapitín).
+#### Diferencias frente a Otros Correlimos Comunes en España
 
-#### Hábitat y distribución
+En playas, salinas, marismas y arrozales de España conviene separarlo de otros *Calidris* frecuentes:
 
-• Hábitat. En sus áreas de cría ocupa tundras árticas y subárticas, turberas, páramos húmedos y marismas costeras septentrionales. Fuera de la época reproductora selecciona estuarios, llanuras intermareales fangosas, marismas, salinas, lagunas costeras, playas arenosas con depósitos de algas y, durante los pasos migratorios, también orillas fangosas de embalses y humedales interiores.
-• Distribución y fenología. No nidifica en España, pero está presente prácticamente todo el año. Es muy abundante durante los pasos migratorios (postnupcial de julio a noviembre y prenupcial de marzo a mayo) y como invernante regular en todo el litoral peninsular, Baleares y Canarias, destacando grandes concentraciones en el delta del Ebro, las marismas del Guadalquivir, la bahía de Cádiz, L'Albufera de València, las salinas de Santa Pola, el Mar Menor y las rías gallegas.
+|Característica|Correlimos común (_Calidris alpina_)|Correlimos menudo (_Calidris minuta_)|Correlimos tridáctilo (_Calidris alba_)|Correlimos zarapitín (_Calidris ferruginea_)|
+|---|---|---|---|---|
+|**Tamaño y pico**|Mediano-pequeño (**16-22 cm**); pico negro algo curvo.|Muy pequeño (12-14 cm); pico corto, fino y recto.|Pequeño-mediano (18-21 cm); pico corto, grueso y negro.|Similar a común; pico más largo y **curvado**.|
+|**Plumaje invernal**|Grisáceo arriba; pecho gris claro; patas oscuras.|Gris/pardo claro; muy blanco abajo; patas negras.|Muy pálido/blanco nieve; **sin dedo trasero**.|Grisáceo; **obispillo blanco puro** en vuelo.|
+|**En vuelo**|Banda alar blanca; centro del obispillo oscuro.|Banda alar estrecha; lados del obispillo blancos.|Banda alar blanca muy marcada; patas negras.|Banda alar blanca; **obispillo blanco** entero.|
 
-#### Comportamiento y alimentación
+#### Hábitat, Ecología y Distribución
 
-• Conducta. Es una especie extraordinariamente gregaria fuera de la época de cría. Forma bandos muy compactos que se alimentan activamente en la bajamar y se concentran en salinas o playas tranquilas durante la pleamar. En vuelo ejecuta maniobras aéreas sincronizadas de gran precisión como defensa frente a aves rapaces.
-• Vocalizaciones. Su reclamo habitual en vuelo es un sonido nasal, áspero y vibrante tipo «krit» o «trii» seco.
-• Dieta. Busca alimento caminando rápidamente por los sedimentos fangosos o la orilla mientras sondea el sustrato de forma repetitiva con su pico sensible. Su dieta se compone principalmente de poliquetos (como Hediste diversicolor), pequeños moluscos bivalvos y gasterópodos (como Hydrobia ulvae), crustáceos isópodos y anfípodos, e insectos y sus larvas.
+Tiene una distribución **holártica circumpolar** en cría (tundras y marismas árticas/subárticas y templadas), con desplazamientos migratorios masivos hacia costas e interior de Europa, África, Asia y América. En España ocupa **playas arenosas o fangosas, estuarios, marismas mareales, salinas, lagunas costeras, arrozales inundados y humedales interiores** con amplias superficies descubiertas en bajamar o láminas someras.
 
-#### Reproducción
+Su dieta es **carnívora y bentónica**, centrada en **gusanos poliquetos y oligoquetos, pequeños moluscos, crustáceos (anfípodos, camarones) e insectos/larvas**, capturados mediante picoteo y sondeo rítmico.
 
-• Nidificación. Cría entre mayo y julio en la tundra ártica y subártica de Eurasia y Norteamérica. Es territorial durante la reproducción y el macho realiza vuelos nupciales ondulantes acompañados de trinos. El nido es una pequeña depresión en el suelo, oculta entre matas de hierba o musgo y tapizada con tallos secos.
-• Puesta y desarrollo. La hembra realiza una única puesta anual de 4 huevos piriformes de color crema, verde azulado u oliváceo con abundantes motas pardo oscuras. Ambos progenitores incuban durante unos 21 a 24 días. Los polluelos son nidífugos, abandonan el nido al poco de eclosionar, buscan alimento por sí mismos bajo el cuidado de los adultos y adquieren la capacidad de volar alrededor de las 3 semanas de vida.
+#### Comportamiento, Reproducción y Conservación
 
-#### Estado de conservación y amenazas
+Es un ave **altamente gregaria y migradora** fuera de la época de cría, formando bandos densos (de decenas a miles de ejemplares) que realizan giros coordinados ante rapaces como el esmerejón o el halcón peregrino. Cría en latitudes altas/templadas fuera de España en nidos en el suelo con **4 huevos** moteados, con cuidado parental compartido o mayoritario según subespecie.
 
-• Estatus legal. Catalogado como Preocupación Menor (LC) a nivel global, aunque algunas subespecies europeas como C. a. schinzii presentan poblaciones reducidas y declives locales. En España figura en el Listado de Especies Silvestres en Régimen de Protección Especial.
-• Principales amenazas. La transformación, drenaje y contaminación de estuarios y llanuras intermareales (vitales como áreas de invernada y reposadero migratorio), las molestias continuadas por actividades recreativas y perros sueltos en playas y marismas, y los efectos del cambio climático sobre los ecosistemas de tundra donde nidifica.
+A escala global figura como de **«Preocupación Menor» (LC)** en la Lista Roja de la UICN (con matices poblacionales por subespecie/vía de saca) y en España está protegido en el **LESPRE** y sujeto a seguimiento en censos de aves acuáticas invernantes. Entre sus principales factores de amenaza destacan:
+
+- **Pérdida y alteración de zonas intermareales y humedales**. Urbanización costera, obras portuarias, desecación o cambios en la gestión de salinas y marjales.
+
+- **Molestias en dormideros y playas de alimentación**. Tránsito humano, perros sueltos y embarcaciones que obligan a gastos energéticos repetidos en invierno.
+
+- **Contaminación y cambio climático**. Vertidos, microplásticos, alteración de comunidades bentónicas y retroceso/desfase de la tundra ártica.

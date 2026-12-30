@@ -4,7 +4,9 @@ El barbusano (*Apollonias barbujana*) es un árbol perennifolio de gran porte pe
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Apollonias barbujana* (Cav.) Bornm. (sinónimos frecuentes: *Persea barbujana* (Cav.) Mabb. & Nieto Fel. y *Laurus barbujana* Cav.; el género está dedicado al dios griego Apolo y el epíteto específico latiniza su nombre vernáculo de origen prehispánico). En la isla de La Gomera se ha citado tradicionalmente una forma de porte elevado y corteza más clara conocida como barbusano blanco (*Apollonias barbujana* subsp. *ceballosii*).
+
 - **Familia**. Lauraceae (la misma familia que el laurel canario *Laurus novocanariensis*, el til *Ocotea foetens*, el viñátigo *Persea indica* o el aguacate).
+
 - **Otros nombres**. Barbuzano, barbusano negro, ébano de Canarias y *pau-branco* (en Madeira).
 
 #### Descripción Botánica y Morfología

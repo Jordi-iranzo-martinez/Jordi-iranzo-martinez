@@ -1,10 +1,14 @@
 
-El **atún blanco** (*Thunnus alalunga*), conocido popularmente en España como **bonito del norte** o albacora, es un pez teleósteo pelágico y altamente migratorio perteneciente a la familia de los escómbridos. Inconfundible por sus **extraordinariamente largas aletas pectorales en forma de sable** —que sobrepasan claramente la vertical de la segunda aleta dorsal y la anal—, su cuerpo fusiforme y estilizado de dorso azul metálico y vientre plateado liso, y su carne blanca y delicada de altísimo valor gastronómico, constituye una de las especies pesqueras más emblemáticas y reguladas del océano Atlántico nororiental y el mar Mediterráneo.
+El **atún blanco** (*Thunnus alalunga*), conocido popularmente en España como **bonito del norte** o albacora, es un pez teleósteo pelágico y altamente migratorio perteneciente a la familia de los escómbridos.
+
+Inconfundible por sus **extraordinariamente largas aletas pectorales en forma de sable** —que sobrepasan claramente la vertical de la segunda aleta dorsal y la anal—, su cuerpo fusiforme y estilizado de dorso azul metálico y vientre plateado liso, y su carne blanca y delicada de altísimo valor gastronómico, constituye una de las especies pesqueras más emblemáticas y reguladas del océano Atlántico nororiental y el mar Mediterráneo.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Thunnus alalunga* (Bonnaterre, 1788) (especie monotípica dentro del género *Thunnus*; el epíteto específico *alalunga* significa literalmente «ala larga», en alusión directa a la longitud excepcional de sus aletas pectorales).
+
 - **Familia**. Scombridae (orden Scombriformes, familia que agrupa a los atunes verdaderos, bonitos, listados, melvas y caballas).
+
 - **Otros nombres**. Bonito del norte (denominación comercial y tradicional principal en España), albacora, *tonyina blanca* o *bonítol del nord* (en catalán y baleárico), *bonito do norte* (en gallego) y *hegaluzea* (en euskera).
 
 #### Descripción Física y Morfología

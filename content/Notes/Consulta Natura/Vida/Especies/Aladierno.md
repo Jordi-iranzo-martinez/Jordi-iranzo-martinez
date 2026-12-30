@@ -4,7 +4,9 @@ El aladierno (*Rhamnus alaternus*) es un arbusto o pequeño árbol perennifolio 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Rhamnus alaternus* L.
+
 - **Familia**. Rhamnaceae (la misma familia que el espino cerval, el arraclán o el azufaifo).
+
 - **Otros nombres**. Aladierna, carrasquilla, coscollina, sanguino, palo santo, *alader* o *llampuga* (en Cataluña, Comunitat Valenciana y Baleares), *sanguinho* (en Galicia) y *karraskila* (en el País Vasco).
 
 #### Descripción Botánica y Morfología

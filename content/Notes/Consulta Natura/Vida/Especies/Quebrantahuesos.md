@@ -1,10 +1,14 @@
 
-El quebrantahuesos (*Gypaetus barbatus*) es una gran rapaz carroñera de alta montaña perteneciente a la familia de los accipítridos, inconfundible por su colosal envergadura alar, su larga cola en forma de cuña, el antifaz negro que enmarca sus ojos rojizos y las características cerdas negras que cuelgan bajo su pico a modo de «barba». Es el único vertebrado conocido cuya dieta se basa casi exclusivamente en **huesos**, que fragmenta dejándolos caer desde gran altura sobre roquedos planos llamados «rompederos», constituyendo una de las joyas más emblemáticas y amenazadas de la fauna montañosa europea.
+El quebrantahuesos (*Gypaetus barbatus*) es una gran rapaz carroñera de alta montaña perteneciente a la familia de los accipítridos, inconfundible por su colosal envergadura alar, su larga cola en forma de cuña, el antifaz negro que enmarca sus ojos rojizos y las características cerdas negras que cuelgan bajo su pico a modo de «barba». 
+
+Es el único vertebrado conocido cuya dieta se basa casi exclusivamente en **huesos**, que fragmenta dejándolos caer desde gran altura sobre roquedos planos llamados «rompederos», constituyendo una de las joyas más emblemáticas y amenazadas de la fauna montañosa europea.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Gypaetus barbatus* (Linnaeus, 1758). En Eurasia y el norte de África habita la subespecie nominal (*Gypaetus barbatus barbatus*), mientras que en África oriental y austral se distribuye *Gypaetus barbatus meridionalis*.
+
 - **Familia**. Accipitridae (orden Accipitriformes, subfamilia Gypaetinae, linaje antiguo de rapaces necrófagas emparentado con el alimoche común *Neophron percnopterus*).
+
 - **Otros nombres**. *Trencalòs* (en catalán y valenciano), *quebraosos* (en gallego) y *ugatz* (en euskera).
 
 #### Descripción Física e Identificación
@@ -14,7 +18,9 @@ Es una rapaz de dimensiones monumentales y silueta sumamente estilizada y aerodi
 Su plumaje experimenta una lenta y espectacular transformación a lo largo de sus primeros seis o siete años de vida hasta alcanzar la librea definitiva de adulto:
 
 - **Ejemplar adulto**. Exhibe un contraste cromático extraordinario: las alas, el dorso (manto) y la larga cola son de color **gris pizarra oscuro o negro azulado** con los raquis de las plumas de color blanco marfil muy marcado. La cabeza, el cuello, el pecho y el vientre son de color blanco cremoso o anaranjado ferruginoso intenso; este tono rojizo característico no es un pigmento natural de las plumas, sino que el ave lo adquiere activamente bañándose en aguas y barros ricos en óxidos de hierro, comportamiento cosmético vinculado al estatus territorial y reproductor. En la cabeza destaca un estrecho **antifaz negro** que rodea los ojos (de iris amarillo pálido rodeado por un anillo esclerótico rojo intenso) y desciende hacia la base del pico formando dos mechones de cerdas rígidas negras («barba» o bigote).
+
 - **Ejemplares juveniles e inmaduros**. Los jóvenes de primer año presentan un plumaje pardo negruzco o negro hollín uniforme en todo el cuerpo y la cabeza, con las alas ligeramente más anchas y una mancha blanca difusa en el dorso; van aclarando progresivamente la cabeza y el vientre a lo largo de varias mudas anuales hasta completar el plumaje adulto hacia los 6-7 años.
+
 - **Diseño en vuelo**. En vuelo muestra una silueta inconfundible en toda Europa, más parecida a un halcón gigante que a un buitre típico: alas muy largas, estrechas y puntiagudas con el borde anterior algo angulado, cabeza emplumada proyectada hacia adelante y una **cola excepcionalmente larga y cuneiforme** (en forma de rombo o cuña muy pronunciada).
 
 #### Diferencias frente a Otras Grandes Rapaces Ibéricas de Montaña
@@ -70,16 +76,9 @@ Debido a su baja tasa reproductora (un máximo de un pollo al año y madurez sex
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9ddJ-ElG31I?si=fAt4PaBGWCo3WfUM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
-Mide entre 100 y 120 cm de longitud y alcanza hasta 2,9 metros de envergadura. Los adultos destacan por su cabeza clara con unas características plumas negras bajo el pico a modo de barba, y por el tono anaranjado de su pecho y vientre (producto de bañarse en aguas o barros ricos en óxido de hierro).
-
-Recibe su nombre porque recoge huesos grandes, los eleva a gran altura y los deja caer sobre zonas rocosas (_rompederos_) para fracturarlos y poder tragarlos o extraer su tuétano.
-
-En España está catalogado como especie «En Peligro de Extinción». Su población principal se concentra en los Pirineos, aunque existen proyectos activos de reintroducción en Picos de Europa, Montes Vascos y Andalucía. Puedes consultar más detalles sobre su biología y seguimiento en la web de [[SEO-Birdlife]] o en la [Fundación para la Conservación del Quebrantahuesos](https://quebrantahuesos.org).
-
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0NimWsQf4lo?si=iPjIdSv81wXE0HFS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/54ApStKwwls?si=p66wuflbeWyx2wZf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 

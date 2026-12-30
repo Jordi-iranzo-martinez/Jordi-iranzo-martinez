@@ -38,7 +38,7 @@ Al situarse en una zona de transición biogeográfica entre las regiones eurosib
 
 - **Monte mediterráneo y cultivos de abrigo**. En los fondos abrigados de los cañones del Duero, donde apenas hiela en invierno, prosperan encinares ([[Encina]]), alcornocales ([[Alcornoque]]) y enebrales ([[Enebros]]) junto a cultivos mediterráneos tradicionales como el [[Olivo]], el [[Almendro]], la [[Vid]] y los cítricos.
 
-- **Sotos de castaños y riberas**. Los castañares centenarios ([[Castaño]]) tienen un enorme peso ecológico y paisajístico en el nordeste portugués y en las comarcas zamoranas de Aliste y Sanabria, mientras que las riberas fluviales sostienen alisedas ([[Aliso]]), fresnedas ([[Fresno]]) y saucedas ([[Sauce]]) bien conservadas.
+- **Sotos de castaños y riberas**. Los castañares centenarios ([[Castaño]]) tienen un enorme peso ecológico y paisajístico en el nordeste portugués y en las comarcas zamoranas de Aliste y Sanabria, mientras que las riberas fluviales sostienen alisedas ([[Aliso]]), fresnedas ([[Fresno común]]) y saucedas ([[Sauce]]) bien conservadas.
 
 #### Fauna emblemática y especies amenazadas
 

@@ -28,7 +28,7 @@ El clima es mediterráneo continental semiárido, con precipitaciones escasas y 
 
 Aunque a primera vista parece un territorio desnudo, la flora de las Bardenas supera el millar de taxones y alberga 16 hábitats de interés comunitario especializados en sobrevivir a la sequía extrema, la salinidad y los suelos yesíferos:
 
-- **Vegetación halófila** (suelos salinos). En las depresiones endorreicas y fondos de barranco donde se acumulan sales prosperan comunidades de *[[Salicornia]] patula* (hierba salada), *[[Suaeda vera]]* y bosquetes de [[Taray]] tamarices (*Tamarix*).
+- **Vegetación halófila** (suelos salinos). En las depresiones endorreicas y fondos de barranco donde se acumulan sales prosperan comunidades de *[[Salicornia]] patula* (hierba salada), *[[Almajo dulce]]* y bosquetes de [[Taray]] tamarices (*Tamarix*).
 
 - **Matorrales gipsícolas y esteparios**. Sobre los suelos ricos en yeso crecen tomillares especializados muy raros en Europa, acompañados de [[Ontina]] (*Artemisia herba-alba*), [[Sisallo]] (*Salsola vermiculata*), [[romero]], [[Lastón]] y extensos albardinales de [[Esparto]] (*Lygeum spartum*).
 

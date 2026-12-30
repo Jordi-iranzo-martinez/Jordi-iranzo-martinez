@@ -1,5 +1,7 @@
 
-El algodón de pantano (*Eriophorum* spp.) es un género de plantas herbáceas perennes pertenecientes a la familia de las ciperáceas (juncias), propias de turberas, tremedales, praderas encharcadas y suelos ácidos muy húmedos de climas fríos y templados del hemisferio norte. Su rasgo más inconfundible y célebre son sus vistosas infrutescencias estivales con aspecto de suaves copos o pompones de algodón blanco sedoso que ondean sobre los humedales de montaña.
+El algodón de pantano (*Eriophorum* spp.) es un género de plantas herbáceas perennes pertenecientes a la familia de las ciperáceas (juncias), propias de turberas, tremedales, praderas encharcadas y suelos ácidos muy húmedos de climas fríos y templados del hemisferio norte. 
+
+Su rasgo más inconfundible y célebre son sus vistosas infrutescencias estivales con aspecto de suaves copos o pompones de algodón blanco sedoso que ondean sobre los humedales de montaña.
 
 #### Taxonomía y Nombres Comunes
 

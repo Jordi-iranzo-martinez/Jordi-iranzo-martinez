@@ -1,59 +1,59 @@
 
-La avutarda común (Otis tarda**) es el ave más voluminosa de la fauna ibérica y una de las aves voladoras más pesadas del planeta**. Es una especie emblemática de las estepas cerealistas abiertas y presenta uno de los dimorfismos sexuales más extremos del reino animal.
+La **avutarda** o **avutarda común** (*Otis tarda*) es un ave terrestre de gran porte perteneciente a la familia de los otídidos, inconfundible por su **enorme tamaño y marcada diferencia sexual**, su **plumaje dorsal pardo leonado o arenoso barrado de negro con partes inferiores blancas**, su **cuello largo y grisáceo** (que en el macho reproductor luce **largos bigotes o barbas blancas rígidas a ambos lados del pico** y un **tinte castaño oxidado en el pecho**) y su **vuelo pesado y potente con amplias bandas blancas en las alas**.
+
+En España —donde alberga el **núcleo poblacional más importante del mundo** (con una proporción muy alta de los ejemplares europeos, concentrados en llanuras cerealistas y estepas de Castilla y León, Castilla-La Mancha, Extremadura, Madrid y Aragón)— cumple un papel ecológico relevante como herbívoro y omnívoro de espacios abiertos, dispersor de semillas y bioindicador de agroecosistemas extensivos.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Otis tarda* Linnaeus, 1758 (especie tipo del género *Otis*; en la península ibérica se asigna habitualmente a la subespecie nominal *Otis tarda tarda*).
+
+- **Familia**. Otididae (orden Otidiformes —avutardas y sisones—).
+
+- **Otros nombres**. Avutarda común, *pioc* / *pioc salvatge* (en usos catalanes/valencianos históricos), *abetarda* (en Galicia/referencias occidentales), *baso-oilo* / *autarda* en referencias vascas.
+
+#### Descripción Física y Morfología
+
+Es una de las aves voladoras más pesadas de Europa, con un **dimorfismo sexual extraordinario**: los machos adultos suelen medir entre **90 y 105 centímetros** de longitud corporal (con envergaduras de **190 a 240 cm** y pesos que varían mucho según estación, con frecuencia entre **8 y 16 kg** o más), mientras que las hembras son mucho menores (**75-85 cm** y unos **3,5-5 kg**).
+
+Sus rasgos morfológicos más diagnósticos son:
+
+- **Librea críptica y dimorfismo**. Dorso leonado/ocráceo vermiculado y barrado de negro; vientre blanco; el macho en celo exhibe **fibras blancas eréctiles en la base del pico («bigotes»)** y una **banda pectoral castaño-rojiza**.
+
+- **Alas en vuelo**. En vuelo muestra un contraste llamativo de **primarias oscuras y amplias zonas blancas** en las coberteras/secundarias, con cuello estirado y patas robustas sin dedo posterior (*hallux* ausente).
+
+- **Ausencia de glándula uropigia funcional desarrollada**. Como otros otídidos, depende mucho del polvo y del cuidado del plumaje.
+
+#### Diferencias frente a Otras Aves de Estepa en España
+
+En llanuras cerealistas, barbechos y estepas de España conviene separarla de otras aves de espacios abiertos:
+
+|Característica|Avutarda (_Otis tarda_)|Sisón común (_Tetrax tetrax_)|Alcaraván común (_Burhinus oedicnemus_)|Grulla común (_Grus grus_)|
+|---|---|---|---|---|
+|**Tamaño**|Enorme (**75-105 cm**; dimorfismo marcado).|Mediano (40-45 cm).|Mediano (38-46 cm).|Muy alta y esbelta (110-120 cm).|
+|**Cabeza y cuello**|Cuello largo gris; **barbas blancas** (macho en celo).|Cuello gris/negro con collar blanco/negro (macho).|Cabeza grande, **ojos amarillos**, lista superciliar clara.|Cabeza gris con **mancha roja** en coronilla.|
+|**Vuelo**|Pesado; grandes manchas blancas en alas.|Zumbido alar característico; blanco en alas.|Rápido, bajo, con blanco en alas.|Cuello y patas muy estirados; en bandos en «V».|
+
+#### Hábitat, Ecología y Distribución
+
+Tiene una distribución **paleártica fragmentada** (de la península ibérica y Europa central/oriental hasta Asia central). En España ocupa **estepas cerealistas, cultivos extensivos de secano, barbechos, linderos, pastizales y llanuras abiertas** con poca presencia humana directa y escaso arbolado alto.
+
+Su dieta es **omnívora con fuerte base vegetal**: **brotes, hojas, leguminosas, cereales y semillas**, complementados en primavera y verano con **insectos grandes (ortópteros, coleópteros), caracoles y, ocasionalmente, pequeños vertebrados**.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave **gregaria y sedentaria o de movimientos locales** (formando bandos separados por sexos gran parte del año). En primavera los machos realizan la célebre **exhibición de la «rueda»**, inflando bolsas gulares y volviendo el plumaje blanco del revés para atraer a las hembras; el sistema de apareamiento es promiscuo/lek laxo y las hembras asumen en solitario la incubación y la cría.
+
+Nidifica en el suelo en depresiones someras entre el cereal o el barbecho, con **2 a 3 huevos** oliváceos moteados incubados unos 25-28 días; los pollos son precoces y permanecen con la madre durante meses.
+
+A escala global figura como **«Vulnerable» (VU)** en la Lista Roja de la UICN (con matices de evaluación nacional/regional según el Libro Rojo y el **LESPRE**, además de protección europea en el Anexo I de la Directiva Aves). Entre sus principales factores de amenaza destacan:
+
+- **Colisiones y electrocuciones en tendidos eléctricos**. Uno de los mayores factores de mortalidad adulta por su gran envergadura y vuelos entre zonas de alimentación y descanso.
+
+- **Intensificación agrícola y cosecha mecanizada**. Pérdida de barbechos, uso de fitosanitarios y cosechadoras tempranas que destruyen nidos y pollos.
+
+- **Fragmentación del hábitat y molestias**. Vallados cinegéticos, infraestructuras, regadíos intensivos y tráfico en pistas rurales.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/c5V4XFbA4x8?si=zjtaaZxlCE_I6QTO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-Taxonomía y morfología
-
-• Clasificación científica. Pertenece al orden Otidiformes y a la familia Otididae, siendo la única representante del género Otis. En España se encuentra la subespecie nominal (Otis tarda tarda).
-• Dimorfismo sexual extremo. Es una de las aves vivas con mayor diferencia de tamaño entre sexos. Los machos adultos miden entre 90 y 105 cm de altura, alcanzan una envergadura alar de hasta 2,40 metros y pesan habitualmente entre 11 y 15 kg (con récords cercanos a los 18 kg), llegando casi a triplicar el peso de las hembras, que rondan los 3,5 a 5 kg.
-• Plumaje críptico. Ambos sexos tienen cabeza y cuello de color gris azulado, partes inferiores blancas y el dorso pardo rojizo o dorado con un denso barrado transversal negro que les permite camuflarse en el terreno.
-• Rasgos exclusivos del macho. En época reproductora, el macho desarrolla una banda ancha de color castaño rojizo intenso en la base del cuello y el pecho, además de unas largas y características plumas filamentosas blancas a ambos lados de la base del pico («bigotes» o barbas).
-• Adaptación terrestre. Carece de dedo posterior (hálux) y posee patas muy largas, gruesas y fuertes con tres dedos cortos dirigidos hacia delante, optimizadas para caminar grandes distancias y correr con agilidad.
-
-Hábitat y distribución
-
-• Distribución mundial. Se extiende de forma fragmentada desde la península ibérica y el norte de Marruecos a través de Europa central y oriental hasta las estepas de Asia central y China.
-• Bastión español. España alberga aproximadamente la mitad de la población mundial de avutardas (estimada en más de 23.000–30.000 ejemplares según censos de SEO/BirdLife y el MITECO). Sus principales núcleos se concentran en Castilla y León (especialmente Tierra de Campos y las lagunas de Villafáfila), Extremadura, Castilla-La Mancha y Madrid.
-• Preferencia de entornos. Habita llanuras extensas, abiertas y totalmente desarboladas. Su hábitat original eran las estepas naturales, pero se ha adaptado a los agrosistemas tradicionales de secano en mosaico (cereal, barbechos, rastrojos, leguminosas y pastizales) con baja densidad humana e infraestructuras.
-
-Comportamiento y reproducción ("La Rueda")
-
-• Carácter gregario y segregación. Es un ave muy recelosa y esquiva que vive en bandos durante casi todo el año, aunque con una marcada segregación sexual: los machos forman bandos separados de los de las hembras y los jóvenes.
-• Sistema de lek y exhibición. En primavera (entre marzo y abril), los machos se reúnen en zonas tradicionales de exhibición (leks) para realizar una de las paradas nupciales más espectaculares de la fauna europea, conocida como «la rueda».
-Heraldo de Aragón
-Avutardas, machos de cara al sol
-DiCYT
-Rueda de cortejo de machos de avutarda.
-Náyade Nature
-Cómo es el cortejo nupcial de la avutarda común en primavera
-SEO/BirdLife
-Avutarda euroasiática - SEO/BirdLife
-Agencia SINC
-La avutarda basa su atractivo sexual en sus atributos, no en sus ...
-Malone Nature
-Fotografiando el celo de la Avutarda - Malone Nature
-Facebook
-Cómo es el cortejo nupcial de la avutarda común en primavera
-Facebook
-Cómo es el cortejo nupcial de la avutarda común en primavera
-Destino: La Naturaleza - WordPress.com
-Avutarda (Otis tarda) – Destino: La Naturaleza
-Erithacus
-La Rueda de la Avutarda, un espectáculo entre cultivos | El Blog del ...
-• Mecánica de «la rueda». El macho infla un saco gular subcutáneo en el cuello hasta darle un aspecto esférico, abate la cabeza hacia atrás, pliega la cola sobre el dorso y gira sus alas del revés mostrando el envés completamente blanco. De este modo, el ave pasa de ser críptica a parecer una enorme bola blanca visible a kilómetros de distancia.
-• Nido y cría. Las hembras seleccionadas se encargan en solitario de todo el proceso reproductor. No construyen nido: excavan una ligera depresión directamente en el suelo, habitualmente entre el cereal alto. Ponen de 1 a 3 huevos oliváceos moteados que incuban durante 25–28 días. Los pollos son nidífugos y permanecen junto a la madre durante meses hasta su independencia.
-
-Alimentación
-
-• Dieta omnívora estacional. En otoño e invierno su alimentación es casi exclusivamente herbívora, basada en brotes verdes de cereal, hierbas, hojas de leguminosas (alfalfa, veza), semillas y frutos silvestres.
-• Aporte proteico en primavera y verano. Durante la época cálida incrementa el consumo de invertebrados (escarabajos, saltamontes, grillos, hormigas) y ocasionalmente pequeños vertebrados (roedores, lagartijas o pollos de otras aves). Los pollos se alimentan casi únicamente de insectos durante sus primeras semanas de vida.
-• Automedicación en machos. Investigaciones del CSIC han documentado que los machos consumen deliberadamente escarabajos tóxicos de la familia Meloidae (como aceiteras y cantáridas, ricos en cantaridina) durante el celo para eliminar parásitos internos y demostrar su vigor físico a las hembras.
-
-Estado de conservación y amenazas
-
-• Catalogación. Está catalogada como Casi Amenazada (NT) a nivel mundial por la UICN y figura en el Listado de Especies Silvestres en Régimen de Protección Especial (LESRPE) en España (además de estar clasificada como Vulnerable en el Libro Rojo de las Aves de España).
-• Principales amenazas. Es sumamente sensible a la transformación de su hábitat. Sus mayores peligros son la intensificación agrícola (eliminación de barbechos y linderos, uso de pesticidas que reducen los insectos para los pollos, cosechado temprano que destruye nidos), la colisión con tendidos eléctricos (su gran envergadura y peso dificultan las maniobras rápidas en vuelo), la fragmentación del territorio por infraestructuras y parques solares/eólicos, y las molestias humanas en época de celo y cría.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/KaFTvC5gGOY?si=S-1l7x8hM8l5n-c-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

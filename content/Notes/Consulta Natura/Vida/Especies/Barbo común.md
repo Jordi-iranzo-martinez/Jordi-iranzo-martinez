@@ -2,7 +2,6 @@
 tags:
   - Pokémon
 ---
-
 El barbo común ibérico (*Luciobarbus bocagei*) es un pez óseo de agua dulce perteneciente a la familia de los ciprínidos, endémico de las grandes cuencas hidrográficas atlánticas del centro y noroeste de la península ibérica.
 
 Considerado durante mucho tiempo una subespecie del barbo común centroeuropeo (*Barbus barbus*), los estudios genéticos y morfológicos confirmaron su estatus como especie ibérica independiente, constituyendo el pez autóctono de gran porte más emblemático de los ríos Duero y Tajo.

@@ -2,63 +2,68 @@
 tags:
   - Situación_crítica
 ---
-La [cerceta pardilla](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/marmaronettaangustirostris_tcm30-483586.pdf) (*Marmaronetta angustirostris*) es una pequeña anátida mediterránea catalogada En Peligro de Extinción y declarada oficialmente En Situación Crítica en España, considerada el pato más amenazado de Europa.
+La **cerceta pardilla** (*Marmaronetta angustirostris*) es un pato de superficie pequeño y esbelto perteneciente a la familia de los anátidos, inconfundible por su **plumaje pardo arenoso o grisáceo salpicado de manchas claras irregulares («como moteado de agua o paja»)**, su **antifaz o mancha ocular oscura que se extiende hacia la nuca**, su **pequeño penacho nucal despeinado** y su **pico oscuro, estrecho y recto** (que le da el epíteto *angustirostris*).
+
+En España —donde constituye una de las joyas más amenazadas de la avifauna acuática europea, con sus núcleos reproductores principales en el **sureste peninsular y el litoral mediterráneo** (especialmente en los humedales de la **Comunitat Valenciana**, como El Hondo, las Salinas de Santa Pola y l'Albufera, además de Andalucía, Murcia y enclaves baleares)— cumple un papel ecológico clave como herbívoro y filtrador de aguas someras, dispersando semillas y propágulos de macrófitos acuáticos.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Marmaronetta angustirostris* (Ménétriés, 1832) (especie monotípica del género *Marmaronetta*).
+
+- **Familia**. Anatidae (orden Anseriformes —patos, gansos y cisnes—).
+
+- **Otros nombres**. Cerceta pardilla, *xixella* / *rosella* (en Cataluña y Comunitat Valenciana), *becs de serra* / *roseta* en usos locales mediterráneos.
+
+#### Descripción Física y Morfología
+
+Es una anátida discreta y algo más estilizada que la cerceta común, con una longitud corporal habitual de **39 a 42 centímetros**, una envergadura alar de **63 a 67 centímetros** y un peso que suele situarse entre **400 y 570 gramos** (con dimorfismo sexual muy sutil, siendo los machos algo mayores y con el penacho nucal más marcado).
+
+Sus rasgos morfológicos más diagnósticos son:
+
+- **Plumaje jaspeado sin espejo alar**. A diferencia de la mayoría de patos de superficie, **carece de espejo alar brillante**; las alas son pardo grisáceas uniformes y el cuerpo muestra un moteado pardo claro/crema muy característico.
+
+- **Cabeza con «antifaz»**. Mancha oscura alrededor del ojo que se prolonga hacia atrás, contrastando con el tono claro de las mejillas y el cuello.
+
+- **Silueta en el agua**. Flota baja, con cola relativamente larga y algo levantada al nadar.
+
+#### Diferencias frente a Otras Cercetas y Patos Pequeños en España
+
+En marjales, salinas, arrozales y lagunas de España (especialmente en el Mediterráneo y el sur) conviene separarla de otras anátidas pequeñas:
+
+|Característica|Cerceta pardilla (_Marmaronetta angustirostris_)|Cerceta común (_Anas crecca_)|Cerceta carretona (_Spatula querquedula_)|Tarro canelo (_Tadorna ferruginea_)|
+|---|---|---|---|---|
+|**Coloración general**|Pardo arenoso moteado; **sin espejo alar**.|Gris/pardo; macho con **franja verde** en cabeza y espejo verde.|Pardo/anteado; **ceja blanca** nítida en macho; espejo azulado.|Canela/anaranjado intenso; cabeza más clara (exótica/escasa).|
+|**Cabeza**|Antifaz oscuro + pequeño moño nucal.|Castaño/verde (macho); parduzca con lista ocular (hembra).|Castaño oscuro con amplia ceja blanca (macho).|Cuello y cuerpo anaranjados, sin moteado.|
+|**Hábitat en España**|Humedales salobres/dulces mediterráneos y del sur.|Humedales amplios, invernante muy común.|Paso migratorio en lagunas, marjales y arrozales.|Apariciones puntuales/asilvestradas.|
+
+#### Hábitat, Ecología y Distribución
+
+Tiene una distribución **mediterránea y centroasiática fragmentada**, con poblaciones disyuntas en el norte de África, el sur de Europa, Oriente Próximo y Asia central. En España ocupa **marjales, salinas, lagunas litorales, albuferas, humedales endorreicos y arrozales** con **láminas de agua someras, vegetación palustre densa (carrizo, enea, taray)** y aguas con salinidad variable.
+
+Su dieta es **omnívora con fuerte base vegetal y de invertebrados acuáticos**, incluyendo **semillas y partes vegetativas de plantas acuáticas** (rupia, potamogetones, caráceas), **larvas de insectos, crustáceos y pequeños moluscos**, capturados mediante filtración superficial o inmersión parcial.
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un pato **discreto, tímido y gregario** fuera de la época de cría, formando grupos pequeños o medianos en humedales protegidos. Nidifica entre **abril y junio** en matas densas de vegetación ribereña o sobre islotes secos cerca del agua, con puestas amplias (a menudo de **7 a 12 huevos** crema) incubadas por la hembra unas 3 semanas; los pollos son nidífugos.
+
+Está catalogada como **especie amenazada** a nivel global y nacional (con protección estricta en España —incluida en el **LESPRE**, el Catálogo Español de Especies Amenazadas y el Anexo I de la Directiva Aves— y planes de recuperación autonómicos, como en la Comunitat Valenciana y Andalucía). Entre sus principales factores de amenaza destacan:
+
+- **Pérdida, alteración y salinización/desecación de humedales**. Reducción de láminas someras y vegetación sumergida de calidad.
+
+- **Fluctuaciones hídricas y gestión del arrozal**. Cambios bruscos de nivel o usos agrícolas incompatibles durante la incubación.
+
+- **Predación, molestias y contaminación**. Mamíferos asilvestrados, córvidos/rapaces en humedales fragmentados, botulismo y residuos/plomo.
+
+<FollowUp>
+Si quieres, seguimos con la siguiente ficha de tu carpeta **Vida** (por ejemplo, **Cerceta común**, **Malvasía cabeciblanca** o la siguiente especie de tu lista) siempre dentro de un **bloque Markdown** listo para copiar.
+</FollowUp>
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Bk27fqFpslU?si=QuKgDkXbUKYLp2DZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Morfología y Comportamiento en Vuelo
-
-Es un pato de tamaño medio-pequeño, silueta estilizada, cuello largo y fino, y cabeza relativamente grande con una característica cresta o "coleta" despeinada en la nuca (más evidente en los machos durante el cortejo).
-
-Carece de colores llamativos y apenas presenta dimorfismo sexual. Ambos sexos exhiben un tono general pardo arenoso pálido profusamente moteado de manchas redondeadas beige o blanquecinas (de ahí su nombre en inglés, Marbled Duck o pato jaspeado).
-
-Destaca un antifaz o mancha oscura alargada alrededor y detrás de cada ojo hacia la nuca, contrastando con unas mejillas y garganta más claras. El pico es largo, estrecho y negruzco, y carece de espejuelo colorido en las alas (que son pardo claro uniforme).
-
-En vuelo presenta un aspecto pálido y ligero, desplazándose a menudo a baja altura y de forma silenciosa sobre la vegetación palustre.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aeH3dx7RhnM?si=rUsDSgnxs_NsgS-z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-#### Ecología, Hábitat y Reproducción
-
-Selecciona humedales mediterráneos estacionales o permanentes de aguas someras (de menos de 1 metro de profundidad), dulces o ligeramente salobres, con abundante vegetación sumergida y orillas densamente cubiertas de [[Carrizo]] (*Phragmites australis*), [[Enea]] (*Typha* spp.) o [[Taray]] (*Tamarix* spp.).
-
-Es una anátida de superficie (apenas bucea salvo para escapar) que se alimenta en aguas poco profundas filtrando limos o picoteando en la superficie: consume semillas de plantas acuáticas y palustres, brotes tiernos y una alta proporción de invertebrados acuáticos (larvas de dípteros, coleópteros y pequeños moluscos), fundamentales para hembras ponedoras y pollos.
-
-Está adaptada a las fuertes fluctuaciones hídricas del clima mediterráneo. Cuando las lluvias llenan las marismas y lagunas temporales, maximiza su esfuerzo reproductor ("estratega de la r"): forma parejas monógamas entre marzo y abril y realiza puestas muy numerosas de 7 a 14 huevos (ocasionalmente más) en nidos ocultos entre la vegetación densa de la orilla o islas interiores. Los pollos son nidífugos y siguen a la hembra desde el primer día.
-
-#### Evolución Poblacional y Distribución en España
-
-España alberga la principal población reproductora de Europa occidental, actuando como puente con las poblaciones del norte de África (Marruecos, Argelia y Túnez).
-
-Tras sufrir un grave declive que la llevó a tocar fondo en la década de 2010 —bajando de las 50 parejas reproductoras y motivando su declaración en Situación Crítica en 2018—, los esfuerzos coordinados de conservación y unos ciclos hidrológicos favorables han impulsado un repunte histórico: en 2024 se alcanzaron 130 polladas y 806 pollos (superando el objetivo europeo de 125 parejas) y en 2025 se consolidó la tendencia ascendente con 143 parejas solo en Andalucía.
-
-Núcleos principales en España:
-
-- **Andalucía**: Las Marismas del Guadalquivir (Espacio Natural de [[Web/content/Notes/Consulta Natura/Lugares/Doñana]] y Brazo del Este en Sevilla) y humedales de Cádiz y Almería concentran una parte mayoritaria de la población.
-
-- **Comunitat Valenciana**: Constituye el otro gran bastión peninsular, destacando el Parque Natural de [[El Hondo]] y las [[Salinas de Santa Pola]] (Alicante), el [[Clot de Galvany]] (Elche), el [[Marjal del Moro]] (Sagunto) y la [[Albufera de València]].
-
-- **Otros núcleos**: Presencia reproductora menor y fluctuante en Islas Baleares ([[S'Albufera de Mallorca]]), Castilla-La Mancha (lagunas manchegas) y Región de Murcia.
-
-#### Amenazas
-
-A pesar de la notable recuperación reproductora registrada desde 2021, la supervivencia a largo plazo de la cerceta pardilla en España sigue condicionada por presiones críticas sobre los humedales mediterráneos:
-
-- **Desecación, sequías y déficit hídrico**. La pérdida de superficie inundable por extracción de aguas subterráneas para regadío, la alteración de los ciclos naturales de inundación y las sequías prolongadas agravadas por el cambio climático reducen drásticamente su hábitat de cría.
-
-- **Degradación y eutrofización del agua**. La contaminación por fertilizantes agrícolas y vertidos urbanos deteriora la calidad del agua, destruye las praderas subacuáticas y favorece brotes estivales mortales de botulismo aviar.
-
-- **Mortalidad en artes de pesca y caza**. El ahogamiento accidental de pollos y adultos en nasas cangrejeras instaladas para capturar cangrejo rojo americano constituye una causa directa de mortalidad documentada en marismas, junto con disparos accidentales durante la caza de otras anátidas por su plumaje poco llamativo.
-
-- **Especies exóticas invasoras**. La presencia de carpas (*Cyprinus carpio*) enturbia el agua eliminando su alimento, mientras que depredadores introducidos como el visón americano o ratas depredan puestas y pollos.
-
-#### Conservación
-
-Incluida como especie En Situación Crítica desde 2018 (Orden TEC/1078/2018), cuenta con un Grupo de Trabajo estatal coordinado por el Ministerio para la Transición Ecológica (MITECO) que declara prioritarias las inversiones de restauración hídrica y compra de terrenos en humedales clave.
-
-El Proyecto [[LIFE Cerceta Pardilla]], coordinado por la Fundación Biodiversidad junto a administraciones autonómicas y ONG (como SEO/BirdLife y ANSE), ha restaurado más de 3.000 hectáreas de humedales, adquirido fincas estratégicas en [[El Hondo]] y [[Web/content/Notes/Consulta Natura/Lugares/Doñana]] para garantizar su inundación ecológica e instalado rejillas excluidoras en nasas cangrejeras.
-
-Programas de cría ex situ desarrollados en centros especializados (como la Cañada de los Pájaros en Sevilla y el Centro de Recuperación de Fauna de El Saler en València) permiten liberar anualmente centenares de ejemplares marcados con emisores GPS para reforzar los núcleos silvestres y estudiar sus rutas de dispersión.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jQZDXdqHAoA?si=ET77aqDbXOJO23U4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

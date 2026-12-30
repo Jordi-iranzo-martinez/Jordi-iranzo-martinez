@@ -1,5 +1,7 @@
 
-La calandria común (*Melanocorypha calandra*) es el mayor y más robusto de los aláudidos europeos, emblemática de las grandes llanuras cerealistas, estepas herbáceas y barbechos abiertos de la península ibérica. Destaca por su constitución maciza, su potente pico cónico adaptado a triturar semillas duras, sus llamativas manchas negras a ambos lados del cuello y su potente canto territorial repleto de trinos e imitaciones de otras aves que emite tanto desde posaderos bajos como en vuelos nupciales a gran altura.
+La calandria común (*Melanocorypha calandra*) es el mayor y más robusto de los aláudidos europeos, emblemática de las grandes llanuras cerealistas, estepas herbáceas y barbechos abiertos de la península ibérica. 
+
+Destaca por su constitución maciza, su potente pico cónico adaptado a triturar semillas duras, sus llamativas manchas negras a ambos lados del cuello y su potente canto territorial repleto de trinos e imitaciones de otras aves que emite tanto desde posaderos bajos como en vuelos nupciales a gran altura.
 
 #### Taxonomía y Nombres Comunes
 

@@ -1,58 +1,52 @@
 
-El **avellano** (*Corylus avellana*) es un arbusto grande o pequeño árbol caducifolio perteneciente a la familia de las betuláceas, cultivado desde la Antigüedad por sus valiosos frutos secos (las avellanas) y muy característico de los bosques caducifolios frescos, barrancos umbríos y sotos de ribera de España y Europa. 
+El **avellano** o **avellano común** (*Corylus avellana*) es un arbusto caducifolio o arbolillo de porte múltiple perteneciente a la familia de las betuláceas, inconfundible por su **cepillo de múltiples vástagos flexibles y rectos que brotan desde la base**, sus **hojas grandes, redondeadas o acorazonadas con borde doblemente aserrado y ápice agudo**, sus **amentos masculinos colgantes amarillentos que se abren a finales de invierno** y su **fruto seco comestible (la avellana), envuelto en un cascabillo o involucro foliáceo acampanado y laciniado**.
 
-Inconfundible por su porte ramificado desde la base en múltiples varas rectas y flexibles, sus grandes hojas redondeadas y doblemente aserradas con tacto áspero, sus largos **amentos masculinos colgantes que florecen en pleno invierno** antes de que broten las hojas y sus frutos encerrados en una envoltura foliácea acampanada («zurrón» o cúpula), constituye una especie clave tanto en la ecología forestal como en la fruticultura mediterránea y atlántica.
+En España —donde es **autóctono y abundante en el tercio norte peninsular** (cornisa cantábrica, Galicia, Pirineos y montañas del Sistema Ibérico septentrional) y aparece de forma más localizada en riberas y barrancos frescos del interior y este (como enclaves húmedos de Cataluña y la Comunitat Valenciana), además de contar con un **cultivo comercial destacado en Tarragona y Asturias**— cumple un papel ecológico relevante como arbusto de sotobosque, estabilizador de riberas y productor de frutos secos clave para mamíferos y aves forestales.
 
 #### Taxonomía y Nombres Comunes
 
-- **Nombre científico**. *Corylus avellana* L. (el epíteto específico *avellana* hace referencia a la ciudad italiana de Avella, en la Campania, célebre ya en época romana por el cultivo de sus avellanos). En el ámbito mediterráneo europeo se cultiva también ocasionalmente su pariente próximo el **avellano de Lambert o avellano de fruto largo** (*Corylus maxima* Mill.), caracterizado por tener la envoltura foliácea del fruto tubular, estrecha y mucho más larga que la avellana.
-- **Familia**. Betulaceae (orden Fagales, subfamilia Coryloideae, la misma familia que el abedul *Betula* spp., el aliso *Alnus glutinosa*, el carpe *Carpinus betulus* y el carpe negro *Ostrya carpinifolia*).
-- **Otros nombres**. Avellano común, avellano silvestre, *avellaner* o *avellanera* (en catalán, valenciano y baleárico), *abeleira* o *abruñeiro* (en gallego) y *urritza* (en euskera).
+- **Nombre científico**. *Corylus avellana* L. (género *Corylus*, familia Betulaceae).
+
+- **Familia**. Betulaceae (orden Fagales —abedules, alisos, carpes, avellanos y abeduláceas en sentido amplio—).
+
+- **Otros nombres**. Avellano común, avellanero, *avellaner* (en Cataluña, Comunitat Valenciana e Illes Balears), *ablanar* / *ablano* (en Asturias), *avelaira* / *abeneiro* (en Galicia) y *urritz* (en el País Vasco).
 
 #### Descripción Botánica y Morfología
 
-Es un arbusto caducifolio vigoroso y de crecimiento relativamente rápido que alcanza habitualmente entre **3 y 8 metros de altura** (pudiendo llegar excepcionalmente hasta los 10-12 metros adoptando porte arbóreo en ejemplares viejos crecientes en suelos profundos y abrigados), caracterizado por su **porte pluricaule o en cepa**: emite continuamente numerosos brotes basales o sierpes rectos y flexibles desde la base del tronco, formando matas densas y ramificadas.
+Es un arbusto leñoso caducifolio de crecimiento rápido y base muy rebrotadora, que suele alcanzar entre **3 y 6 metros de altura** (llegando a 8-10 m en ejemplares viejos o formados en tronco único), con corteza lisa grisácea o pardo-plateada que se fisura ligeramente con la edad.
 
-La corteza es lisa, delgada, brillante y de color **pardo grisáceo o pardo rojizo**, salpicada horizontalmente por numerosas lenticelas alargadas de color claro (finamente agrietada en la base de ejemplares muy viejos). Las ramillas jóvenes son flexibles y están recubiertas de pelos glandulares rojizos ásperos al tacto.
+Sus rasgos morfológicos más diagnósticos son:
 
-Las hojas son caducas, simples, alternas y cortamente pecioladas (pecíolo peloso de 1 a 2 centímetros), de contorno **suborbicular, anchamente ovado o casi redondeado** (de **6 a 12 centímetros de longitud** por 5 a 10 centímetros de ancho), con la base claramente **acorazonada** (cordada) y algo asimétrica, el ápice bruscamente acuminado (rematado en punta corta) y el margen **doblemente aserrado** (dientes grandes irregulares a su vez finamente dentados). El haz es de color verde oscuro mate y algo áspero al tacto, y el envés es verde más pálido con nervios muy prominentes y pelosos; en otoño adquieren un luminoso color **amarillo dorado** antes de caer.
+- **Hojas asimétricas y nervadas**. Hojas alternas, anchamente ovadas o suborbiculares (de **6 a 12 cm**), con base cordada, margen doblemente dentado y **pilosidad suave más marcada en los nervios del envés**; en otoño adquieren tonos amarillos dorados antes de caer.
 
-La floración tiene lugar muy temprano, en pleno invierno (**entre enero y marzo**, antes de que aparezcan las hojas nuevas). Es una especie **monoica** y polinizada por el viento (anemofilia), aunque presenta autoincompatibilidad genética (requiere polinización cruzada entre ejemplares distintos para producir frutos):
+- **Inflorescencias invernales anemófilas**. Las flores masculinas se agrupan en **amentos cilíndricos colgantes** (de 3 a 8 cm) formados ya en verano y que liberan polen entre **enero y marzo**; las femeninas quedan ocultas en yemas parecidas a las vegetativas, asomando solo los **estigmas rojos** característicos.
 
-- **Flores masculinas**. Se agrupan en largos y llamativos **amentos cilíndricos colgantes** (de 4 a 9 centímetros de longitud), formados ya desde el otoño anterior y que al abrirse en invierno se alargan y adquieren un intenso color **amarillo dorado**, liberando abundantes nubes de polen fino transportado por el viento.
-- **Flores femeninas**. Son diminutas y pasan casi desapercibidas, encerradas en el interior de pequeñas yemas escamosas ovoides de las que asoma únicamente en el extremo un vistoso **penacho de estigmas filamentosos de color rojo carmesí o púrpura vivo** (de 3 a 5 milímetros) encargados de capturar el polen en el aire.
+- **Avellana e involucro**. Fruto en nuez leñosa subglobosa o algo comprimida (**1,5 a 2,5 cm**), de pardo claro a canela, rodeada por un **involucro foliáceo abierto y dentado** de longitud similar a la nuez.
 
-El fruto es una **nuez** (aquenio de pericarpio leñoso duro) ovoide o subglobosa (de 1,5 a 2,5 centímetros de longitud), de color **pardo castaño lustroso** con una amplia cicatriz basal más clara y redondeada, rodeada en gran parte por un **involucro foliáceo verde** acampanado, abierto en el extremo y profundamente laciniado o dentado en sus bordes («zurrón» o cascabullo), que se vuelve pardo seco al madurar en verano (**agosto-septiembre**) dejando caer la avellana al suelo. En su interior encierra una única semilla blanca y redondeada recubierta por una fina película parda, extraordinariamente rica en aceites saludables (más del 60 % de su peso, principalmente ácido oleico), proteínas, vitamina E y minerales.
+#### Diferencias frente a Otros Arbustos de Ribera y Sotobosque en España
 
-#### Diferencias frente a Otras Betuláceas y Árboles Ribereños Ibéricos Afines
+En sotos, bosques caducifolios y cultivos de España conviene separarlo de especies con hojas o porte parecidos:
 
-En los bosques húmedos, barrancos y riberas de España convive con otras especies de la misma familia como el **aliso común** (*Alnus glutinosa*) y el **abedul** (*Betula pendula* / *B. pubescens*), distinguiéndose claramente por su porte arbustivo en cepa y sus hojas grandes acorazonadas:
-
-|Característica|Avellano (*Corylus avellana*)|Aliso común (*Alnus glutinosa*)|Abedul (*Betula* spp.)|
-|---|---|---|---|
-|**Porte habitual**|Arbusto grande pluricaule (múltiples varas desde la base).|Árbol de tronco único recto y copa piramidal.|Árbol esbelto de tronco único y ramas finas colgantes.|
-|**Corteza del tronco**|Pardo grisácea lisa con lenticelas horizontales.|Pardo oscura o negruzca, muy agrietada en placas.|Blanca papirácea muy característica (en adultos).|
-|**Forma y ápice de la hoja**|Grande (6-12 cm), redondeada, base acorazonada y ápice en punta.|Mediana (5-9 cm), obovada, ápice **truncado o escotado** (sin punta).|Pequeña-mediana (3-7 cm), triangular o romboidal puntiaguda.|
-|**Fruto**|Nuez grande (**avellana**) envuelta en cúpula foliácea verde.|Pequeñas **piñitas leñosas** oscuras persistentes en el árbol.|Amentos cilíndricos que se deshacen en semillas aladas diminutas.|
+|Característica|Avellano (_Corylus avellana_)|Aliso (_Alnus glutinosa_)|Carpe (_Carpinus betulus_)|Haya (_Fagus sylvatica_)|
+|---|---|---|---|---|
+|**Forma de la hoja**|Redondeada-acorazonada, **doblemente aserrada**.|Obovada/redondeada, escotada en el ápice, dentada.|Ovalada-elíptica, doblemente aserrada, nervios paralelos.|Ovalada, **borde entero** u ondulado, no aserrado.|
+|**Fruto**|Nuez (avellana) con involucro foliáceo.|Conos leñosos («piñas» pequeñas persistentes).|Nuez con bráctea trilobulada.|Hayucos en cúpula leñosa con 4 valvas.|
+|**Porte habitual**|Arbusto multicaule (3-6 m); también cultivado.|Árbol de ribera de tronco único (hasta 20-25 m).|Árbol forestal de copa densa.|Árbol forestal de corteza gris plateada lisa.|
 
 #### Hábitat, Ecología y Distribución
 
-El avellano posee una amplísima distribución europea y asiática occidental que abarca prácticamente toda Europa (desde Escandinavia y las Islas Británicas hasta el Mediterráneo), Anatolia y el Cáucaso.
+Tiene una distribución **eurosiberiana y submediterránea**, extendida por gran parte de Europa y Asia occidental. En España ocupa desde zonas cercanas al nivel del mar en el norte hasta unos **1.500-1.700 metros** en montañas húmedas, formando **avellanedas**, bordes de hayedos y robledales, setos vivos y **bosques de galería** sobre **suelos frescos, fértiles y bien drenados** (preferentemente neutros o ligeramente ácidos, aunque tolera calizas con humedad suficiente).
 
-En España es muy abundante y forma parte natural del sotobosque y orlas forestales de toda la mitad norte y sistemas montañosos húmedos —**Galicia, Asturias, Cantabria, País Vasco, Navarra, Pirineos, Cordillera Cantábrica, Sistema Ibérico norte, Sistema Central y Cataluña** (donde además constituye un cultivo tradicional de gran importancia económica en comarcas tarraconenses como el Baix Camp, Alt Camp y Priorat)—. En el centro, sur y este peninsular se vuelve más escaso y localizado, refugiándose exclusivamente en **barrancos frescos, desfiladeros rocosos umbríos, sotos fluviales y montañas húmedas**: en la **Comunitat Valenciana** el *avellaner* crece de forma natural en enclaves frescos y umbríos del interior septentrional y central (como **Els Ports**, la **Tinença de Benifassà**, **Penyagolosa**, el **Alt Maestrat**, el **Alto Palancia**, la **Serranía del Turia**, el **Macizo del Caroig** y las umbrías de las sierras de **Mariola** y **Aitana** en Alicante), donde goza de especial valor biogeográfico.
+Su ecología trófica combina **polinización anemófila temprana** (recurso de polen muy valioso para abejas silvestres a finales de invierno) con una **producción otoñal de frutos secos** consumidos por ardillas, lirones, arrendajos, trepadores, ratones y osos pardos.
 
-Habita desde el nivel del mar (en el norte atlántico) hasta los **1.500-1.700 metros de altitud** en montañas mediterráneas. Ecológicamente es una especie **mesófila y semiumbrófila** que requiere suelos frescos, sueltos, profundos y bien drenados (indiferente al pH, prosperando tanto sobre suelos calizos como silíceos) y humedad ambiental o edáfica constante, evitando tanto los suelos excesivamente encharcados como la sequía estival severa.
+#### Comportamiento, Reproducción y Conservación
 
-En los ecosistemas forestales desempeña un papel ecológico de primer orden: sus avellanas ricas en lípidos constituyen un recurso energético vital a finales del verano y otoño para **ardillas rojas, lirones caretos y grises, ratones de campo, topillos, jabalíes, tejones, arrendajos, trepadores azules y picos picapinos** (muchos de los cuales entierran avellanas como despensa invernal y actúan como sus principales dispersores naturales), mientras que su polen invernal temprano supone una de las primeras fuentes proteicas del año para las **abejas melíferas** al salir del invierno.
+Es una especie **monoica y de floración precoz**, capaz de rebrotar con gran vigor tras cortas o incendios moderados. La fecundación ocurre meses después de la polinización (tras un reposo del tubo polínico), madurando las avellanas en **finales de verano o principios de otoño**; la dispersión corre a cargo de la gravedad y, sobre todo, de la **zoocoria** (escondites de roedores y córvidos).
 
-#### Usos Tradicionales, Agronomía y Conservación
+A escala global y en España figura como **«Preocupación Menor» (LC)** sin amenazas críticas sobre el conjunto de la especie, aunque su manejo y persistencia local dependen de varios factores:
 
-Desde la Prehistoria (sus cáscaras carbonizadas aparecen abundantemente en yacimientos mesolíticos y neolíticos europeos) el avellano ha sido una especie fundamental para el ser humano:
+- **Gestión de sotos y cultivos**. Las limpiezas agresivas de riberas o el abandono de avellanedas tradicionales reducen la vitalidad de las cepas.
 
-- **Fruticultura y gastronomía**. Sus frutos (las avellanas, tanto silvestres como de variedades cultivadas seleccionadas como *Negret*, *Pauetet*, *Gironell* o *Tonda Gentile*) poseen un extraordinario valor nutricional y culinario, consumiéndose crudas, tostadas, en repostería tradicional, turrones, chocolates, pralinés, horchatas vegetales y aceites finos.
+- **Sanidad y plagas**. Ataques de balanino de la avellana (*Curculio nucum*), bacterias o decaimiento por sequías estivales prolongadas en su límite meridional.
 
-- **Cestería, varas y aprovechamiento forestal**. Gracias a su vigoroso rebrote de cepa, sus varas largas, rectas, ligeras y sumamente flexibles fueron aprovechadas durante siglos en régimen de monte bajo para fabricar **cestos, canastos, aros de tonelería, mangos de herramientas, tutores agrícolas, cercados trenzados, bastones y carbón vegetal fino** (utilizado incluso en dibujo artístico y fabricación de pólvora negra).
-
-- **Fitoterapia y cultura popular**. En medicina tradicional las hojas y la corteza del avellano (ricas en taninos y flavonoides) se emplearon en infusión y decocción por sus propiedades astringentes, venotónicas y vasoconstrictoras suaves, mientras que en el folclore rural europeo las ramas ahorquilladas de avellano fueron la herramienta clásica de los zahoríes para buscar aguas subterráneas.
-
-A nivel global y nacional el avellano silvestre goza de buen estado de conservación («Preocupación Menor» en la Lista Roja de la UICN); sin embargo, en las regiones mediterráneas meridionales y orientales —como en las sierras de la Comunitat Valenciana y Andalucía— sus poblaciones silvestres relictas resultan sensibles a las **sequías extremas agravadas por el cambio climático**, los **incendios forestales**, la captación excesiva de aguas de barrancos y manantiales y el pastoreo intenso que impide su regeneración natural.
+- **Erosión genética en plantaciones**. El predominio de cultivares comerciales clonales aconseja conservar poblaciones silvestres y variedades locales.

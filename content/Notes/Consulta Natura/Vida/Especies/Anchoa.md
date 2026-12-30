@@ -1,10 +1,14 @@
 
-La **anchoa europea** (*Engraulis encrasicolus*), conocida popularmente como **boquerón** en fresco o **anchoa** cuando se elabora en semiconserva en salazón, es un pequeño pez óseo pelágico perteneciente a la familia de los engráulidos. Inconfundible por su cuerpo fusiforme y esbelto de reflejos azul verdosos y plateados, su **hocico cónico prominente que sobresale claramente por delante de una boca enorme de abertura amplísima** y su comportamiento gregario en inmensos cardúmenes, constituye el eslabón ecológico clave de la cadena trófica marina en el mar Mediterráneo y el océano Atlántico nororiental, además de ser uno de los recursos pesqueros y gastronómicos más emblemáticos de España.
+La **anchoa europea** (*Engraulis encrasicolus*), conocida popularmente como **boquerón** en fresco o **anchoa** cuando se elabora en semiconserva en salazón, es un pequeño pez óseo pelágico perteneciente a la familia de los engráulidos.
+
+Inconfundible por su cuerpo fusiforme y esbelto de reflejos azul verdosos y plateados, su **hocico cónico prominente que sobresale claramente por delante de una boca enorme de abertura amplísima** y su comportamiento gregario en inmensos cardúmenes, constituye el eslabón ecológico clave de la cadena trófica marina en el mar Mediterráneo y el océano Atlántico nororiental, además de ser uno de los recursos pesqueros y gastronómicos más emblemáticos de España.
 
 #### Taxonomía y Nombres Comunes
 
 - **Nombre científico**. *Engraulis encrasicolus* (Linnaeus, 1758) (es la única especie nativa del género *Engraulis* en las aguas europeas y mediterráneas).
+
 - **Familia**. Engraulidae (orden Clupeiformes, la misma orden que los clupeidos —sardina *Sardina pilchardus*, espadín *Sprattus sprattus* y alacha *Sardinella aurita*—).
+
 - **Otros nombres**. Boquerón (denominación habitual en gran parte de España cuando se consume fresco o en vinagre), bocarte (en el mar Cantábrico), *aladroc* o *seitó* (en catalán, valenciano y baleárico), *bocarte* o *anchova* (en gallego) y *antxoa* (en euskera).
 
 #### Descripción Física y Morfología
@@ -14,7 +18,9 @@ Es un pez teleósteo pelágico de tamaño pequeño y silueta muy alargada, esbel
 Su anatomía presenta rasgos morfológicos inconfundibles que permiten diferenciarla al instante de la sardina y otros pequeños pelágicos:
 
 - **Cabeza, hocico prominente y boca enorme**. Posee un **hocico cónico, afilado y carnoso que sobresale notablemente por delante de la mandíbula inferior**, acompañado de una **boca ínfera extraordinariamente grande y rasgada** cuya comisura se prolonga muy por detrás del borde posterior del ojo (rasgo diagnóstico absoluto frente a la sardina). Ambas mandíbulas están armadas con una fina hilera de diminutos dientes puntiagudos, y sus arcos branquiales disponen de largas branquispinas finas diseñadas para filtrar eficazmente el plancton.
+
 - **Coloración pelágica brillante (contrasombreado)**. El dorso es de un vivo y luminoso color **azul verdoso metálico o azul marino brillante**, separado de los flancos y el vientre de color **blanco plateado reluciente** por una banda longitudinal plateada (a menudo ribeteada por encima de una fina línea oscura en ejemplares frescos).
+
 - **Escamas y aletas**. Está recubierto por escamas cicloideas grandes, delgadas y muy caedizas que se desprenden con suma facilidad al mínimo roce, careciendo de línea lateral visible y de quilla ventral aserrada (a diferencia de la sardina, cuyo vientre es cortante al tacto). Posee una única aleta dorsal corta situada exactamente en la mitad del dorso, una aleta anal bastante retrasada, aletas pelvianas insertas por delante del origen de la dorsal y una aleta caudal profundamente ahorquillada.
 
 #### Diferencias frente a Otros Pequeños Peces Pelágicos Ibéricos Afines

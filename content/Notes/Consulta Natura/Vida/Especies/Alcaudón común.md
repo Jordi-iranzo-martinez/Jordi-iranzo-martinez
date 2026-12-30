@@ -1,50 +1,58 @@
 
-El alcaudón común (*Lanius senator*) es un ave paseriforme de tamaño medio perteneciente a la familia Laniidae, conocido por su vistoso plumaje tricolor —negro, blanco y castaño rojizo— y por su singular comportamiento depredador de tipo rapaz, que incluye la costumbre de empalar a sus presas en espinos o alambradas.
+El **alcaudón común** (*Lanius senator*) es un ave paseriforme depredadora de tamaño mediano perteneciente a la familia de los lánidos, inconfundible por su **cabeza coronada por un capirote de color castaño rojizo o rufo intenso**, su **amplio antifaz negro que cruza frente y ojos**, su **plumaje muy contrastado negro, blanco y castaño en el dorso** (con llamativas manchas blancas en los hombros —escapulares— y en la base de las primarias), su **vientre blanco puro** y su **pico robusto y ganchudo adaptado a capturar grandes insectos y pequeños vertebrados**.
+
+En España —donde es un **reproductor estival ampliamente distribuido por casi toda la península ibérica y las islas Baleares** (faltando únicamente en la franja húmeda cantábrica y el norte de Galicia)— desempeña un papel ecológico relevante como depredador de grandes artrópodos, micromamíferos y reptiles en paisajes agroforestales abiertos, dehesas, olivares y matorrales mediterráneos.
+
+#### Taxonomía y Nombres Comunes
+
+- **Nombre científico**. *Lanius senator* Linnaeus, 1758 (género *Lanius*; en la península ibérica cría la subespecie nominal *Lanius senator senator*, mientras que en las islas Baleares habita la subespecie insular **alcaudón común balear**, *Lanius senator badius*, caracterizada por carecer de la mancha blanca en la base de las alas).
+
+- **Familia**. Laniidae (orden Passeriformes —alcaudones verdaderos, paseriformes con adaptaciones rapaces en el pico—).
+
+- **Otros nombres**. Alcaudón capirrojo, verdugo, *capsigrany* (en Cataluña, Comunitat Valenciana e Illes Balears), *picanzo cabecirrubio* (en Galicia), *picanzu* (en Asturias) y *antzar-txori burugorri* (en el País Vasco).
+
+#### Descripción Física y Morfología
+
+Es un paseriforme compacto, cabezón y de cola relativamente larga, con una longitud corporal habitual de **17 a 19 centímetros**, una envergadura alar de **26 a 28 centímetros** y un peso comprendido entre **30 y 45 gramos**.
+
+Sus rasgos morfológicos más diagnósticos son:
+
+- **Capirote rufo y contraste blanco y negro**. Los adultos lucen la **coronilla y la nuca de color castaño rojizo vivo**, enmarcadas por delante por una **frente negra y un ancho antifaz negro**; el dorso es negro con **escapulares blancas muy llamativas** (que forman dos grandes parches blancos en forma de «V» sobre la espalda), el obispillo es blanquecino, la cola es negra con bordes blancos y las partes inferiores son **blanco crema limpio** (ligeramente más apagado en la hembra).
+
+- **Pico ganchudo con diente tomial**. Pico corto, fuerte y negruzco, con la mandíbula superior curvada en gancho y provista de un pequeño saliente (*diente tomial*) para desnucar y desgarrar presas.
+
+- **Plumaje juvenil críptico**. Los jóvenes (en verano y otoño) presentan un plumaje **pardo grisáceo densamente vermiculado o escamado** por encima y por debajo, con reflejos rojizos tenues en la nuca y sin el contraste blanco y negro de los adultos.
+
+#### Diferencias frente a Otros Alcaudones Comunes en España
+
+En dehesas, cultivos leñosos, matorrales y bordes de camino de España conviene separarlo de otras especies del género *Lanius*:
+
+|Característica|Alcaudón común (_Lanius senator_)|Alcaudón real / meridional (_Lanius meridionalis_)|Alcaudón dorsirrojo (_Lanius collurio_)|Alcaudón chico (_Lanius minor_)|
+|---|---|---|---|---|
+|**Cabeza del adulto**|**Capirote castaño rojizo** + antifaz negro.|Gris pizarra uniforme + antifaz negro.|Gris azulado (macho) o parda (hembra).|Gris pálido con **frente negra muy ancha**.|
+|**Dorso y hombros**|Negro con **grandes escapulares blancas**.|Gris uniforme; franja blanca en ala.|Castaño rojizo liso (macho); barrado (hembra).|Gris uniforme con mancha blanca en ala.|
+|**Fenología en España**|Migrador estival (**abril-septiembre**) en casi toda España.|Residente todo el año (en declive acusado).|Migrador estival restringido al **tercio norte**.|Migrador estival muy escaso/en riesgo crítico en NE.|
+
+#### Hábitat, Ecología y Distribución
+
+Tiene una distribución **circunmediterránea y paleártica meridional**, nidificando en el sur y centro de Europa, el noroeste de África y Oriente Próximo, e invernando en las sabanas y el Sahel del África subsahariana. En España ocupa desde el nivel del mar hasta alrededor de los **1.400-1.600 metros** en sierras mediterráneas, seleccionando **paisajes abiertos con arbolado disperso y suelo despejado**: **dehesas de encinas y alcornoques, olivares, almendrales, frutales tradicionales, matorrales mediterráneos aclarados, sotos abiertos y setos vivos**.
+
+Su dieta es **carnívora y eminentemente insectívora**: caza al acecho desde ramas despejadas, postes o cables lanzándose al suelo sobre **escarabajos, saltamontes, grillos, cigarras, avispas, abejas, orugas y arañas**, complementando ocasionalmente con **pequeñas lagartijas, micromamíferos y polluelos**, que a veces ensarta en espinos o alambradas («despensas» típicas de los alcaudones).
+
+#### Comportamiento, Reproducción y Conservación
+
+Es un ave **diurna, territorial y conspicua**, muy fiel a sus atalayas despejadas desde donde vigila el suelo y emite un canto variado y melodioso rico en imitaciones de otras aves. Llega de África entre finales de marzo y abril y nidifica entre **mayo y julio** (con una puesta anual, ocasionalmente dos): construye un nido en forma de copa voluminosa en la horquilla de un árbol o arbusto espinoso (a menudo encinas, olivos, almendros o majuelos), poniendo entre **4 y 6 huevos** verdosos o crema moteados de pardo; la hembra incuba unos 15-16 días y ambos padres ceban a los pollos hasta que abandonan el nido a los 18-20 días.
+
+En España figura incluido en el **LESPRE** y catalogado como **«Preocupación Menor» (LC)** a escala global en la Lista Roja de la UICN, pero los programas de seguimiento de aves comunes (como SACRE de SEO/BirdLife) y el Libro Rojo de las Aves de España alertan de un **declive poblacional acusado** en las últimas décadas. Sus principales factores de amenaza son:
+
+- **Intensificación agrícola y uso masivo de pesticidas**. Los insecticidas y herbicidas en olivares, almendrales y cultivos herbáceos eliminan los grandes insectos de los que depende.
+
+- **Pérdida de mosaicos agroforestales y árboles dispersos**. La transformación de dehesas y cultivos tradicionales en monocultivos intensivos o matorrales cerrados reduce sus cazaderos.
+
+- **Sequías y degradación en áreas de invernada y paso**. La desertificación del Sahel y los cambios climáticos en las rutas migratorias afectan a la supervivencia anual.
+
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vswLcqb0H6w?si=erOW3-mOO8Vu4ZE9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-En España es una especie estival reproductora ampliamente repartida por los paisajes mediterráneos abiertos, donde actúa como un excelente bioindicador de la calidad de las dehesas, olivares tradicionales y mosaicos agroforestales, aunque atraviesa actualmente un preocupante declive poblacional.
-
-
-1. Taxonomía, etimología y subespecies en España
-
-• Clasificación. Pertenece al orden Passeriformes, familia Laniidae y género Lanius. El nombre genérico Lanius significa literalmente «carnicero» en latín (en alusión a su hábito de almacenar presas ensartadas en espinas como en una despensa), mientras que senator («senador») hace referencia al capirote castaño rojizo de su cabeza, que recordaba a la toga ribeteada de púrpura de los senadores romanos.
-• Subespecies presentes en España. En el territorio español crían dos subespecies diferenciadas principalmente por la presencia o ausencia de mancha blanca en la base de las plumas primarias del ala:
-	• Lanius senator senator. Ocupa toda la España peninsular y Europa continental; presenta una nítida mancha blanca en la base de las primarias visible tanto posado como en vuelo.
-	• Lanius senator badius. Propia de las Islas Baleares (así como de Córcega y Cerdeña); carece de la mancha blanca en las primarias alares, tiene el pico ligeramente más robusto y el tono rojizo de la nuca algo más pálido.
-
-2. Identificación y rasgos morfológicos
-
-De acuerdo con las fichas ornitológicas de SEO/BirdLife y la Enciclopedia Virtual de los Vertebrados Españoles (CSIC), presenta una silueta compacta de cabeza voluminosa, cola larga y pico fuerte con el extremo superior ganchudo (provisto de un diente tomial para desmembrar presas):
-• Dimensiones. Mide entre 17 y 19 cm de longitud, alcanza una envergadura alar de 26 a 28 cm y pesa entre 30 y 45 gramos.
-• Macho adulto. Inconfundible por su diseño tricolor muy contrastado: frente y ancho antifaz facial de color negro azabache que se extiende hacia el dorso y las alas; píleo (coronilla) y nuca de un intenso color castaño rojizo; garganta, pecho y vientre de un blanco puro; y dos llamativas manchas blancas en los hombros (escapulares) junto con el obispillo blanco y la cola negra marginada de blanco.
-• Hembra adulta. Muy similar al macho pero de colores ligeramente más apagados, con el negro del antifaz y del dorso teñido de pardo grisáceo, el rojizo de la nuca menos vivo y a menudo un fino barreado oscuro tenue en los flancos y el pecho.
-• Juveniles (1.er año). Muy distintos a los adultos: lucen un plumaje críptico pardo grisáceo o arenoso densamente barreado de oscuro en forma de escamas o medias lunas tanto por el dorso como por el pecho, manteniendo únicamente insinuadas las manchas claras de los hombros y las alas.
-
-3. Comportamiento, técnica de caza y alimentación
-
-A pesar de ser un pájaro cantor (paseriforme), su ecología trófica se asemeja a la de un pequeño halcón o cernícalo:
-• Caza al acecho desde atalayas. Pasa gran parte del día posado de forma muy visible en lo alto de arbustos espinosos, ramas secas, postes o cables eléctricos, desde donde vigila el suelo despejado. Al detectar una presa, se lanza en un vuelo rápido y rasante hacia el suelo para capturarla con el pico.
-• «Despensa» de presas empaladas. Al igual que otros alcaudones, posee la costumbre de ensartar sus capturas en espinas de arbustos (como majuelos, endrinos, zarzas o chumberas) o en alambres de espino. Este comportamiento cumple una doble función: fijar presas grandes para despedazarlas con facilidad (ya que sus patas carecen de la fuerza de las garras de una rapaz) y almacenar excedentes de alimento para épocas de escasez o para atraer a la hembra durante el cortejo.
-• Dieta mayoritariamente insectívora. Se alimenta sobre todo de grandes insectos (escarabajos, saltamontes, grillos, cigarras, abejas, avispas y orugas), complementando su dieta en época de cría con pequeños vertebrados como lagartijas, salamanquesas, micromamíferos (topillos, musarañas) y ocasionalmente pollos de aves pequeñas.
-
-4. Hábitat, distribución y fenología en España
-
-• Estrategia migratoria transahariana. Es una especie estrictamente estival en Europa. Llega a la península ibérica y Baleares entre finales de marzo y abril, y emprende la migración postnupcial hacia África subsahariana (sabanas del Sahel) entre agosto y septiembre, cruzando mayoritariamente por el Estrecho de Gibraltar.
-• Preferencias de hábitat. Selecciona ambientes abiertos, soleados y cálidos con arbolado disperso y abundante matorral espinoso o setos: dehesas aclaradas de encina y alcornoque, olivares y almendrales tradicionales de secano, viñedos con lindes arbustivas, pastizales con espinares y mosaicos agroforestales, evitando los bosques cerrados, la alta montaña y las zonas húmedas o muy frías del norte atlántico.
-• Distribución en España. Se reparte por prácticamente toda la España mediterránea (Extremadura, Andalucía, Castilla-La Mancha, Castilla y León, valle del Ebro, litoral y prelitoral mediterráneo e Islas Baleares), siendo muy escaso o ausente en Galicia, Asturias, Cantabria y País Vasco.
-
-5. Reproducción y ciclo vital
-
-• Canto y cortejo. Posee un canto variado, rápido y melodioso que incluye frecuentes imitaciones de los reclamos de otras aves del entorno. Durante el cortejo, el macho realiza vuelos ondulados exibiendo sus manchas blancas y ofrece presas a la hembra.
-• Nidificación. Construye un nido compacto en forma de cuenco profundo a base de ramitas, hierbas secas, raíces, musgo y telarañas, tapizado con lana, pelo o plumas, situado habitualmente entre 1,5 y 5 metros de altura en la horquilla de un árbol frondoso (encina, olivo, almendro, quejigo) o en un arbusto espinoso denso.
-• Cría. Entre mayo y junio realiza habitualmente una única puesta (raramente dos en el sur) de 4 a 6 huevos de color verdoso pálido o crema con motas pardas y grisáceas. La hembra incuba durante unos 15 a 16 días mientras el macho la alimenta; ambos progenitores ceban a los pollos, que abandonan el nido a los 16-18 días de nacer y permanecen atendidos por sus padres durante tres o cuatro semanas más antes de independizarse.
-
-6. Estado de conservación y amenazas
-
-El alcaudón común ha sufrido una severa regresión poblacional en toda Europa y en España durante las últimas décadas (con descensos superiores al 40-50 % en numerosos territorios), lo que llevó a SEO/BirdLife a declararlo Ave del Año en 2023 y a incluirlo como especie «Vulnerable» en el Libro Rojo de las Aves de España (además de figurar en el Listado de Especies Silvestres en Régimen de Protección Especial):
-• Intensificación agrícola y uso de plaguicidas. La transformación de olivares, almendrales y secanos tradicionales en cultivos superintensivos de regadío, junto con la eliminación de lindes, setos y árboles aislados, destruye sus atalayas de caza y lugares de nidificación. Paralelamente, el uso masivo de insecticidas y herbicidas reduce drásticamente las poblaciones de grandes insectos de los que depende.
-• Abandono rural y matorralización. En zonas de montaña media y dehesas marginales, el cese de la ganadería extensiva provoca el cierre del matorral, eliminando los claros de suelo desnudo donde caza.
-• Presiones en los cuarteles de invernada y rutas migratorias. La degradación de las sabanas del Sahel por sequías recurrentes, sobrepastoreo y expansión agrícola, sumada a los atropellos en carreteras (al cazar insectos sobre el asfalto caliente) y la captura ilegal en algunos países mediterráneos, agrava su mortalidad anual.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/1i283ZXHToQ?si=UBZ15_SdRMZnDTBv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
