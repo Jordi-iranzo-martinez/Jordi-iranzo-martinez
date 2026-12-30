@@ -1,3 +1,7 @@
+---
+tags:
+  - REVISAR
+---
 
 La culebrera europea o águila culebrera (Circaetus gallicus) es un ave rapaz diurna de gran porte perteneciente a la familia Accipitridae, altamente especializada en la captura de serpientes y otros reptiles, que cuenta en España con más de la mitad de toda su población reproductora europea. 
 
