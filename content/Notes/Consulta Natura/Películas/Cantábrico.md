@@ -33,7 +33,7 @@ La película documental (101 minutos, apta para todos los públicos) puede verse
 
 - **Aves marinas y de humedal:** [[Cormorán moñudo]], [[Gaviota patiamarilla]], [[Alcatraz atlántico]], [[Espátula|espátula común]] y [[Zarapito real]] (en las marismas y acantilados costeros).
 
-- **Peces, anfibios y reptiles:** [[Salmón]] (protagonista en su remontada fluvial y desove), [[Trucha común]], [[tritón alpino]], [[Salamandra común]], [[Rana bermeja]] y [[Víbora de Seoane]].
+- **Peces, anfibios y reptiles:** [[Salmón]] (protagonista en su remontada fluvial y desove), [[Trucha común]], [[Tritón alpino]], [[Salamandra común]], [[Rana bermeja]] y [[Víbora de Seoane]].
 
 - **Insectos y arácnidos:** [[Escarabajo ciervo volante]], hormiga roja de la madera (sus hormigueros sirven de alimento al oso y al pito negro), [[Mariposa apolo]] y arañas de pradera.
 

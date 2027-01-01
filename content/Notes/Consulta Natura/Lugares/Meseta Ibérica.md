@@ -36,7 +36,7 @@ Al situarse en una zona de transición biogeográfica entre las regiones eurosib
 
 - **Bosques atlánticos y de montaña**. En las zonas húmedas y frescas de Sanabria y Montesinho dominan los robledales de [[Melojo]] (*Quercus pyrenaica*), acompañados de abedulares ([[Abedul]]), acebedas ([[Acebo]]), [[Tejo]]s centenarios (como el Tejedelo de Requejo) y turberas con flora boreoalpina.
 
-- **Monte mediterráneo y cultivos de abrigo**. En los fondos abrigados de los cañones del Duero, donde apenas hiela en invierno, prosperan encinares ([[Encina]]), alcornocales ([[Alcornoque]]) y enebrales ([[Enebros]]) junto a cultivos mediterráneos tradicionales como el [[Olivo]], el [[Almendro]], la [[Vid]] y los cítricos.
+- **Monte mediterráneo y cultivos de abrigo**. En los fondos abrigados de los cañones del Duero, donde apenas hiela en invierno, prosperan encinares ([[Encina]]), alcornocales ([[Alcornoque]]) y enebrales ([[Web/content/Notes/Consulta Natura/Vida/Grupos/Fauna/Enebros]]) junto a cultivos mediterráneos tradicionales como el [[Olivo]], el [[Almendro]], la [[Vid]] y los cítricos.
 
 - **Sotos de castaños y riberas**. Los castañares centenarios ([[Castaño]]) tienen un enorme peso ecológico y paisajístico en el nordeste portugués y en las comarcas zamoranas de Aliste y Sanabria, mientras que las riberas fluviales sostienen alisedas ([[Aliso]]), fresnedas ([[Fresno común]]) y saucedas ([[Sauce]]) bien conservadas.
 

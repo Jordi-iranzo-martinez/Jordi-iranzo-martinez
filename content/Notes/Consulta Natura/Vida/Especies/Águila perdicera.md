@@ -48,7 +48,7 @@ Ocupa preferentemente **sierras abruptas, cañones fluviales y barrancos con cor
 
 #### Alimentación, Reproducción y Conservación
 
-Es un depredador generalista y extremadamente ágil que caza tanto al acecho desde posaderos dominantes como en vuelos rasantes a gran velocidad (a menudo en pareja de forma cooperativa). Su dieta en la península ibérica se basa fundamentalmente en el **[[conejo|conejo de monte]] de monte** (*Oryctolagus cuniculus*) y las **aves de tamaño medio** —como la [[perdiz roja|perdiz roja]], palomas, [[córvidos|córvidos]], gaviotas o tórtolas—, complementados con [[Lagarto ocelado|lagartos ocelados]] y otros mamíferos medianos.
+Es un depredador generalista y extremadamente ágil que caza tanto al acecho desde posaderos dominantes como en vuelos rasantes a gran velocidad (a menudo en pareja de forma cooperativa). Su dieta en la península ibérica se basa fundamentalmente en el **[[conejo|conejo de monte]] de monte** (*Oryctolagus cuniculus*) y las **aves de tamaño medio** —como la [[perdiz roja|perdiz roja]], palomas, [[Córvidos|córvidos]], gaviotas o tórtolas—, complementados con [[Lagarto ocelado|lagartos ocelados]] y otros mamíferos medianos.
 
 Es una especie fuertemente territorial y monógama que suele mantener varios nidos alternativos en repisas o oquedades de roquedos escarpados (y excepcionalmente en grandes árboles en el cuadrante suroccidental ibérico). El celo comienza en pleno invierno, con espectaculares vuelos nupciales ondulados. La puesta tiene lugar muy temprano, entre finales de enero y marzo, y consta habitualmente de **2 huevos blancos** con motas parduzcas (a veces 1). La incubación dura unos **37-40 días** y los pollos permanecen en el nido entre 60 y 65 días, volando entre mayo y junio.
 

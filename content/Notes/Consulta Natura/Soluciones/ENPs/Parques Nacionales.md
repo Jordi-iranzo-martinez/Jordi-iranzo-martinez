@@ -39,7 +39,7 @@ La red española se divide geográficamente en 11 parques en la península, 4 en
 
 - **[[Timanfaya]]** (Canarias (Lanzarote), 1974): Paisaje volcánico reciente y malpaís
 
-- **[[Garajonay]]** (Canarias (La Gomera), 1981) Bosque terciario de laurisilva
+- **[[Web/content/Notes/Consulta Natura/Lugares/Garajonay]]** (Canarias (La Gomera), 1981) Bosque terciario de laurisilva
 
 - **[[Archipiélago de Cabrera]]**	(Islas Baleares, 1991): Ecosistema marítimo-terrestre mediterráneo
 
