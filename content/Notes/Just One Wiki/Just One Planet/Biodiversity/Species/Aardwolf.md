@@ -1,5 +1,5 @@
 
-The aardwolf (*Proteles cristata*, meaning "earth-wolf" in Afrikaans and Dutch) is a small, nocturnal, insectivorous mammal native to the open grasslands and scrublands of Eastern and Southern [[Web/content/Notes/Just One Wiki/Just One Planet/Films/Documentaries/Africa]].
+The aardwolf (*Proteles cristata*, meaning "earth-wolf" in Afrikaans and Dutch) is a small, nocturnal, insectivorous mammal native to the open grasslands and scrublands of Eastern and Southern [[Web/content/Notes/Just One Wiki/Just One Planet/Biodiversity/Wonderful places/Africa|Africa]].
 
 Despite its name and dog-like muzzle, it is actually the smallest and most specialized living member of the hyena family (Hyaenidae).
 

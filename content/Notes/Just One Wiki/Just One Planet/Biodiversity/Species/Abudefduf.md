@@ -1,6 +1,5 @@
 ---
 tags:
-  - Just_One_Planet
   - Disney
 ---
 Abudefduf is a genus of tropical and subtropical marine fish in the damselfish family (*Pomacentridae*), commonly known as sergeant majors or sergeants.
