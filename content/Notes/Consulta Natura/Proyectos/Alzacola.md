@@ -18,7 +18,7 @@ No existe un único proyecto aislado, sino una red de iniciativas territoriales 
 
 - **Proyecto Alzacola** (Fundación Social Universal) (Campiña Sur Cordobesa (Montilla-Moriles)): Desarrollado junto a la asociación Harmusch y el grupo EPOPS; combina estudio biológico, custodia del territorio con viticultores, guías de buenas prácticas y una marca de calidad ambiental vinculada al vino sostenible.
 
-- **Campañas y censos de [[SEO-Birdlife|SEO/Birdlife]]** (Toda España (foco en [[Web/content/Notes/Consulta Natura/Lugares/Doñana]], Huelva y Jaén)): Censos nacionales, anillamiento científico en viñedos de secano, compra directa de fincas tradicionales mediante micromecenazgo (como en el entorno de [[Web/content/Notes/Consulta Natura/Lugares/Doñana]]) e incidencia política en la PAC.
+- **Campañas y censos de [[SEO-Birdlife|SEO/Birdlife]]** (Toda España (foco en [[Web/content/Notes/Consulta Natura/Lugares/Doñana|Doñana]], Huelva y Jaén)): Censos nacionales, anillamiento científico en viñedos de secano, compra directa de fincas tradicionales mediante micromecenazgo (como en el entorno de [[Doñana]]) e incidencia política en la PAC.
 
 - **Proyectos en el Sureste** ([[ANSE]], FauNatura y SEO-Alicante) (Murcia y provincia de Alicante (Crevillente, Bajo Segura)): Prospecciones poblacionales en la cuenca del Segura, seguimiento en ramblas y secanos, y proyectos locales como Proyecto Alzando para mejorar su hábitat en la Sierra de Crevillente.
 

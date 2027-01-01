@@ -34,4 +34,4 @@ El documental completo puede verse de forma gratuita en el archivo abierto de RT
 
 - **Invertebrados**: [[Mariposa cleopatra canaria]], [[Mantis religiosa]], [[Escolopendra mediterránea]], [[Caracol]]
 
-- **Flora** ([[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Laurisilva]] y [[Fayal-brezal]]): [[Viñátigo]], [[Til]], [[Laurel canario]], [[Barbusano]], [[Acebiño]], [[Palo blanco]], [[Faya]], [[Brezales]], [[Cedro canario]], [[Helecho arbóreo]], [[Bicácaro]], [[Geranio de monte]], [[Musgo]], [[Líquenes]]
+- **Flora** ([[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Laurisilva]] y [[Fayal-brezal]]): [[Viñátigo]], [[Til]], [[Laurel canario]], [[Barbusano]], [[Acebiño]], [[Palo blanco]], [[Faya]], [[Brezales]], [[Enebro canario]], [[Helecho arbóreo]], [[Bicácaro]], [[Geranio de monte]], [[Musgo]], [[Líquenes]]

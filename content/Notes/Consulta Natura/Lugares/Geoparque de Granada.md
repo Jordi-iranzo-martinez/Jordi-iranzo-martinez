@@ -36,7 +36,7 @@ El contraste entre el altiplano semiárido, los sustratos salinos y yesíferos, 
 
 - **Vegetación esteparia y gipsófila**. En los suelos arcillosos, margosos y ricos en yesos de las hoyas de Guadix y Baza crecen matorrales semiáridos altamente especializados (espartales, albardinares, tomillares y comunidades gipsófilas y halófilas tolerantes a la salinidad y la aridez extrema).
 
-- **Bosques de galería** (oasis fluviales). A lo largo de los ríos Fardes, Guardal, Castril y Gor se desarrollan bosques de ribera ([[Álamo blanco]], [[Sauce]], [[Taray]] y carrizo) que contrastan cromáticamente con el paisaje desértico circundante y funcionan como corredores ecológicos vitales.
+- **Bosques de galería** (oasis fluviales). A lo largo de los ríos Fardes, Guardal, Castril y Gor se desarrollan bosques de ribera ([[Álamo blanco]], [[Sauces]], [[Taray]] y carrizo) que contrastan cromáticamente con el paisaje desértico circundante y funcionan como corredores ecológicos vitales.
 
 - **Ecosistemas forestales de borde**. En las zonas montañosas periféricas (piedemontes de Sierra Nevada, Baza y Castril) aparecen encinares mediterráneos, pinares de [[Pino carrasco]] y [[Pino laricio]].
 

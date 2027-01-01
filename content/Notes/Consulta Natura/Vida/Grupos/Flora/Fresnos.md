@@ -8,9 +8,12 @@ En España —donde habitan de forma natural tres especies autóctonas distribui
 - **Género y familia**. Género *Fraxinus* L. (familia **Oleaceae**, orden Lamiales, la misma familia que el olivo, el acebuche, el labiérnago o el aligustre).
 
 - **Especies autóctonas en España**. En el territorio español crecen de forma natural **tres especies**:
-  - **Fresno de hoja estrecha o fresno común mediterráneo** (*Fraxinus angustifolia*): el más extendido por toda la península ibérica e islas Baleares.
-  - **Fresno norteño o fresno de hoja ancha** (*Fraxinus excelsior*): propio de los bosques húmedos y riberas de la franja norte peninsular.
-  - **Fresno de flor u orno** (*Fraxinus ornus*): especie submediterránea de flores blancas vistosas presente de forma localizada en las sierras del este peninsular (desde Cataluña hasta Andalucía oriental).
+
+	- **[[Fresno de hoja estrecha]] o fresno común mediterráneo** (*Fraxinus angustifolia*): el más extendido por toda la península ibérica e islas Baleares.
+
+	- **[[Fresno norteño]] o fresno de hoja ancha** (*Fraxinus excelsior*): propio de los bosques húmedos y riberas de la franja norte peninsular.
+
+	- **[[Fresno de flor]] u orno** (*Fraxinus ornus*): especie submediterránea de flores blancas vistosas presente de forma localizada en las sierras del este peninsular (desde Cataluña hasta Andalucía oriental).
 
 - **Especies cultivadas u ornamentales**. En parques y alineaciones urbanas se planta con frecuencia el **fresno americano** (*Fraxinus americana*) o el **fresno de Pensilvania** (*Fraxinus pennsylvanica*), este último naturalizado de forma puntual en algunos tramos fluviales.
 

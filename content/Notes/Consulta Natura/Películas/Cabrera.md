@@ -34,4 +34,4 @@ El documental puede verse de forma gratuita en el catálogo de RTVE Play (Somos 
 
 - **Invertebrados marinos**: [[Nacra]], [[Langosta roja]], [[Bogavante]], [[Pulpo]] común, [[Sepia]], [[Coral rojo]] y gorgonias en los fondos profundos.
 
-- **Flora marina y terrestre**: Praderas de *[[Posidonia]]* bajo el agua, y en tierra garriga de [[Acebuche]], [[Lentisco]], [[Palmito]], [[Tragamoscas]] y la endémica [[Rubia de Cabrera]].
+- **Flora marina y terrestre**: Praderas de *[[Posidonia]]* bajo el agua, y en tierra garriga de [[Acebuche]], [[Lentisco]], [[Web/content/Notes/Consulta Natura/Vida/Especies/Fauna/Palmito]], [[Tragamoscas]] y la endémica [[Rubia de Cabrera]].

@@ -37,4 +37,4 @@ La película documental (101 minutos, apta para todos los públicos) puede verse
 
 - **Insectos y arácnidos:** [[Escarabajo ciervo volante]], hormiga roja de la madera (sus hormigueros sirven de alimento al oso y al pito negro), [[Mariposa apolo]] y arañas de pradera.
 
-- **Flora cantábrica:** [[Hayas]], [[Roble albar]], [[Roble carballo]], [[Abedul]], [[Tejo]], [[Acebo]], [[Castaño]], [[Avellano]], [[Arándano]] silvestre (clave en la dieta del oso y el urogallo) y [[Brezales]].
+- **Flora cantábrica:** [[Hayas]], [[Roble albar]], [[Roble carballo]], [[Abedul]], [[Tejo común]], [[Acebo]], [[Castaño]], [[Avellano]], [[Arándano]] silvestre (clave en la dieta del oso y el urogallo) y [[Brezales]].

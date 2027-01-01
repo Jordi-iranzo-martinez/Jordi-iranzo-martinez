@@ -31,12 +31,12 @@ El fruto (estróbilo o piña) es un rasgo diagnóstico fundamental del género *
 
 En la península ibérica existen dos especies autóctonas claramente diferenciadas, además del abeto rojo (*Picea abies*), especie centroeuropea frecuentemente confundida por su nombre común y su uso ornamental navideño:
 
-|Característica|Abeto blanco (*Abies alba*)|Pinsapo (*Abies pinsapo*)|Abeto rojo (*Picea abies*)|
-|---|---|---|---|
-|**Distribución natural**|Montañas del centro y sur de Europa; en España solo en los Pirineos.|Endemismo exclusivo de las sierras de Málaga y Cádiz (Ronda, Grazalema).|Norte, centro y este de Europa (no autóctono en España).|
-|**Disposición de hojas**|Planas, dispuestas en dos filas laterales como un peine.|Rígidas, cortas, dispuestas radialmente alrededor de toda la ramilla (como un cepillo).|De sección cuadrangular, punzantes, dispuestas alrededor de la rama.|
-|**Envés de la hoja**|Con dos bandas blancas muy marcadas.|Con bandas estomáticas poco contrastadas en ambas caras.|Uniformemente verde, sin bandas blancas evidentes.|
-|**Piñas**|Erguidas hacia arriba; se deshacen en el árbol dejando el eje central.|Erguidas hacia arriba; se deshacen en el árbol al madurar.|Colgantes hacia abajo; caen enteras al suelo sin deshacerse.|
+| Característica           | Abeto blanco (*Abies alba*)                                            | Pinsapo (*Abies pinsapo*)                                                               |
+| ------------------------ | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **Distribución natural** | Montañas del centro y sur de Europa; en España solo en los Pirineos.   | Endemismo exclusivo de las sierras de Málaga y Cádiz (Ronda, Grazalema).                |
+| **Disposición de hojas** | Planas, dispuestas en dos filas laterales como un peine.               | Rígidas, cortas, dispuestas radialmente alrededor de toda la ramilla (como un cepillo). |
+| **Envés de la hoja**     | Con dos bandas blancas muy marcadas.                                   | Con bandas estomáticas poco contrastadas en ambas caras.                                |
+| **Piñas**                | Erguidas hacia arriba; se deshacen en el árbol dejando el eje central. | Erguidas hacia arriba; se deshacen en el árbol al madurar.                              |
 
 #### Hábitat, Ecología y Distribución
 
@@ -60,3 +60,7 @@ Los abetales ibéricos se encuentran en el límite suroccidental de su distribuc
 
 En el caso del pinsapo (*Abies pinsapo*), su área de distribución extremadamente reducida lo convierte en una especie muy vulnerable a los incendios forestales, el sobrepastoreo y las enfermedades fúngicas. Por ello, está catalogado como «En Peligro de Extinción» tanto a nivel nacional como internacional (UICN), y sus bosques cuentan con las máximas figuras de protección ambiental (como el Parque Nacional de la Sierra de las Nieves y la Reserva de la Biosfera Sierra de Grazalema).
 
+
+* **[[Abeto blanco]]** (*Abies alba*) — Árbol piramidal de corteza grisácea y hojas en aguja con dos bandas blancas en el envés; en España habita de forma natural únicamente en los Pirineos y el macizo del Montseny.
+
+* **[[Pinsapo]]** (*Abies pinsapo*) — Endemismo relicto exclusivo de las sierras de Ronda, Grazalema y Bermeja (Málaga y Cádiz), reconocible por sus agujas cortas, rígidas y dispuestas en espiral alrededor de toda la ramilla.

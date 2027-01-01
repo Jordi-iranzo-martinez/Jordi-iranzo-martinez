@@ -18,11 +18,11 @@ La Agencia Europea de Medio Ambiente y el MITECO dividen el territorio terrestre
 
 - **Alpina** (Altas cumbres de los Pirineos y zonas culminantes de la Cordillera Cantábrica): Inviernos largos y muy fríos, nieve persistente y veranos cortos.
 
-	[[Pinar de pino negro]], [[Abetal]], prados alpinos y roquedos. Quebrantahuesos, sarrio (rebeco), perdiz nival.
+	[[Pinares de pino negro]], [[Abetales]], prados alpinos y roquedos. Quebrantahuesos, sarrio (rebeco), perdiz nival.
 
 - **Macaronésica** (Archipiélago de las Islas Canarias): Subtropical oceánico con influencia de los vientos alisios y relieve volcánico.
 
-	[[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Laurisilva]], [[Fayal-brezal]], [[Pinar de pino canario]] y [[Tabaibal-cardonal]]. Drago, pinzón azul, lagarto gigante.
+	[[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Laurisilva]], [[Fayal-brezal]], [[Pinares de pino canario]] y [[Tabaibal-cardonal]]. Drago, pinzón azul, lagarto gigante.
 
 
 #### Riqueza de especies y endemismos
