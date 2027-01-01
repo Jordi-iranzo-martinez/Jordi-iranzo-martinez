@@ -1,4 +1,4 @@
 ---
 tags:
-  - Humedal_Ramsar
+  - Castilla_y_León
 ---

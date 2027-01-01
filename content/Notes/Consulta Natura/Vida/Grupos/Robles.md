@@ -12,7 +12,7 @@ En España —uno de los territorios más ricos de Europa en diversidad de *Quer
 
 - **Grupos habituales en la flora española**:
 
-	- **Robles caducifolios verdaderos** (hojas que caen en otoño, pecioladas y lobuladas): **[[roble común|roble común]] o carballo** (*Quercus robur*), **[[roble albar|roble albar]]** (*Quercus petraea*) y **[[roble pubescente|roble pubescente]] o martinenco** (*Quercus humilis* / *Q. pubescens*).
+	- **Robles caducifolios verdaderos** (hojas que caen en otoño, pecioladas y lobuladas): **[[Roble común|roble común]] o carballo** (*Quercus robur*), **[[roble albar|roble albar]]** (*Quercus petraea*) y **[[Roble pubescente|roble pubescente]] o martinenco** (*Quercus humilis* / *Q. pubescens*).
 	
 	- **Robles marcescentes / rebollos** (hojas secas que suelen permanecer en el árbol buena parte del invierno): **[[melojo|melojo]] o rebollo** (*Quercus pyrenaica*) y **[[quejigo|quejigo]]** (*Quercus faginea* y *Q. canariensis*, en transición con los perennifolios).
 	

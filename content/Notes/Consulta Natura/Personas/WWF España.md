@@ -1,7 +1,7 @@
 
 [WWF España](https://www.wwf.es/) (Asociación para la Defensa de la Naturaleza, antiguamente ADENA) es la sección española del [Fondo Mundial para la Naturaleza](https://www.worldwildlife.org/) (WWF), la mayor organización internacional independiente dedicada a la conservación de la naturaleza y la defensa del medio ambiente
 
-Fundada el 30 de julio de 1968 con el impulso decisivo de naturalistas como [[Félix Rodríguez de la Fuente]] y José Antonio Valverde, trabaja mediante proyectos científicos sobre el terreno, incidencia política, educación ambiental y movilización ciudadana para frenar la pérdida de biodiversidad y combatir la emergencia climática.
+Fundada el 30 de julio de 1968 con el impulso decisivo de naturalistas como [[Web/content/Notes/Memorias Hispanas/Personas/Félix Rodríguez de la Fuente]] y José Antonio Valverde, trabaja mediante proyectos científicos sobre el terreno, incidencia política, educación ambiental y movilización ciudadana para frenar la pérdida de biodiversidad y combatir la emergencia climática.
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/yWMk9t8Rw00?si=1s10ZPO45rTte6cN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -11,7 +11,7 @@ La historia de WWF en todo el mundo está íntimamente ligada a España:
 
 - **Salvación de Doñana**. Poco después del nacimiento de [WWF Internacional](https://www.worldwildlife.org/) en 1961, uno de sus primeros grandes objetivos fue recaudar fondos internacionales para comprar terrenos en las [[marismas del Guadalquivir]] (en colaboración con José Antonio Valverde), evitando su desecación y logrando la declaración del [Parque Nacional de Doñana](https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/donana.html) en 1969 ([[Web/content/Notes/Consulta Natura/Lugares/Doñana|Doñana]])
 
-- **El legado de ADENA y [[Félix Rodríguez de la Fuente]]**. En 1968 nació la delegación española bajo el nombre de ADENA, con [[Félix Rodríguez de la Fuente]] como vicepresidente hasta su fallecimiento en 1980. Durante esa etapa se impulsaron leyes pioneras para proteger al lobo ibérico y a las rapaces, y se salvaron enclaves como las [[Tablas de Daimiel]] o la [[Albufera de València]] frente a proyectos urbanísticos y de desecación.
+- **El legado de ADENA y [[Web/content/Notes/Memorias Hispanas/Personas/Félix Rodríguez de la Fuente]]**. En 1968 nació la delegación española bajo el nombre de ADENA, con [[Web/content/Notes/Memorias Hispanas/Personas/Félix Rodríguez de la Fuente]] como vicepresidente hasta su fallecimiento en 1980. Durante esa etapa se impulsaron leyes pioneras para proteger al lobo ibérico y a las rapaces, y se salvaron enclaves como las [[Tablas de Daimiel]] o la [[L'Albufera de València]] frente a proyectos urbanísticos y de desecación.
 
 #### Áreas principales de actuación
 

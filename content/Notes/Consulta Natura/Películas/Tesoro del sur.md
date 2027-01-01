@@ -41,7 +41,7 @@ Su ficha técnica completa puede consultarse en portales cinematográficos como 
 
 ##### Lugares
 
-- **[[Sierra Morena]]** (el corazón del monte mediterráneo). Parque Natural de la [[Sierra de Andújar]] (Jaén), [[Sierra de Cardeña y Montoro]] (Córdoba), [[Sierra Norte de Sevilla]] y [[Sierra de Aracena]] y [[Picos de Aroche]] (Huelva), escenarios clave para el [[Lince ibérico]], las [[Web/content/Notes/Consulta Natura/Vida/Ecosistemas/Terrestres/Dehesa|dehesas]] y los bosques de encinas y alcornoques.
+- **[[Sierra Morena]]** (el corazón del monte mediterráneo). Parque Natural de la [[Sierra de Andújar]] (Jaén), [[Sierra de Cardeña y Montoro]] (Córdoba), [[Sierra Norte de Sevilla]] y [[Sierra de Aracena]] y [[Picos de Aroche]] (Huelva), escenarios clave para el [[Lince ibérico]], las [[Web/content/Notes/Consulta Natura/Ecosistemas/Terrestres/Dehesa|dehesas]] y los bosques de encinas y alcornoques.
 
 - **Sierras Béticas** y alta montaña. Parque Natural de las [[Sierra de Cazorla]], Segura y Las Villas (Jaén), [[Sierra de Grazalema]] (Cádiz y Málaga) y las estribaciones de [[Sierra Nevada]] (Granada y Almería), donde destacan los pinares, pinsapares y las cumbres nevadas en invierno.
 

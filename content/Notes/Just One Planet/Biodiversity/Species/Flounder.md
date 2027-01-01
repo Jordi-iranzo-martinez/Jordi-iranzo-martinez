@@ -1,9 +1,0 @@
----
-tags:
-  - Just_One_Planet
-  - Pokémon
----
-
-The Flounder ()
-
-[[Web/content/Notes/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes]]

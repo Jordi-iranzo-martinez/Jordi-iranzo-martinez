@@ -1,6 +1,6 @@
 ---
 tags:
-  - Parque_Nacional
+  - Islas_Baleares
 ---
 El [Parque Nacional Marítimo-Terrestre de Cabrera](https://www.google.es/maps/place/Isla+de+Cabrera/@39.1454942,2.8629131,12z/data=!3m1!4b1!4m6!3m5!1s0x12970565adda699d:0x57999fbdc4fd7b3e!8m2!3d39.1406965!4d2.945068!16zL20vMGh3M3E?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es el mayor parque nacional marino del Mediterráneo occidental y el espacio protegido más extenso de España, con una superficie total de 90.800,52 hectáreas (89.482,52 marinas y 1.318 terrestres) situadas al sur de la isla de Mallorca.
 

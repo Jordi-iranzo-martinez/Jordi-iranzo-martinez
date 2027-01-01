@@ -50,7 +50,7 @@ La organización combina la intervención directa en hábitats degradados con mo
 
 #### Defensa Jurídica, Política Ambiental y Educación
 
-Participa en los principales órganos consultivos del Estado (como el Consejo Asesor de Medio Ambiente y el Consejo de la Red de Parques Nacionales) y ejerce la acción legal ante tribunales nacionales y europeos frente a agresiones graves a espacios protegidos (como [[Web/content/Notes/Consulta Natura/Lugares/Doñana]], el [[Mar Menor]], las [[Tablas de Daimiel]] o la [[Albufera de València]]), electrocuciones en tendidos eléctricos, caza ilegal y uso de cebos envenenados.
+Participa en los principales órganos consultivos del Estado (como el Consejo Asesor de Medio Ambiente y el Consejo de la Red de Parques Nacionales) y ejerce la acción legal ante tribunales nacionales y europeos frente a agresiones graves a espacios protegidos (como [[Web/content/Notes/Consulta Natura/Lugares/Doñana]], el [[Mar Menor]], las [[Tablas de Daimiel]] o la [[L'Albufera de València]]), electrocuciones en tendidos eléctricos, caza ilegal y uso de cebos envenenados.
 
 Edita desde 1954 la revista científica internacional [Ardeola](https://www.ardeola.org/es/) y desde 1986 la revista divulgativa Aves y Naturaleza; impulsa la campaña anual del Ave del Año para sensibilizar sobre especies amenazadas; coordina las Aulas Libres y programas escolares en toda España; y gestiona una red activa de cámaras web en directo en nidos de especies silvestres
 

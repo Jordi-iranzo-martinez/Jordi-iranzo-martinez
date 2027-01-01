@@ -1,8 +1,6 @@
 ---
 tags:
-  - Parque_Nacional
-  - Humedal_Ramsar
-  - Reserva_Biosfera
+  - Castilla-La_Mancha
 ---
 El [Parque Nacional de las Tablas de Daimiel](https://www.google.es/maps/place/Parque+Nacional+de+las+Tablas+de+Daimiel/@39.1390656,-3.7066349,15z/data=!4m10!1m2!2m1!1sTablas+de+Daimiel!3m6!1s0xd697cafb4acd4db:0xae6ba3bd5910d696!8m2!3d39.1380283!4d-3.6970369!15sChFUYWJsYXMgZGUgRGFpbWllbFoTIhF0YWJsYXMgZGUgZGFpbWllbJIBDW5hdGlvbmFsX3BhcmuaASRDaGREU1VoTk1HOW5TMFZKTTFFeVlVZDFOSFZRTm01blJSQULgAQD6AQQIABA-!16zL20vMDcwcXY2?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es un humedal único en Europa situado en el corazón de La Mancha (entre los municipios de Daimiel y Villarrubia de los Ojos, en la provincia de Ciudad Real). 
 

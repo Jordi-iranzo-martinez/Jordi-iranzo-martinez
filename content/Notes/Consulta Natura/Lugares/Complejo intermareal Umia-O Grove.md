@@ -1,4 +1,4 @@
 ---
 tags:
-  - Humedal_Ramsar
+  - Galicia
 ---

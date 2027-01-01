@@ -41,7 +41,7 @@ Para abordar problemáticas concretas con mayor rigor técnico, la SECEM se estr
 
 - **Ungulados y lagomorfos**: Gestión poblacional, sanidad y dinámica ecológica de [[Ciervo]], [[Corzo]], [[Cabra montés]], [[Jabalí]], conejos y liebres.
 
-- **Especies exóticas invasoras**: Diagnóstico y control de mamíferos introducidos como el [[Visón americano]], el [[Web/content/Notes/Consulta Natura/Amenazas/Invasora/Mapache]] o el [[Coipú]].
+- **Especies exóticas invasoras**: Diagnóstico y control de mamíferos introducidos como el [[Visón americano]], el [[Web/content/Notes/Consulta Natura/Otro/Amenazas/Invasora/Mapache]] o el [[Coipú]].
 
 #### Publicaciones, congresos y apoyo a investigadores
 

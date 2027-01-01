@@ -1,5 +1,4 @@
 ---
 tags:
-  - Humedal_Ramsar
-  - Parque_Natural
+  - Comunidad_Valenciana
 ---

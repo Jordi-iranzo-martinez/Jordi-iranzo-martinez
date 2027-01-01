@@ -1,4 +1,4 @@
 ---
 tags:
-  - Parque_Natural
+  - Comunidad_Valenciana
 ---

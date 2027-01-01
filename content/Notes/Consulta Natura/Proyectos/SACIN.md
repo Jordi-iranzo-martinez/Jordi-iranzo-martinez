@@ -33,6 +33,6 @@ Para facilitar la participación de personas que viven en ciudades y tienen un n
 
 #### Aplicación institucional y resultados obtenidos
 
-Desde el invierno 2011/2012, el Organismo Autónomo Parques Nacionales (MITECO) aplica la metodología SACIN de forma oficial para evaluar la conservación de la avifauna en toda la [Red de Parques Nacionales](https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales.html) ([[Web/content/Notes/Consulta Natura/Soluciones/Parques Nacionales|Parques Nacionales]]).
+Desde el invierno 2011/2012, el Organismo Autónomo Parques Nacionales (MITECO) aplica la metodología SACIN de forma oficial para evaluar la conservación de la avifauna en toda la [Red de Parques Nacionales](https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales.html) ([[Web/content/Notes/Consulta Natura/Soluciones/ENPs/Parques Nacionales|Parques Nacionales]]).
 
 Los datos acumulados desde 2008 han revelado un descenso preocupante en muchas aves comunes que invernan en España, especialmente aquellas ligadas a medios agrícolas y espacios abiertos, mientras que algunas especies forestales o generalistas muestran mayor estabilidad.

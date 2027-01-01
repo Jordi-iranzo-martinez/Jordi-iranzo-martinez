@@ -1,7 +1,6 @@
 ---
 tags:
-  - Parque_Nacional
-  - Humedal_Ramsar
+  - Andalucía
 ---
 
 El [Parque Nacional de Doñana](https://www.google.es/maps/place/Parque+Nacional+de+Do%C3%B1ana/@37.0427456,-6.4447464,15z/data=!3m1!4b1!4m6!3m5!1s0xd0de32f27593173:0x911fa776d6087aef!8m2!3d37.0427289!4d-6.4344467!16zL20vMGZkeWI?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es el humedal más emblemático de Europa y una pieza clave de biodiversidad entre las provincias de Huelva, Sevilla y Cádiz, con 54.252 hectáreas de Parque Nacional rodeadas por otras 74.278 hectáreas de zona periférica y Parque Natural (conformando un Espacio Natural protegido de más de 128.000 hectáreas). 

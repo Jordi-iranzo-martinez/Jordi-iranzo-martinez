@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Castilla-La_Mancha
 ---
 El [Geoparque Mundial UNESCO de la Comarca de Molina y el Alto Tajo](https://www.google.es/maps/place/Geoparque+Molina+Alto+Tajo/@40.8421656,-1.8882565,596m/data=!3m1!1e3!4m10!1m2!2m1!1sMolina+Alto-Tajo!3m6!1s0xd5cf6bffed78fc1:0xf590ccf95a161e!8m2!3d40.842362!4d-1.8906574!15sChBNb2xpbmEgQWx0by1UYWpvWhIiEG1vbGluYSBhbHRvIHRham-SAQ1uYXRpb25hbF9wYXJrmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwR1JsTXlOV3BoYldob1pFaHNiMVV6VmtSWGJFSllZekk0ZVdGc1JSQULgAQD6AQQIABA2!16s%2Fg%2F11clkmwgbm?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es un territorio protegido de 4.520 km² en el extremo oriental de la provincia de Guadalajara (Castilla-La Mancha), declarado por la UNESCO en 2014, que abarca el mayor geoparque de España y destaca por conservar un registro geológico continuo de más de 400 millones de años, extensos cañones fluviales, bosques monumentales de sabina albar y una de las mayores concentraciones de arte rupestre prehistórico de la península ibérica.
 

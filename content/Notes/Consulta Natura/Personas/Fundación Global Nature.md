@@ -13,7 +13,7 @@ Es socia en España de la red mundial [Living Lakes](https://livinglakes.org/) (
 
 Según el catálogo de proyectos de Fundación Global Nature, su actividad se estructura en cuatro grandes bloques temáticos:
 
-- **Humedales y agua**: Restauración ecológica de lagunas interiores y costeras (como [[Laguna de la Nava]] y Boada en Palencia, [[La Mancha Húmeda]] o l'[[Albufera de València]]), gestión hídrica, creación de filtros verdes y lucha contra especies invasoras.
+- **Humedales y agua**: Restauración ecológica de lagunas interiores y costeras (como [[Laguna de la Nava]] y Boada en Palencia, [[La Mancha Húmeda]] o l'[[L'Albufera de València]]), gestión hídrica, creación de filtros verdes y lucha contra especies invasoras.
 
 - **Sistemas agrarios y estepas**: Conservación de aves esteparias y paisajes cerealistas, recuperación de razas autóctonas en peligro de extinción, pastoreo dirigido para prevenir incendios y promoción de la agroecología.
 

@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Galicia
 ---
 El [Geoparque Mundial UNESCO Montañas do Courel](https://www.google.es/maps/place/Sierra+del+Caurel/@42.5639218,-7.2969032,31210m/data=!3m1!1e3!4m10!1m2!2m1!1sMonta%C3%B1as+do+Courel!3m6!1s0xd3066d49aeea8cb:0x23542a28f93f5b54!8m2!3d42.595556!4d-7.180939!15sChNNb250YcOxYXMgZG8gQ291cmVsWhUiE21vbnRhw7FhcyBkbyBjb3VyZWySAQVyaWRnZZoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOdWNEUTNTWGxuUlJBQuABAPoBBAgAEDM!16s%2Fg%2F121vfbh8?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) (Xeoparque Montañas do Courel) es un territorio montañoso de 577,85 km² en el sureste de la provincia de Lugo (Galicia), declarado por la UNESCO en 2019 como el primer geoparque del noroeste peninsular, que destaca por conservar la memoria geológica de la formación del Macizo Ibérico a través de grandes plegamientos tumbados, cañones fluviales, bosques relícticos de extraordinaria biodiversidad y más de un centenar de explotaciones auríferas romanas.
 

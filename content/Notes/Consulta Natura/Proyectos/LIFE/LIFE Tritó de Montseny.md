@@ -5,7 +5,7 @@ tags:
 
 El Projecte LIFE Tritó de Montseny
 
-[[Tritón de Montseny]]
+[[Tritó del Montseny]]
 
 [[Amphibians]]
 

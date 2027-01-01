@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Canarias
 ---
 El Geoparque Mundial UNESCO de [Lanzarote](https://www.google.es/maps/place/Archipi%C3%A9lago+Chinijo/@29.3162395,-13.5147839,43938m/data=!3m2!1e3!4b1!4m6!3m5!1s0xc48a9963d97accf:0x31489f312d8195c4!8m2!3d29.3162395!4d-13.5147838!16s%2Fg%2F11cls__bqm?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) y [Archipiélago Chinijo](https://www.google.es/maps/place/Archipi%C3%A9lago+Chinijo/@29.3162395,-13.5147839,43938m/data=!3m2!1e3!4b1!4m6!3m5!1s0xc48a9963d97accf:0x31489f312d8195c4!8m2!3d29.3162395!4d-13.5147838!16s%2Fg%2F11cls__bqm?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es un territorio insular y marino de casi 2.500 km² en el extremo nororiental de las Islas Canarias (provincia de Las Palmas), declarado en 2015, que constituye un museo al aire libre del vulcanismo reciente y alberga el túnel volcánico submarino más largo del mundo junto a la mayor reserva marina de Europa.
 
@@ -24,7 +24,7 @@ La aridez extrema (menos de 150 mm de lluvia anual), los suelos volcánicos jóv
 
 - **Colonización biológica y flora endémica**. Sobre las coladas recientes de Timanfaya prosperan comunidades pioneras de más de 200 especies de líquenes (*Stereocaulon vesuvianum*), clave para iniciar la formación de suelo. En los riscos húmedos de Famara y el Archipiélago Chinijo se concentra una altísima tasa de endemismos botánicos (como la urz o *Echium decaisnei* y el botón de Lanzarote), constituyendo uno de los enclaves florísticos más valiosos de Europa.
 
-- **Fauna esteparia, rupícola y cavernícola**. Las llanuras arenosas de El Jable y Soo albergan la principal población canaria de [[Hubara canaria]] (*Chlamydotis undulata fuertaventurae*), junto a corredores y alcaravanes. Los islotes de Alegranza, Montaña Clara y los Roques son el principal santuario de aves marinas de Canarias ([[Pardela cenicienta]], [[Paíño de Madeira]], [[Petrel de Bulwer]]) y refugio de rapaces amenazadas como el [[Halcón de Eleonora]] y el [[guirre]] o [[alimoche canario]]. En los lagos subterráneos de los Jameos del Agua habita el [[Jameíto]] (*Munidopsis polymorpha*), un pequeño cangrejo albino y ciego endémico.
+- **Fauna esteparia, rupícola y cavernícola**. Las llanuras arenosas de El Jable y Soo albergan la principal población canaria de [[Hubara canaria]] (*Chlamydotis undulata fuertaventurae*), junto a corredores y alcaravanes. Los islotes de Alegranza, Montaña Clara y los Roques son el principal santuario de aves marinas de Canarias ([[Pardela cenicienta]], [[Paíño de Madeira]], [[Petrel de Bulwer]]) y refugio de rapaces amenazadas como el [[Halcón de Eleonora]] y el [[Guirre]] o [[alimoche canario]]. En los lagos subterráneos de los Jameos del Agua habita el [[Jameíto]] (*Munidopsis polymorpha*), un pequeño cangrejo albino y ciego endémico.
 
 - **Biodiversidad marina**. La Reserva Marina del Archipiélago Chinijo posee la mayor diversidad biológica marina de Canarias, funcionando como zona de cría y exportación de especies pesqueras ([[Mero]], [[Abadejo]], [[Vieja]], [[Langosta roja]]) gracias a la afloración de aguas profundas ricas en nutrientes.
 

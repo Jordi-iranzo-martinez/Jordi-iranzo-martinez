@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Cataluña
 ---
 El Geoparque Mundial UNESCO [Origens](https://www.google.es/maps/place/Epicentre,+centro+de+visitantes+del+Geoparque+Or%C3%ADgenes/@42.166034,0.8927792,584m/data=!3m1!1e3!4m10!1m2!2m1!1sOrigens+geoparque!3m6!1s0x12a641ef803ae7ff:0xa875e14c1469cbdc!8m2!3d42.166034!4d0.8949679!15sChFPcmlnZW5zIGdlb3BhcnF1ZVoTIhFvcmlnZW5zIGdlb3BhcnF1ZZIBEHJlZ2lvbmFsX2NvdW5jaWyaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhLWmxaVVVuTlNSR3MwWkc1d1IxZFlSbWhUVm5Bd1RWWmFNMk14UlJBQuABAPoBBAgAED8!16s%2Fg%2F12qh0fh_c?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) (también conocido como Conca de Tremp-Montsec) es un territorio protegido de 2.050 km² en el Prepirineo y Pirineo de Lleida (Cataluña) reconocido internacionalmente por conservar un registro geológico continuo de más de 500 millones de años y albergar algunos de los últimos yacimientos de dinosaurios de Europa.
 

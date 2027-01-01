@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Aragón
 ---
 El [Maestrazgo](https://www.google.es/maps/place/Parque+Cultural+del+Maestrazgo/@40.818577,-0.4794736,10101m/data=!3m1!1e3!4m6!3m5!1s0xd5f1a9e1ff57699:0xcd334b26dff0cc1f!8m2!3d40.8200879!4d-0.4502911!16s%2Fg%2F11c5xrwt_5?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D)  es una vasta región histórica, geográfica y cultural situada en el sector oriental del Sistema Ibérico, a caballo entre el sur de [[Aragón]] (provincia de Teruel) y el norte de la [[Comunitat Valenciana]] (provincia de Castellón). 
 
@@ -41,4 +41,4 @@ Sus bosques combinan pinares de pino negral y silvestre, encinares, quejigares, 
 
 Tradicionalmente sustentada en la ganadería ovina y bovina extensiva, la agricultura de secano (almendro, olivos milenarios en el Baix Maestrat, cereal) y la recolección de trufa negra (Tuber melanosporum), hoy combina el turismo rural y geológico con el aprovechamiento eólico y agroalimentario (quesos artesanos como el de Tronchón, aceites de oliva de variedades autóctonas como la farga y cecinas).
 
-Toda la región destaca por la técnica tradicional de la piedra en seco (Patrimonio Cultural Inmaterial de la [[UNESCO]]), visible en miles de kilómetros de muros de bancales, casetes de volta y refugios pastoriles.
+Toda la región destaca por la técnica tradicional de la piedra en seco (Patrimonio Cultural Inmaterial de la [[Web/content/Técnico/Medio ambiente/UNESCO]]), visible en miles de kilómetros de muros de bancales, casetes de volta y refugios pastoriles.

@@ -29,7 +29,7 @@ La actividad de la entidad se estructura en diversas comisiones temàticas y pro
 
 - **Defensa Jurídica y Ordenación del Territorio**. Ejerce la vigilancia legal y la acusación popular ante delitos ecológicos, vertidos ilegales, incendios forestales, especulación urbanística en el litoral y en la huerta histórica (defensa de l'[[Horta de València]]), así como la evaluación de impacto ambiental de grandes infraestructuras o megaplantas fotovoltaicas mal ubicadas.
 
-- **Agua, Residuos y Energía**. Reivindica caudales ecológicos dignos para los ríos valencianos (Júcar, Turia, Segura, Mijares) y l'[[Albufera de València]], promueve sistemas de reducción y reciclaje de residuos y defiende un modelo de transición energética distribuida y respetuosa con la biodiversidad.
+- **Agua, Residuos y Energía**. Reivindica caudales ecológicos dignos para los ríos valencianos (Júcar, Turia, Segura, Mijares) y l'[[L'Albufera de València]], promueve sistemas de reducción y reciclaje de residuos y defiende un modelo de transición energética distribuida y respetuosa con la biodiversidad.
 
 #### Estructura y Participación Social
 

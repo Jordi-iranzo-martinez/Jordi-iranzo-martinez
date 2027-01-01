@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Andalucía
 ---
 El [Geoparque Mundial UNESCO Sierra Norte de Sevilla](https://www.google.es/maps/place/Sierra+Norte,+Sevilla/@37.8257927,-5.9339831,159215m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd124d2c448edc17:0xccba2157a05dfeb6!8m2!3d37.7420697!4d-5.9832577!16s%2Fg%2F1q6j4sd94?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) (denominado oficialmente en la gestión autonómica como Sierra Morena de Sevilla) es un territorio protegido de 177.484 hectáreas (1.774,84 km²) en el norte de la provincia de Sevilla (Andalucía), integrado en la Red Global de Geoparques desde 2011 y ratificado como Geoparque Mundial UNESCO en 2015, que destaca por conservar más de 500–700 millones de años de historia de la Tierra, paisajes kársticos fósiles sobre antiguas minas, cascadas de travertino y extensas dehesas mediterráneas.
 

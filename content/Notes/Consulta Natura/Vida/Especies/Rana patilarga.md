@@ -52,7 +52,7 @@ En España está incluida en el **Listado de Especies Silvestres en Régimen de 
 
 Sus principales factores de amenaza son:
 
-- **Introducción de depredadores exóticos invasores**. La suelta de salmónidos invasores ([[trucha arcoíris|trucha arcoíris]], *Oncorhynchus mykiss*, y [[Salvelino|salvelino]], *Salvelinus fontinalis*), cangrejos de río americanos (*Pacifastacus leniusculus* y *Procambarus clarkii*) y el visón americano (*Neogale vison*) provoca la depredación masiva de huevos, larvas y adultos, habiendo extinguido numerosas poblaciones en el Sistema Central y los Montes de Toledo.
+- **Introducción de depredadores exóticos invasores**. La suelta de salmónidos invasores ([[Trucha arcoíris|trucha arcoíris]], *Oncorhynchus mykiss*, y [[Salvelino|salvelino]], *Salvelinus fontinalis*), cangrejos de río americanos (*Pacifastacus leniusculus* y *Procambarus clarkii*) y el visón americano (*Neogale vison*) provoca la depredación masiva de huevos, larvas y adultos, habiendo extinguido numerosas poblaciones en el Sistema Central y los Montes de Toledo.
 
 - **Alteración de los arroyos y bosques de ribera**. Las captaciones de agua, canalizaciones, minicentrales hidroeléctricas, vertidos agroganaderos y la sustitución de bosques ribereños autóctonos por monocultivos forestales degradan la calidad y sombra de sus cauces.
 

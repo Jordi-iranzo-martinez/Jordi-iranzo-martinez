@@ -2,7 +2,7 @@
 tags:
   - Terra
 ---
-El Centro de Conservación de Especies Dulceacuícolas de El Palmar (conocido históricamente como Centre de Conservació Piscícola de El Palmar) es una instalación científica y técnica de referencia de la Generalitat Valenciana, situada en pleno Parque Natural de l'[[Albufera de València]], dedicada a la cría en cautividad, la conservación ex situ, el mantenimiento de reservas genéticas y la reintroducción de peces, anfibios y moluscos de agua dulce amenazados en la Comunitat Valenciana.
+El Centro de Conservación de Especies Dulceacuícolas de El Palmar (conocido históricamente como Centre de Conservació Piscícola de El Palmar) es una instalación científica y técnica de referencia de la Generalitat Valenciana, situada en pleno Parque Natural de l'[[L'Albufera de València]], dedicada a la cría en cautividad, la conservación ex situ, el mantenimiento de reservas genéticas y la reintroducción de peces, anfibios y moluscos de agua dulce amenazados en la Comunitat Valenciana.
 
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/h-Ai8BANpIY?si=oQ_2MP_KyqB_zpb7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

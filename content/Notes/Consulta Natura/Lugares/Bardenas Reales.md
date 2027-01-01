@@ -1,7 +1,6 @@
 ---
 tags:
-  - Parque_Natural
-  - Reserva_Biosfera
+  - Navarra
 ---
 
 El Parque Natural y Reserva de la Biosfera de las [Bardenas Reales](https://www.google.es/maps/place/Bardenas+Reales/@42.1609418,-1.822484,10z/data=!3m1!4b1!4m6!3m5!1s0xd5a3bfe320a4671:0x528d9b2420714efe!8m2!3d42.1872313!4d-1.4821482!16s%2Fm%2F03c10cv?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es un paisaje semidesértico único en Europa de 41.845 hectáreas situado al sureste de Navarra, esculpido durante millones de años por la erosión del agua y el viento sobre suelos de arcillas, yesos y areniscas

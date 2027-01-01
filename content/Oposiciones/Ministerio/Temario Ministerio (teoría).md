@@ -170,7 +170,7 @@
 
 - [[Ecosistemas marinos]]
 - [[Ecosistemas costeros]]
-- [[Ecosistemas fluviales]]
+- [[Web/content/Técnico/Medio ambiente/Ecosistemas fluviales]]
 - [[Ecosistemas esteparios]]
 - [[Bosques España]]
 - [[Matorrales (España)]]
@@ -195,7 +195,7 @@
 #### Unión Europea
 
 - [[Estrategia de la UE en favor de los bosques para 2030]]
-- [[Web/content/Notes/Just One Humankind/Reglamento EUDR]]
+- [[Web/content/Notes/Just One Wiki/Just One Humankind/Reglamento EUDR]]
 - [[Reglamento FLEGT]]
 
 #### España

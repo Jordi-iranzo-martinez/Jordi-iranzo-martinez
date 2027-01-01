@@ -1,5 +1,5 @@
 
-Las Confederaciones Hidrográficas son los organismos de cuenca que gestionan el agua en España, creados en 1926 como entidades de Derecho público con personalidad jurídica propia y adscritas al Ministerio para la Transición Ecológica y el Reto Demográfico ([[Web/content/Notes/Consulta Natura/Técnico/MITECO]]) a través de la Dirección General del Agua.
+Las Confederaciones Hidrográficas son los organismos de cuenca que gestionan el agua en España, creados en 1926 como entidades de Derecho público con personalidad jurídica propia y adscritas al Ministerio para la Transición Ecológica y el Reto Demográfico ([[MITECO]]) a través de la Dirección General del Agua.
 
 Su idea clave es gestionar el agua por unidad geográfica (cuenca o demarcación hidrográfica) y no por fronteras administrativas, algo que en España es especialmente importante por la escasez estacional, los trasvases y las cuencas compartidas.
 

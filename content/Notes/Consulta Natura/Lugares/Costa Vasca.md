@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - País_Vasco
 ---
 El [Geoparque Mundial UNESCO de la Costa Vasca](https://www.google.es/maps/place/Costa+Vasca/@43.3352786,-2.4666645,146611m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd4e3860901ff5e7:0x41d10cbd34e14702!8m2!3d43.3125324!4d-2.4703057!16s%2Fg%2F121xkcmj?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) (Geoparkea) es un territorio protegido de 90 km² en el litoral occidental de Gipuzkoa (País Vasco) reconocido por la UNESCO desde 2015 por albergar 13 kilómetros de acantilados con formaciones de flysch que registran de forma continua más de 60 millones de años de historia de la Tierra, incluyendo la extinción de los dinosaurios.
 

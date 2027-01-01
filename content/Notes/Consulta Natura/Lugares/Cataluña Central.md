@@ -1,6 +1,6 @@
 ---
 tags:
-  - Geoparque
+  - Cataluña
 ---
 El [Geoparque Mundial UNESCO de la Cataluña Central](https://www.google.es/maps/place/Catalunya+Central/@41.6956468,1.4010676,276034m/data=!3m1!1e3!4m6!3m5!1s0x12a505f92788b7cf:0xc6be4b32bb0d06fc!8m2!3d41.98314!4d1.9099238!16s%2Fg%2F11yyxk5ydz?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) (Geoparc de la Catalunya Central) es un territorio protegido de 1.300 km² en el corazón de Cataluña (provincia de Barcelona) reconocido por la UNESCO desde 2012 por conservar las huellas geológicas de un antiguo mar interior que desapareció hace 36 millones de años al levantarse los Pirineos.
 

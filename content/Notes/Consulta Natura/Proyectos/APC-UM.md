@@ -8,7 +8,7 @@ Dotado con un presupuesto cercano a los 395.000 euros (al amparo del artículo 6
 
 El [Puerto de Cartagena](https://www.puertocartagena.com/es) se enclava en un tramo costero del sureste ibérico de altísima singularidad ecológica, donde conviven infraestructuras industriales, pesqueras, comerciales y de transporte con espacios naturales protegidos:
 
-- **[[Web/content/Notes/Consulta Natura/Conceptos/Red Natura 2000|Red Natura 2000]]**. El área de influencia terrestre y marina del puerto abarca una decena de espacios integrados en la Red Natura 2000 europea (incluyendo cuatro Zonas de Especial Protección para las Aves, ZEPA), como la [[Sierra de la Fausilla]], [[Cabo Tiñoso]], [[Calblanque]] y el entorno de la [[Isla de Escombreras]].
+- **[[Web/content/Notes/Consulta Natura/Otro/Conceptos/Red Natura 2000|Red Natura 2000]]**. El área de influencia terrestre y marina del puerto abarca una decena de espacios integrados en la Red Natura 2000 europea (incluyendo cuatro Zonas de Especial Protección para las Aves, ZEPA), como la [[Sierra de la Fausilla]], [[Cabo Tiñoso]], [[Calblanque]] y el entorno de la [[Isla de Escombreras]].
 
 - **Hitos previos**. Desde 2007 (y de forma estructurada con la UMU desde 2017), la [Autoridad Portuaria de Cartagena](https://www.apc.es/webapc/) impulsa programas pioneros en enclaves como la [[Isla de Escombreras]], donde se han realizado seguimientos genéticos del [[Lagarto de Escombreras]] y censos continuos de aves marinas.
 

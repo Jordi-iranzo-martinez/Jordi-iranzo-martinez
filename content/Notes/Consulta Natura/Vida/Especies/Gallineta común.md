@@ -17,7 +17,7 @@ Son de color pardo grisáceo más apagado y tienen el pico verdoso o parduzco.
 
 Habita en casi todo tipo de masas de agua dulce con vegetación abundante en las orillas: ríos lentos, lagunas, marismas, acequias, embalses e incluso estanques de parques urbanos.
 
-Es una especie residente muy abundante en toda la península ibérica y Baleares (por ejemplo, en humedales como l'[[Albufera de València]] o el cauce del río Turia), aunque parte de la población europea migra hacia el sur en invierno.
+Es una especie residente muy abundante en toda la península ibérica y Baleares (por ejemplo, en humedales como l'[[L'Albufera de València]] o el cauce del río Turia), aunque parte de la población europea migra hacia el sur en invierno.
 
 Come brotes tiernos, semillas, algas, insectos acuáticos, caracoles, lombrices y pequeños renacuajos.
 

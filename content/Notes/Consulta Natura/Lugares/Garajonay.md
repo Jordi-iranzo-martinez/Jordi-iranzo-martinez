@@ -1,6 +1,6 @@
 ---
 tags:
-  - Parque_Nacional
+  - Canarias
 ---
 El [Parque Nacional de Garajonay](https://www.google.es/maps/place/Parque+Nacional+de+Garajonay/@28.1281275,-17.2477832,15z/data=!3m1!4b1!4m6!3m5!1s0xc6afcd4818ddad3:0x70e405be175c668b!8m2!3d28.128109!4d-17.2374834!16zL20vMDhqaDNy?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) se encuentra en el centro y norte de la isla de La Gomera (Canarias) y alberga la muestra mejor conservada de laurisilva de toda la Macaronesia, un bosque húmedo subtropical que cubría gran parte de Europa hace millones de años. 
 

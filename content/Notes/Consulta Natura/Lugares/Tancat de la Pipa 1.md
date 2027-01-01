@@ -7,7 +7,7 @@ tags:
 
 [[Custodia del territorio]]
 
-[[Web/content/Notes/Consulta Natura/Conceptos/Agua]]
+[[Agua]]
 
 [[Acció Ecologista-AGRÓ]] i [[SEO-Birdlife]]
 

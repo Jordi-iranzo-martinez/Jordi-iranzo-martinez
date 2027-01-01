@@ -31,7 +31,7 @@ El protocolo se sustenta en el principio de esfuerzo constante (mismo observador
 
 SACRE Urbano es la vertiente específica diseñada para ciudades y pueblos que permite monitorizar aves muy cotidianas (gorriones, vencejos, golondrinas, aviones comunes, mirlos o estorninos) y analizar el impacto del diseño urbano, las zonas verdes o la rehabilitación de edificios sobre la fauna local.
 
-Desde 2011, el [Organismo Autónomo Parques Nacionales](https://www.miteco.gob.es/es/parques-nacionales-oapn.html) ([[OAPN]]) aplica de forma oficial la metodología SACRE junto con SACIN para evaluar la evolución ecológica de todos los [[Parques Nacionales]] españoles.
+Desde 2011, el [Organismo Autónomo Parques Nacionales](https://www.miteco.gob.es/es/parques-nacionales-oapn.html) ([[OAPN]]) aplica de forma oficial la metodología SACRE junto con SACIN para evaluar la evolución ecológica de todos los [[Pruebas de edición/Parques Nacionales]] españoles.
 
 #### Resultados y hallazgos clave tras casi tres décadas
 

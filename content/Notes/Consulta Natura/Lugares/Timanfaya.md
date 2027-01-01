@@ -1,6 +1,6 @@
 ---
 tags:
-  - Parque_Nacional
+  - Canarias
 ---
 El [Parque Nacional de Timanfaya](https://www.google.es/maps/place/Parque+Nacional+de+Timanfaya/@29.0157681,-13.7932233,15z/data=!3m1!4b1!4m6!3m5!1s0xc463e97f5c75451:0xdf4ceaeee98a623e!8m2!3d29.0157497!4d-13.7829235!16zL20vMDY2cDI2?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D) es un espacio protegido de carácter eminentemente geológico situado en el suroeste de la isla de Lanzarote (entre los municipios de Yaiza y Tinajo), en Canarias. 
 

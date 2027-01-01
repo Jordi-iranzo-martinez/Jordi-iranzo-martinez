@@ -56,7 +56,7 @@ Está catalogado como «En Peligro» (EN) a escala mundial en la Lista Roja de l
 
 - **Contaminación y degradación de riberas**. Los vertidos urbanos, agrícolas y ganaderos, junto con el encauzamiento y la destrucción del bosque de galería, eliminan los macroinvertebrados de los que depende y destruyen sus madrigueras.
 
-- **Especies exóticas invasoras**. La expansión del [[visón americano|visón americano]] (*Neovison vison*), depredador agresivo y excelente nadador, ha provocado la extinción local del desmán en numerosos ríos del norte y centro peninsular.
+- **Especies exóticas invasoras**. La expansión del [[Visón americano|visón americano]] (*Neovison vison*), depredador agresivo y excelente nadador, ha provocado la extinción local del desmán en numerosos ríos del norte y centro peninsular.
 
 - **Cambio climático**. El aumento de la temperatura del agua y las sequías estivales cada vez más severas reducen drásticamente su hábitat disponible en las cuencas mediterráneas y de montaña media.
 
