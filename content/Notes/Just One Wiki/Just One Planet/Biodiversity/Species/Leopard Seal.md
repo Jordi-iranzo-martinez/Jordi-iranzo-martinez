@@ -13,7 +13,7 @@ Its wide jaws feature long, sharp front canines and incisors (up to 2.5 cm / 1 i
 
 Despite its fierce reputation for hunting penguins (such as Adélie, gentoo, and emperor penguins) and young crabeater, Weddell, and fur seals, roughly half of a leopard seal's diet actually consists of Antarctic krill, supplemented by fish and squid.
 
-*[[Krill]], [[Web/content/Notes/Just One Wiki/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes|Fishes]], [[Squids]]*
+*[[Web/content/Notes/Just One Wiki/Just One Planet/Biodiversity/Taxonomy/Krill]], [[Web/content/Notes/Just One Wiki/Just One Planet/Biodiversity/Taxonomy/Zoology/Fishes|Fishes]], [[Squids]]*
 
 Leopard seals often patrol the edges of ice shelves where penguins enter and exit the water, ambushing them from below. Because they cannot chew off chunks of flesh, they violently thrash large prey side-to-side against the water's surface to skin and dismember it.
 

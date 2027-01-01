@@ -1,7 +1,4 @@
----
-tags:
-  - Consulta_Natura
----
+
 La **foca monje** o **foca monje del Mediterráneo** (*Monachus monachus*) es un mamífero marino pinnípedo de la familia de los fócidos, una de las especies de foca más raras y amenazadas del mundo, reconocible por su **cuerpo fusiforme robusto**, su **cabeza ancha y redondeada con bigotes largos y sensibles**, su **pelaje corto y denso** (que varía del pardo oscuro o gris pizarra al negro) y su **hábito cavernícola** para descansar y parir.
 
 En la península ibérica e islas Baleares —donde antaño frecuentaba calas rocosas, islotes y cuevas litorales del Mediterráneo (incluido el litoral levantino y balear) y del Atlántico— se considera **extinguida como población residente**, aunque conserva un núcleo atlántico muy próximo y vigilado en la península de Cabo Blanco (Mauritania/Sahara Occidental) y las islas Desertas (Madeira), además de poblaciones en el Mediterráneo oriental (Grecia y Turquía) [1].
