@@ -1,6 +1,0 @@
----
-tags:
-  - Europa_Barbarorum
----
-
-

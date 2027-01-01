@@ -1,5 +1,0 @@
----
-tags:
-  - WolfQuest
-  - Skyrim
----

@@ -1,5 +1,0 @@
----
-tags:
-  - Hades
-  - Smite
----

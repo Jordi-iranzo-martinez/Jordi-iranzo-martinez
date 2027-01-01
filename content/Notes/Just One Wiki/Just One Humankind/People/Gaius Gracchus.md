@@ -1,4 +1,0 @@
----
-tags:
-  - Imperator_Rome
----

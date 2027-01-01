@@ -1,5 +1,0 @@
----
-tags:
-  - Ancestors
-  - Recently-extincted
----

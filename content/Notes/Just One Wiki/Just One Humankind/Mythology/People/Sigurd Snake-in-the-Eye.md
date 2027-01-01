@@ -1,4 +1,0 @@
----
-tags:
-  - Crusader_Kings
----

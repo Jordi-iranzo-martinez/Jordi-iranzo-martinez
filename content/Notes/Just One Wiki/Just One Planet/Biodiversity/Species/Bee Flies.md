@@ -1,4 +1,0 @@
-
-Bee Flies (family Bombyliidae)
-
-

@@ -1,5 +1,0 @@
-
-
-
-
-Direct Democracy

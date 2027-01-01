@@ -1,4 +1,0 @@
----
-tags:
-  - Animal_Crossing
----

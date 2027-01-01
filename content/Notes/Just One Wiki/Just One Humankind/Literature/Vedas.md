@@ -1,4 +1,0 @@
----
-tags:
-  - Smart_Digest
----

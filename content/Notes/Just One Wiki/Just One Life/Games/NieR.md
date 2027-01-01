@@ -1,4 +1,0 @@
----
-title: NieR
-subtitle: Automata
----

@@ -1,5 +1,0 @@
----
-tags:
-  - Marvel
-  - Civilization
----

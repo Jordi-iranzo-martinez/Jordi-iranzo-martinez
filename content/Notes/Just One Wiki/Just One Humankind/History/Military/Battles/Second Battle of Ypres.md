@@ -1,4 +1,0 @@
----
-tags:
-  - Valiant_Hearts
----

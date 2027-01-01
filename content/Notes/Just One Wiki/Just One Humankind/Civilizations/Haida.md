@@ -1,4 +1,0 @@
----
-tags:
-  - American_Conquest
----

@@ -1,4 +1,0 @@
----
-tags:
-  - Kingdome_Come
----

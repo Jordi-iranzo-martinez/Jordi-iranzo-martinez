@@ -1,4 +1,0 @@
----
-tags:
-  - Broken_Sword
----

@@ -1,4 +1,0 @@
-
-
-
-[[II World War]]
