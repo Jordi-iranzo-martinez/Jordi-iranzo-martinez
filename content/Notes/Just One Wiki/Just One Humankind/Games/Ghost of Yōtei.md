@@ -1,0 +1,10 @@
+
+Ghost of Yōtei is a 2025 open-world action-adventure video game developed by Sucker Punch Productions and published by Sony Interactive Entertainment, serving as a standalone sequel to Ghost of Tsushima.
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/sLcksHR30UA?si=HShROvzoqo6-ODy7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Set in 1603—more than 300 years after Jin Sakai's story—the game takes place in the rugged frontier lands surrounding [Mount Yōtei](https://www.google.com/maps/place/Monte+Yotei/@42.8270051,140.7862215,14z/data=!3m1!4b1!4m6!3m5!1s0x5f0ab3d467a17fa5:0x7a8d8b7a7eeed95a!8m2!3d42.826976!4d140.806821!16zL20vMDl0czhy?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D) in Ezo (modern-day [Hokkaido](https://www.google.com/maps/place/Hokkaid%C5%8D,+Jap%C3%B3n/@43.3253901,137.2945946,6z/data=!3m1!4b1!4m6!3m5!1s0x5f9f59209f6c888b:0x1c3cc3564fce038f!8m2!3d43.2203266!4d142.8634737!16zL20vMGZ4cms?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D), [[Japan]]). Players follow Atsu, a lone mercenary driven by vengeance who adopts the persona of an onryō (vengeful spirit) to hunt down the "Yōtei Six," a gang of outlaws who slaughtered her family sixteen years earlier.
+
+Expanding on its predecessor's katana combat and stealth, the title introduces new weapons—including dual katanas, early firearms, and kusarigama—alongside non-linear lead tracking and survival elements suited to northern Japan's harsh climate.
+
+Built specifically for current-generation hardware, the game launched exclusively for PlayStation 5 (with PS5 Pro enhancements) on October 2, 2025.
+
+Following its initial launch—which sold over 3.3 million copies in its first month—PlayStation released a Complete Edition featuring the story expansion Echoes of Sekigahara.

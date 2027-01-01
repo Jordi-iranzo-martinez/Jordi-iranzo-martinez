@@ -1,0 +1,111 @@
+
+
+#### Presupuestos Generales del Estado: concepto y estructura
+
+Consagrados en el **artículo 134 de la Constitución Española (CE)** y definidos legalmente en el **artículo 32 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria (LGP)**, los Presupuestos Generales del Estado (PGE) constituyen la **expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por cada uno de los órganos y entidades que forman parte del sector público estatal**. Se rigen por los principios constitucionales y legales de legalidad (art. 134.1 CE), unidad y universalidad (art. 134.2 CE y art. 33 LGP), presupuesto bruto (art. 27.4 LGP), anualidad coincidente con el año natural (art. 34 LGP), especialidad cualitativa, cuantitativa y temporal (arts. 27.2, 35, 42 y 49 LGP) y estabilidad presupuestaria y sostenibilidad financiera (art. 135 CE y LO 2/2012).
+
+- **Contenido institucional e integrado** (art. 33 LGP y art. 134.2 CE). Los Presupuestos Generales del Estado comprenden:
+
+	1. Los **presupuestos de los órganos con dotación diferenciada y de los sujetos que integran el sector público administrativo** (presupuestos limitativos de ingresos y gastos de la Administración General del Estado, órganos constitucionales, Seguridad Social, organismos autónomos y demás entidades públicas de presupuesto limitativo).
+	
+	2. Los **presupuestos de explotación y capital** de las entidades del **sector público empresarial, fundacional y restantes entidades de presupuesto estimativo** (entidades públicas empresariales, sociedades mercantiles estatales, fundaciones del sector público estatal y fondos carentes de personalidad jurídica).
+	
+	3. La consignación expresa del **importe de los beneficios fiscales que afecten a los tributos del Estado** (art. 134.2 CE).
+
+- **Estructura formal y clasificación de los estados de gastos e ingresos** (arts. 37, 39, 40 y 41 LGP y Órdenes anuales de elaboración del Ministerio de Hacienda). Formalmente, la Ley de Presupuestos consta del **texto articulado** y de los **estados numéricos de ingresos y gastos** acompañados de sus anexos. Los estados de gastos e ingresos de los presupuestos limitativos se estructuran conforme a los siguientes criterios clasificatorios:
+
+	1. **Triple clasificación de los estados de gastos** (art. 40 LGP):
+
+		 - **Clasificación orgánica** (art. 40.1.a LGP). Agrupa los créditos por **Secciones** (Casa de S.M. el Rey, Cortes Generales, Tribunal Constitucional, Tribunal de Cuentas, Consejo de Estado, cada Departamento ministerial, Deuda Pública, Clases Pasivas, Fondos de Compensación Interterritorial, etc.) y **Servicios** (Secretarías de Estado, Subsecretarías, Direcciones Generales y Organismos Autónomos adscritos).
+
+		 - **Clasificación por programas** (art. 40.1.b LGP). Ordena los créditos según la **finalidad y objetivos socioeconómicos** a alcanzar en **áreas de gasto, políticas de gasto, grupos de programas y programas presupuestarios** (identificados con código alfanumérico de cuatro dígitos: tres números y una letra que distingue programas finalistas —letras A a L— de programas instrumentales y de gestión —letras M a Z—).
+
+		- **Clasificación económica** (art. 40.1.c LGP). Agrupa los créditos según la **naturaleza económica del gasto** en nueve Capítulos desagregados en Artículos, Conceptos y Subconceptos: **operaciones corrientes** (**Capítulo 1**: Gastos de personal; **Capítulo 2**: Gastos corrientes en bienes y servicios; **Capítulo 3**: Gastos financieros; **Capítulo 4**: Transferencias corrientes), **Fondo de Contingencia** (**Capítulo 5**: Fondo de Contingencia de ejecución presupuestaria, dotado al **2 % del total de gastos para operaciones no financieras** conforme al art. 50 LGP), **operaciones de capital** (**Capítulo 6**: Inversiones reales; **Capítulo 7**: Transferencias de capital) y **operaciones financieras** (**Capítulo 8**: Activos financieros; **Capítulo 9**: Pasivos financieros).
+
+1. **Doble clasificación de los estados de ingresos** (art. 41 LGP):
+
+	 - **Clasificación orgánica** (art. 41.a LGP). Distingue los ingresos de la Administración General del Estado y los de cada Organismo Autónomo, Seguridad Social y entidad de presupuesto limitativo.
+	
+	 - **Clasificación económica** (art. 41.b LGP). Ordena los recursos según su naturaleza económica en **operaciones corrientes** (**Capítulo 1**: Impuestos directos y cotizaciones sociales; **Capítulo 2**: Impuestos indirectos; **Capítulo 3**: Tasas, precios públicos y otros ingresos; **Capítulo 4**: Transferencias corrientes; **Capítulo 5**: Ingresos patrimoniales), **operaciones de capital** (**Capítulo 6**: Enajenación de inversiones reales; **Capítulo 7**: Transferencias de capital) y **operaciones financieras** (**Capítulo 8**: Activos financieros; **Capítulo 9**: Pasivos financieros —endeudamiento—).
+
+#### El ciclo presupuestario
+
+El ciclo presupuestario es el conjunto ordenado de cuatro fases temporales sucesivas y solapadas en el tiempo a través de las cuales discurre la vida de cada Presupuesto público, repartidas bajo el principio de división de poderes entre el Poder Ejecutivo, el Poder Legislativo y los órganos de control:
+
+- **1. Fase de elaboración** (primer semestre hasta septiembre del año *n-1*). Corresponde en exclusiva al **Gobierno** (art. 134.1 CE y art. 36 LGP) bajo la dirección del Ministerio de Hacienda, previa fijación de los objetivos de estabilidad presupuestaria y del límite máximo de gasto no financiero (techo de gasto).
+
+- **2. Fase de discusión y aprobación parlamentaria** (octubre a diciembre del año *n-1*). Corresponde a las **Cortes Generales** (Congreso de los Diputados y Senado, art. 134.1 y 134.3 CE) mediante su examen, enmienda y aprobación como Ley formal, culminando con la sanción y promulgación regia y su publicación en el BOE antes del 1 de enero (operando en defecto de aprobación la **prórroga automática** de los presupuestos del ejercicio anterior conforme al art. 134.4 CE y art. 38 LGP).
+
+- **3. Fase de ejecución** (1 de enero a 31 de diciembre del año *n*). Corresponde al **Gobierno y a la Administración Pública** (art. 34 y arts. 73 a 79 LGP), materializándose en la gestión y recaudación de los derechos económicos y en el procedimiento ordinario de ejecución del gasto público (**aprobación del gasto —fase A—**, **compromiso de gasto —fase D—**, **reconocimiento de la obligación y propuesta de pago —fase OK—**, y **ordenación y pago material —fases O, P y R—**), así como en la tramitación de las modificaciones presupuestarias necesarias.
+
+- **4. Fase de control y liquidación** (durante la ejecución y a partir del cierre del ejercicio en el año *n+1*). Se articula en una triple vertiente: **control interno** preventivo (función interventora) y posterior (control financiero permanente y auditoría pública) ejercido por la **Intervención General de la Administración del Estado (IGAE)** (arts. 140 a 175 LGP), que además forma la **Cuenta General del Estado** antes del 31 de julio del año siguiente (art. 130 LGP); **control externo** fiscalizador y jurisdiccional ejercido por el **Tribunal de Cuentas** (art. 136 CE y LO 2/1982), que remite su Declaración definitiva sobre la Cuenta General del Estado a las Cortes Generales; y **control político** ejercido por las **Cortes Generales** mediante el examen y aprobación de la Cuenta General del Estado.
+
+#### La legislación de estabilidad presupuestaria y los presupuestos del Estado
+
+Consagrada constitucionalmente mediante la **reforma del artículo 135 de la Constitución Española de 27 de septiembre de 2011** (en desarrollo del Pacto de Estabilidad y Crecimiento de la Unión Europea y el Tratado de Estabilidad, Coordinación y Gobernanza en la Unión Económica y Monetaria) y desarrollada por la **Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera (LOEPSF)** y los **artículos 26 a 31 de la LGP**, la disciplina fiscal condiciona imperativamente la elaboración, aprobación y ejecución de los Presupuestos Generales del Estado.
+
+- **Mandatos constitucionales del artículo 135 CE**:
+
+	1. Todas las Administraciones Públicas adecuarán sus actuaciones al **principio de estabilidad presupuestaria** (art. 135.1 CE).
+
+	2. El Estado y las Comunidades Autónomas **no podrán incurrir en un déficit estructural que supere los márgenes establecidos, en su caso, por la Unión Europea** para sus Estados miembros (fijándose mediante ley orgánica el déficit estructural máximo permitido en relación con el Producto Interior Bruto, mientras que las Entidades Locales deberán presentar equilibrio presupuestario, art. 135.2 CE).
+
+	3. El Estado y las Comunidades Autónomas habrán de estar **autorizados por ley para emitir deuda pública o contraer crédito**, gozando los créditos para satisfacer los intereses y el capital de la deuda pública de las Administraciones de **prioridad absoluta** de pago, sin que puedan ser objeto de enmienda o modificación mientras se ajusten a las condiciones de la ley de emisión; además, el **volumen de deuda pública del conjunto de las Administraciones Públicas en relación con el PIB no podrá superar el valor de referencia establecido en el Tratado de Funcionamiento de la Unión Europea** (el **60 % del PIB** conforme al Protocolo n.º 12 del TFUE, art. 135.3 CE).
+	
+	4. Los límites de déficit estructural y de volumen de deuda pública **solo podrán superarse en caso de catástrofes naturales, recesión económica o situaciones de emergencia extraordinaria** que escapen al control del Estado y perjudiquen considerablemente la situación financiera o la sostenibilidad económica o social del Estado, apreciadas por la **mayoría absoluta de los miembros del Congreso de los Diputados** (art. 135.4 CE).
+
+- **Principios e instrumentos operativos de la Ley Orgánica 2/2012 (LOEPSF) en los PGE**:
+
+	1. **Principios rectores** (arts. 3 a 9 LOEPSF). **Estabilidad presupuestaria** (situación de equilibrio o superávit estructural), **sostenibilidad financiera** (capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit, deuda pública y morosidad de deuda comercial), **plurianualidad** (marco presupuestario a medio plazo de al menos tres años, art. 29 LOEPSF), **transparencia** (información contable homogenizada y supervisada), **eficiencia en la asignación y utilización de los recursos públicos**, **responsabilidad** (repercusión interna de sanciones europeas por incumplimiento) y **lealtad institucional**.
+
+	2. **La regla de gasto** (art. 12 LOEPSF). La variación del gasto computable de la Administración Central, de las Comunidades Autónomas y de las Corporaciones Locales **no podrá superar la tasa de referencia de crecimiento del Producto Interior Bruto de medio plazo de la economía española** (calculada conforme a la metodología europea), destinándose los ingresos que se obtengan por encima de lo previsto íntegramente a reducir el nivel de deuda pública.
+
+	3. **Fijación de objetivos de estabilidad, deuda pública y límite de gasto no financiero (techo de gasto)** (arts. 15, 16 y 30 LOEPSF). En el primer semestre de cada año, el Gobierno, a propuesta del Ministerio de Hacienda y previo informe del Consejo de Política Fiscal y Financiera, de la Comisión Nacional de Administración Local y de la **Autoridad Independiente de Responsabilidad Fiscal (AIReF**, creada por la Ley Orgánica 6/2013), fija los **objetivos de estabilidad presupuestaria y de deuda pública** para los tres ejercicios siguientes (sometidos a votación en el Congreso y el Senado; si el Senado los rechaza, el Gobierno remite un nuevo acuerdo en el plazo de un mes que se aprueba por mayoría simple del Congreso) y aprueba el **límite máximo de gasto no financiero** del Estado, al que debe ajustarse obligatoriamente el Proyecto de Ley de Presupuestos Generales del Estado (junto con el **Fondo de Contingencia** del art. 31 LOEPSF y art. 50 LGP).
+
+	4. **Medidas preventivas, correctivas y coercitivas** (arts. 18 a 26 LOEPSF). Incluyen la advertencia temprana de riesgo de incumplimiento, la aprobación de **Planes Económico-Financieros (PEF)** en caso de desviación de objetivos o regla de gasto, la constitución de depósitos retribuidos/no retribuidos, la imposición de multas y la adopción de medidas de cumplimiento forzoso bajo supervisión del Ministerio de Hacienda.
+
+#### Elaboración, discusión y aprobación del presupuesto
+
+Reguladas en el **artículo 134 de la Constitución Española**, en los **artículos 36 a 38 de la LGP** y en los Reglamentos del Congreso de los Diputados y del Senado, presentan especialidades procedimentales frente al procedimiento legislativo ordinario:
+
+- **Elaboración por el Gobierno** (art. 134.1 CE y art. 36 LGP):
+    
+    1. **Orden ministerial de elaboración y directrices presupuestarias**. El procedimiento se inicia cada año mediante **Orden del Ministro de Hacienda**, que establece los criterios de presupuestación, los plazos y las directrices de distribución del gasto coherentes con el marco presupuestario plurianual y el límite de gasto no financiero aprobado por el Consejo de Ministros.
+    2. **Propuestas departamentales y Anteproyecto de Ley**. Los distintos Departamentos ministeriales y órganos constitucionales remiten sus **anteproyectos de estados de gastos** (y propuestas de ingresos de sus organismos autónomos y entidades) al Ministerio de Hacienda; este elabora los estados de ingresos y redacta el **Anteproyecto de Ley de Presupuestos Generales del Estado**, elevándolo al **Consejo de Ministros** para su aprobación como Proyecto de Ley.
+    
+- **Presentación, discusión y aprobación en las Cortes Generales** (art. 134.3, 134.5 y 134.6 CE y art. 37 LGP):
+    
+    1. **Plazo constitucional de presentación y documentación anexa** (art. 134.3 CE y art. 37.2 LGP). El Gobierno deberá presentar ante el Congreso de los Diputados los Presupuestos Generales del Estado **al menos tres meses antes de la expiración de los del año anterior** (antes del **1 de octubre**), acompañados de memorias de programas, anexos de inversiones reales y financiación, liquidación del presupuesto anterior, informe económico-financiero, presupuesto consolidado y memoria de beneficios fiscales.
+
+    2. **Preferencia de tramitación y restricciones al derecho de enmienda** (art. 134.5 y 134.6 CE). El Proyecto de Ley de Presupuestos goza de **preferencia absoluta** en su tramitación respecto a los demás trabajos parlamentarios. Se tramita primero en el **Congreso de los Diputados** (debate de totalidad en Pleno sobre las cuantías globales y enmiendas de devolución, debate en ponencia y Comisión de Presupuestos y aprobación por el Pleno) y pasa posteriormente al **Senado** (plazo máximo de dos meses conforme al art. 90.2 CE para aprobarlo, oponer veto por mayoría absoluta o introducir enmiendas, volviendo al Congreso para su aprobación definitiva). Durante todo el trámite parlamentario rigen dos límites fundamentales: **toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios requerirá la conformidad del Gobierno para su tramitación** (art. 134.6 CE), y las enmiendas de aumento de crédito en el Congreso deben proponer una **baja de igual cuantía en la misma sección presupuestaria**; además, conforme al **artículo 134.7 CE**, la Ley de Presupuestos **no puede crear tributos**, pudiendo **modificarlos únicamente cuando una ley tributaria sustantiva así lo prevea** (y sin poder incorporar materias ajenas que no guarden relación directa con los ingresos, gastos o criterios de política económica general según la doctrina del Tribunal Constitucional).
+
+    3. **Sanción, publicación y prórroga automática** (art. 91 y art. 134.4 CE y art. 38 LGP). Aprobada la Ley por las Cortes Generales, el Rey la sanciona y promulga en el plazo de quince días para su publicación en el BOE y entrada en vigor el 1 de enero. Si la Ley de Presupuestos no se aprobara antes del primer día del ejercicio económico correspondiente, **se considerarán automáticamente prorrogados los Presupuestos del ejercicio anterior hasta la aprobación de los nuevos** (sin que la prórroga afecte a créditos correspondientes a programas o actuaciones que terminen en el ejercicio prorrogado o para obligaciones que se extingan en el mismo, conforme al art. 38.2 LGP).
+    
+
+#### Modificaciones presupuestarias
+
+Reguladas en los **artículos 50 a 63 de la LGP**, constituyen los mecanismos legales excepcionales para alterar durante el ejercicio la cuantía o finalidad de los créditos limitativos aprobados inicialmente en los estados de gastos cuando resulten insuficientes o inadecuados a su nivel de vinculación (concepto con carácter general; artículo en Capítulos 1 y 2; y capítulo en Capítulo 6, salvo créditos vinculantes a nivel de subconcepto del art. 43.2 LGP), apoyándose en el **Fondo de Contingencia de ejecución presupuestaria** (dotado al **2 % de las operaciones no financieras** del Estado para atender necesidades inaplazables de carácter no discrecional, art. 50 LGP).
+
+- **Las seis figuras tipificadas de modificación presupuestaria** (art. 51 LGP):
+    
+    1. **Transferencias de crédito** (art. 52 LGP). Traspasos de dotaciones entre créditos sin alterar el importe total del presupuesto, sujetos a restricciones legales estrictas: no pueden realizarse **desde operaciones financieras (Capítulos 8 y 9) al resto**, ni **desde operaciones de capital (Capítulos 6 y 7) a operaciones corrientes (Capítulos 1 a 5)**, ni **entre distintas secciones presupuestarias** (salvo reorganizaciones administrativas, traspasos a Comunidades Autónomas o convenios/encomiendas interministeriales), ni minorar créditos extraordinarios o créditos suplementados o ampliados en el ejercicio (salvo personal o reorganizaciones).
+
+    2. **Generaciones de crédito** (art. 53 LGP). Incrementos de crédito derivados de la realización en el propio ejercicio de determinados ingresos no previstos o superiores a los presupuestados (aportaciones finalistas del Estado o terceros, enajenaciones de bienes, prestaciones de servicios, reembolsos de préstamos y créditos exteriores para inversiones públicas), exigiendo previa recaudación o reconocimiento del derecho (salvo compromisos firmes de la UE o Administraciones Públicas).
+
+    3. **Ampliaciones de crédito** (art. 54 LGP). Incremento de determinados créditos taxativamente enumerados en el estado de gastos de los PGE (pensiones de Clases Pasivas y obligaciones específicas derivadas de normas con rango de ley como intereses/amortización de Deuda Pública o Seguridad Social) hasta el límite de las obligaciones reconocidas en el ejercicio, financiadas con cargo al **Fondo de Contingencia** o mediante baja en otros créditos no financieros.
+
+    4. **Créditos extraordinarios y suplementos de crédito** (arts. 55 a 57 LGP). Proceden ante gastos inaplazables hasta el ejercicio siguiente cuando **no exista crédito adecuado** (**crédito extraordinario**) o sea **insuficiente y no ampliable el consignado** (**suplemento de crédito**) y no pueda cubrirse por otras vías; en el Presupuesto del Estado se financian con cargo al **Fondo de Contingencia** (necesidades inaplazables no discrecionales) o mediante **baja en otros créditos** (gastos discrecionales), y en Organismos Autónomos y Seguridad Social con remanentes de tesorería o mayores ingresos.
+
+    5. **Incorporaciones de crédito** (art. 58 LGP). Excepción al principio de anualidad que permite incorporar al presupuesto vigente remanentes no comprometidos del ejercicio anterior únicamente en los supuestos tasados por ley (disposición legal expresa, generaciones por aportaciones finalistas o créditos exteriores, retenciones por anticipos de créditos extraordinarios/suplementos pendientes de aprobación parlamentaria y créditos extraordinarios/suplementos aprobados por ley en el último mes del ejercicio anterior), financiándose en el Estado con cargo al Fondo de Contingencia o baja en otros créditos no financieros.
+
+    6. **Anticipos de Tesorería** (art. 60 LGP). Concesión excepcional por el Gobierno, a propuesta del Ministro de Hacienda, con el **límite máximo del 1 por ciento de los créditos autorizados al Estado en los PGE**, para atender gastos inaplazables cuando ya se haya iniciado un expediente de crédito extraordinario o suplemento de crédito con **dictamen favorable del Consejo de Estado** o cuando se promulgue una ley que exija su concesión (debiendo cancelarse con cargo a créditos del departamento si las Cortes no aprueban finalmente la ley de concesión).
+    
+- **Competencias para autorizar las modificaciones presupuestarias** (arts. 55 a 57 y 61 a 63 LGP):
+    
+    1. **Cortes Generales (mediante Ley)**: Créditos extraordinarios y suplementos de crédito del Estado que superen el **2 % del total de operaciones no financieras** con cargo al Fondo de Contingencia o que se financien con deuda pública o déficit (y los de Seguridad Social que rebasen el límite gubernamental).
+
+    2. **Consejo de Ministros**: Transferencias entre distintas secciones por reorganizaciones administrativas; créditos extraordinarios y suplementos de crédito del Estado del art. 55.1 LGP (previo dictamen del Consejo de Estado); créditos extraordinarios y suplementos de Organismos Autónomos superiores al **10 % del capítulo afectado** (y de Seguridad Social hasta el 2 %); y **anticipos de Tesorería**.
+
+    3. **Ministro de Hacienda**: Competencia residual general para todas las modificaciones no atribuidas a otro órgano (transferencias no reservadas al Consejo de Ministros ni atribuibles a los ministros sectoriales, incorporaciones de crédito, ampliaciones de crédito generales, generaciones por enajenación de bienes o préstamos exteriores y créditos extraordinarios/suplementos de Organismos Autónomos que no superen el **10 % del capítulo afectado**).
+
+    4. **Ministros y Presidentes o Directores de Organismos Autónomos**: Previo informe favorable de la Intervención Delegada, transferencias entre créditos de un mismo programa o entre programas de un mismo servicio (salvo personal, subconceptos vinculantes o restricciones del art. 52.1 LGP) y generaciones de crédito por aportaciones finalistas o prestaciones de servicios.
