@@ -29,13 +29,42 @@ Los espacios españoles se coordinan a través del Foro Español de Geoparques y
 
 España es uno de los países pioneros de esta red mundial y cuenta con 18 [geoparques]([Geoparques](https://geoparques.es/)) declarados oficialmente entre 2004 y 2025. Se distribuyen por todo el territorio nacional, abarcando diversos contextos geológicos:
 
-- **Pioneros y cordilleras alpinas**. [[Sobrarbe-Pirineos]] (Huesca), [[Maestrazgo]] (Teruel), [[Sierras Subbéticas]] (Córdoba) y [[Costa Vasca]] (Gipuzkoa).
+* **[[Maestrazgo]]** (Teruel, Aragón) — Primer geoparque declarado en España (2000); destaca por su relieve kárstico, grutas, dinosaurios y formaciones geológicas de más de 200 millones de años.
 
-- **Macizos antiguos y relieve apalachense**. [[Villuercas-Ibores-Jara]] (Cáceres), [[Sierra Norte de Sevilla]], [[Montañas do Courel]] (Lugo) y [[Cabo Ortegal]] (A Coruña).
+* **[[Cabo de Gata-Níjar]]** (Almería, Andalucía) — Primer geoparque marino-terrestre de Europa, de origen volcánico y con una aridez única en el continente.
 
-- **Cuencas sedimentarias y karst**. [[Cataluña Central]] (Barcelona), [[Origens]] (Lleida), [[Molina Alto-Tajo]] (Guadalajara), [[Las Loras]] (Palencia y Burgos) y [[Granada]].
+* **[[Sierras Subbéticas]]** (Córdoba, Andalucía) — Macizo calizo con espectaculares paisajes kársticos (poljes, dolinas y lapiaces) y gran riqueza de fósiles marinos jurásicos.
 
-- **Vulcanismo**. [[Cabo de Gata-Níjar]] (Almería), [[Volcanes de Calatrava]] (Ciudad Real) y los dos geoparques insulares de Canarias: [[El Hierro]] y [[Lanzarote y Archipiélago Chinijo]].
+* **[[Sobrarbe-Pirineos]]** (Huesca, Aragón) — Muestra la historia geológica completa de la formación de los Pirineos, desde el macizo de Monte Perdido hasta glaciares y cuevas heladas.
+
+* **[[Costa Vasca]]** (Gipuzkoa, País Vasco) — Célebre por los acantilados de *flysch* entre Zumaia, Deba y Mutriku, donde se lee de forma continua más de 60 millones de años de historia de la Tierra.
+
+* **[[Sierra Norte de Sevilla]]** (Sevilla, Andalucía) — Relieves antiguos de la era Paleozoica con paisajes kársticos como el Cerro del Hierro y las Cascadas del Huéznar.
+
+* **[[Villuercas-Ibores-Jara]]** (Cáceres, Extremadura) — Relieve apalachense muy bien conservado, con crestas de cuarcita y valles estrechos excavados durante millones de años.
+
+* **[[Cataluña Central]]** (Barcelona, Cataluña) — Territorio modelado por un antiguo mar interior desaparecido hace 36 millones de años, con relieves emblemáticos como Montserrat o Sant Llorenç del Munt.
+
+* **[[Molina Alto-Tajo]]** (Guadalajara, Castilla-La Mancha) — Extensos cañones fluviales excavados por el río Tajo, parameras y yacimientos paleontológicos clave.
+
+* **Isla de [[El Hierro]]** (Santa Cruz de Tenerife, Canarias) — Isla volcánica joven con más de 500 conos volcánicos, tubos lávicos y el espectacular valle de El Golfo formado por un deslizamiento gigante.
+
+* **[[Lanzarote y Archipiélago Chinijo]]** (Las Palmas, Canarias) — Paisaje volcánico reciente (erupciones de Timanfaya) y túneles lávicos submarinos únicos como el Túnel de la Atlántida.
+
+* **[[Las Loras]]** (Palencia y Burgos, Castilla y León) — Páramos calizos elevados separados por profundos cañones fluviales (como el del Ebro) y cuevas kársticas.
+
+* **[[Origens]]** (Lleida, Cataluña) — En el Prepirineo catalán; destaca por sus yacimientos de dinosaurios (huevos, huellas y huesos) y el desfiladero de Mont-rebei.
+
+* **[[Montañas do Courel]]** (Lugo, Galicia) — Relieves paleozoicos plegados (como el sinclinal de Campodola-Leixazós) y cuevas con restos de fauna glaciar.
+
+* **[[Geoparque de Granada]]** (Granada, Andalucía) — Cuencas sedimentarias cuaternarias con paisajes de *badlands* (cárcavas), chimeneas de hadas y yacimientos de grandes mamíferos prehistóricos.
+
+* **[[Cabo Ortegal]]** (A Coruña, Galicia) — Posee algunas de las rocas más antiguas de la península ibérica (más de 1.150 millones de años) procedentes del manto terrestre y la colisión que formó Pangea.
+
+* **[[Volcanes de Calatrava]]** (Ciudad Real, Castilla-La Mancha) — Campo volcánico peninsular con más de 300 edificios volcánicos (maares, conos de piroclastos y hervideros) y las minas históricas de mercurio de Almadén.
+
+* **[[Costa Quebrada]]** (Cantabria) — Franja litoral modelada por la erosión diferencial del mar sobre estratos inclinados, con arcos, islotes, playas colgadas y dunas.
+
 
 #### Relación con otras figuras de protección
 
@@ -44,3 +73,4 @@ Para evitar confusiones en tu wiki, conviene incluir un bloque comparativo frent
 - **Geoparque Mundial vs. Reserva de la Biosfera**. La Reserva de la Biosfera se centra en la relación entre el ser humano y los ecosistemas vivos (biodiversidad), mientras que el Geoparque parte de la gea (rocas, fósiles y relieve) como base que condiciona la vida y la cultura humana.
 
 - **Geoparque Mundial vs. Patrimonio Mundial**. El Patrimonio Mundial protege bienes de valor universal excepcional bajo un régimen jurídico muy estricto; el Geoparque es una herramienta dinámica de gestión participativa y desarrollo rural.
+
