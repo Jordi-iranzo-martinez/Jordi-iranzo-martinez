@@ -8,7 +8,7 @@
 
 - **Bosque mediterráneo, sierras interiores y dehesas** (17 reservas): [[Sierra de Grazalema]], [[Montseny]], [[Sierras de Cazorla, Segura y Las Villas]], [[Sierra Nevada]], [[Cuenca Alta del Río Manzanares]], [[Sierra de las Nieves]], [[Dehesas de Sierra Morena]], [[Monfragüe]], [[Valles del Jubera, Leza, Cidacos y Alhama]], [[Sierra del Rincón]], [[Intercontinental del Mediterráneo]], [[Sierras de Béjar y Francia]], [[Gerês-Xurés]], [[Real Sitio de San Ildefonso-El Espinar]], [[Meseta Ibérica]], [[Tajo-Tejo Internacional]], [[La Siberia]].
 
-- **Insulares y costero-marinas** (11 reservas): [[La Palma]], [[Urdaibai]], [[Lanzarote]], [[Menorca]], [[El Hierro]], [[Gran Canaria]], [[Río Eo, Oscos y Terras de Burón]], [[Fuerteventura]], [[La Gomera]], [[Mariñas Coruñesas e Terras do Mandeo]], [[Macizo de Anaga]].
+- **Insulares y costero-marinas** (11 reservas): [[La Palma]], [[Urdaibai]], [[Lanzarote]], [[Menorca]], [[El Hierro]], [[Gran Canaria]], [[Río Eo, Oscos e Terras de Burón]], [[Fuerteventura]], [[La Gomera]], [[Mariñas Coruñesas e Terras do Mandeo]], [[Macizo de Anaga]].
 
 - **Cuencas fluviales y humedales** (8 reservas): [[Web/content/Notes/Consulta Natura/Lugares/Doñana]], [[Mancha Húmeda]], [[Marismas del Odiel]], [[Terras do Miño]], [[Área de Allariz]], [[Terres de l'Ebre]], [[Alto Turia]], [[Valle del Cabriel]].
 

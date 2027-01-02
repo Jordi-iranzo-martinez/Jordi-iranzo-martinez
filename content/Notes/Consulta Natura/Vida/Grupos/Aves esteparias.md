@@ -89,7 +89,7 @@ Las aves esteparias constituyen actualmente **el grupo de aves más amenazado de
 	- **[[Alcaraván común]]**
 	- **[[Corredor sahariano]]**
 	- **[[Canastera común]]**
-	- **[[Avefría]]**
+	- **[[Avefría europea]]**
 	- **[[Chorlito carambolo]]**
 	- **[[Chorlito dorado europeo]]**
 	- **[[Chorlitejo patinegro]]**
